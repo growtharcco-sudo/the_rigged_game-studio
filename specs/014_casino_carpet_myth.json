@@ -1,0 +1,706 @@
+{
+ "id": "014_casino_carpet_myth",
+ "episode": "15",
+ "series": "Casino Myths",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "carpets",
+  "purpose",
+  "myth",
+  "evidence",
+  "custom",
+  "warehouse",
+  "stain",
+  "disappears",
+  "camouflage",
+  "mess",
+  "drinks"
+ ],
+ "phrases": [
+  {
+   "say": "Casino carpets are loud on purpose, but not for the reason you have heard. Here are the three real reasons.",
+   "cap": "Casino carpets are loud|on purpose, but not for|the reason you have heard.|Here are the 3 real reasons.",
+   "pause": 0.45
+  },
+  {
+   "say": "The story goes that ugly carpets keep you awake, hide the exits, or keep your eyes on the machines.",
+   "cap": "The story goes that|ugly carpets keep you awake,|hide the exits, or keep|your eyes on the machines.",
+   "pause": 0.45
+  },
+  {
+   "say": "But experts say there is no real evidence that the pattern is a trick to keep you gambling.",
+   "cap": "But experts say there is|no real evidence that the pattern|is a trick to keep you gambling.",
+   "pause": 0.45
+  },
+  {
+   "say": "Number three. Many casinos order their own custom pattern, so regulars can often name the casino just from the floor.",
+   "cap": "Number three.|Many casinos order their own|custom pattern, so regulars|can often name the casino|just from the floor.",
+   "pause": 0.45
+  },
+  {
+   "say": "Number two. A casino floor is huge, and one plain color would make it look like a warehouse.",
+   "cap": "Number two.|A casino floor is huge,|and one plain color would|make it look like a warehouse.",
+   "pause": 0.45
+  },
+  {
+   "say": "And number one, the biggest reason. Thousands of people cross that floor every day, many of them carrying drinks.",
+   "cap": "And number one,|the biggest reason.|Thousands of people|cross that floor|every day, many of them|carrying drinks.",
+   "pause": 0.45
+  },
+  {
+   "say": "Spilled cocktails, scuff marks, even vomit. On plain carpet, you would see every stain.",
+   "cap": "Spilled cocktails, scuff marks,|even vomit. On plain carpet,|you would see every stain.",
+   "pause": 0.45
+  },
+  {
+   "say": "On a busy pattern, the same stain just disappears.",
+   "cap": "On a busy pattern,|the same stain just disappears.",
+   "pause": 0.45
+  },
+  {
+   "say": "A gaming researcher at U N L V agrees: tight, colorful patterns mask dirt and stains.",
+   "cap": "A gaming researcher|at UNLV agrees:|tight, colorful patterns|mask dirt and stains.",
+   "pause": 0.45
+  },
+  {
+   "say": "So it was never a mind trick. It is camouflage for the mess.",
+   "cap": "So it was never a mind trick.|It is camouflage for the mess.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "carpet",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "carpet",
+     "at": -1,
+     "mode": "busy",
+     "box": [
+      400,
+      470,
+      1010,
+      1160
+     ],
+     "now": true
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 170,
+     "y": 805,
+     "s": 0.7,
+     "pose": "point",
+     "side": 1,
+     "pose_now": true
+    },
+    {
+     "type": "label",
+     "text": "3 REAL REASONS",
+     "y": 1215,
+     "at": {
+      "b": 0,
+      "w": 17
+     },
+     "size": 42,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 700
+    },
+    {
+     "type": "label",
+     "text": "WHY SO LOUD?",
+     "y": 320,
+     "at": -1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "study"
+    },
+    {
+     "type": "cards",
+     "at": 1,
+     "items": [
+      {
+       "text": "NO SLEEP",
+       "icon": "clock",
+       "at": {
+        "b": 1,
+        "w": 6,
+        "d": 0.0
+       }
+      },
+      {
+       "text": "LOST EXITS",
+       "icon": "window",
+       "at": {
+        "b": 1,
+        "w": 9,
+        "d": 0.0
+       }
+      },
+      {
+       "text": "EYES UP",
+       "icon": "dice",
+       "at": {
+        "b": 1,
+        "w": 13,
+        "d": 0.0
+       }
+      }
+     ]
+    },
+    {
+     "type": "dim",
+     "at": {
+      "b": 2,
+      "w": 5
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "MYTH",
+     "y": 720,
+     "size": 150,
+     "rot": -9,
+     "at": {
+      "b": 2,
+      "w": 5
+     },
+     "delay": 0.25
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "countdown",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark",
+     "rays": true
+    },
+    {
+     "type": "numcard",
+     "at": 3,
+     "n": 3
+    },
+    {
+     "type": "label",
+     "text": "BRANDING",
+     "y": 1240,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Inter-Black",
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "REASON #3",
+     "y": 300,
+     "at": 3,
+     "size": 46,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold",
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "start": {
+    "b": 3,
+    "w": 2
+   },
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "CUSTOM PATTERN",
+     "font": "Inter-Black",
+     "size": 70,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "= THEIR BRAND",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "BRANDING",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "countdown",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark",
+     "rays": true
+    },
+    {
+     "type": "numcard",
+     "at": 4,
+     "n": 2
+    },
+    {
+     "type": "label",
+     "text": "NO WAREHOUSE",
+     "y": 1240,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Inter-Black",
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "REASON #2",
+     "y": 300,
+     "at": 4,
+     "size": 46,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold",
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "start": {
+    "b": 4,
+    "w": 2
+   },
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "ONE PLAIN COLOR",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 15,
+      "d": 0.0
+     },
+     "text": "= WAREHOUSE",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE SIZE",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "countdown",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark",
+     "rays": true
+    },
+    {
+     "type": "numcard",
+     "at": 5,
+     "n": 1
+    },
+    {
+     "type": "label",
+     "text": "THE MESS",
+     "y": 1240,
+     "at": 5,
+     "size": 54,
+     "bg": "paper",
+     "fg": "rust",
+     "rot": 2,
+     "font": "Inter-Black",
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "REASON #1",
+     "y": 300,
+     "at": 5,
+     "size": 46,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold",
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "start": {
+    "b": 5,
+    "w": 6
+   },
+   "kind": "carpet",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "carpet",
+     "at": 5,
+     "mode": "split",
+     "box": [
+      110,
+      440,
+      970,
+      1170
+     ],
+     "spill_at": {
+      "b": 6,
+      "w": 0
+     },
+     "hide_at": {
+      "b": 7,
+      "w": 6
+     }
+    },
+    {
+     "type": "label",
+     "text": "CAMOUFLAGE",
+     "y": 1215,
+     "at": {
+      "b": 7,
+      "w": 8
+     },
+     "size": 42,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "THE SPILL TEST",
+     "y": 320,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 8,
+      "d": 0.2
+     },
+     "text": "TIGHT PATTERNS",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "HIDE STAINS",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE EXPERT",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 9,
+     "text": "TRICK",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 9,
+      "w": 6
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 12
+     },
+     "text": "MESS",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 9,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "progress": [
+  3,
+  4,
+  5
+ ],
+ "progress_end": 9,
+ "cover": {
+  "kicker": "WHY CASINO CARPETS ARE SO LOUD",
+  "big": "MYTH",
+  "sub": "THE REAL REASON"
+ },
+ "sources": [
+  {
+   "name": "RV Travel, \"Are casino carpets 'ugly' on purpose to keep people gambling?\" (no evidence of a psychological trick; hide stains, spills and wear; custom patterns as branding; visitors identify casinos by the floor)",
+   "url": "https://www.rvtravel.com/casino-carpets-ugly-purpose-people-gambling/",
+   "fetched": "2026-12-01"
+  },
+  {
+   "name": "Las Vegas Review-Journal, \"Watch where you step\" (UNLV Gaming Studies director David Schwartz: eyes-up theory doesn't hold water, tight patterns mask dirt and stains; El Cortez GM Mike Nolan: one solid color would look like a warehouse, a lively party look)",
+   "url": "https://www.reviewjournal.com/?p=880815",
+   "fetched": "2026-12-01"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-01T23:30:00+05:30",
+  "instagram_caption": "Casino carpets are loud on purpose. Just not for the reason you have heard.\n\nThere is no real evidence the patterns are a trick to keep you gambling. Casinos use custom patterns as branding, to stop a huge floor feeling like a warehouse, and above all to hide spills, stains and wear from thousands of visitors a day.\n\nEducation only. Not gambling advice. 18+\n\nWhich casino myth should we bust next?\n\n#theriggedgame #casino #lasvegas #mythbusting #casinofacts",
+  "youtube_title": "Why Casino Carpets Are So Ugly (It Is Not A Trick)",
+  "youtube_description": "Casino carpets are not a mind trick to keep you gambling. There is no real evidence for that. The real reasons: branding, making a huge floor feel lively instead of like a warehouse, and above all hiding spills, stains and wear.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• RV Travel, \"Are casino carpets 'ugly' on purpose to keep people gambling?\"\n• Las Vegas Review-Journal, \"Watch where you step\" (David Schwartz, UNLV Gaming Studies Research Center)\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #LasVegas #Shorts"
+ },
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three real reasons, counted down"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "reason number two"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "reason number one"
+  }
+ ]
+}

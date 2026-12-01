@@ -1,0 +1,249 @@
+{
+ "id": "014_casino_carpet_myth",
+ "episode": "15",
+ "series": "Casino Myths",
+ "keywords": [
+  "carpets",
+  "purpose",
+  "myth",
+  "evidence",
+  "custom",
+  "warehouse",
+  "stain",
+  "disappears",
+  "camouflage",
+  "mess",
+  "drinks"
+ ],
+ "beats": [
+  {
+   "say": "Casino carpets are loud on purpose, but not for the reason you have heard. Here are the three real reasons.",
+   "cap": "Casino carpets are loud|on purpose, but not for|the reason you have heard.|Here are the 3 real reasons.",
+   "show": {
+    "kind": "carpet",
+    "mode": "busy",
+    "header": "WHY SO LOUD?",
+    "pose": "point",
+    "note": "3 REAL REASONS",
+    "note_at": {
+     "beat": 0,
+     "word": 17
+    }
+   }
+  },
+  {
+   "say": "The story goes that ugly carpets keep you awake, hide the exits, or keep your eyes on the machines.",
+   "cap": "The story goes that|ugly carpets keep you awake,|hide the exits, or keep|your eyes on the machines.",
+   "show": {
+    "kind": "cards",
+    "items": [
+     {
+      "text": "NO SLEEP",
+      "icon": "clock",
+      "word": 6
+     },
+     {
+      "text": "LOST EXITS",
+      "icon": "window",
+      "word": 9
+     },
+     {
+      "text": "EYES UP",
+      "icon": "dice",
+      "word": 13
+     }
+    ],
+    "stamp": "MYTH",
+    "stamp_at": {
+     "beat": 1,
+     "word": 5
+    }
+   }
+  },
+  {
+   "say": "But experts say there is no real evidence that the pattern is a trick to keep you gambling.",
+   "cap": "But experts say there is|no real evidence that the pattern|is a trick to keep you gambling."
+  },
+  {
+   "say": "Number three. Many casinos order their own custom pattern, so regulars can often name the casino just from the floor.",
+   "cap": "Number three.|Many casinos order their own|custom pattern, so regulars|can often name the casino|just from the floor.",
+   "show": [
+    {
+     "kind": "countdown",
+     "n": 3,
+     "sub": "BRANDING",
+     "label": "REASON #3"
+    },
+    {
+     "kind": "teach_card",
+     "header": "BRANDING",
+     "pose": "present",
+     "from_word": 2,
+     "items": [
+      {
+       "text": "CUSTOM PATTERN",
+       "word": 5,
+       "size": 70
+      },
+      {
+       "text": "= THEIR BRAND",
+       "word": 11,
+       "size": 84,
+       "card": "gold"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Number two. A casino floor is huge, and one plain color would make it look like a warehouse.",
+   "cap": "Number two.|A casino floor is huge,|and one plain color would|make it look like a warehouse.",
+   "show": [
+    {
+     "kind": "countdown",
+     "n": 2,
+     "sub": "NO WAREHOUSE",
+     "label": "REASON #2"
+    },
+    {
+     "kind": "teach_card",
+     "header": "THE SIZE",
+     "pose": "point",
+     "from_word": 2,
+     "items": [
+      {
+       "text": "ONE PLAIN COLOR",
+       "word": 6,
+       "size": 76
+      },
+      {
+       "text": "= WAREHOUSE",
+       "word": 15,
+       "size": 90,
+       "card": "gold"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And number one, the biggest reason. Thousands of people cross that floor every day, many of them carrying drinks.",
+   "cap": "And number one,|the biggest reason.|Thousands of people|cross that floor|every day, many of them|carrying drinks.",
+   "show": [
+    {
+     "kind": "countdown",
+     "n": 1,
+     "sub": "THE MESS",
+     "label": "REASON #1"
+    },
+    {
+     "kind": "carpet",
+     "mode": "split",
+     "from_word": 6,
+     "header": "THE SPILL TEST",
+     "spill_at": {
+      "beat": 1,
+      "word": 0
+     },
+     "hide_at": {
+      "beat": 2,
+      "word": 6
+     },
+     "note": "CAMOUFLAGE",
+     "note_at": {
+      "beat": 2,
+      "word": 8
+     }
+    }
+   ]
+  },
+  {
+   "say": "Spilled cocktails, scuff marks, even vomit. On plain carpet, you would see every stain.",
+   "cap": "Spilled cocktails, scuff marks,|even vomit. On plain carpet,|you would see every stain."
+  },
+  {
+   "say": "On a busy pattern, the same stain just disappears.",
+   "cap": "On a busy pattern,|the same stain just disappears."
+  },
+  {
+   "say": "A gaming researcher at U N L V agrees: tight, colorful patterns mask dirt and stains.",
+   "cap": "A gaming researcher|at UNLV agrees:|tight, colorful patterns|mask dirt and stains.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE EXPERT",
+    "pose": "present",
+    "items": [
+     {
+      "text": "TIGHT PATTERNS",
+      "word": 8,
+      "size": 80
+     },
+     {
+      "text": "HIDE STAINS",
+      "word": 12,
+      "size": 96,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So it was never a mind trick. It is camouflage for the mess.",
+   "cap": "So it was never a mind trick.|It is camouflage for the mess.",
+   "show": {
+    "kind": "ending",
+    "wrong": "TRICK",
+    "right": "MESS",
+    "strike_at": {
+     "beat": 0,
+     "word": 6
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 12
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WHY CASINO CARPETS ARE SO LOUD",
+  "big": "MYTH",
+  "sub": "THE REAL REASON"
+ },
+ "sources": [
+  {
+   "name": "RV Travel, \"Are casino carpets 'ugly' on purpose to keep people gambling?\" (no evidence of a psychological trick; hide stains, spills and wear; custom patterns as branding; visitors identify casinos by the floor)",
+   "url": "https://www.rvtravel.com/casino-carpets-ugly-purpose-people-gambling/",
+   "fetched": "2026-12-01"
+  },
+  {
+   "name": "Las Vegas Review-Journal, \"Watch where you step\" (UNLV Gaming Studies director David Schwartz: eyes-up theory doesn't hold water, tight patterns mask dirt and stains; El Cortez GM Mike Nolan: one solid color would look like a warehouse, a lively party look)",
+   "url": "https://www.reviewjournal.com/?p=880815",
+   "fetched": "2026-12-01"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three real reasons, counted down"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "reason number two"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "reason number one"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-01T23:30:00+05:30",
+  "instagram_caption": "Casino carpets are loud on purpose. Just not for the reason you have heard.\n\nThere is no real evidence the patterns are a trick to keep you gambling. Casinos use custom patterns as branding, to stop a huge floor feeling like a warehouse, and above all to hide spills, stains and wear from thousands of visitors a day.\n\nEducation only. Not gambling advice. 18+\n\nWhich casino myth should we bust next?\n\n#theriggedgame #casino #lasvegas #mythbusting #casinofacts",
+  "youtube_title": "Why Casino Carpets Are So Ugly (It Is Not A Trick)",
+  "youtube_description": "Casino carpets are not a mind trick to keep you gambling. There is no real evidence for that. The real reasons: branding, making a huge floor feel lively instead of like a warehouse, and above all hiding spills, stains and wear.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• RV Travel, \"Are casino carpets 'ugly' on purpose to keep people gambling?\"\n• Las Vegas Review-Journal, \"Watch where you step\" (David Schwartz, UNLV Gaming Studies Research Center)\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #LasVegas #Shorts"
+ }
+}

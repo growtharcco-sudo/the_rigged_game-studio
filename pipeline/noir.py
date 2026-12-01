@@ -576,6 +576,74 @@ def d_card_rows(cv, e, lt, R):
             label_card(cv, row['total'], x0 + len(row['cards']) * 140 + 30, y + 10, 44,
                        col(row.get('total_bg', 'rust')), PAPER, rot=4, fname='Inter-Black', a=a, s=0.6 + 0.4 * back_out(a))
 
+CARPET_BASE = '#5c1a1c'
+
+def carpet_pattern(cv, r, off=0.0, tile=96):
+    """loud casino carpet in the paper-cut palette, clipped to rect r"""
+    cv.save(); cv.clipRect(r)
+    cv.drawRect(r, paint(CARPET_BASE))
+    x0 = r.left() - tile + (off % tile); y0 = r.top() - tile + ((off * 0.6) % tile)
+    j = 0
+    y = y0
+    while y < r.bottom() + tile:
+        x = x0 + (tile / 2 if j % 2 else 0)
+        while x < r.right() + tile:
+            d = skia.Path(); h = tile * 0.46
+            d.moveTo(x, y - h); d.lineTo(x + h, y); d.lineTo(x, y + h); d.lineTo(x - h, y); d.close()
+            cv.drawPath(d, paint(GOLD, 0.9, 'stroke', 5))
+            cv.drawCircle(x, y, tile * 0.2, paint(RUST))
+            cv.drawCircle(x, y, tile * 0.09, paint(FELT))
+            cv.drawCircle(x, y, tile * 0.2, paint(PAPER, 0.8, 'stroke', 3))
+            for k in range(4):
+                a = math.radians(45 + 90 * k)
+                cv.drawCircle(x + math.cos(a) * tile * 0.36, y + math.sin(a) * tile * 0.36, tile * 0.06, paint(AMBER))
+            sw = skia.Path(); sw.addArc(skia.Rect(x + tile * 0.3, y - tile * 0.2, x + tile * 0.7, y + tile * 0.2), 200, 230)
+            cv.drawPath(sw, paint('#8fd0a4', 0.85, 'stroke', 4))
+            x += tile
+        y += tile * 0.5; j += 1
+    cv.restore()
+
+def stain_path(cx, cy, r, seed=3):
+    p = skia.Path(); p.addCircle(cx, cy, r)
+    for k in range(7):
+        a = seed + k * 0.9; d = r * (0.55 + 0.35 * math.sin(seed * 1.7 + k * 2.3))
+        p.addCircle(cx + math.cos(a) * d, cy + math.sin(a) * d * 0.7, r * (0.35 + 0.2 * math.cos(k * 1.9 + seed)))
+    p.setFillType(skia.PathFillType.kWinding); return p
+
+@drawer('carpet')
+def d_carpet(cv, e, lt, R):
+    """mode busy: a framed swatch of loud carpet. mode split: plain vs busy, a spill lands on both
+    (spill_at) and fades into the pattern on the busy side (hide_at)"""
+    a = 1.0 if e.get('now') else ease_out(lt / 0.45)
+    x0, y0, x1, y1 = e.get('box', (120, 440, 960, 1170))
+    off = lt * 7
+    if a < 1: cv.saveLayerAlpha(None, int(255 * a))
+    frame = skia.Path(); frame.addRect(skia.Rect(x0 - 14, y0 - 14, x1 + 14, y1 + 14)); cut(cv, frame, INKD, 10, 14, 0.5)
+    if e.get('mode', 'busy') == 'busy':
+        carpet_pattern(cv, skia.Rect(x0, y0, x1, y1), off)
+    else:
+        mx = (x0 + x1) / 2
+        cv.drawRect(skia.Rect(x0, y0, mx, y1), paint('#cbb48c'))
+        for k in range(14):   # faint pile texture on the plain side
+            yy = y0 + 30 + k * (y1 - y0 - 60) / 13
+            cv.drawLine(x0 + 20, yy, mx - 20, yy, paint('#b9a079', 0.5, 'stroke', 2))
+        carpet_pattern(cv, skia.Rect(mx, y0, x1, y1), off)
+        cv.drawLine(mx, y0, mx, y1, paint(INKD, 1, 'stroke', 10))
+        label_card(cv, e.get('left', 'PLAIN'), (x0 + mx) / 2, y0 + 70, 40, INKD, PAPER, rot=-3)
+        label_card(cv, e.get('right', 'BUSY'), (mx + x1) / 2, y0 + 70, 40, INKD, GOLD, rot=3)
+        rs = R('spill')
+        if rs > 0:
+            cy = (y0 + y1) / 2 + 40
+            for side, cx in enumerate(((x0 + mx) / 2, (mx + x1) / 2)):
+                fall = clamp(rs / 0.35)
+                if fall < 1:
+                    cv.drawCircle(cx, cy - 380 * (1 - ease_in_out(fall)), 22, paint('#3a2414'))
+                else:
+                    g = ease_out((rs - 0.35) / 0.35); al = 0.9
+                    if side == 1 and R('hide') > 0: al = 0.9 - 0.78 * ease_in_out(R('hide') / 0.9)
+                    cv.drawPath(stain_path(cx, cy, 70 * (0.4 + 0.6 * back_out(g)), 3 + side * 0.01), paint('#3a2414', al))
+    if a < 1: cv.restore()
+
 @drawer('nobet_eye')
 def d_nobet_eye(cv, e, lt, R):
     """crossed-out chip ('no bet') that turns into an eye ('just watched') at eye_at"""
@@ -1108,6 +1176,10 @@ def texts(e):
         out.append((e.get('label', ''), 'Mono-Bold', 30, W / 2, 1215, 56, 1000))
     elif t == 'tally':
         out.append((f'{e.get("unit", "DAY")} 00 / {e.get("days", 30)}', 'Mono-Bold', 46, W / 2, 250, 56, 1000))
+    elif t == 'carpet' and e.get('mode') == 'split':
+        x0, y0, x1, y1 = e.get('box', (120, 440, 960, 1170)); mx = (x0 + x1) / 2
+        out.append((e.get('left', 'PLAIN'), 'Mono-Bold', 40, (x0 + mx) / 2, y0 + 70, 56, (mx - x0) - 20))
+        out.append((e.get('right', 'BUSY'), 'Mono-Bold', 40, (mx + x1) / 2, y0 + 70, 56, (x1 - mx) - 20))
     elif t == 'card_rows':
         for r in e['rows']:
             if r.get('label'): out.append((r['label'], 'Mono-Bold', 32, r.get('x0', 500) + 20, r['y'] - 165, 56, 1000))

@@ -39,6 +39,9 @@ Scene kinds (all in the noir paper-cutout style; legacy/ has the episodes they c
   teach_wheel  header, note, note_at, pose, zero_at (green pockets glow), ball_at (ball lands on zero), american
   teach_cards  header, pose, rows=[{label, total, total_at, cards=[{r, s (h d s c), beat, word, delay, down, flip_at}]}]
                (max 2 rows: dealer on top, you below), note, note_at, stamp, stamp_at
+  carpet     mode ("busy" | "split"), header, note, note_at, stamp, stamp_at, spill_at, hide_at, left, right
+             busy: Ace points at a swatch of loud casino carpet. split: plain vs busy, a spill lands on both
+             at spill_at and fades into the pattern on the busy side at hide_at
   teach_card   header, pose, items=[{text, beat, word, delay, strike_at}] (max 2 big cards), stamp, stamp_at
   countdown  n, sub                                                        big flipping number card (#5 ... #1)
   cards      items=[{text, icon, beat, word, delay}] (max 3), stamp, stamp_at   paper cards slide in. icons: clock,
@@ -149,6 +152,30 @@ def block(kind, s, b, nb):
         if s.get('year'): els.append(L(s['year'], 330, A, size=64, font='Inter-Black', pop='big'))
         if s.get('boss'): els.append(dict(L(s['boss'], 470, bt, size=34, bg='ink', rot=3), x=W / 2 + 230, delay=0.2))
         els.append(G(1255))
+        return els
+    if kind == 'carpet':
+        busy = s.get('mode', 'busy') == 'busy'
+        c = {'type': 'carpet', 'at': A, 'mode': s.get('mode', 'busy'),
+             'box': (400, 470, 1010, 1160) if busy else (110, 440, 970, 1170)}
+        if b == 0: c['now'] = True
+        for k in ('left', 'right'):
+            if s.get(k): c[k] = s[k]
+        if 'spill_at' in s: c['spill_at'] = at(s['spill_at'])
+        if 'hide_at' in s: c['hide_at'] = at(s['hide_at'])
+        els = [{'type': 'bg', 'look': 'hall'}, G(1255), c]
+        if busy:
+            ace = {'type': 'mascot', 'at': A, 'x': 170, 'y': 805, 's': 0.7, 'pose': s.get('pose', 'point'), 'side': 1}
+            if b == 0: ace['pose_now'] = True
+            else: ace['rise'] = 140
+            els.append(ace)
+        if s.get('note'):
+            els.append(L(s['note'], 1215, at(s.get('note_at', 0)), size=42, bg='ink', fg='gold', rot=2, delay=0.2,
+                         x=700 if busy else 540))
+        if s.get('stamp'):
+            els.append({'type': 'stamp', 'text': s['stamp'], 'x': 705 if busy else 540, 'y': 830,
+                        'size': s.get('stamp_size', 120), 'rot': -10, 'at': at(s.get('stamp_at', nb - 1))})
+        if s.get('header'):
+            els.append(L(s['header'], 320, A, size=54, bg='ink', fg='gold', font='Inter-Black', rot=-2))
         return els
     if kind == 'teach_cards':
         ace = {'type': 'mascot', 'at': A, 'x': 165, 'y': 805, 's': 0.7, 'pose': s.get('pose', 'point'), 'side': 1}

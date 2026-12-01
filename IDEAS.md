@@ -19,7 +19,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - Lottery odds: how unlikely a jackpot really is, compared with everyday events.
 - [used 009_edward_thorp] Edward Thorp: the maths professor who wrote "Beat the Dealer".
 - Why casinos give "free" hotel rooms, meals and shows (comps).
-- The carpet trick: why casino carpets are so loud.
+- [used 014_casino_carpet_myth] The carpet trick: why casino carpets are so loud.
 
 ## How To Play series (Ace teaches the rules simply, then the catch that gives the casino its edge. Never tips to win.)
 - [used 003_how_to_play_blackjack] How to play blackjack: values, hit, stand, bust, dealer draws to 17. Catch: you go first.
