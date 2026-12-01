@@ -1,0 +1,254 @@
+{
+ "id": "016_mit_blackjack_team",
+ "episode": "17",
+ "series": "Casino Stories",
+ "keywords": [
+  "MIT",
+  "class",
+  "investor",
+  "quadrupled",
+  "business",
+  "spotter",
+  "big",
+  "legally",
+  "skilled",
+  "players",
+  "weekend",
+  "yearbooks",
+  "barred",
+  "maths",
+  "door"
+ ],
+ "beats": [
+  {
+   "say": "In nineteen seventy nine, a few M I T students took a class called How to Gamble If You Must.",
+   "cap": "In 1979, a few MIT students|took a class called|How to Gamble If You Must.",
+   "show": {
+    "kind": "title",
+    "big": "1979",
+    "tag": "THE MIT STUDENTS"
+   }
+  },
+  {
+   "say": "Soon an investor handed them five thousand dollars to play blackjack as a group.",
+   "cap": "Soon an investor|handed them $5,000|to play blackjack|as a group.",
+   "show": {
+    "kind": "counter",
+    "value": 5000,
+    "prefix": "$",
+    "unit": "TO START",
+    "count_at": {
+     "beat": 0,
+     "word": 4
+    },
+    "dur": 1.2
+   }
+  },
+  {
+   "say": "Then a Harvard graduate, Bill Kaplan, backed them, but only if it ran like a business.",
+   "cap": "Then a Harvard graduate,|Bill Kaplan, backed them,|but only if it ran|like a business.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE MANAGER",
+    "pose": "present",
+    "items": [
+     {
+      "text": "BILL KAPLAN",
+      "word": 4,
+      "size": 84
+     },
+     {
+      "text": "RUN IT LIKE A BUSINESS",
+      "word": 13,
+      "size": 58,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In August nineteen eighty, the first team bank started with eighty nine thousand dollars.",
+   "cap": "In August 1980,|the first team bank started|with $89,000.",
+   "show": {
+    "kind": "counter",
+    "value": 89000,
+    "prefix": "$",
+    "unit": "FIRST TEAM BANK",
+    "count_at": {
+     "beat": 0,
+     "word": 9
+    },
+    "dur": 1.4
+   }
+  },
+  {
+   "say": "The trick was team play. A spotter counted cards, then signalled a big player to come in and bet big.",
+   "cap": "The trick was team play.|A spotter counted cards,|then signalled a big player|to come in and bet big.",
+   "show": {
+    "kind": "teach_card",
+    "header": "TEAM PLAY",
+    "pose": "point",
+    "items": [
+     {
+      "text": "SPOTTER COUNTS",
+      "word": 6,
+      "size": 62
+     },
+     {
+      "text": "BIG PLAYER BETS",
+      "word": 12,
+      "size": 62,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And none of it was cheating. Blackjack can be legally beaten by a skilled player.",
+   "cap": "And none of it was cheating.|Blackjack can be legally|beaten by a skilled player.",
+   "show": {
+    "kind": "teach_card",
+    "header": "IS IT CHEATING?",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "CARD COUNTING",
+      "word": 6,
+      "size": 66
+     }
+    ],
+    "stamp": "LEGAL",
+    "stamp_at": {
+     "beat": 0,
+     "word": 9
+    }
+   }
+  },
+  {
+   "say": "By nineteen eighty four, the team had grown to as many as thirty five players.",
+   "cap": "By 1984, the team had grown|to as many as 35 players.",
+   "show": {
+    "kind": "counter",
+    "value": 35,
+    "unit": "PLAYERS IN 1984",
+    "count_at": {
+     "beat": 0,
+     "word": 9
+    },
+    "dur": 1.2,
+    "chips": false
+   }
+  },
+  {
+   "say": "One casino investigator told A B C News they took over four hundred thousand dollars in a single weekend.",
+   "cap": "One casino investigator|told ABC News they took|over $400,000|in a single weekend.",
+   "show": {
+    "kind": "counter",
+    "value": 400000,
+    "prefix": "$",
+    "suffix": "+",
+    "unit": "IN ONE WEEKEND",
+    "count_at": {
+     "beat": 0,
+     "word": 9
+    },
+    "dur": 1.6
+   }
+  },
+  {
+   "say": "So the casinos fought back. Investigators used M I T yearbook photos, and many players were barred.",
+   "cap": "So the casinos fought back.|Investigators used|MIT yearbook photos,|and many players|were barred.",
+   "show": {
+    "kind": "patched",
+    "header": "THE CASINOS FIGHT BACK",
+    "stamp": "BARRED",
+    "stamp_at": {
+     "beat": 0,
+     "word": 15
+    },
+    "fix_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  },
+  {
+   "say": "Beat the casino with maths, and nobody calls the police. They just show you the door.",
+   "cap": "Beat the casino with maths,|and nobody calls the police.|They just show you the door.",
+   "show": {
+    "kind": "ending",
+    "wrong": "WIN",
+    "right": "BARRED",
+    "strike_at": {
+     "beat": 0,
+     "word": 9
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 13
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "THEY COUNTED CARDS",
+  "big": "MIT",
+  "sub": "SO THE CASINOS BARRED THEM"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"MIT Blackjack Team\" (1979 class \"How to Gamble If You Must\"; $5,000 from an investor; Bill Kaplan, Harvard BA, backed it only if run as a business; first bank 1 August 1980 with $89,000; big player, controller and spotter; up to 35 players in 1984; investigators added MIT yearbook photos; many members identified and barred; blackjack can be legally beaten by a skilled player)",
+   "url": "https://en.wikipedia.org/wiki/MIT_Blackjack_Team",
+   "fetched": "2026-12-02"
+  },
+  {
+   "name": "ABC News, \"How MIT Students Broke the Bank in Vegas\" (casino security investigator Gordon Adams: over $400,000 in one weekend)",
+   "url": "https://abcnews.go.com/Primetime/story?id=131939",
+   "fetched": "2026-12-02"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1979",
+   "expect": 1979,
+   "note": "the 1979 class (Wikipedia)"
+  },
+  {
+   "expr": "5000",
+   "expect": 5000,
+   "note": "$5,000 from an investor (Wikipedia)"
+  },
+  {
+   "expr": "1980",
+   "expect": 1980,
+   "note": "first bank 1 August 1980 (Wikipedia)"
+  },
+  {
+   "expr": "89000",
+   "expect": 89000,
+   "note": "first team bank $89,000 (Wikipedia)"
+  },
+  {
+   "expr": "1984",
+   "expect": 1984,
+   "note": "as many as 35 players in 1984 (Wikipedia)"
+  },
+  {
+   "expr": "35",
+   "expect": 35,
+   "note": "players in 1984 (Wikipedia)"
+  },
+  {
+   "expr": "400000",
+   "expect": 400000,
+   "note": "over $400,000 in one weekend, investigator Gordon Adams to ABC News"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-02T23:30:00+05:30",
+  "instagram_caption": "In 1979, a few MIT students took a class called How to Gamble If You Must.\n\nThey turned card counting into a business: team play, a spotter and a big player, and as many as 35 players by 1984. Counting cards is legal, so the casinos did the one thing they could. They found the players and barred them.\n\nEducation only. Not gambling advice. 18+\n\nShould a casino be allowed to ban someone for being good at maths?\n\n#theriggedgame #blackjack #mitblackjackteam #casinohistory #cardcounting",
+  "youtube_title": "The MIT Students Casinos Had To Ban",
+  "youtube_description": "In 1979, MIT students took a class called How to Gamble If You Must, then turned blackjack card counting into a team business with spotters and big players. Card counting is legal, so the casinos fought back with investigators, yearbook photos and bans.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"MIT Blackjack Team\"\n• ABC News, \"How MIT Students Broke the Bank in Vegas\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Blackjack #Shorts"
+ }
+}

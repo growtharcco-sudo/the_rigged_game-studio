@@ -1,0 +1,621 @@
+{
+ "id": "016_mit_blackjack_team",
+ "episode": "17",
+ "series": "Casino Stories",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "MIT",
+  "class",
+  "investor",
+  "quadrupled",
+  "business",
+  "spotter",
+  "big",
+  "legally",
+  "skilled",
+  "players",
+  "weekend",
+  "yearbooks",
+  "barred",
+  "maths",
+  "door"
+ ],
+ "phrases": [
+  {
+   "say": "In nineteen seventy nine, a few M I T students took a class called How to Gamble If You Must.",
+   "cap": "In 1979, a few MIT students|took a class called|How to Gamble If You Must.",
+   "pause": 0.45
+  },
+  {
+   "say": "Soon an investor handed them five thousand dollars to play blackjack as a group.",
+   "cap": "Soon an investor|handed them $5,000|to play blackjack|as a group.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then a Harvard graduate, Bill Kaplan, backed them, but only if it ran like a business.",
+   "cap": "Then a Harvard graduate,|Bill Kaplan, backed them,|but only if it ran|like a business.",
+   "pause": 0.45
+  },
+  {
+   "say": "In August nineteen eighty, the first team bank started with eighty nine thousand dollars.",
+   "cap": "In August 1980,|the first team bank started|with $89,000.",
+   "pause": 0.45
+  },
+  {
+   "say": "The trick was team play. A spotter counted cards, then signalled a big player to come in and bet big.",
+   "cap": "The trick was team play.|A spotter counted cards,|then signalled a big player|to come in and bet big.",
+   "pause": 0.45
+  },
+  {
+   "say": "And none of it was cheating. Blackjack can be legally beaten by a skilled player.",
+   "cap": "And none of it was cheating.|Blackjack can be legally|beaten by a skilled player.",
+   "pause": 0.45
+  },
+  {
+   "say": "By nineteen eighty four, the team had grown to as many as thirty five players.",
+   "cap": "By 1984, the team had grown|to as many as 35 players.",
+   "pause": 0.45
+  },
+  {
+   "say": "One casino investigator told A B C News they took over four hundred thousand dollars in a single weekend.",
+   "cap": "One casino investigator|told ABC News they took|over $400,000|in a single weekend.",
+   "pause": 0.45
+  },
+  {
+   "say": "So the casinos fought back. Investigators used M I T yearbook photos, and many players were barred.",
+   "cap": "So the casinos fought back.|Investigators used|MIT yearbook photos,|and many players|were barred.",
+   "pause": 0.45
+  },
+  {
+   "say": "Beat the casino with maths, and nobody calls the police. They just show you the door.",
+   "cap": "Beat the casino with maths,|and nobody calls the police.|They just show you the door.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "1979",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "THE MIT STUDENTS",
+     "y": 520,
+     "at": -1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 1,
+     "value": 5000,
+     "prefix": "$",
+     "suffix": "",
+     "decimals": 0,
+     "count_at": {
+      "b": 1,
+      "w": 4
+     },
+     "dur": 1.2,
+     "chips": true,
+     "unit": "TO START"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "BILL KAPLAN",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "RUN IT LIKE A BUSINESS",
+     "font": "Inter-Black",
+     "size": 58,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE MANAGER",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 3,
+     "value": 89000,
+     "prefix": "$",
+     "suffix": "",
+     "decimals": 0,
+     "count_at": {
+      "b": 3,
+      "w": 9
+     },
+     "dur": 1.4,
+     "chips": true,
+     "unit": "FIRST TEAM BANK"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "SPOTTER COUNTS",
+     "font": "Inter-Black",
+     "size": 62,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "BIG PLAYER BETS",
+     "font": "Inter-Black",
+     "size": 62,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "TEAM PLAY",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "CARD COUNTING",
+     "font": "Inter-Black",
+     "size": 66,
+     "x": 660,
+     "y": 760,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "LEGAL",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 5,
+      "w": 9
+     }
+    },
+    {
+     "type": "label",
+     "text": "IS IT CHEATING?",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 6,
+     "value": 35,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0,
+     "count_at": {
+      "b": 6,
+      "w": 9
+     },
+     "dur": 1.2,
+     "chips": false,
+     "unit": "PLAYERS IN 1984"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 7,
+     "value": 400000,
+     "prefix": "$",
+     "suffix": "+",
+     "decimals": 0,
+     "count_at": {
+      "b": 7,
+      "w": 9
+     },
+     "dur": 1.6,
+     "chips": true,
+     "unit": "IN ONE WEEKEND"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "patched",
+   "els": [
+    {
+     "type": "bg",
+     "look": "red"
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 130,
+     "y": 820,
+     "s": 0.75,
+     "rise": 200
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 950,
+     "y": 820,
+     "s": 0.75,
+     "rise": 200
+    },
+    {
+     "type": "patch",
+     "at": 8,
+     "fix_at": {
+      "b": 8,
+      "w": 8
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "BARRED",
+     "y": 730,
+     "size": 150,
+     "rot": -10,
+     "at": {
+      "b": 8,
+      "w": 15
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE CASINOS FIGHT BACK",
+     "y": 250,
+     "at": 8,
+     "size": 44,
+     "bg": "ink",
+     "fg": "paper",
+     "rot": -2,
+     "font": "Mono-Bold"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 9,
+     "text": "WIN",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 9,
+      "w": 9
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 13
+     },
+     "text": "BARRED",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 9,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "THEY COUNTED CARDS",
+  "big": "MIT",
+  "sub": "SO THE CASINOS BARRED THEM"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"MIT Blackjack Team\" (1979 class \"How to Gamble If You Must\"; $5,000 from an investor; Bill Kaplan, Harvard BA, backed it only if run as a business; first bank 1 August 1980 with $89,000; big player, controller and spotter; up to 35 players in 1984; investigators added MIT yearbook photos; many members identified and barred; blackjack can be legally beaten by a skilled player)",
+   "url": "https://en.wikipedia.org/wiki/MIT_Blackjack_Team",
+   "fetched": "2026-12-02"
+  },
+  {
+   "name": "ABC News, \"How MIT Students Broke the Bank in Vegas\" (casino security investigator Gordon Adams: over $400,000 in one weekend)",
+   "url": "https://abcnews.go.com/Primetime/story?id=131939",
+   "fetched": "2026-12-02"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-02T23:30:00+05:30",
+  "instagram_caption": "In 1979, a few MIT students took a class called How to Gamble If You Must.\n\nThey turned card counting into a business: team play, a spotter and a big player, and as many as 35 players by 1984. Counting cards is legal, so the casinos did the one thing they could. They found the players and barred them.\n\nEducation only. Not gambling advice. 18+\n\nShould a casino be allowed to ban someone for being good at maths?\n\n#theriggedgame #blackjack #mitblackjackteam #casinohistory #cardcounting",
+  "youtube_title": "The MIT Students Casinos Had To Ban",
+  "youtube_description": "In 1979, MIT students took a class called How to Gamble If You Must, then turned blackjack card counting into a team business with spotters and big players. Card counting is legal, so the casinos fought back with investigators, yearbook photos and bans.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"MIT Blackjack Team\"\n• ABC News, \"How MIT Students Broke the Bank in Vegas\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Blackjack #Shorts"
+ },
+ "math": [
+  {
+   "expr": "1979",
+   "expect": 1979,
+   "note": "the 1979 class (Wikipedia)"
+  },
+  {
+   "expr": "5000",
+   "expect": 5000,
+   "note": "$5,000 from an investor (Wikipedia)"
+  },
+  {
+   "expr": "1980",
+   "expect": 1980,
+   "note": "first bank 1 August 1980 (Wikipedia)"
+  },
+  {
+   "expr": "89000",
+   "expect": 89000,
+   "note": "first team bank $89,000 (Wikipedia)"
+  },
+  {
+   "expr": "1984",
+   "expect": 1984,
+   "note": "as many as 35 players in 1984 (Wikipedia)"
+  },
+  {
+   "expr": "35",
+   "expect": 35,
+   "note": "players in 1984 (Wikipedia)"
+  },
+  {
+   "expr": "400000",
+   "expect": 400000,
+   "note": "over $400,000 in one weekend, investigator Gordon Adams to ABC News"
+  }
+ ]
+}
