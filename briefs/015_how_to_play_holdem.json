@@ -1,0 +1,352 @@
+{
+ "id": "015_how_to_play_holdem",
+ "episode": "16",
+ "series": "How To Play",
+ "keywords": [
+  "poker",
+  "blinds",
+  "hole",
+  "flop",
+  "turn",
+  "river",
+  "best",
+  "catch",
+  "rake",
+  "house",
+  "pot",
+  "maximum"
+ ],
+ "beats": [
+  {
+   "say": "Ever wondered how a casino makes money on poker, when you only play against other players?",
+   "cap": "Ever wondered how a casino|makes money on poker,|when you only play|against other players?",
+   "show": {
+    "kind": "teach_cards",
+    "header": "HOW TO PLAY: HOLD'EM",
+    "pose": "point",
+    "rows": [
+     {
+      "label": "YOU",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "K",
+        "s": "h"
+       }
+      ]
+     }
+    ],
+    "note": "YOU VS THE TABLE",
+    "note_at": {
+     "beat": 0,
+     "word": 11
+    }
+   }
+  },
+  {
+   "say": "Before any cards are dealt, two players post forced bets, called the small blind and the big blind.",
+   "cap": "Before any cards are dealt,|two players post forced bets,|called the small blind|and the big blind.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE BLINDS",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "SMALL BLIND",
+      "word": 12,
+      "size": 84
+     },
+     {
+      "text": "BIG BLIND",
+      "word": 16,
+      "size": 96,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then every player gets two private cards, called hole cards, for their eyes only.",
+   "cap": "Then every player gets|two private cards,|called hole cards,|for their eyes only.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "HOLE CARDS",
+    "pose": "present",
+    "rows": [
+     {
+      "label": "YOU",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "d",
+        "word": 4
+       },
+       {
+        "r": "Q",
+        "s": "c",
+        "word": 5
+       }
+      ]
+     }
+    ],
+    "note": "2 HOLE CARDS",
+    "note_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  },
+  {
+   "say": "Next comes the flop, three shared cards dealt face up in the middle of the table.",
+   "cap": "Next comes the flop,|three shared cards|dealt face up in the middle|of the table.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "THE FLOP",
+    "pose": "point",
+    "rows": [
+     {
+      "label": "BOARD",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "h",
+        "word": 4
+       },
+       {
+        "r": "9",
+        "s": "s",
+        "word": 5
+       },
+       {
+        "r": "4",
+        "s": "d",
+        "word": 6
+       }
+      ]
+     }
+    ],
+    "note": "3 SHARED CARDS",
+    "note_at": {
+     "beat": 0,
+     "word": 5
+    }
+   }
+  },
+  {
+   "say": "Then the turn adds a fourth card, and the river adds a fifth and final card.",
+   "cap": "Then the turn adds|a fourth card,|and the river adds|a fifth and final card.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "TURN AND RIVER",
+    "pose": "chip",
+    "rows": [
+     {
+      "label": "BOARD",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "s"
+       },
+       {
+        "r": "4",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "c",
+        "word": 6
+       }
+      ]
+     }
+    ],
+    "note": "TURN + RIVER = 5 CARDS",
+    "note_at": {
+     "beat": 0,
+     "word": 12
+    }
+   }
+  },
+  {
+   "say": "There is a round of betting before the flop, after the flop, after the turn, and after the river.",
+   "cap": "There is a round of betting|before the flop, after the flop,|after the turn,|and after the river.",
+   "show": {
+    "kind": "teach_card",
+    "header": "BETTING ROUNDS",
+    "pose": "present",
+    "items": [
+     {
+      "text": "4 ROUNDS",
+      "word": 5,
+      "size": 120,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Your hand is the best five cards you can make from those seven cards.",
+   "cap": "Your hand is the best five cards|you can make from|those seven cards.",
+   "show": {
+    "kind": "teach_card",
+    "header": "YOUR HAND",
+    "pose": "point",
+    "items": [
+     {
+      "text": "BEST 5 CARDS",
+      "word": 5,
+      "size": 90
+     },
+     {
+      "text": "FROM 7",
+      "word": 12,
+      "size": 110,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is the catch. The casino never bets a single chip against you at poker.",
+   "cap": "Here is the catch.|The casino never bets|a single chip against you|at poker.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE CATCH",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "HOUSE BETS:",
+      "word": 4,
+      "size": 90
+     },
+     {
+      "text": "NOTHING",
+      "word": 8,
+      "size": 110,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Instead it takes a fee called the rake, usually two and a half to ten percent of the pot.",
+   "cap": "Instead it takes a fee|called the rake, usually|2.5% to 10%|of the pot.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RAKE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "RAKE",
+      "word": 7,
+      "size": 120
+     },
+     {
+      "text": "2.5% TO 10%",
+      "word": 10,
+      "size": 96,
+      "card": "gold"
+     }
+    ],
+    "stamp": "FROM THE POT",
+    "stamp_at": {
+     "beat": 1,
+     "word": 2
+    }
+   }
+  },
+  {
+   "say": "It comes out of the pot hand after hand, up to a set maximum, no matter who wins.",
+   "cap": "It comes out of the pot|hand after hand,|up to a set maximum,|no matter who wins."
+  },
+  {
+   "say": "The players fight over the pot all night. The house just takes its cut.",
+   "cap": "The players fight over the pot|all night. The house|just takes its cut.",
+   "show": {
+    "kind": "ending",
+    "wrong": "WINNER",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 9
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 13
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "POKER",
+  "sub": "WHO REALLY GETS PAID"
+ },
+ "sources": [
+  {
+   "name": "Bicycle Cards, \"Texas Hold'em Poker\" (two hole cards, small and big blind, flop of three, turn and river, best five card hand from seven cards, betting pre-flop, flop, turn, river)",
+   "url": "https://bicyclecards.com/rules/texas-holdem-poker",
+   "fetched": "2026-12-02"
+  },
+  {
+   "name": "Wikipedia, \"Rake (poker)\" (rake is generally 2.5% to 10% of the pot up to a predetermined maximum; the house does not wager against its players)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-02"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two hole cards (Bicycle Cards)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "the flop is three cards (Bicycle Cards)"
+  },
+  {
+   "expr": "3 + 1 + 1",
+   "expect": 5,
+   "note": "flop 3 + turn 1 + river 1 = 5 shared cards"
+  },
+  {
+   "expr": "1 + 1 + 1 + 1",
+   "expect": 4,
+   "note": "four betting rounds: pre-flop, flop, turn, river (Bicycle Cards)"
+  },
+  {
+   "expr": "2 + 5",
+   "expect": 7,
+   "note": "2 hole cards + 5 shared cards = 7 cards"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "best five card hand (Bicycle Cards)"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end, percent of pot (Wikipedia, Rake (poker))"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end, percent of pot (Wikipedia, Rake (poker))"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-02T07:30:00+05:30",
+  "instagram_caption": "How does a casino make money on poker if it never plays a hand?\n\nIn Texas Hold'em you play the other players: two hole cards, five shared cards, best five card hand wins. The casino takes a fee from the pot called the rake, usually 2.5% to 10%, up to a set maximum.\n\nEducation only. Not gambling advice. 18+\n\nDid you know the casino never bets against you at poker?\n\n#theriggedgame #poker #texasholdem #casino #howtoplay",
+  "youtube_title": "How To Play Texas Hold'em (And How The Casino Gets Paid)",
+  "youtube_description": "Texas Hold'em in under a minute: the blinds, two hole cards, the flop, turn and river, and the best five card hand. The catch: the casino never plays against you. It takes a rake of usually 2.5% to 10% of the pot, up to a set maximum.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Bicycle Cards, \"Texas Hold'em Poker\"\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Poker #Shorts"
+ }
+}

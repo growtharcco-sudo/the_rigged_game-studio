@@ -1,0 +1,894 @@
+{
+ "id": "015_how_to_play_holdem",
+ "episode": "16",
+ "series": "How To Play",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "poker",
+  "blinds",
+  "hole",
+  "flop",
+  "turn",
+  "river",
+  "best",
+  "catch",
+  "rake",
+  "house",
+  "pot",
+  "maximum"
+ ],
+ "phrases": [
+  {
+   "say": "Ever wondered how a casino makes money on poker, when you only play against other players?",
+   "cap": "Ever wondered how a casino|makes money on poker,|when you only play|against other players?",
+   "pause": 0.45
+  },
+  {
+   "say": "Before any cards are dealt, two players post forced bets, called the small blind and the big blind.",
+   "cap": "Before any cards are dealt,|two players post forced bets,|called the small blind|and the big blind.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then every player gets two private cards, called hole cards, for their eyes only.",
+   "cap": "Then every player gets|two private cards,|called hole cards,|for their eyes only.",
+   "pause": 0.45
+  },
+  {
+   "say": "Next comes the flop, three shared cards dealt face up in the middle of the table.",
+   "cap": "Next comes the flop,|three shared cards|dealt face up in the middle|of the table.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then the turn adds a fourth card, and the river adds a fifth and final card.",
+   "cap": "Then the turn adds|a fourth card,|and the river adds|a fifth and final card.",
+   "pause": 0.45
+  },
+  {
+   "say": "There is a round of betting before the flop, after the flop, after the turn, and after the river.",
+   "cap": "There is a round of betting|before the flop, after the flop,|after the turn,|and after the river.",
+   "pause": 0.45
+  },
+  {
+   "say": "Your hand is the best five cards you can make from those seven cards.",
+   "cap": "Your hand is the best five cards|you can make from|those seven cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "Here is the catch. The casino never bets a single chip against you at poker.",
+   "cap": "Here is the catch.|The casino never bets|a single chip against you|at poker.",
+   "pause": 0.45
+  },
+  {
+   "say": "Instead it takes a fee called the rake, usually two and a half to ten percent of the pot.",
+   "cap": "Instead it takes a fee|called the rake, usually|2.5% to 10%|of the pot.",
+   "pause": 0.45
+  },
+  {
+   "say": "It comes out of the pot hand after hand, up to a set maximum, no matter who wins.",
+   "cap": "It comes out of the pot|hand after hand,|up to a set maximum,|no matter who wins.",
+   "pause": 0.45
+  },
+  {
+   "say": "The players fight over the pot all night. The house just takes its cut.",
+   "cap": "The players fight over the pot|all night. The house|just takes its cut.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "teach_cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "card_rows",
+     "at": -1,
+     "rows": [
+      {
+       "y": 800,
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "h"
+        }
+       ],
+       "x0": 500,
+       "label": "YOU"
+      }
+     ],
+     "c0_0_at": -1,
+     "c0_1_at": -1
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 165,
+     "y": 805,
+     "s": 0.7,
+     "pose": "point",
+     "side": 1,
+     "pose_now": true
+    },
+    {
+     "type": "label",
+     "text": "YOU VS THE TABLE",
+     "y": 1180,
+     "at": {
+      "b": 0,
+      "w": 11
+     },
+     "size": 42,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 690
+    },
+    {
+     "type": "label",
+     "text": "HOW TO PLAY: HOLD'EM",
+     "y": 300,
+     "at": -1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 12,
+      "d": 0.2
+     },
+     "text": "SMALL BLIND",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 16,
+      "d": 0.0
+     },
+     "text": "BIG BLIND",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE BLINDS",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "card_rows",
+     "at": 2,
+     "rows": [
+      {
+       "y": 800,
+       "cards": [
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "Q",
+         "s": "c"
+        }
+       ],
+       "x0": 500,
+       "label": "YOU"
+      }
+     ],
+     "c0_0_at": {
+      "b": 2,
+      "w": 4,
+      "d": 0.0
+     },
+     "c0_1_at": {
+      "b": 2,
+      "w": 5,
+      "d": 0.15
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 165,
+     "y": 805,
+     "s": 0.7,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "2 HOLE CARDS",
+     "y": 1180,
+     "at": {
+      "b": 2,
+      "w": 8
+     },
+     "size": 42,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 690
+    },
+    {
+     "type": "label",
+     "text": "HOLE CARDS",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "card_rows",
+     "at": 3,
+     "rows": [
+      {
+       "y": 800,
+       "cards": [
+        {
+         "r": "Q",
+         "s": "h"
+        },
+        {
+         "r": "9",
+         "s": "s"
+        },
+        {
+         "r": "4",
+         "s": "d"
+        }
+       ],
+       "x0": 500,
+       "label": "BOARD"
+      }
+     ],
+     "c0_0_at": {
+      "b": 3,
+      "w": 4,
+      "d": 0.0
+     },
+     "c0_1_at": {
+      "b": 3,
+      "w": 5,
+      "d": 0.15
+     },
+     "c0_2_at": {
+      "b": 3,
+      "w": 6,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 165,
+     "y": 805,
+     "s": 0.7,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "3 SHARED CARDS",
+     "y": 1180,
+     "at": {
+      "b": 3,
+      "w": 5
+     },
+     "size": 42,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 690
+    },
+    {
+     "type": "label",
+     "text": "THE FLOP",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "card_rows",
+     "at": 4,
+     "rows": [
+      {
+       "y": 800,
+       "cards": [
+        {
+         "r": "Q",
+         "s": "h"
+        },
+        {
+         "r": "9",
+         "s": "s"
+        },
+        {
+         "r": "4",
+         "s": "d"
+        },
+        {
+         "r": "J",
+         "s": "c"
+        }
+       ],
+       "x0": 470,
+       "label": "BOARD"
+      }
+     ],
+     "c0_0_at": {
+      "b": 4,
+      "d": 0.0
+     },
+     "c0_1_at": {
+      "b": 4,
+      "d": 0.15
+     },
+     "c0_2_at": {
+      "b": 4,
+      "d": 0.3
+     },
+     "c0_3_at": {
+      "b": 4,
+      "w": 6,
+      "d": 0.44999999999999996
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 165,
+     "y": 805,
+     "s": 0.7,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "TURN + RIVER = 5 CARDS",
+     "y": 1180,
+     "at": {
+      "b": 4,
+      "w": 12
+     },
+     "size": 42,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 690
+    },
+    {
+     "type": "label",
+     "text": "TURN AND RIVER",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "4 ROUNDS",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 760,
+     "rot": -3,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "BETTING ROUNDS",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "BEST 5 CARDS",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "FROM 7",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "YOUR HAND",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 7,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "HOUSE BETS:",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 8,
+      "d": 0.0
+     },
+     "text": "NOTHING",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE CATCH",
+     "y": 300,
+     "at": 7,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "RAKE",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "2.5% TO 10%",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "FROM THE POT",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 9,
+      "w": 2
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE RAKE",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 10,
+     "text": "WINNER",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 10,
+      "w": 9
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 13
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 10,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "POKER",
+  "sub": "WHO REALLY GETS PAID"
+ },
+ "sources": [
+  {
+   "name": "Bicycle Cards, \"Texas Hold'em Poker\" (two hole cards, small and big blind, flop of three, turn and river, best five card hand from seven cards, betting pre-flop, flop, turn, river)",
+   "url": "https://bicyclecards.com/rules/texas-holdem-poker",
+   "fetched": "2026-12-02"
+  },
+  {
+   "name": "Wikipedia, \"Rake (poker)\" (rake is generally 2.5% to 10% of the pot up to a predetermined maximum; the house does not wager against its players)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-02"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-02T07:30:00+05:30",
+  "instagram_caption": "How does a casino make money on poker if it never plays a hand?\n\nIn Texas Hold'em you play the other players: two hole cards, five shared cards, best five card hand wins. The casino takes a fee from the pot called the rake, usually 2.5% to 10%, up to a set maximum.\n\nEducation only. Not gambling advice. 18+\n\nDid you know the casino never bets against you at poker?\n\n#theriggedgame #poker #texasholdem #casino #howtoplay",
+  "youtube_title": "How To Play Texas Hold'em (And How The Casino Gets Paid)",
+  "youtube_description": "Texas Hold'em in under a minute: the blinds, two hole cards, the flop, turn and river, and the best five card hand. The catch: the casino never plays against you. It takes a rake of usually 2.5% to 10% of the pot, up to a set maximum.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Bicycle Cards, \"Texas Hold'em Poker\"\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Poker #Shorts"
+ },
+ "math": [
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two hole cards (Bicycle Cards)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "the flop is three cards (Bicycle Cards)"
+  },
+  {
+   "expr": "3 + 1 + 1",
+   "expect": 5,
+   "note": "flop 3 + turn 1 + river 1 = 5 shared cards"
+  },
+  {
+   "expr": "1 + 1 + 1 + 1",
+   "expect": 4,
+   "note": "four betting rounds: pre-flop, flop, turn, river (Bicycle Cards)"
+  },
+  {
+   "expr": "2 + 5",
+   "expect": 7,
+   "note": "2 hole cards + 5 shared cards = 7 cards"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "best five card hand (Bicycle Cards)"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end, percent of pot (Wikipedia, Rake (poker))"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end, percent of pot (Wikipedia, Rake (poker))"
+  }
+ ]
+}

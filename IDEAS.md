@@ -24,7 +24,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 ## How To Play series (Ace teaches the rules simply, then the catch that gives the casino its edge. Never tips to win.)
 - [used 003_how_to_play_blackjack] How to play blackjack: values, hit, stand, bust, dealer draws to 17. Catch: you go first.
 - How to play roulette: inside vs outside bets and what each pays. Catch: every bet loses to the zero.
-- How to play Texas Hold'em poker: blinds, hole cards, flop, turn, river, hand ranks. Catch: you play other players, the casino takes the rake.
+- [used 015_how_to_play_holdem] How to play Texas Hold'em poker: blinds, hole cards, flop, turn, river, hand ranks. Catch: you play other players, the casino takes the rake.
 - [used 008_how_to_play_baccarat] How to play baccarat: player, banker, tie, card values. Catch: the 5% commission on banker wins.
 - [used 010_how_to_play_craps] How to play craps: pass line, come out roll, point. Catch: the 2, 3 and 12 on the come out.
 - [used 006_how_slots_work] How a slot machine works: reels, paylines, the random number generator. Catch: the payback percentage is set in advance.
