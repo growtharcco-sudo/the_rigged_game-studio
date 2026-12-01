@@ -1,0 +1,857 @@
+{
+ "id": "018_why_casinos_use_chips",
+ "episode": "19",
+ "series": "Casino Secrets",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "chips",
+  "sneakiest",
+  "gold",
+  "coins",
+  "size",
+  "check",
+  "weigh",
+  "edge",
+  "spots",
+  "hidden",
+  "fakes",
+  "money",
+  "freely",
+  "cash",
+  "disguise"
+ ],
+ "phrases": [
+  {
+   "say": "Casinos swap your cash for chips for three reasons, and the last one is the sneakiest.",
+   "cap": "Casinos swap your cash|for chips for 3 reasons,|and the last one|is the sneakiest.",
+   "pause": 0.45
+  },
+  {
+   "say": "In the eighteen hundreds, poker players often bet with gold nuggets, gold dust and coins.",
+   "cap": "In the 1800s, poker players|often bet with gold nuggets,|gold dust and coins.",
+   "pause": 0.45
+  },
+  {
+   "say": "Today, every casino table runs on its own chips. So why?",
+   "cap": "Today, every casino table|runs on its own chips.|So why?",
+   "pause": 0.45
+  },
+  {
+   "say": "Number three. Every chip is the same size, so a stack is easier to check than a pile of cash.",
+   "cap": "Number three.|Every chip is the same size,|so a stack is easier to check|than a pile of cash.",
+   "pause": 0.45
+  },
+  {
+   "say": "They are the same weight too, so staff can weigh a big stack instead of counting it.",
+   "cap": "They are the same weight too,|so staff can weigh a big stack|instead of counting it.",
+   "pause": 0.45
+  },
+  {
+   "say": "Number two. Each casino has its own chips, with special edge spots and hidden U V marks.",
+   "cap": "Number two.|Each casino has its own chips,|with special edge spots|and hidden UV marks.",
+   "pause": 0.45
+  },
+  {
+   "say": "Some chips even carry R F I D tags, to track them and to stop fakes.",
+   "cap": "Some chips even carry|RFID tags, to track them|and to stop fakes.",
+   "pause": 0.45
+  },
+  {
+   "say": "And number one, the sneakiest reason. Chips just do not feel like real money.",
+   "cap": "And number one,|the sneakiest reason.|Chips just do not feel|like real money.",
+   "pause": 0.45
+  },
+  {
+   "say": "A small study from twenty ten backs this up: people gamble more freely with stand in money than with cash.",
+   "cap": "A small study from 2010|backs this up: people|gamble more freely with|stand in money than with cash.",
+   "pause": 0.45
+  },
+  {
+   "say": "A chip is not play money. It is your cash in disguise.",
+   "cap": "A chip is not play money.|It is your cash in disguise.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "fan",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1250
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 190,
+     "y": 830,
+     "s": 0.78
+    },
+    {
+     "type": "fan",
+     "at": -1,
+     "n": 3
+    },
+    {
+     "type": "label",
+     "text": "3 REASONS FOR CHIPS",
+     "y": 300,
+     "at": -1,
+     "size": 66,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -3,
+     "font": "Inter-Black"
+    },
+    {
+     "type": "stamp",
+     "text": "TOP SECRET",
+     "x": 690.0,
+     "y": 520,
+     "size": 84,
+     "rot": -12,
+     "at": {
+      "b": 0,
+      "w": 13
+     }
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "chips",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.25,
+     "glow_y": 780
+    },
+    {
+     "type": "cash_chips",
+     "at": 1,
+     "flip_at": {
+      "b": 2,
+      "w": 0
+     }
+    },
+    {
+     "type": "label",
+     "text": "1800s: GOLD AND COINS",
+     "y": 330,
+     "at": 1,
+     "size": 56,
+     "bg": "ink",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Inter-Black",
+     "until": {
+      "b": 2,
+      "w": 0
+     },
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "TODAY: CHIPS",
+     "y": 330,
+     "at": {
+      "b": 2,
+      "w": 0
+     },
+     "size": 64,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Inter-Black",
+     "pop": true,
+     "delay": 0.1
+    },
+    {
+     "type": "label",
+     "text": "SO WHY CHIPS?",
+     "y": 1200,
+     "at": {
+      "b": 2,
+      "w": 3
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold"
+    },
+    {
+     "type": "ground",
+     "y": 1262
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "countdown",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark",
+     "rays": true
+    },
+    {
+     "type": "numcard",
+     "at": 3,
+     "n": 3
+    },
+    {
+     "type": "label",
+     "text": "EASY TO CHECK",
+     "y": 1240,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Inter-Black",
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "REASON #3",
+     "y": 300,
+     "at": 3,
+     "size": 46,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold",
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "start": {
+    "b": 3,
+    "w": 2
+   },
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "SAME SIZE",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 14,
+      "d": 0.0
+     },
+     "text": "EASY TO CHECK",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "SAME SIZE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 9,
+      "d": 0.2
+     },
+     "text": "WEIGH IT",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 15,
+      "d": 0.0
+     },
+     "text": "DON'T COUNT IT",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "SAME WEIGHT",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "countdown",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark",
+     "rays": true
+    },
+    {
+     "type": "numcard",
+     "at": 5,
+     "n": 2
+    },
+    {
+     "type": "label",
+     "text": "SECURITY",
+     "y": 1240,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Inter-Black",
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "REASON #2",
+     "y": 300,
+     "at": 5,
+     "size": 46,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold",
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "start": {
+    "b": 5,
+    "w": 2
+   },
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 10,
+      "d": 0.2
+     },
+     "text": "EDGE SPOTS",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 15,
+      "d": 0.0
+     },
+     "text": "UV MARKS",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "SECURITY",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "RFID TAGS",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "STOPS FAKES",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "HIGH TECH",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "countdown",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark",
+     "rays": true
+    },
+    {
+     "type": "numcard",
+     "at": 7,
+     "n": 1
+    },
+    {
+     "type": "label",
+     "text": "THE SNEAKY ONE",
+     "y": 1240,
+     "at": 7,
+     "size": 54,
+     "bg": "paper",
+     "fg": "rust",
+     "rot": 2,
+     "font": "Inter-Black",
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "REASON #1",
+     "y": 300,
+     "at": 7,
+     "size": 46,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold",
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "start": {
+    "b": 7,
+    "w": 6
+   },
+   "kind": "chips",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.25,
+     "glow_y": 780
+    },
+    {
+     "type": "cash_chips",
+     "at": 7,
+     "flip_at": {
+      "b": 7,
+      "w": 9
+     }
+    },
+    {
+     "type": "label",
+     "text": "REAL CASH",
+     "y": 330,
+     "at": 7,
+     "size": 56,
+     "bg": "ink",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Inter-Black",
+     "until": {
+      "b": 7,
+      "w": 9
+     },
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "CHIPS",
+     "y": 330,
+     "at": {
+      "b": 7,
+      "w": 9
+     },
+     "size": 64,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Inter-Black",
+     "pop": true,
+     "delay": 0.1
+    },
+    {
+     "type": "label",
+     "text": "FEELS LIKE A GAME",
+     "y": 1200,
+     "at": {
+      "b": 7,
+      "w": 0
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold"
+    },
+    {
+     "type": "ground",
+     "y": 1262
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 11,
+      "d": 0.2
+     },
+     "text": "MORE FREELY",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 17,
+      "d": 0.0
+     },
+     "text": "THAN WITH CASH",
+     "font": "Inter-Black",
+     "size": 72,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE RESEARCH",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 9,
+     "text": "PLAY",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 9,
+      "w": 4
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 9
+     },
+     "text": "CASH",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 9,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "progress": [
+  3,
+  5,
+  7
+ ],
+ "progress_end": 9,
+ "cover": {
+  "kicker": "WHY CASINOS USE CHIPS",
+  "big": "CHIPS",
+  "sub": "REASON #1 IS SNEAKY"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Casino chip\" (1800s poker players used gold nuggets, gold dust and coins; uniform size makes stacks easier to tally than currency; uniform weight lets staff weigh stacks; each casino has unique chips with edge spots and UV markings; some chips carry RFID to track chips and deter counterfeiting; consumers gamble more freely with replacement currencies than with cash, citing Lapuz and Griffiths (2010), \"The role of chips in poker gambling: an empirical pilot study\", Gambling Research 22(1))",
+   "url": "https://en.wikipedia.org/wiki/Casino_chip",
+   "fetched": "2026-12-02"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-03T23:30:00+05:30",
+  "instagram_caption": "Casinos swap your cash for chips for three reasons. The last one is the sneakiest.\n\nChips are easy to check and weigh, and each casino's chips carry edge spots, UV marks and sometimes RFID tags to stop fakes. But a small 2010 study backs up the big one: people gamble more freely with stand in money than with cash.\n\nEducation only. Not gambling advice. 18+\n\nDo chips feel like real money to you?\n\n#theriggedgame #casino #casinochips #casinosecrets #psychology",
+  "youtube_title": "3 Reasons Casinos Use Chips (The Last One Is Sneaky)",
+  "youtube_description": "Why casinos swap your cash for chips: stacks are easy to check and weigh, each casino's chips carry edge spots, UV marks and sometimes RFID tags against fakes, and the sneaky one: people gamble more freely with stand in money than with cash.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Casino chip\"\n• Lapuz and Griffiths (2010), \"The role of chips in poker gambling: an empirical pilot study\", Gambling Research\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #CasinoChips #Shorts"
+ },
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three reasons, counted down"
+  },
+  {
+   "expr": "1800",
+   "expect": 1800,
+   "note": "the 1800s (Wikipedia, Casino chip)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "reason number two"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "reason number one"
+  },
+  {
+   "expr": "2010",
+   "expect": 2010,
+   "note": "Lapuz and Griffiths pilot study, 2010 (cited by Wikipedia, Casino chip)"
+  }
+ ]
+}

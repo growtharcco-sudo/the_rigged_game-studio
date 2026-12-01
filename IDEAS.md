@@ -11,7 +11,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - Why every slot machine has a payback percentage, and who sets it.
 - [used 016_mit_blackjack_team] The MIT blackjack team: card counting, and why casinos can ask counters to leave.
 - [used 011_martingale_myth] The Martingale "system" (doubling your bet): why table limits break it.
-- Why casinos use chips: the history and the psychology.
+- [used 018_why_casinos_use_chips] Why casinos use chips: the history and the psychology.
 - [used 004_house_edge_ranked] The house edge on popular games, compared (roulette, blackjack, baccarat, keno, slots).
 - Near misses on slot machines: why "almost winning" feels like progress.
 - [used 007_gambling_history_countdown] The origin of dice: the oldest known dice and what they were made of.
