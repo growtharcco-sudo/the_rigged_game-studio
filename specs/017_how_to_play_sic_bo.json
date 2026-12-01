@@ -1,0 +1,714 @@
+{
+ "id": "017_how_to_play_sic_bo",
+ "episode": "18",
+ "series": "How To Play",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "dice",
+  "big",
+  "small",
+  "coin",
+  "China",
+  "precious",
+  "roll",
+  "equally",
+  "catch",
+  "triple",
+  "triples",
+  "lose",
+  "house",
+  "edge"
+ ],
+ "phrases": [
+  {
+   "say": "Three dice, and you just bet big or small. Sounds like a fair coin flip, right?",
+   "cap": "Three dice, and you just|bet big or small.|Sounds like a fair|coin flip, right?",
+   "pause": 0.45
+  },
+  {
+   "say": "Sic bo is a dice game of ancient Chinese origin, and the name means precious dice.",
+   "cap": "Sic bo is a dice game|of ancient Chinese origin,|and the name means|precious dice.",
+   "pause": 0.45
+  },
+  {
+   "say": "Three dice are rolled, and every single bet is settled on that one roll.",
+   "cap": "Three dice are rolled,|and every single bet|is settled on that one roll.",
+   "pause": 0.45
+  },
+  {
+   "say": "Bet small, and you win if the three dice add up to four through ten.",
+   "cap": "Bet small, and you win|if the three dice add up|to 4 through 10.",
+   "pause": 0.45
+  },
+  {
+   "say": "Bet big, and you win if they add up to eleven through seventeen. Both pay one to one.",
+   "cap": "Bet big, and you win|if they add up to|11 through 17.|Both pay 1 to 1.",
+   "pause": 0.45
+  },
+  {
+   "say": "Three dice can land in two hundred sixteen different ways, and each one is equally likely.",
+   "cap": "Three dice can land|in 216 different ways,|and each one|is equally likely.",
+   "pause": 0.45
+  },
+  {
+   "say": "Here is the catch. If all three dice show the same number, big and small both lose.",
+   "cap": "Here is the catch.|If all three dice|show the same number,|big and small both lose.",
+   "pause": 0.45
+  },
+  {
+   "say": "Only six of those two hundred sixteen rolls are triples. That is all the casino needs.",
+   "cap": "Only six of those 216 rolls|are triples. That is all|the casino needs.",
+   "pause": 0.45
+  },
+  {
+   "say": "So your fifty fifty bet really wins about forty eight point six percent of the time.",
+   "cap": "So your 50/50 bet|really wins about 48.6%|of the time.",
+   "pause": 0.45
+  },
+  {
+   "say": "That gives the casino a house edge of two point seven eight percent on every bet.",
+   "cap": "That gives the casino|a house edge of 2.78%|on every bet.",
+   "pause": 0.45
+  },
+  {
+   "say": "It looks like a coin flip, but the triples always belong to the house.",
+   "cap": "It looks like a coin flip,|but the triples always|belong to the house.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "pose_now": true
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "SIC BO",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 0,
+      "w": 5,
+      "d": 0.0
+     },
+     "text": "BIG OR SMALL?",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "HOW TO PLAY: SIC BO",
+     "y": 300,
+     "at": -1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "ANCIENT CHINA",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 14,
+      "d": 0.0
+     },
+     "text": "\"PRECIOUS DICE\"",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "WHERE IT CAME FROM",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 0,
+      "d": 0.2
+     },
+     "text": "3 DICE",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "1 ROLL",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE ROLL",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 11,
+      "d": 0.2
+     },
+     "text": "SMALL: 4 TO 10",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 9,
+      "d": 0.0
+     },
+     "text": "BIG: 11 TO 17",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "SMALL AND BIG",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 5,
+     "value": 216,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0,
+     "count_at": {
+      "b": 5,
+      "w": 5
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "WAYS 3 DICE CAN LAND"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "A TRIPLE",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 760,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "BOTH LOSE",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 6,
+      "w": 14
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE CATCH",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 7,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 1,
+      "d": 0.2
+     },
+     "text": "6 TRIPLES",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 5,
+      "d": 0.0
+     },
+     "text": "OUT OF 216",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE TRIPLES",
+     "y": 300,
+     "at": 7,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 8,
+     "value": 48.6,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 1,
+     "count_at": {
+      "b": 8,
+      "w": 7
+     },
+     "dur": 1.6,
+     "chips": false,
+     "unit": "YOUR REAL WIN CHANCE"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 9,
+     "value": 2.78,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 2,
+     "count_at": {
+      "b": 9,
+      "w": 8
+     },
+     "dur": 1.4,
+     "chips": true,
+     "unit": "HOUSE EDGE"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 10,
+     "text": "50/50",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 10,
+      "w": 6
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 9
+     },
+     "text": "TRIPLE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 10,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "SIC BO",
+  "sub": "THE TRIPLE CATCH"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Sic bo\" (game of ancient Chinese origin played with three dice; name means \"precious dice\"; 216 equally likely combinations; small 4 to 10 and big 11 to 17 except triples, pay 1 to 1, win probability 48.61%, house edge 2.78%; all three dice sum wagers lose on a triple; every roll settles every bet)",
+   "url": "https://en.wikipedia.org/wiki/Sic_bo",
+   "fetched": "2026-12-02"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-03T07:30:00+05:30",
+  "instagram_caption": "Three dice, bet big or small. Sounds like a coin flip. It is not.\n\nSic bo is a dice game of ancient Chinese origin. Small wins on 4 to 10, big on 11 to 17, both pay 1 to 1. But on any triple both bets lose, so big or small wins only about 48.6% of the time. That is a 2.78% house edge.\n\nEducation only. Not gambling advice. 18+\n\nHad you ever heard of sic bo before this?\n\n#theriggedgame #sicbo #dicegame #casino #howtoplay",
+  "youtube_title": "How To Play Sic Bo (And The Triple That Beats You)",
+  "youtube_description": "Sic bo explained in under a minute: three dice, bet small (4 to 10) or big (11 to 17), both pay 1 to 1. The catch: if all three dice match, both bets lose. That turns a coin flip into a 48.6% chance and gives the casino a 2.78% edge.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Sic bo\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #SicBo #Shorts"
+ },
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three dice (Wikipedia)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "one roll settles every bet; pays 1 to 1 (Wikipedia)"
+  },
+  {
+   "expr": "1 + 1 + 2",
+   "expect": 4,
+   "note": "smallest non-triple total is 1 + 1 + 2 = 4"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "small is 4 to 10 (Wikipedia)"
+  },
+  {
+   "expr": "11",
+   "expect": 11,
+   "note": "big is 11 to 17 (Wikipedia)"
+  },
+  {
+   "expr": "6 + 6 + 5",
+   "expect": 17,
+   "note": "largest non-triple total is 6 + 6 + 5 = 17"
+  },
+  {
+   "expr": "6 ** 3",
+   "expect": 216,
+   "note": "216 equally likely ways three dice land"
+  },
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "six triples, one per face: 1-1-1 to 6-6-6 (enumerated in Python: 6)"
+  },
+  {
+   "expr": "50",
+   "expect": 50,
+   "note": "a 50/50 coin flip"
+  },
+  {
+   "expr": "round(100 * (27 + 25 + 21 + 15 + 10 + 6 + 3 - 2) / 216, 1)",
+   "expect": 48.6,
+   "note": "big wins 105 of 216 rolls: ways to total 11 to 17, minus triples 4-4-4 and 5-5-5 (enumerated in Python: 105); Wikipedia 48.61%"
+  },
+  {
+   "expr": "round(100 * 6 / 216, 2)",
+   "expect": 2.78,
+   "note": "house edge at 1 to 1: (111 - 105) / 216 = 6/216 = 2.78% (Wikipedia 2.78%)"
+  }
+ ]
+}

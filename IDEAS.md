@@ -29,3 +29,4 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 010_how_to_play_craps] How to play craps: pass line, come out roll, point. Catch: the 2, 3 and 12 on the come out.
 - [used 006_how_slots_work] How a slot machine works: reels, paylines, the random number generator. Catch: the payback percentage is set in advance.
 - [used 012_how_to_play_keno] How to play keno: pick numbers, the draw. Catch: one of the highest house edges in the casino.
+- [used 017_how_to_play_sic_bo] How to play sic bo: three dice, small 4 to 10, big 11 to 17. Catch: any triple beats both (2.78% edge).
