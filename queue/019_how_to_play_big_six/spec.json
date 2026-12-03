@@ -1,0 +1,893 @@
+{
+ "id": "019_how_to_play_big_six",
+ "episode": "20",
+ "series": "How To Play",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "wheel",
+  "Big",
+  "Six",
+  "sections",
+  "symbol",
+  "catch",
+  "house",
+  "edge",
+  "true",
+  "odds",
+  "roulette",
+  "worse",
+  "best"
+ ],
+ "phrases": [
+  {
+   "say": "Ever noticed the giant spinning wheel in a casino? It is called the Big Six.",
+   "cap": "Ever noticed the giant|spinning wheel in a casino?|It is called the Big Six.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is also called the Wheel of Fortune, or simply the Big Wheel.",
+   "cap": "It is also called|the Wheel of Fortune,|or simply the Big Wheel.",
+   "pause": 0.45
+  },
+  {
+   "say": "Under Maryland's casino rules, the wheel has fifty four equal sections, each with a symbol.",
+   "cap": "Under Maryland's|casino rules, the wheel has|54 equal sections,|each with a symbol.",
+   "pause": 0.45
+  },
+  {
+   "say": "You bet on a symbol, the dealer spins, and a clapper stops on the winning section.",
+   "cap": "You bet on a symbol,|the dealer spins, and a clapper|stops on the winning section.",
+   "pause": 0.45
+  },
+  {
+   "say": "Twenty three sections show a one dollar bill, and that bet pays one to one.",
+   "cap": "23 sections show|a $1 bill, and that bet|pays 1 to 1.",
+   "pause": 0.45
+  },
+  {
+   "say": "A twenty dollar bill pays twenty to one, but only two sections show it.",
+   "cap": "A $20 bill pays 20 to 1,|but only 2 sections show it.",
+   "pause": 0.45
+  },
+  {
+   "say": "The joker and the casino logo pay forty five to one, with one section each.",
+   "cap": "The joker and the casino logo|pay 45 to 1,|with 1 section each.",
+   "pause": 0.45
+  },
+  {
+   "say": "Here is the catch. Every single payout is smaller than the true odds.",
+   "cap": "Here is the catch.|Every single payout is|smaller than the true odds.",
+   "pause": 0.45
+  },
+  {
+   "say": "Even the best bet on the wheel, the five dollar symbol, gives the house eleven point one percent.",
+   "cap": "Even the best bet on the wheel,|the $5 symbol, gives the house|11.1%.",
+   "pause": 0.45
+  },
+  {
+   "say": "The twenty dollar bet is far worse, at twenty two point two percent.",
+   "cap": "The $20 bet is far worse,|at 22.2%.",
+   "pause": 0.45
+  },
+  {
+   "say": "Compare that with a single zero roulette wheel, at about two point seven percent.",
+   "cap": "Compare that with a single zero|roulette wheel, at about 2.7%.",
+   "pause": 0.45
+  },
+  {
+   "say": "The biggest, brightest wheel in the casino is built to take your money.",
+   "cap": "The biggest, brightest wheel|in the casino is built|to take your money.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "pose_now": true
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "BIG SIX",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 0,
+      "w": 4,
+      "d": 0.0
+     },
+     "text": "GIANT WHEEL",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "HOW TO PLAY: BIG SIX",
+     "y": 300,
+     "at": -1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "WHEEL OF FORTUNE",
+     "font": "Inter-Black",
+     "size": 60,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "THE BIG WHEEL",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "ALSO KNOWN AS",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 2,
+     "value": 54,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0,
+     "count_at": {
+      "b": 2,
+      "w": 7
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "EQUAL SECTIONS"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "BET A SYMBOL",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 7,
+      "d": 0.0
+     },
+     "text": "SPIN",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE SPIN",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "$1 BILL x 23",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "PAYS 1 TO 1",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE BETS",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "PAYS 20 TO 1",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "2 SECTIONS",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE BIG BILL",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 1,
+      "d": 0.2
+     },
+     "text": "JOKER + LOGO",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 7,
+      "d": 0.0
+     },
+     "text": "45 TO 1",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE LONG SHOTS",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 7,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "PAYOUT",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "< TRUE ODDS",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "SHORT PAID",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 7,
+      "w": 11
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE CATCH",
+     "y": 300,
+     "at": 7,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 8,
+     "value": 11.1,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 1,
+     "count_at": {
+      "b": 8,
+      "w": 13
+     },
+     "dur": 1.4,
+     "chips": true,
+     "unit": "HOUSE EDGE: BEST BET"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 9,
+     "value": 22.2,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 1,
+     "count_at": {
+      "b": 9,
+      "w": 8
+     },
+     "dur": 1.4,
+     "chips": true,
+     "unit": "HOUSE EDGE: $20 BET"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 10,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "ROULETTE 2.7%",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "BIG SIX 11.1%+",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "COMPARE",
+     "y": 300,
+     "at": 10,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 11,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 11,
+     "text": "FUN",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 11,
+      "w": 3
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 11,
+      "w": 10
+     },
+     "text": "EDGE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 11,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "BIG 6",
+  "sub": "THE WORST WHEEL"
+ },
+ "sources": [
+  {
+   "name": "Maryland State Lottery and Gaming Control Agency, \"Standard Rules - Big Six Wheel\" (54 equally spaced sections: 23 x $1, 15 x $2, 8 x $5, 4 x $10, 2 x $20, 1 logo or flag, 1 joker; payouts $1 1 to 1, $2 2 to 1, $5 5 to 1, $10 10 to 1, $20 20 to 1, joker or logo 45 to 1; a clapper selects the winning section; dealer spins at least three revolutions)",
+   "url": "https://www.mdgaming.com/wp-content/uploads/2016/06/Big-Six-Standard-Rules-Final.pdf",
+   "fetched": "2026-12-04"
+  },
+  {
+   "name": "Wikipedia, \"Big Six wheel\" (also called the Wheel of Fortune or the Big Wheel; symbols $1, $2, $5, $10, $20 bills plus a joker and the casino logo; US house edge from 11.1% to more than 24%)",
+   "url": "https://en.wikipedia.org/wiki/Big_Six_wheel",
+   "fetched": "2026-12-04"
+  },
+  {
+   "name": "Tasmanian Liquor and Gaming Commission, \"Roulette Rules\" (37 compartments, zero and 1 to 36; straight bet pays 35 to 1; on zero all other wagers lose)",
+   "url": "https://www.treasury.tas.gov.au/Documents/RouletteRulescurrent18November2015.pdf",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-04T07:30:00+05:30",
+  "instagram_caption": "The giant wheel near the casino entrance has a name: the Big Six.\n\nUnder Maryland's casino rules it has 54 sections. Every payout is smaller than the true odds, so even the best bet on the wheel gives the house 11.1%, and the $20 bet gives it 22.2%. Single zero roulette is about 2.7%.\n\nEducation only. Not gambling advice. 18+\n\nHave you ever seen a Big Six wheel in a casino?\n\n#theriggedgame #bigsix #casino #howtoplay #houseedge",
+  "youtube_title": "How To Play The Big Six Wheel (And Why It Is A Trap)",
+  "youtube_description": "The Big Six, also called the Wheel of Fortune, explained in under a minute: 54 sections, bet on a symbol, a clapper picks the winner. The catch: every payout is below the true odds, so even the best bet gives the house 11.1%, versus about 2.7% on single zero roulette.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Maryland State Lottery and Gaming Control Agency, \"Standard Rules - Big Six Wheel\"\n• Wikipedia, \"Big Six wheel\"\n• Tasmanian Liquor and Gaming Commission, \"Roulette Rules\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #BigSix #Shorts"
+ },
+ "math": [
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "the Big Six name"
+  },
+  {
+   "expr": "23+15+8+4+2+1+1",
+   "expect": 54,
+   "note": "54 sections (Maryland rules)"
+  },
+  {
+   "expr": "23",
+   "expect": 23,
+   "note": "$1 sections (Maryland)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "$1 bill; pays 1 to 1; 1 section each for joker and logo (Maryland)"
+  },
+  {
+   "expr": "20",
+   "expect": 20,
+   "note": "$20 pays 20 to 1 (Maryland)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "2 sections show $20 (Maryland)"
+  },
+  {
+   "expr": "45",
+   "expect": 45,
+   "note": "joker or logo pays 45 to 1 (Maryland)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "$5 symbol, 8 sections, pays 5 to 1 (Maryland)"
+  },
+  {
+   "expr": "round(100*(1-8*(5+1)/54),1)",
+   "expect": 11.1,
+   "note": "$5 edge: 8 sections x 6 back / 54 = 48/54; best bet (others: $1 14.8, $2 16.7, $10 18.5, $20 22.2, joker 14.8). Wikipedia US range 11.1% to 24%+"
+  },
+  {
+   "expr": "min([1-23*2/54, 1-15*3/54, 1-8*6/54, 1-4*11/54, 1-2*21/54, 1-1*46/54])*100",
+   "expect": 11.11111111111111,
+   "note": "11.1% ($5) is the lowest edge on the wheel"
+  },
+  {
+   "expr": "round(100*(1-2*(20+1)/54),1)",
+   "expect": 22.2,
+   "note": "$20 edge: 2 x 21 / 54"
+  },
+  {
+   "expr": "round(100*(1-(35+1)/37),1)",
+   "expect": 2.7,
+   "note": "single zero roulette: 37 compartments, straight pays 35 to 1 (Tasmanian rules)"
+  },
+  {
+   "expr": "0",
+   "expect": 0,
+   "note": "single zero"
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "id": "019_how_to_play_big_six",
+ "episode": "20",
+ "series": "How To Play",
+ "keywords": [
+  "wheel",
+  "Big",
+  "Six",
+  "sections",
+  "symbol",
+  "catch",
+  "house",
+  "edge",
+  "true",
+  "odds",
+  "roulette",
+  "worse",
+  "best"
+ ],
+ "beats": [
+  {
+   "say": "Ever noticed the giant spinning wheel in a casino? It is called the Big Six.",
+   "cap": "Ever noticed the giant|spinning wheel in a casino?|It is called the Big Six.",
+   "show": {
+    "kind": "teach_card",
+    "header": "HOW TO PLAY: BIG SIX",
+    "pose": "point",
+    "items": [
+     {
+      "text": "BIG SIX",
+      "size": 130,
+      "delay": 0.0
+     },
+     {
+      "text": "GIANT WHEEL",
+      "size": 90,
+      "word": 4,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It is also called the Wheel of Fortune, or simply the Big Wheel.",
+   "cap": "It is also called|the Wheel of Fortune,|or simply the Big Wheel.",
+   "show": {
+    "kind": "teach_card",
+    "header": "ALSO KNOWN AS",
+    "pose": "present",
+    "items": [
+     {
+      "text": "WHEEL OF FORTUNE",
+      "size": 60,
+      "word": 4
+     },
+     {
+      "text": "THE BIG WHEEL",
+      "size": 84,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Under Maryland's casino rules, the wheel has fifty four equal sections, each with a symbol.",
+   "cap": "Under Maryland's|casino rules, the wheel has|54 equal sections,|each with a symbol.",
+   "show": {
+    "kind": "counter",
+    "value": 54,
+    "unit": "EQUAL SECTIONS",
+    "count_at": {
+     "beat": 0,
+     "word": 7
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "You bet on a symbol, the dealer spins, and a clapper stops on the winning section.",
+   "cap": "You bet on a symbol,|the dealer spins, and a clapper|stops on the winning section.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE SPIN",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "BET A SYMBOL",
+      "size": 90,
+      "word": 3
+     },
+     {
+      "text": "SPIN",
+      "size": 130,
+      "word": 7,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Twenty three sections show a one dollar bill, and that bet pays one to one.",
+   "cap": "23 sections show|a $1 bill, and that bet|pays 1 to 1.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE BETS",
+    "pose": "point",
+    "items": [
+     {
+      "text": "$1 BILL x 23",
+      "size": 90,
+      "word": 2
+     },
+     {
+      "text": "PAYS 1 TO 1",
+      "size": 90,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A twenty dollar bill pays twenty to one, but only two sections show it.",
+   "cap": "A $20 bill pays 20 to 1,|but only 2 sections show it.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE BIG BILL",
+    "pose": "present",
+    "items": [
+     {
+      "text": "PAYS 20 TO 1",
+      "size": 90,
+      "word": 4
+     },
+     {
+      "text": "2 SECTIONS",
+      "size": 90,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The joker and the casino logo pay forty five to one, with one section each.",
+   "cap": "The joker and the casino logo|pay 45 to 1,|with 1 section each.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE LONG SHOTS",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "JOKER + LOGO",
+      "size": 84,
+      "word": 1
+     },
+     {
+      "text": "45 TO 1",
+      "size": 120,
+      "word": 7,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is the catch. Every single payout is smaller than the true odds.",
+   "cap": "Here is the catch.|Every single payout is|smaller than the true odds.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE CATCH",
+    "pose": "point",
+    "items": [
+     {
+      "text": "PAYOUT",
+      "size": 110,
+      "word": 6
+     },
+     {
+      "text": "< TRUE ODDS",
+      "size": 96,
+      "word": 11,
+      "card": "gold"
+     }
+    ],
+    "stamp": "SHORT PAID",
+    "stamp_at": {
+     "beat": 0,
+     "word": 11
+    }
+   }
+  },
+  {
+   "say": "Even the best bet on the wheel, the five dollar symbol, gives the house eleven point one percent.",
+   "cap": "Even the best bet on the wheel,|the $5 symbol, gives the house|11.1%.",
+   "show": {
+    "kind": "counter",
+    "value": 11.1,
+    "decimals": 1,
+    "suffix": "%",
+    "unit": "HOUSE EDGE: BEST BET",
+    "count_at": {
+     "beat": 0,
+     "word": 13
+    },
+    "dur": 1.4
+   }
+  },
+  {
+   "say": "The twenty dollar bet is far worse, at twenty two point two percent.",
+   "cap": "The $20 bet is far worse,|at 22.2%.",
+   "show": {
+    "kind": "counter",
+    "value": 22.2,
+    "decimals": 1,
+    "suffix": "%",
+    "unit": "HOUSE EDGE: $20 BET",
+    "count_at": {
+     "beat": 0,
+     "word": 8
+    },
+    "dur": 1.4
+   }
+  },
+  {
+   "say": "Compare that with a single zero roulette wheel, at about two point seven percent.",
+   "cap": "Compare that with a single zero|roulette wheel, at about 2.7%.",
+   "show": {
+    "kind": "teach_card",
+    "header": "COMPARE",
+    "pose": "present",
+    "items": [
+     {
+      "text": "ROULETTE 2.7%",
+      "size": 84,
+      "word": 7
+     },
+     {
+      "text": "BIG SIX 11.1%+",
+      "size": 84,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The biggest, brightest wheel in the casino is built to take your money.",
+   "cap": "The biggest, brightest wheel|in the casino is built|to take your money.",
+   "show": {
+    "kind": "ending",
+    "wrong": "FUN",
+    "right": "EDGE",
+    "strike_at": {
+     "beat": 0,
+     "word": 3
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 10
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "BIG 6",
+  "sub": "THE WORST WHEEL"
+ },
+ "sources": [
+  {
+   "name": "Maryland State Lottery and Gaming Control Agency, \"Standard Rules - Big Six Wheel\" (54 equally spaced sections: 23 x $1, 15 x $2, 8 x $5, 4 x $10, 2 x $20, 1 logo or flag, 1 joker; payouts $1 1 to 1, $2 2 to 1, $5 5 to 1, $10 10 to 1, $20 20 to 1, joker or logo 45 to 1; a clapper selects the winning section; dealer spins at least three revolutions)",
+   "url": "https://www.mdgaming.com/wp-content/uploads/2016/06/Big-Six-Standard-Rules-Final.pdf",
+   "fetched": "2026-12-04"
+  },
+  {
+   "name": "Wikipedia, \"Big Six wheel\" (also called the Wheel of Fortune or the Big Wheel; symbols $1, $2, $5, $10, $20 bills plus a joker and the casino logo; US house edge from 11.1% to more than 24%)",
+   "url": "https://en.wikipedia.org/wiki/Big_Six_wheel",
+   "fetched": "2026-12-04"
+  },
+  {
+   "name": "Tasmanian Liquor and Gaming Commission, \"Roulette Rules\" (37 compartments, zero and 1 to 36; straight bet pays 35 to 1; on zero all other wagers lose)",
+   "url": "https://www.treasury.tas.gov.au/Documents/RouletteRulescurrent18November2015.pdf",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "math": [
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "the Big Six name"
+  },
+  {
+   "expr": "23+15+8+4+2+1+1",
+   "expect": 54,
+   "note": "54 sections (Maryland rules)"
+  },
+  {
+   "expr": "23",
+   "expect": 23,
+   "note": "$1 sections (Maryland)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "$1 bill; pays 1 to 1; 1 section each for joker and logo (Maryland)"
+  },
+  {
+   "expr": "20",
+   "expect": 20,
+   "note": "$20 pays 20 to 1 (Maryland)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "2 sections show $20 (Maryland)"
+  },
+  {
+   "expr": "45",
+   "expect": 45,
+   "note": "joker or logo pays 45 to 1 (Maryland)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "$5 symbol, 8 sections, pays 5 to 1 (Maryland)"
+  },
+  {
+   "expr": "round(100*(1-8*(5+1)/54),1)",
+   "expect": 11.1,
+   "note": "$5 edge: 8 sections x 6 back / 54 = 48/54; best bet (others: $1 14.8, $2 16.7, $10 18.5, $20 22.2, joker 14.8). Wikipedia US range 11.1% to 24%+"
+  },
+  {
+   "expr": "min([1-23*2/54, 1-15*3/54, 1-8*6/54, 1-4*11/54, 1-2*21/54, 1-1*46/54])*100",
+   "expect": 11.11111111111111,
+   "note": "11.1% ($5) is the lowest edge on the wheel"
+  },
+  {
+   "expr": "round(100*(1-2*(20+1)/54),1)",
+   "expect": 22.2,
+   "note": "$20 edge: 2 x 21 / 54"
+  },
+  {
+   "expr": "round(100*(1-(35+1)/37),1)",
+   "expect": 2.7,
+   "note": "single zero roulette: 37 compartments, straight pays 35 to 1 (Tasmanian rules)"
+  },
+  {
+   "expr": "0",
+   "expect": 0,
+   "note": "single zero"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-04T07:30:00+05:30",
+  "instagram_caption": "The giant wheel near the casino entrance has a name: the Big Six.\n\nUnder Maryland's casino rules it has 54 sections. Every payout is smaller than the true odds, so even the best bet on the wheel gives the house 11.1%, and the $20 bet gives it 22.2%. Single zero roulette is about 2.7%.\n\nEducation only. Not gambling advice. 18+\n\nHave you ever seen a Big Six wheel in a casino?\n\n#theriggedgame #bigsix #casino #howtoplay #houseedge",
+  "youtube_title": "How To Play The Big Six Wheel (And Why It Is A Trap)",
+  "youtube_description": "The Big Six, also called the Wheel of Fortune, explained in under a minute: 54 sections, bet on a symbol, a clapper picks the winner. The catch: every payout is below the true odds, so even the best bet gives the house 11.1%, versus about 2.7% on single zero roulette.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Maryland State Lottery and Gaming Control Agency, \"Standard Rules - Big Six Wheel\"\n• Wikipedia, \"Big Six wheel\"\n• Tasmanian Liquor and Gaming Commission, \"Roulette Rules\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #BigSix #Shorts"
+ }
+}

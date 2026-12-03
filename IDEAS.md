@@ -13,10 +13,10 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 011_martingale_myth] The Martingale "system" (doubling your bet): why table limits break it.
 - [used 018_why_casinos_use_chips] Why casinos use chips: the history and the psychology.
 - [used 004_house_edge_ranked] The house edge on popular games, compared (roulette, blackjack, baccarat, keno, slots).
-- Near misses on slot machines: why "almost winning" feels like progress.
+- [used 020_slot_near_miss] Near misses on slot machines: why "almost winning" feels like progress.
 - [used 007_gambling_history_countdown] The origin of dice: the oldest known dice and what they were made of.
 - [used 013_las_vegas_countdown] How Las Vegas went from desert railroad stop to casino city.
-- Lottery odds: how unlikely a jackpot really is, compared with everyday events.
+- [used 022_powerball_odds_countdown] Lottery odds: how unlikely a jackpot really is, compared with everyday events.
 - [used 009_edward_thorp] Edward Thorp: the maths professor who wrote "Beat the Dealer".
 - Why casinos give "free" hotel rooms, meals and shows (comps).
 - [used 014_casino_carpet_myth] The carpet trick: why casino carpets are so loud.
@@ -30,3 +30,5 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 006_how_slots_work] How a slot machine works: reels, paylines, the random number generator. Catch: the payback percentage is set in advance.
 - [used 012_how_to_play_keno] How to play keno: pick numbers, the draw. Catch: one of the highest house edges in the casino.
 - [used 017_how_to_play_sic_bo] How to play sic bo: three dice, small 4 to 10, big 11 to 17. Catch: any triple beats both (2.78% edge).
+- [used 019_how_to_play_big_six] How to play the Big Six wheel: bet a symbol, the clapper picks. Catch: every payout is below true odds (best bet 11.1% edge).
+- [used 021_how_to_play_casino_war] How to play Casino War: high card wins. Catch: the tie (war pays only your original bet).
