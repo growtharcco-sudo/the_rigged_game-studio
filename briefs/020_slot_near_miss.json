@@ -1,0 +1,265 @@
+{
+ "id": "020_slot_near_miss",
+ "episode": "21",
+ "series": "Casino Secrets",
+ "keywords": [
+  "near",
+  "miss",
+  "Cambridge",
+  "reels",
+  "pictures",
+  "loss",
+  "worse",
+  "playing",
+  "brain",
+  "scanner",
+  "win",
+  "reward",
+  "disguise"
+ ],
+ "beats": [
+  {
+   "say": "In two thousand nine, Cambridge scientists built a simple slot machine to study one sneaky moment.",
+   "cap": "In 2009,|Cambridge scientists built|a simple slot machine|to study one sneaky moment.",
+   "show": {
+    "kind": "title",
+    "big": "2009",
+    "tag": "THE CAMBRIDGE LAB"
+   }
+  },
+  {
+   "say": "Their machine had two reels, and each reel showed the same six pictures.",
+   "cap": "Their machine had two reels,|and each reel showed|the same six pictures.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE MACHINE",
+    "pose": "present",
+    "items": [
+     {
+      "text": "2 REELS",
+      "size": 120,
+      "word": 4
+     },
+     {
+      "text": "6 PICTURES",
+      "size": 110,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "When both reels stopped on the same picture at the payline, the player won.",
+   "cap": "When both reels stopped|on the same picture|at the payline,|the player won.",
+   "show": {
+    "kind": "teach_card",
+    "header": "A WIN",
+    "pose": "point",
+    "items": [
+     {
+      "text": "MATCH",
+      "size": 130,
+      "word": 5
+     },
+     {
+      "text": "= WIN",
+      "size": 120,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But sometimes the second reel stopped just one spot away. That is a near miss.",
+   "cap": "But sometimes the second reel|stopped just one spot away.|That is a near miss.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE NEAR MISS",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "1 SPOT AWAY",
+      "size": 100,
+      "word": 8
+     },
+     {
+      "text": "NEAR MISS",
+      "size": 110,
+      "word": 14,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Forty volunteers played the game and rated how each result made them feel.",
+   "cap": "40 volunteers played the game|and rated how each result|made them feel.",
+   "show": {
+    "kind": "counter",
+    "value": 40,
+    "unit": "VOLUNTEERS",
+    "count_at": {
+     "beat": 0,
+     "word": 0
+    },
+    "dur": 1.2,
+    "chips": false
+   }
+  },
+  {
+   "say": "Near misses felt worse than a clear loss, yet they made people want to keep playing.",
+   "cap": "Near misses felt worse|than a clear loss, yet|they made people want|to keep playing.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE STRANGE PART",
+    "pose": "point",
+    "items": [
+     {
+      "text": "FELT WORSE",
+      "size": 110,
+      "word": 3
+     },
+     {
+      "text": "PLAY MORE",
+      "size": 110,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then fifteen more volunteers played the same game inside a brain scanner.",
+   "cap": "Then 15 more volunteers|played the same game|inside a brain scanner.",
+   "show": {
+    "kind": "counter",
+    "value": 15,
+    "unit": "IN A BRAIN SCANNER",
+    "count_at": {
+     "beat": 0,
+     "word": 1
+    },
+    "dur": 1.0,
+    "chips": false
+   }
+  },
+  {
+   "say": "Near misses lit up the same reward areas of the brain that respond to real wins.",
+   "cap": "Near misses lit up|the same reward areas|of the brain that|respond to real wins.",
+   "show": {
+    "kind": "teach_card",
+    "header": "INSIDE THE BRAIN",
+    "pose": "present",
+    "items": [
+     {
+      "text": "REWARD AREAS",
+      "size": 84,
+      "word": 6
+     },
+     {
+      "text": "LIKE A WIN",
+      "size": 110,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Your brain treats almost winning like winning, even though you lost.",
+   "cap": "Your brain treats|almost winning like winning,|even though you lost.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE TRICK",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "ALMOST?",
+      "size": 120,
+      "word": 3
+     }
+    ],
+    "stamp": "STILL A LOSS",
+    "stamp_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  },
+  {
+   "say": "A near miss is not almost a win. It is a loss in disguise.",
+   "cap": "A near miss is not almost a win.|It is a loss in disguise.",
+   "show": {
+    "kind": "ending",
+    "wrong": "ALMOST",
+    "right": "LOSS",
+    "strike_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 11
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "THE NEAR MISS",
+  "big": "ALMOST",
+  "sub": "WHY IT FOOLS YOU"
+ },
+ "sources": [
+  {
+   "name": "Clark, Lawrence, Astley-Jones and Gray (2009), \"Gambling Near-Misses Enhance Motivation to Gamble and Recruit Win-Related Brain Circuitry\", Neuron 61(3), University of Cambridge (simplified slot machine with two reels, each with six icons and a payline; near-miss = reel stops one position from the payline; behavioral experiment n = 40; fMRI n = 15; near-misses rated less pleasant than full-misses but increased desire to play; near-misses recruited ventral striatum and anterior insula, circuitry that also responded to wins; effect restricted to trials with personal control)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2658737",
+   "fetched": "2026-12-04"
+  },
+  {
+   "name": "EurekAlert! / Cell Press news release, 11 Feb 2009 (Dr. Luke Clark: the brain responds to near-misses as if a win has been delivered, even though the result is technically a loss)",
+   "url": "https://www.eurekalert.org/news-releases/874059",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2009",
+   "expect": 2009,
+   "note": "Neuron, 12 Feb 2009 (Clark et al.)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two reels (Clark et al.)"
+  },
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "six icons on each reel (Clark et al.)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "near-miss = one position from the payline (Clark et al.)"
+  },
+  {
+   "expr": "40",
+   "expect": 40,
+   "note": "behavioral experiment n = 40 (Clark et al.)"
+  },
+  {
+   "expr": "15",
+   "expect": 15,
+   "note": "fMRI experiment, second group of 15 volunteers (Clark et al.)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-04T23:30:00+05:30",
+  "instagram_caption": "Why does almost winning make you want to play again?\n\nIn a 2009 Cambridge study, near misses on a simple slot machine felt worse than a clear loss, yet made people want to keep playing. In a brain scanner, near misses lit up the same reward areas that respond to real wins.\n\nEducation only. Not gambling advice. 18+\n\nHave you ever kept playing a game because you almost won?\n\n#theriggedgame #nearmiss #slotmachine #psychology #casino",
+  "youtube_title": "The Near Miss: Why Almost Winning Fools Your Brain",
+  "youtube_description": "In 2009, University of Cambridge scientists built a two reel slot machine game. Near misses felt worse than a clear loss, yet made volunteers want to keep playing, and in a brain scanner they lit up the same reward areas as real wins.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Clark et al. (2009), \"Gambling Near-Misses Enhance Motivation to Gamble and Recruit Win-Related Brain Circuitry\", Neuron\n• Cell Press news release via EurekAlert!, February 2009\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #NearMiss #Shorts"
+ }
+}

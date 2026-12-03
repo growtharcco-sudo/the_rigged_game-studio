@@ -1,0 +1,703 @@
+{
+ "id": "020_slot_near_miss",
+ "episode": "21",
+ "series": "Casino Secrets",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "near",
+  "miss",
+  "Cambridge",
+  "reels",
+  "pictures",
+  "loss",
+  "worse",
+  "playing",
+  "brain",
+  "scanner",
+  "win",
+  "reward",
+  "disguise"
+ ],
+ "phrases": [
+  {
+   "say": "In two thousand nine, Cambridge scientists built a simple slot machine to study one sneaky moment.",
+   "cap": "In 2009,|Cambridge scientists built|a simple slot machine|to study one sneaky moment.",
+   "pause": 0.45
+  },
+  {
+   "say": "Their machine had two reels, and each reel showed the same six pictures.",
+   "cap": "Their machine had two reels,|and each reel showed|the same six pictures.",
+   "pause": 0.45
+  },
+  {
+   "say": "When both reels stopped on the same picture at the payline, the player won.",
+   "cap": "When both reels stopped|on the same picture|at the payline,|the player won.",
+   "pause": 0.45
+  },
+  {
+   "say": "But sometimes the second reel stopped just one spot away. That is a near miss.",
+   "cap": "But sometimes the second reel|stopped just one spot away.|That is a near miss.",
+   "pause": 0.45
+  },
+  {
+   "say": "Forty volunteers played the game and rated how each result made them feel.",
+   "cap": "40 volunteers played the game|and rated how each result|made them feel.",
+   "pause": 0.45
+  },
+  {
+   "say": "Near misses felt worse than a clear loss, yet they made people want to keep playing.",
+   "cap": "Near misses felt worse|than a clear loss, yet|they made people want|to keep playing.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then fifteen more volunteers played the same game inside a brain scanner.",
+   "cap": "Then 15 more volunteers|played the same game|inside a brain scanner.",
+   "pause": 0.45
+  },
+  {
+   "say": "Near misses lit up the same reward areas of the brain that respond to real wins.",
+   "cap": "Near misses lit up|the same reward areas|of the brain that|respond to real wins.",
+   "pause": 0.45
+  },
+  {
+   "say": "Your brain treats almost winning like winning, even though you lost.",
+   "cap": "Your brain treats|almost winning like winning,|even though you lost.",
+   "pause": 0.45
+  },
+  {
+   "say": "A near miss is not almost a win. It is a loss in disguise.",
+   "cap": "A near miss is not almost a win.|It is a loss in disguise.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "2009",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "THE CAMBRIDGE LAB",
+     "y": 520,
+     "at": -1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "2 REELS",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "6 PICTURES",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE MACHINE",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "MATCH",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "= WIN",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "A WIN",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 8,
+      "d": 0.2
+     },
+     "text": "1 SPOT AWAY",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 14,
+      "d": 0.0
+     },
+     "text": "NEAR MISS",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE NEAR MISS",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 4,
+     "value": 40,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0,
+     "count_at": {
+      "b": 4,
+      "w": 0
+     },
+     "dur": 1.2,
+     "chips": false,
+     "unit": "VOLUNTEERS"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "FELT WORSE",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "PLAY MORE",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE STRANGE PART",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 6,
+     "value": 15,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0,
+     "count_at": {
+      "b": 6,
+      "w": 1
+     },
+     "dur": 1.0,
+     "chips": false,
+     "unit": "IN A BRAIN SCANNER"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 7,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "REWARD AREAS",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "LIKE A WIN",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "INSIDE THE BRAIN",
+     "y": 300,
+     "at": 7,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "ALMOST?",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 760,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "STILL A LOSS",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 8,
+      "w": 8
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE TRICK",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 9,
+     "text": "ALMOST",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 9,
+      "w": 5
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 11
+     },
+     "text": "LOSS",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 9,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "THE NEAR MISS",
+  "big": "ALMOST",
+  "sub": "WHY IT FOOLS YOU"
+ },
+ "sources": [
+  {
+   "name": "Clark, Lawrence, Astley-Jones and Gray (2009), \"Gambling Near-Misses Enhance Motivation to Gamble and Recruit Win-Related Brain Circuitry\", Neuron 61(3), University of Cambridge (simplified slot machine with two reels, each with six icons and a payline; near-miss = reel stops one position from the payline; behavioral experiment n = 40; fMRI n = 15; near-misses rated less pleasant than full-misses but increased desire to play; near-misses recruited ventral striatum and anterior insula, circuitry that also responded to wins; effect restricted to trials with personal control)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2658737",
+   "fetched": "2026-12-04"
+  },
+  {
+   "name": "EurekAlert! / Cell Press news release, 11 Feb 2009 (Dr. Luke Clark: the brain responds to near-misses as if a win has been delivered, even though the result is technically a loss)",
+   "url": "https://www.eurekalert.org/news-releases/874059",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-04T23:30:00+05:30",
+  "instagram_caption": "Why does almost winning make you want to play again?\n\nIn a 2009 Cambridge study, near misses on a simple slot machine felt worse than a clear loss, yet made people want to keep playing. In a brain scanner, near misses lit up the same reward areas that respond to real wins.\n\nEducation only. Not gambling advice. 18+\n\nHave you ever kept playing a game because you almost won?\n\n#theriggedgame #nearmiss #slotmachine #psychology #casino",
+  "youtube_title": "The Near Miss: Why Almost Winning Fools Your Brain",
+  "youtube_description": "In 2009, University of Cambridge scientists built a two reel slot machine game. Near misses felt worse than a clear loss, yet made volunteers want to keep playing, and in a brain scanner they lit up the same reward areas as real wins.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Clark et al. (2009), \"Gambling Near-Misses Enhance Motivation to Gamble and Recruit Win-Related Brain Circuitry\", Neuron\n• Cell Press news release via EurekAlert!, February 2009\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #NearMiss #Shorts"
+ },
+ "math": [
+  {
+   "expr": "2009",
+   "expect": 2009,
+   "note": "Neuron, 12 Feb 2009 (Clark et al.)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two reels (Clark et al.)"
+  },
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "six icons on each reel (Clark et al.)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "near-miss = one position from the payline (Clark et al.)"
+  },
+  {
+   "expr": "40",
+   "expect": 40,
+   "note": "behavioral experiment n = 40 (Clark et al.)"
+  },
+  {
+   "expr": "15",
+   "expect": 15,
+   "note": "fMRI experiment, second group of 15 volunteers (Clark et al.)"
+  }
+ ]
+}
