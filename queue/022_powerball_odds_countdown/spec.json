@@ -1,0 +1,932 @@
+{
+ "id": "022_powerball_odds_countdown",
+ "episode": "23",
+ "series": "Casino Secrets",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Powerball",
+  "jackpot",
+  "odds",
+  "million",
+  "prize",
+  "white",
+  "red",
+  "ticket",
+  "years",
+  "number"
+ ],
+ "phrases": [
+  {
+   "say": "Four numbers explain the Powerball lottery, and number one is the hardest to believe.",
+   "cap": "Four numbers explain|the Powerball lottery,|and number one is|the hardest to believe.",
+   "pause": 0.45
+  },
+  {
+   "say": "Number four. Each play costs two dollars, and you pick five white numbers from one to sixty nine.",
+   "cap": "Number four.|Each play costs $2,|and you pick five white numbers|from 1 to 69.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then you pick one red Powerball number, from one to twenty six.",
+   "cap": "Then you pick|one red Powerball|number, from 1 to 26.",
+   "pause": 0.45
+  },
+  {
+   "say": "Number three. Your odds of winning any prize at all are one in twenty four point eight seven.",
+   "cap": "Number three.|Your odds of winning|any prize at all|are 1 in 24.87.",
+   "pause": 0.45
+  },
+  {
+   "say": "The most common prize, matching just the red ball, pays four dollars, at one in thirty eight.",
+   "cap": "The most common prize,|matching just the red ball,|pays $4, at 1 in 38.",
+   "pause": 0.45
+  },
+  {
+   "say": "Number two. Match all five white numbers, and you win one million dollars.",
+   "cap": "Number two.|Match all five white numbers,|and you win $1 million.",
+   "pause": 0.45
+  },
+  {
+   "say": "The odds of that are about one in eleven point seven million.",
+   "cap": "The odds of that are|about 1 in 11.7 million.",
+   "pause": 0.45
+  },
+  {
+   "say": "And number one. The jackpot odds are about one in two hundred ninety two million.",
+   "cap": "And number one.|The jackpot odds are about|1 in 292 million.",
+   "pause": 0.45
+  },
+  {
+   "say": "That is every possible ticket: five white numbers from sixty nine, times twenty six red ones.",
+   "cap": "That is every possible ticket:|five white numbers from 69,|times 26 red ones.",
+   "pause": 0.45
+  },
+  {
+   "say": "With three draws a week, one ticket every draw would expect to wait about one point nine million years.",
+   "cap": "With three draws a week,|one ticket every draw|would expect to wait about|1.9 million years.",
+   "pause": 0.45
+  },
+  {
+   "say": "The jackpot is real. So are the odds against you.",
+   "cap": "The jackpot is real.|So are the odds against you.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "fan",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1250
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 190,
+     "y": 830,
+     "s": 0.78
+    },
+    {
+     "type": "fan",
+     "at": -1,
+     "n": 4
+    },
+    {
+     "type": "label",
+     "text": "4 POWERBALL NUMBERS",
+     "y": 300,
+     "at": -1,
+     "size": 66,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -3,
+     "font": "Inter-Black"
+    },
+    {
+     "type": "stamp",
+     "text": "WILD",
+     "x": 690.0,
+     "y": 520,
+     "size": 84,
+     "rot": -12,
+     "at": {
+      "b": 0,
+      "w": 10
+     }
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "countdown",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark",
+     "rays": true
+    },
+    {
+     "type": "numcard",
+     "at": 1,
+     "n": 4
+    },
+    {
+     "type": "label",
+     "text": "HOW IT WORKS",
+     "y": 1240,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Inter-Black",
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "NUMBER #4",
+     "y": 300,
+     "at": 1,
+     "size": 46,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold",
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "start": {
+    "b": 1,
+    "w": 2
+   },
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "$2 A PLAY",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "5 FROM 1 TO 69",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "HOW IT WORKS",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "+ 1 RED BALL",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 8,
+      "d": 0.0
+     },
+     "text": "1 TO 26",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE RED BALL",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "countdown",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark",
+     "rays": true
+    },
+    {
+     "type": "numcard",
+     "at": 3,
+     "n": 3
+    },
+    {
+     "type": "label",
+     "text": "ANY PRIZE",
+     "y": 1240,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Inter-Black",
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "NUMBER #3",
+     "y": 300,
+     "at": 3,
+     "size": 46,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold",
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "start": {
+    "b": 3,
+    "w": 2
+   },
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 3,
+     "value": 24.87,
+     "prefix": "1 IN ",
+     "suffix": "",
+     "decimals": 2,
+     "count_at": {
+      "b": 3,
+      "w": 11
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "ODDS OF ANY PRIZE"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 10,
+      "d": 0.2
+     },
+     "text": "$4",
+     "font": "Inter-Black",
+     "size": 150,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "1 IN 38",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE USUAL PRIZE",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "countdown",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark",
+     "rays": true
+    },
+    {
+     "type": "numcard",
+     "at": 5,
+     "n": 2
+    },
+    {
+     "type": "label",
+     "text": "THE MILLION",
+     "y": 1240,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Inter-Black",
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "NUMBER #2",
+     "y": 300,
+     "at": 5,
+     "size": 46,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold",
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "start": {
+    "b": 5,
+    "w": 2
+   },
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "5 WHITE",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "$1 MILLION",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "FIVE WHITE BALLS",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 6,
+     "value": 11.7,
+     "prefix": "1 IN ",
+     "suffix": "M",
+     "decimals": 1,
+     "count_at": {
+      "b": 6,
+      "w": 5
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "ODDS OF $1 MILLION"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "countdown",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark",
+     "rays": true
+    },
+    {
+     "type": "numcard",
+     "at": 7,
+     "n": 1
+    },
+    {
+     "type": "label",
+     "text": "THE JACKPOT",
+     "y": 1240,
+     "at": 7,
+     "size": 54,
+     "bg": "paper",
+     "fg": "rust",
+     "rot": 2,
+     "font": "Inter-Black",
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "NUMBER #1",
+     "y": 300,
+     "at": 7,
+     "size": 46,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold",
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "start": {
+    "b": 7,
+    "w": 3
+   },
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 7,
+     "value": 292,
+     "prefix": "1 IN ",
+     "suffix": "M",
+     "decimals": 0,
+     "count_at": {
+      "b": 7,
+      "w": 8
+     },
+     "dur": 1.6,
+     "chips": true,
+     "unit": "JACKPOT ODDS"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "292,201,338",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 14,
+      "d": 0.0
+     },
+     "text": "TICKETS",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "EVERY TICKET",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 9,
+     "value": 1.9,
+     "prefix": "",
+     "suffix": "M",
+     "decimals": 1,
+     "count_at": {
+      "b": 9,
+      "w": 14
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "YEARS OF DRAWS"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 10,
+     "text": "LUCKY",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 10,
+      "w": 3
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 7
+     },
+     "text": "ODDS",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 10,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "progress": [
+  1,
+  3,
+  5,
+  7
+ ],
+ "progress_end": 10,
+ "cover": {
+  "kicker": "POWERBALL BY THE NUMBERS",
+  "big": "1:292M",
+  "sub": "#1 IS HARD TO BELIEVE"
+ },
+ "sources": [
+  {
+   "name": "Powerball, official prize chart (Grand Prize odds 1 in 292,201,338.00; $1 Million 1 in 11,688,053.52; $4 tiers 1 in 91.98 and 1 in 38.32; overall odds of winning a prize 1 in 24.87, based on a $2 play)",
+   "url": "https://www.powerball.com/powerball-prize-chart",
+   "fetched": "2026-12-04"
+  },
+  {
+   "name": "North Dakota Lottery, \"Powerball\" (select five white numbers 1 through 69 and one red number 1 through 26; cost per play $2; Powerball only pays $4 at 1 in 38; 5 white pays $1,000,000 at 1 in 11,688,054; jackpot 1 in 292,201,338; overall odds 1 in 24.87; drawings Monday, Wednesday and Saturday)",
+   "url": "https://lottery.nd.gov/games/powerball",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-05T23:30:00+05:30",
+  "instagram_caption": "Four numbers explain the Powerball lottery. Number one is the hardest to believe.\n\nA $2 play picks five white numbers from 1 to 69 and one red from 1 to 26. Odds of any prize: 1 in 24.87. Five white numbers: about 1 in 11.7 million. The jackpot: 1 in 292,201,338. With three draws a week, that is about 1.9 million years of tickets.\n\nEducation only. Not gambling advice. 18+\n\nDid you think the jackpot odds were better than this?\n\n#theriggedgame #lottery #powerball #odds #probability",
+  "youtube_title": "Powerball Odds Explained: 4 Numbers, The Last One Is Wild",
+  "youtube_description": "Powerball by the numbers: a $2 play picks five white numbers from 1 to 69 and one red from 1 to 26. Any prize: 1 in 24.87. All five white numbers: about 1 in 11.7 million. The jackpot: 1 in 292,201,338, which at three draws a week means about 1.9 million years of tickets.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Powerball, official prize chart\n• North Dakota Lottery, \"Powerball\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Lottery #Odds #Shorts"
+ },
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four numbers, counted down"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "$2 per play (North Dakota Lottery); number two"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "five white numbers (North Dakota Lottery)"
+  },
+  {
+   "expr": "69",
+   "expect": 69,
+   "note": "white numbers 1 to 69 (North Dakota Lottery)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "one red ball; numbers start at 1; number one"
+  },
+  {
+   "expr": "26",
+   "expect": 26,
+   "note": "red Powerball 1 to 26 (North Dakota Lottery)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "number three; three draws a week: Monday, Wednesday, Saturday (North Dakota Lottery)"
+  },
+  {
+   "expr": "24.87",
+   "expect": 24.87,
+   "note": "overall odds 1 in 24.87 (Powerball prize chart)"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "Powerball only pays $4 (North Dakota Lottery)"
+  },
+  {
+   "expr": "round(1/((1/26)*math.comb(64,5)/math.comb(69,5)))",
+   "expect": 38,
+   "note": "Powerball only: P = (1/26) x C(64,5)/C(69,5) = 1 in 38.32 (prize chart 1 in 38.32)"
+  },
+  {
+   "expr": "1000000",
+   "expect": 1000000,
+   "note": "5 white pays $1,000,000 (North Dakota Lottery)"
+  },
+  {
+   "expr": "round(math.comb(69,5)*26/25/1e6,1)",
+   "expect": 11.7,
+   "note": "5 white, wrong red: 1 in C(69,5) x 26 / 25 = 11,688,053.52 (prize chart)"
+  },
+  {
+   "expr": "math.comb(69,5)*26",
+   "expect": 292201338,
+   "note": "jackpot 1 in 292,201,338 (prize chart, North Dakota Lottery)"
+  },
+  {
+   "expr": "math.comb(69,5)*26//10**6",
+   "expect": 292,
+   "note": "292 million"
+  },
+  {
+   "expr": "round(math.comb(69,5)*26/(3*52)/1e6,1)",
+   "expect": 1.9,
+   "note": "expected draws to a jackpot = 292,201,338; at 3 draws a week x 52 weeks = 1.87 million years"
+  }
+ ]
+}

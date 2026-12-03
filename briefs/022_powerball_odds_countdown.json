@@ -1,0 +1,369 @@
+{
+ "id": "022_powerball_odds_countdown",
+ "episode": "23",
+ "series": "Casino Secrets",
+ "keywords": [
+  "Powerball",
+  "jackpot",
+  "odds",
+  "million",
+  "prize",
+  "white",
+  "red",
+  "ticket",
+  "years",
+  "number"
+ ],
+ "beats": [
+  {
+   "say": "Four numbers explain the Powerball lottery, and number one is the hardest to believe.",
+   "cap": "Four numbers explain|the Powerball lottery,|and number one is|the hardest to believe.",
+   "show": {
+    "kind": "fan",
+    "title": "4 POWERBALL NUMBERS",
+    "n": 4,
+    "secret": "WILD",
+    "secret_at": {
+     "beat": 0,
+     "word": 10
+    }
+   }
+  },
+  {
+   "say": "Number four. Each play costs two dollars, and you pick five white numbers from one to sixty nine.",
+   "cap": "Number four.|Each play costs $2,|and you pick five white numbers|from 1 to 69.",
+   "show": [
+    {
+     "kind": "countdown",
+     "n": 4,
+     "sub": "HOW IT WORKS",
+     "label": "NUMBER #4"
+    },
+    {
+     "kind": "teach_card",
+     "header": "HOW IT WORKS",
+     "pose": "present",
+     "items": [
+      {
+       "text": "$2 A PLAY",
+       "size": 110,
+       "word": 5,
+       "beat": 0
+      },
+      {
+       "text": "5 FROM 1 TO 69",
+       "size": 80,
+       "word": 12,
+       "beat": 0,
+       "card": "gold"
+      }
+     ],
+     "from_word": 2
+    }
+   ]
+  },
+  {
+   "say": "Then you pick one red Powerball number, from one to twenty six.",
+   "cap": "Then you pick|one red Powerball|number, from 1 to 26.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RED BALL",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "+ 1 RED BALL",
+      "size": 96,
+      "word": 3
+     },
+     {
+      "text": "1 TO 26",
+      "size": 120,
+      "word": 8,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Number three. Your odds of winning any prize at all are one in twenty four point eight seven.",
+   "cap": "Number three.|Your odds of winning|any prize at all|are 1 in 24.87.",
+   "show": [
+    {
+     "kind": "countdown",
+     "n": 3,
+     "sub": "ANY PRIZE",
+     "label": "NUMBER #3"
+    },
+    {
+     "kind": "counter",
+     "from_word": 2,
+     "value": 24.87,
+     "decimals": 2,
+     "prefix": "1 IN ",
+     "unit": "ODDS OF ANY PRIZE",
+     "count_at": {
+      "beat": 0,
+      "word": 11
+     },
+     "dur": 1.4,
+     "chips": false
+    }
+   ]
+  },
+  {
+   "say": "The most common prize, matching just the red ball, pays four dollars, at one in thirty eight.",
+   "cap": "The most common prize,|matching just the red ball,|pays $4, at 1 in 38.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE USUAL PRIZE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "$4",
+      "size": 150,
+      "word": 10
+     },
+     {
+      "text": "1 IN 38",
+      "size": 110,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Number two. Match all five white numbers, and you win one million dollars.",
+   "cap": "Number two.|Match all five white numbers,|and you win $1 million.",
+   "show": [
+    {
+     "kind": "countdown",
+     "n": 2,
+     "sub": "THE MILLION",
+     "label": "NUMBER #2"
+    },
+    {
+     "kind": "teach_card",
+     "header": "FIVE WHITE BALLS",
+     "pose": "present",
+     "items": [
+      {
+       "text": "5 WHITE",
+       "size": 120,
+       "word": 4,
+       "beat": 0
+      },
+      {
+       "text": "$1 MILLION",
+       "size": 110,
+       "word": 11,
+       "beat": 0,
+       "card": "gold"
+      }
+     ],
+     "from_word": 2
+    }
+   ]
+  },
+  {
+   "say": "The odds of that are about one in eleven point seven million.",
+   "cap": "The odds of that are|about 1 in 11.7 million.",
+   "show": {
+    "kind": "counter",
+    "value": 11.7,
+    "decimals": 1,
+    "prefix": "1 IN ",
+    "suffix": "M",
+    "unit": "ODDS OF $1 MILLION",
+    "count_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "And number one. The jackpot odds are about one in two hundred ninety two million.",
+   "cap": "And number one.|The jackpot odds are about|1 in 292 million.",
+   "show": [
+    {
+     "kind": "countdown",
+     "n": 1,
+     "sub": "THE JACKPOT",
+     "label": "NUMBER #1"
+    },
+    {
+     "kind": "counter",
+     "from_word": 3,
+     "value": 292,
+     "prefix": "1 IN ",
+     "suffix": "M",
+     "unit": "JACKPOT ODDS",
+     "count_at": {
+      "beat": 0,
+      "word": 8
+     },
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "say": "That is every possible ticket: five white numbers from sixty nine, times twenty six red ones.",
+   "cap": "That is every possible ticket:|five white numbers from 69,|times 26 red ones.",
+   "show": {
+    "kind": "teach_card",
+    "header": "EVERY TICKET",
+    "pose": "point",
+    "items": [
+     {
+      "text": "292,201,338",
+      "size": 90,
+      "word": 4
+     },
+     {
+      "text": "TICKETS",
+      "size": 110,
+      "word": 14,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "With three draws a week, one ticket every draw would expect to wait about one point nine million years.",
+   "cap": "With three draws a week,|one ticket every draw|would expect to wait about|1.9 million years.",
+   "show": {
+    "kind": "counter",
+    "value": 1.9,
+    "decimals": 1,
+    "suffix": "M",
+    "unit": "YEARS OF DRAWS",
+    "count_at": {
+     "beat": 0,
+     "word": 14
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "The jackpot is real. So are the odds against you.",
+   "cap": "The jackpot is real.|So are the odds against you.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCKY",
+    "right": "ODDS",
+    "strike_at": {
+     "beat": 0,
+     "word": 3
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 7
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "POWERBALL BY THE NUMBERS",
+  "big": "1:292M",
+  "sub": "#1 IS HARD TO BELIEVE"
+ },
+ "sources": [
+  {
+   "name": "Powerball, official prize chart (Grand Prize odds 1 in 292,201,338.00; $1 Million 1 in 11,688,053.52; $4 tiers 1 in 91.98 and 1 in 38.32; overall odds of winning a prize 1 in 24.87, based on a $2 play)",
+   "url": "https://www.powerball.com/powerball-prize-chart",
+   "fetched": "2026-12-04"
+  },
+  {
+   "name": "North Dakota Lottery, \"Powerball\" (select five white numbers 1 through 69 and one red number 1 through 26; cost per play $2; Powerball only pays $4 at 1 in 38; 5 white pays $1,000,000 at 1 in 11,688,054; jackpot 1 in 292,201,338; overall odds 1 in 24.87; drawings Monday, Wednesday and Saturday)",
+   "url": "https://lottery.nd.gov/games/powerball",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four numbers, counted down"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "$2 per play (North Dakota Lottery); number two"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "five white numbers (North Dakota Lottery)"
+  },
+  {
+   "expr": "69",
+   "expect": 69,
+   "note": "white numbers 1 to 69 (North Dakota Lottery)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "one red ball; numbers start at 1; number one"
+  },
+  {
+   "expr": "26",
+   "expect": 26,
+   "note": "red Powerball 1 to 26 (North Dakota Lottery)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "number three; three draws a week: Monday, Wednesday, Saturday (North Dakota Lottery)"
+  },
+  {
+   "expr": "24.87",
+   "expect": 24.87,
+   "note": "overall odds 1 in 24.87 (Powerball prize chart)"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "Powerball only pays $4 (North Dakota Lottery)"
+  },
+  {
+   "expr": "round(1/((1/26)*math.comb(64,5)/math.comb(69,5)))",
+   "expect": 38,
+   "note": "Powerball only: P = (1/26) x C(64,5)/C(69,5) = 1 in 38.32 (prize chart 1 in 38.32)"
+  },
+  {
+   "expr": "1000000",
+   "expect": 1000000,
+   "note": "5 white pays $1,000,000 (North Dakota Lottery)"
+  },
+  {
+   "expr": "round(math.comb(69,5)*26/25/1e6,1)",
+   "expect": 11.7,
+   "note": "5 white, wrong red: 1 in C(69,5) x 26 / 25 = 11,688,053.52 (prize chart)"
+  },
+  {
+   "expr": "math.comb(69,5)*26",
+   "expect": 292201338,
+   "note": "jackpot 1 in 292,201,338 (prize chart, North Dakota Lottery)"
+  },
+  {
+   "expr": "math.comb(69,5)*26//10**6",
+   "expect": 292,
+   "note": "292 million"
+  },
+  {
+   "expr": "round(math.comb(69,5)*26/(3*52)/1e6,1)",
+   "expect": 1.9,
+   "note": "expected draws to a jackpot = 292,201,338; at 3 draws a week x 52 weeks = 1.87 million years"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-05T23:30:00+05:30",
+  "instagram_caption": "Four numbers explain the Powerball lottery. Number one is the hardest to believe.\n\nA $2 play picks five white numbers from 1 to 69 and one red from 1 to 26. Odds of any prize: 1 in 24.87. Five white numbers: about 1 in 11.7 million. The jackpot: 1 in 292,201,338. With three draws a week, that is about 1.9 million years of tickets.\n\nEducation only. Not gambling advice. 18+\n\nDid you think the jackpot odds were better than this?\n\n#theriggedgame #lottery #powerball #odds #probability",
+  "youtube_title": "Powerball Odds Explained: 4 Numbers, The Last One Is Wild",
+  "youtube_description": "Powerball by the numbers: a $2 play picks five white numbers from 1 to 69 and one red from 1 to 26. Any prize: 1 in 24.87. All five white numbers: about 1 in 11.7 million. The jackpot: 1 in 292,201,338, which at three draws a week means about 1.9 million years of tickets.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Powerball, official prize chart\n• North Dakota Lottery, \"Powerball\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Lottery #Odds #Shorts"
+ }
+}
