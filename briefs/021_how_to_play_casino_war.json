@@ -1,0 +1,337 @@
+{
+ "id": "021_how_to_play_casino_war",
+ "episode": "22",
+ "series": "How To Play",
+ "keywords": [
+  "war",
+  "higher",
+  "card",
+  "aces",
+  "tie",
+  "ties",
+  "surrender",
+  "half",
+  "double",
+  "catch",
+  "house",
+  "edge",
+  "dealer"
+ ],
+ "beats": [
+  {
+   "say": "Could the simplest card game in the casino really be a fair fight? Meet Casino War.",
+   "cap": "Could the simplest|card game in the casino|really be a fair fight?|Meet Casino War.",
+   "show": {
+    "kind": "teach_card",
+    "header": "HOW TO PLAY: CASINO WAR",
+    "pose": "point",
+    "items": [
+     {
+      "text": "CASINO WAR",
+      "size": 96,
+      "delay": 0.0
+     },
+     {
+      "text": "FAIR FIGHT?",
+      "size": 96,
+      "word": 9,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You and the dealer each get one card, and aces are the highest cards.",
+   "cap": "You and the dealer|each get one card,|and aces are the highest cards.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "ONE CARD EACH",
+    "pose": "present",
+    "rows": [
+     {
+      "label": "DEALER",
+      "cards": [
+       {
+        "r": "9",
+        "s": "c",
+        "word": 5
+       }
+      ]
+     },
+     {
+      "label": "YOU",
+      "cards": [
+       {
+        "r": "A",
+        "s": "h",
+        "word": 8
+       }
+      ]
+     }
+    ],
+    "note": "ACES HIGH",
+    "note_at": {
+     "beat": 0,
+     "word": 10
+    }
+   }
+  },
+  {
+   "say": "If your card is higher, you win even money. If it is lower, you lose your bet.",
+   "cap": "If your card is higher,|you win even money.|If it is lower,|you lose your bet.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RULE",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "HIGHER: WIN",
+      "size": 100,
+      "word": 4
+     },
+     {
+      "text": "LOWER: LOSE",
+      "size": 100,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The game normally uses six decks, so each side wins the first card about forty six point three percent of the time.",
+   "cap": "The game normally|uses six decks, so each side|wins the first card|about 46.3% of the time.",
+   "show": {
+    "kind": "counter",
+    "value": 46.3,
+    "decimals": 1,
+    "suffix": "%",
+    "unit": "EACH SIDE WINS",
+    "count_at": {
+     "beat": 0,
+     "word": 15
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "Sounds fair, right? Here is the catch. The rest of the time, the two cards tie.",
+   "cap": "Sounds fair, right?|Here is the catch.|The rest of the time,|the two cards tie.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "THE CATCH",
+    "pose": "point",
+    "rows": [
+     {
+      "label": "DEALER",
+      "cards": [
+       {
+        "r": "K",
+        "s": "s",
+        "word": 10
+       }
+      ]
+     },
+     {
+      "label": "YOU",
+      "cards": [
+       {
+        "r": "K",
+        "s": "d",
+        "word": 12
+       }
+      ]
+     }
+    ],
+    "note": "IT'S A TIE",
+    "note_at": {
+     "beat": 0,
+     "word": 15
+    }
+   }
+  },
+  {
+   "say": "On a tie, you can surrender and lose half your bet, or go to war and double it.",
+   "cap": "On a tie, you can surrender|and lose half your bet,|or go to war|and double it.",
+   "show": {
+    "kind": "teach_card",
+    "header": "YOUR CHOICE",
+    "pose": "present",
+    "items": [
+     {
+      "text": "GIVE UP HALF",
+      "size": 90,
+      "word": 4
+     },
+     {
+      "text": "WAR: BET x2",
+      "size": 96,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The dealer burns three cards, then deals one more card to each of you.",
+   "cap": "The dealer burns three cards,|then deals one more card|to each of you.",
+   "show": {
+    "kind": "teach_card",
+    "header": "GOING TO WAR",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "BURN 3",
+      "size": 120,
+      "word": 3
+     },
+     {
+      "text": "1 MORE CARD",
+      "size": 100,
+      "word": 8,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Win the war, and you only win your original bet. Lose it, and you lose double.",
+   "cap": "Win the war, and you only|win your original bet.|Lose it, and you lose double.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WAR PAYS",
+    "pose": "point",
+    "items": [
+     {
+      "text": "WIN: +1",
+      "size": 110,
+      "word": 6
+     },
+     {
+      "text": "LOSE: -2",
+      "size": 110,
+      "word": 15,
+      "card": "gold"
+     }
+    ],
+    "stamp": "UNEVEN",
+    "stamp_at": {
+     "beat": 0,
+     "word": 15
+    }
+   }
+  },
+  {
+   "say": "With six decks, the first two cards tie about seven point four percent of the time.",
+   "cap": "With six decks,|the first two cards tie|about 7.4% of the time.",
+   "show": {
+    "kind": "counter",
+    "value": 7.4,
+    "decimals": 1,
+    "suffix": "%",
+    "unit": "CHANCE OF A TIE",
+    "count_at": {
+     "beat": 0,
+     "word": 8
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "Those uneven ties hand the casino an edge, usually over two percent.",
+   "cap": "Those uneven ties|hand the casino an edge,|usually over 2%.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE HOUSE EDGE",
+    "pose": "present",
+    "items": [
+     {
+      "text": "OVER 2%",
+      "size": 140,
+      "word": 9
+     }
+    ]
+   }
+  },
+  {
+   "say": "In Casino War, the tie is the casino's secret weapon.",
+   "cap": "In Casino War, the tie is|the casino's secret weapon.",
+   "show": {
+    "kind": "ending",
+    "wrong": "FAIR",
+    "right": "TIE",
+    "strike_at": {
+     "beat": 0,
+     "word": 2
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 4
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "WAR",
+  "sub": "THE TIE IS THE TRAP"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Casino War\" (normally six 52 card decks; one card each to dealer and player, aces highest; on a tie the player can surrender and lose half the bet, or go to war and double the stake; dealer burns three cards then deals one more card each; win after war pays the original wager only, loss loses the doubled wager; dealer and player each have a 46.3% chance of winning on the first card with 6 decks; house advantage usually over 2%)",
+   "url": "https://en.wikipedia.org/wiki/Casino_War",
+   "fetched": "2026-12-04"
+  },
+  {
+   "name": "Washington State Gambling Commission, Casino War Rules of Play (approval letter, June 2023): higher card wins even money; on a tie surrender half or go to war; win after going to war pays 1 to 2",
+   "url": "https://wsgc.wa.gov/sites/default/files/2025-04/Casino%20War%20Game%20Rules.pdf",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "one card each; win pays even money 1 to 1; one more card after the war (Wikipedia, WSGC)"
+  },
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "six decks (Wikipedia)"
+  },
+  {
+   "expr": "round(100*(1-(6*4-1)/(6*52-1))/2,1)",
+   "expect": 46.3,
+   "note": "P(player card higher) = (1 - 23/311)/2 = 46.30%; Wikipedia: 46.3% with 6 decks"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "dealer burns three cards (Wikipedia)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "go to war doubles the stake; a loss after war loses the doubled wager (Wikipedia)"
+  },
+  {
+   "expr": "round(100*(6*4-1)/(6*52-1),1)",
+   "expect": 7.4,
+   "note": "P(tie on first cards) = 23/311 = 7.40% with 6 decks"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "house advantage usually over 2% (Wikipedia)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-05T07:30:00+05:30",
+  "instagram_caption": "The simplest card game in the casino: high card wins. So where is the catch?\n\nIn Casino War you and the dealer each get one card, and each side wins the first card about 46.3% of the time. The catch is the tie. Go to war and you double your bet, but a win only pays your original bet. That gives the house an edge usually over 2%.\n\nEducation only. Not gambling advice. 18+\n\nWould you surrender or go to war on a tie?\n\n#theriggedgame #casinowar #cardgames #casino #howtoplay",
+  "youtube_title": "How To Play Casino War (And Why The Tie Is A Trap)",
+  "youtube_description": "Casino War explained in under a minute: one card each, aces high, higher card wins even money. The catch is the tie: surrender half your bet, or go to war and double it, where a win only pays your original bet. With six decks the first cards tie about 7.4% of the time, and the house edge is usually over 2%.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Casino War\"\n• Washington State Gambling Commission, Casino War Rules of Play\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #CasinoWar #Shorts"
+ }
+}

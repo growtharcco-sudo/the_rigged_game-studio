@@ -1,0 +1,847 @@
+{
+ "id": "021_how_to_play_casino_war",
+ "episode": "22",
+ "series": "How To Play",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "war",
+  "higher",
+  "card",
+  "aces",
+  "tie",
+  "ties",
+  "surrender",
+  "half",
+  "double",
+  "catch",
+  "house",
+  "edge",
+  "dealer"
+ ],
+ "phrases": [
+  {
+   "say": "Could the simplest card game in the casino really be a fair fight? Meet Casino War.",
+   "cap": "Could the simplest|card game in the casino|really be a fair fight?|Meet Casino War.",
+   "pause": 0.45
+  },
+  {
+   "say": "You and the dealer each get one card, and aces are the highest cards.",
+   "cap": "You and the dealer|each get one card,|and aces are the highest cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "If your card is higher, you win even money. If it is lower, you lose your bet.",
+   "cap": "If your card is higher,|you win even money.|If it is lower,|you lose your bet.",
+   "pause": 0.45
+  },
+  {
+   "say": "The game normally uses six decks, so each side wins the first card about forty six point three percent of the time.",
+   "cap": "The game normally|uses six decks, so each side|wins the first card|about 46.3% of the time.",
+   "pause": 0.45
+  },
+  {
+   "say": "Sounds fair, right? Here is the catch. The rest of the time, the two cards tie.",
+   "cap": "Sounds fair, right?|Here is the catch.|The rest of the time,|the two cards tie.",
+   "pause": 0.45
+  },
+  {
+   "say": "On a tie, you can surrender and lose half your bet, or go to war and double it.",
+   "cap": "On a tie, you can surrender|and lose half your bet,|or go to war|and double it.",
+   "pause": 0.45
+  },
+  {
+   "say": "The dealer burns three cards, then deals one more card to each of you.",
+   "cap": "The dealer burns three cards,|then deals one more card|to each of you.",
+   "pause": 0.45
+  },
+  {
+   "say": "Win the war, and you only win your original bet. Lose it, and you lose double.",
+   "cap": "Win the war, and you only|win your original bet.|Lose it, and you lose double.",
+   "pause": 0.45
+  },
+  {
+   "say": "With six decks, the first two cards tie about seven point four percent of the time.",
+   "cap": "With six decks,|the first two cards tie|about 7.4% of the time.",
+   "pause": 0.45
+  },
+  {
+   "say": "Those uneven ties hand the casino an edge, usually over two percent.",
+   "cap": "Those uneven ties|hand the casino an edge,|usually over 2%.",
+   "pause": 0.45
+  },
+  {
+   "say": "In Casino War, the tie is the casino's secret weapon.",
+   "cap": "In Casino War, the tie is|the casino's secret weapon.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "pose_now": true
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "CASINO WAR",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 0,
+      "w": 9,
+      "d": 0.0
+     },
+     "text": "FAIR FIGHT?",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "HOW TO PLAY: CASINO WAR",
+     "y": 300,
+     "at": -1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "card_rows",
+     "at": 1,
+     "rows": [
+      {
+       "y": 600,
+       "cards": [
+        {
+         "r": "9",
+         "s": "c"
+        }
+       ],
+       "x0": 500,
+       "label": "DEALER"
+      },
+      {
+       "y": 960,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        }
+       ],
+       "x0": 500,
+       "label": "YOU"
+      }
+     ],
+     "c0_0_at": {
+      "b": 1,
+      "w": 5,
+      "d": 0.0
+     },
+     "c1_0_at": {
+      "b": 1,
+      "w": 8,
+      "d": 0.0
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 165,
+     "y": 805,
+     "s": 0.7,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "ACES HIGH",
+     "y": 1180,
+     "at": {
+      "b": 1,
+      "w": 10
+     },
+     "size": 42,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 690
+    },
+    {
+     "type": "label",
+     "text": "ONE CARD EACH",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "HIGHER: WIN",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "LOWER: LOSE",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE RULE",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 3,
+     "value": 46.3,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 1,
+     "count_at": {
+      "b": 3,
+      "w": 15
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "EACH SIDE WINS"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "card_rows",
+     "at": 4,
+     "rows": [
+      {
+       "y": 600,
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        }
+       ],
+       "x0": 500,
+       "label": "DEALER"
+      },
+      {
+       "y": 960,
+       "cards": [
+        {
+         "r": "K",
+         "s": "d"
+        }
+       ],
+       "x0": 500,
+       "label": "YOU"
+      }
+     ],
+     "c0_0_at": {
+      "b": 4,
+      "w": 10,
+      "d": 0.0
+     },
+     "c1_0_at": {
+      "b": 4,
+      "w": 12,
+      "d": 0.0
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 165,
+     "y": 805,
+     "s": 0.7,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "IT'S A TIE",
+     "y": 1180,
+     "at": {
+      "b": 4,
+      "w": 15
+     },
+     "size": 42,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 690
+    },
+    {
+     "type": "label",
+     "text": "THE CATCH",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "GIVE UP HALF",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "WAR: BET x2",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "YOUR CHOICE",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "BURN 3",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 8,
+      "d": 0.0
+     },
+     "text": "1 MORE CARD",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "GOING TO WAR",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 7,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "WIN: +1",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 15,
+      "d": 0.0
+     },
+     "text": "LOSE: -2",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "UNEVEN",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 7,
+      "w": 15
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE WAR PAYS",
+     "y": 300,
+     "at": 7,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 8,
+     "value": 7.4,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 1,
+     "count_at": {
+      "b": 8,
+      "w": 8
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "CHANCE OF A TIE"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 9,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 9,
+      "d": 0.2
+     },
+     "text": "OVER 2%",
+     "font": "Inter-Black",
+     "size": 140,
+     "x": 660,
+     "y": 760,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE HOUSE EDGE",
+     "y": 300,
+     "at": 9,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 10,
+     "text": "FAIR",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 10,
+      "w": 2
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 4
+     },
+     "text": "TIE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 10,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "WAR",
+  "sub": "THE TIE IS THE TRAP"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Casino War\" (normally six 52 card decks; one card each to dealer and player, aces highest; on a tie the player can surrender and lose half the bet, or go to war and double the stake; dealer burns three cards then deals one more card each; win after war pays the original wager only, loss loses the doubled wager; dealer and player each have a 46.3% chance of winning on the first card with 6 decks; house advantage usually over 2%)",
+   "url": "https://en.wikipedia.org/wiki/Casino_War",
+   "fetched": "2026-12-04"
+  },
+  {
+   "name": "Washington State Gambling Commission, Casino War Rules of Play (approval letter, June 2023): higher card wins even money; on a tie surrender half or go to war; win after going to war pays 1 to 2",
+   "url": "https://wsgc.wa.gov/sites/default/files/2025-04/Casino%20War%20Game%20Rules.pdf",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-05T07:30:00+05:30",
+  "instagram_caption": "The simplest card game in the casino: high card wins. So where is the catch?\n\nIn Casino War you and the dealer each get one card, and each side wins the first card about 46.3% of the time. The catch is the tie. Go to war and you double your bet, but a win only pays your original bet. That gives the house an edge usually over 2%.\n\nEducation only. Not gambling advice. 18+\n\nWould you surrender or go to war on a tie?\n\n#theriggedgame #casinowar #cardgames #casino #howtoplay",
+  "youtube_title": "How To Play Casino War (And Why The Tie Is A Trap)",
+  "youtube_description": "Casino War explained in under a minute: one card each, aces high, higher card wins even money. The catch is the tie: surrender half your bet, or go to war and double it, where a win only pays your original bet. With six decks the first cards tie about 7.4% of the time, and the house edge is usually over 2%.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Casino War\"\n• Washington State Gambling Commission, Casino War Rules of Play\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #CasinoWar #Shorts"
+ },
+ "math": [
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "one card each; win pays even money 1 to 1; one more card after the war (Wikipedia, WSGC)"
+  },
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "six decks (Wikipedia)"
+  },
+  {
+   "expr": "round(100*(1-(6*4-1)/(6*52-1))/2,1)",
+   "expect": 46.3,
+   "note": "P(player card higher) = (1 - 23/311)/2 = 46.30%; Wikipedia: 46.3% with 6 decks"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "dealer burns three cards (Wikipedia)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "go to war doubles the stake; a loss after war loses the doubled wager (Wikipedia)"
+  },
+  {
+   "expr": "round(100*(6*4-1)/(6*52-1),1)",
+   "expect": 7.4,
+   "note": "P(tie on first cards) = 23/311 = 7.40% with 6 decks"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "house advantage usually over 2% (Wikipedia)"
+  }
+ ]
+}
