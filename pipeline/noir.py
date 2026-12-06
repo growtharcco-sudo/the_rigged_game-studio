@@ -570,6 +570,12 @@ def d_card_rows(cv, e, lt, R):
             if cd.get('down') and f'_f{i}_{j}_at' in e and R(f'f{i}_{j}') > 0: face = clamp(R(f'f{i}_{j}') / 0.35)
             cv.save(); cv.translate(cx, cy); cv.rotate((1 - m) * 25 + (j - 1) * 3); cv.translate(-cx, -cy)
             play_card(cv, cx, cy, cd['r'], cd.get('s', 's'), face)
+            if f'_x{i}_{j}_at' in e and R(f'x{i}_{j}') > 0:   # card that does not count: dim it, red X
+                k = ease_out(R(f'x{i}_{j}') / 0.3)
+                cv.drawRoundRect(skia.Rect(cx - 90, cy - 127, cx + 90, cy + 127), 16, 16, paint(INKD, 0.45 * k))
+                L = 70 * k
+                cv.drawLine(cx - L, cy - L, cx + L, cy + L, paint(RUST, 1, 'stroke', 16))
+                cv.drawLine(cx + L, cy - L, cx - L, cy + L, paint(RUST, 1, 'stroke', 16))
             cv.restore()
         if row.get('total') and R(f't{i}') > 0:
             a = ease_out(R(f't{i}') / 0.3)

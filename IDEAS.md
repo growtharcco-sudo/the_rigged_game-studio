@@ -32,3 +32,16 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 017_how_to_play_sic_bo] How to play sic bo: three dice, small 4 to 10, big 11 to 17. Catch: any triple beats both (2.78% edge).
 - [used 019_how_to_play_big_six] How to play the Big Six wheel: bet a symbol, the clapper picks. Catch: every payout is below true odds (best bet 11.1% edge).
 - [used 021_how_to_play_casino_war] How to play Casino War: high card wins. Catch: the tie (war pays only your original bet).
+
+## Weird Poker series (one variant per Reel: weird name as the hook, rules made simple, end on the rake or house edge. Never tips to win.)
+- [used 023_weird_poker_badugi] Badugi: four cards, four suits, lowest wins.
+- Razz: seven card stud where the lowest hand wins.
+- Crazy Pineapple: three hole cards, throw one away after the flop.
+- Anaconda (pass the trash): pass cards to your neighbour.
+- Follow the Queen: wild cards that change mid-hand.
+- Chinese Poker: 13 cards split into three hands.
+- Kansas City Lowball (2-7): aces are high and straights count against you.
+- Short Deck (Six Plus): no 2s to 5s, a flush beats a full house.
+- Indian Poker (Blind Man's Bluff): your card on your forehead.
+- Big O: five card Omaha.
+- Mississippi Stud: a house-banked poker game (show the house edge).

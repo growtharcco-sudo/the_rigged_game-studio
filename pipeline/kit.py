@@ -37,7 +37,7 @@ Scene kinds (all in the noir paper-cutout style; legacy/ has the episodes they c
   book       year, boss, title=[2 lines], boss_at, open_at                 book opens, former boss behind it
   EXPLAINERS (Ace, the gambler mascot, teaches: pose "point" | "present" | "chip")
   teach_wheel  header, note, note_at, pose, zero_at (green pockets glow), ball_at (ball lands on zero), american
-  teach_cards  header, pose, rows=[{label, total, total_at, cards=[{r, s (h d s c), beat, word, delay, down, flip_at}]}]
+  teach_cards  header, pose, rows=[{label, total, total_at, cards=[{r, s (h d s c), beat, word, delay, down, flip_at, x_at (red X: card does not count)}]}]
                (max 2 rows: dealer on top, you below), note, note_at, stamp, stamp_at
   carpet     mode ("busy" | "split"), header, note, note_at, stamp, stamp_at, spill_at, hide_at, left, right
              busy: Ace points at a swatch of loud casino carpet. split: plain vs busy, a spill lands on both
@@ -193,6 +193,7 @@ def block(kind, s, b, nb):
                 ref = {'beat': cd.get('beat', 0), 'delay': cd.get('delay', 0.15 * j), **({'word': cd['word']} if 'word' in cd else {})}
                 ce[f'c{i}_{j}_at'] = -1 if (b == 0 and cd.get('beat', 0) == 0 and 'word' not in cd and 'delay' not in cd) else at(ref)
                 if cd.get('flip_at') is not None: ce[f'f{i}_{j}_at'] = at(cd['flip_at'])
+                if cd.get('x_at') is not None: ce[f'x{i}_{j}_at'] = at(cd['x_at'])
             ce['rows'].append(r)
         els = [{'type': 'bg', 'look': 'hall'}, G(1255), ce, ace]
         if s.get('note'):

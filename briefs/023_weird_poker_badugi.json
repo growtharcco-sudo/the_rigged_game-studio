@@ -1,0 +1,422 @@
+{
+ "id": "023_weird_poker_badugi",
+ "episode": "24",
+ "series": "Weird Poker",
+ "keywords": [
+  "Badugi",
+  "lowest",
+  "spotted",
+  "dog",
+  "suits",
+  "pairs",
+  "best",
+  "lower",
+  "counts",
+  "beats",
+  "draws",
+  "catch",
+  "house",
+  "rake"
+ ],
+ "beats": [
+  {
+   "say": "This poker game is called Badugi, and the lowest cards win the pot.",
+   "cap": "This poker game|is called Badugi,|and the lowest cards|win the pot.",
+   "show": {
+    "kind": "teach_card",
+    "header": "WEIRD POKER #1",
+    "pose": "point",
+    "items": [
+     {
+      "text": "BADUGI",
+      "size": 150,
+      "delay": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "say": "The name comes from a Korean word for a black and white spotted dog.",
+   "cap": "The name comes from|a Korean word for a black|and white spotted dog.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE NAME",
+    "pose": "present",
+    "items": [
+     {
+      "text": "KOREAN",
+      "word": 5,
+      "size": 100
+     },
+     {
+      "text": "SPOTTED DOG",
+      "word": 12,
+      "size": 90,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Everyone gets four cards, and you want four low cards in four different suits.",
+   "cap": "Everyone gets 4 cards,|and you want 4 low cards|in 4 different suits.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "THE DEAL",
+    "pose": "point",
+    "rows": [
+     {
+      "label": "YOU",
+      "cards": [
+       {
+        "r": "2",
+        "s": "h",
+        "word": 2
+       },
+       {
+        "r": "5",
+        "s": "s",
+        "word": 2
+       },
+       {
+        "r": "7",
+        "s": "d",
+        "word": 2
+       },
+       {
+        "r": "9",
+        "s": "c",
+        "word": 2
+       }
+      ]
+     }
+    ],
+    "note": "4 SUITS, NO PAIRS",
+    "note_at": {
+     "beat": 0,
+     "word": 11
+    },
+    "stamp": "BADUGI!",
+    "stamp_size": 100,
+    "stamp_at": {
+     "beat": 1,
+     "word": 9
+    }
+   }
+  },
+  {
+   "say": "Four different suits and no pairs is called a badugi.",
+   "cap": "Four different suits and no pairs|is called a badugi."
+  },
+  {
+   "say": "Aces are low, so the best hand of all is ace, two, three, four, all in different suits.",
+   "cap": "Aces are low, so the best hand|of all is ace, 2, 3, 4,|all in different suits.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "THE BEST HAND",
+    "pose": "chip",
+    "rows": [
+     {
+      "label": "THE BEST",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s",
+        "word": 10
+       },
+       {
+        "r": "2",
+        "s": "h",
+        "word": 11
+       },
+       {
+        "r": "3",
+        "s": "d",
+        "word": 12
+       },
+       {
+        "r": "4",
+        "s": "c",
+        "word": 13
+       }
+      ]
+     }
+    ],
+    "note": "ACES ARE LOW",
+    "note_at": {
+     "beat": 0,
+     "word": 1
+    }
+   }
+  },
+  {
+   "say": "Get two cards of the same suit, and only the lower one counts.",
+   "cap": "Get two cards of the same suit,|and only the lower|one counts.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "SAME SUIT?",
+    "pose": "point",
+    "rows": [
+     {
+      "label": "YOU",
+      "cards": [
+       {
+        "r": "3",
+        "s": "h"
+       },
+       {
+        "r": "6",
+        "s": "s"
+       },
+       {
+        "r": "8",
+        "s": "h",
+        "x_at": {
+         "beat": 0,
+         "word": 10
+        }
+       },
+       {
+        "r": "K",
+        "s": "d"
+       }
+      ]
+     }
+    ],
+    "note": "NOW ONLY 3 CARDS COUNT",
+    "note_at": {
+     "beat": 0,
+     "word": 12
+    }
+   }
+  },
+  {
+   "say": "And any four card badugi beats every three card hand, even king, queen, jack, ten against ace, two, three.",
+   "cap": "And any 4 card badugi|beats every 3 card hand,|even king, queen, jack, 10|against ace, 2, 3.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "4 BEATS 3",
+    "pose": "present",
+    "rows": [
+     {
+      "label": "4 CARDS",
+      "cards": [
+       {
+        "r": "K",
+        "s": "s",
+        "word": 11
+       },
+       {
+        "r": "Q",
+        "s": "h",
+        "word": 12
+       },
+       {
+        "r": "J",
+        "s": "d",
+        "word": 13
+       },
+       {
+        "r": "10",
+        "s": "c",
+        "word": 14
+       }
+      ]
+     },
+     {
+      "label": "3 CARDS",
+      "cards": [
+       {
+        "r": "A",
+        "s": "h",
+        "word": 15
+       },
+       {
+        "r": "2",
+        "s": "s",
+        "word": 16
+       },
+       {
+        "r": "3",
+        "s": "d",
+        "word": 17
+       },
+       {
+        "r": "5",
+        "s": "d",
+        "word": 17,
+        "delay": 0.25,
+        "x_at": {
+         "beat": 0,
+         "word": 18
+        }
+       }
+      ]
+     }
+    ],
+    "stamp": "4 CARDS WIN",
+    "stamp_size": 90,
+    "stamp_at": {
+     "beat": 0,
+     "word": 18,
+     "delay": 0.35
+    }
+   }
+  },
+  {
+   "say": "Then you get three draws to swap cards and chase the perfect hand.",
+   "cap": "Then you get 3 draws|to swap cards and chase|the perfect hand.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE DRAWS",
+    "pose": "present",
+    "items": [
+     {
+      "text": "3 DRAWS",
+      "word": 3,
+      "size": 110
+     },
+     {
+      "text": "SWAP UP TO 4",
+      "word": 6,
+      "size": 80,
+      "card": "gold"
+     }
+    ]
+   },
+   "pause": 0.9
+  },
+  {
+   "say": "But here is the catch: in a casino poker room, the house never plays against you.",
+   "cap": "But here is the catch:|in a casino poker room,|the house never plays|against you.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE CATCH",
+    "pose": "point",
+    "items": [
+     {
+      "text": "YOU VS PLAYERS",
+      "word": 7,
+      "size": 76
+     },
+     {
+      "text": "NOT THE HOUSE",
+      "word": 12,
+      "size": 80,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Instead, it takes a cut from each pot called the rake, usually two and a half to ten percent.",
+   "cap": "Instead, it takes a cut|from each pot called the rake,|usually 2.5% to 10%.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RAKE",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "A CUT OF EACH POT",
+      "word": 4,
+      "size": 66
+     },
+     {
+      "text": "2.5% TO 10%",
+      "word": 12,
+      "size": 96,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The players fight over the pot. The house just collects the rake.",
+   "cap": "The players fight over the pot.|The house just collects|the rake.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCK",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 11
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #1",
+  "big": "BADUGI",
+  "sub": "THE LOWEST HAND WINS"
+ },
+ "sources": [
+  {
+   "name": "Washington State Gambling Commission, Badugi Game Rules (four cards, three draws, pairs count once, four-card badugi beats three-card hands, lowest wins)",
+   "url": "https://wsgc.wa.gov/sites/default/files/2023-11/Badugi Game Rules 5-25-23.pdf",
+   "fetched": "2026-12-07"
+  },
+  {
+   "name": "Wikipedia, Badugi (aces low, best hand A234 of four suits, name from a Korean word for a black and white spotted dog)",
+   "url": "https://en.wikipedia.org/wiki/Badugi",
+   "fetched": "2026-12-07"
+  },
+  {
+   "name": "Pagat, Badugi (rules, best hand A-2-3-4 of four suits, origin of the name)",
+   "url": "https://pagat.com/poker/variants/badugi.html",
+   "fetched": "2026-12-07"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (house does not wager against players; rake generally 2.5% to 10% of each pot)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-07"
+  }
+ ],
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four cards dealt, four suits (WSGC rules)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three draws; three-card hand"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "card rank 2 in A-2-3-4"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "episode #1 of Weird Poker"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "ten card; rake up to 10%"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake from 2.5% (Wikipedia, Rake (poker))"
+  },
+  {
+   "expr": "4 - 1",
+   "expect": 3,
+   "note": "3h 6s 8h Kd: hearts twice, only the 3h counts, so 3 cards count"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-07T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 1: Badugi, the poker game where the lowest cards win.\n\nEveryone gets four cards and wants four low cards in four different suits. Two cards of the same suit? Only the lower one counts. The best hand is ace, 2, 3, 4 in four suits. And in a casino poker room, the house never plays against you: it takes a cut of each pot, called the rake.\n\nEducation only. Not gambling advice. 18+\n\nWhich weird poker game should Ace teach next?\n\n#theriggedgame #poker #badugi #cardgames #pokerrules",
+  "youtube_title": "Badugi: The Weird Poker Game Where The Lowest Hand Wins",
+  "youtube_description": "Weird Poker, part 1: Badugi. Four cards, four different suits, and the lowest hand wins. The name comes from a Korean word for a black and white spotted dog. And the catch: in a casino poker room the house never plays against you, it takes a cut of each pot called the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Washington State Gambling Commission, \"Badugi Game Rules\"\n• Wikipedia, \"Badugi\"\n• Pagat, \"Badugi\"\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #Badugi #Shorts"
+ }
+}

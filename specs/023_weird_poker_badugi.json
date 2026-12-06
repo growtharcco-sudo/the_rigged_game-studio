@@ -1,0 +1,997 @@
+{
+ "id": "023_weird_poker_badugi",
+ "episode": "24",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Badugi",
+  "lowest",
+  "spotted",
+  "dog",
+  "suits",
+  "pairs",
+  "best",
+  "lower",
+  "counts",
+  "beats",
+  "draws",
+  "catch",
+  "house",
+  "rake"
+ ],
+ "phrases": [
+  {
+   "say": "This poker game is called Badugi, and the lowest cards win the pot.",
+   "cap": "This poker game|is called Badugi,|and the lowest cards|win the pot.",
+   "pause": 0.45
+  },
+  {
+   "say": "The name comes from a Korean word for a black and white spotted dog.",
+   "cap": "The name comes from|a Korean word for a black|and white spotted dog.",
+   "pause": 0.45
+  },
+  {
+   "say": "Everyone gets four cards, and you want four low cards in four different suits.",
+   "cap": "Everyone gets 4 cards,|and you want 4 low cards|in 4 different suits.",
+   "pause": 0.45
+  },
+  {
+   "say": "Four different suits and no pairs is called a badugi.",
+   "cap": "Four different suits and no pairs|is called a badugi.",
+   "pause": 0.45
+  },
+  {
+   "say": "Aces are low, so the best hand of all is ace, two, three, four, all in different suits.",
+   "cap": "Aces are low, so the best hand|of all is ace, 2, 3, 4,|all in different suits.",
+   "pause": 0.45
+  },
+  {
+   "say": "Get two cards of the same suit, and only the lower one counts.",
+   "cap": "Get two cards of the same suit,|and only the lower|one counts.",
+   "pause": 0.45
+  },
+  {
+   "say": "And any four card badugi beats every three card hand, even king, queen, jack, ten against ace, two, three.",
+   "cap": "And any 4 card badugi|beats every 3 card hand,|even king, queen, jack, 10|against ace, 2, 3.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then you get three draws to swap cards and chase the perfect hand.",
+   "cap": "Then you get 3 draws|to swap cards and chase|the perfect hand.",
+   "pause": 0.9
+  },
+  {
+   "say": "But here is the catch: in a casino poker room, the house never plays against you.",
+   "cap": "But here is the catch:|in a casino poker room,|the house never plays|against you.",
+   "pause": 0.45
+  },
+  {
+   "say": "Instead, it takes a cut from each pot called the rake, usually two and a half to ten percent.",
+   "cap": "Instead, it takes a cut|from each pot called the rake,|usually 2.5% to 10%.",
+   "pause": 0.45
+  },
+  {
+   "say": "The players fight over the pot. The house just collects the rake.",
+   "cap": "The players fight over the pot.|The house just collects|the rake.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "pose_now": true
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "BADUGI",
+     "font": "Inter-Black",
+     "size": 150,
+     "x": 660,
+     "y": 760,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #1",
+     "y": 300,
+     "at": -1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "KOREAN",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "SPOTTED DOG",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE NAME",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "card_rows",
+     "at": 2,
+     "rows": [
+      {
+       "y": 800,
+       "cards": [
+        {
+         "r": "2",
+         "s": "h"
+        },
+        {
+         "r": "5",
+         "s": "s"
+        },
+        {
+         "r": "7",
+         "s": "d"
+        },
+        {
+         "r": "9",
+         "s": "c"
+        }
+       ],
+       "x0": 470,
+       "label": "YOU"
+      }
+     ],
+     "c0_0_at": {
+      "b": 2,
+      "w": 2,
+      "d": 0.0
+     },
+     "c0_1_at": {
+      "b": 2,
+      "w": 2,
+      "d": 0.15
+     },
+     "c0_2_at": {
+      "b": 2,
+      "w": 2,
+      "d": 0.3
+     },
+     "c0_3_at": {
+      "b": 2,
+      "w": 2,
+      "d": 0.44999999999999996
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 165,
+     "y": 805,
+     "s": 0.7,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "4 SUITS, NO PAIRS",
+     "y": 1180,
+     "at": {
+      "b": 2,
+      "w": 11
+     },
+     "size": 42,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 690
+    },
+    {
+     "type": "stamp",
+     "text": "BADUGI!",
+     "x": 640,
+     "y": 800,
+     "size": 100,
+     "rot": -10,
+     "at": {
+      "b": 3,
+      "w": 9
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE DEAL",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "card_rows",
+     "at": 4,
+     "rows": [
+      {
+       "y": 800,
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "2",
+         "s": "h"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        },
+        {
+         "r": "4",
+         "s": "c"
+        }
+       ],
+       "x0": 470,
+       "label": "THE BEST"
+      }
+     ],
+     "c0_0_at": {
+      "b": 4,
+      "w": 10,
+      "d": 0.0
+     },
+     "c0_1_at": {
+      "b": 4,
+      "w": 11,
+      "d": 0.15
+     },
+     "c0_2_at": {
+      "b": 4,
+      "w": 12,
+      "d": 0.3
+     },
+     "c0_3_at": {
+      "b": 4,
+      "w": 13,
+      "d": 0.44999999999999996
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 165,
+     "y": 805,
+     "s": 0.7,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "ACES ARE LOW",
+     "y": 1180,
+     "at": {
+      "b": 4,
+      "w": 1
+     },
+     "size": 42,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 690
+    },
+    {
+     "type": "label",
+     "text": "THE BEST HAND",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "card_rows",
+     "at": 5,
+     "rows": [
+      {
+       "y": 800,
+       "cards": [
+        {
+         "r": "3",
+         "s": "h"
+        },
+        {
+         "r": "6",
+         "s": "s"
+        },
+        {
+         "r": "8",
+         "s": "h"
+        },
+        {
+         "r": "K",
+         "s": "d"
+        }
+       ],
+       "x0": 470,
+       "label": "YOU"
+      }
+     ],
+     "c0_0_at": {
+      "b": 5,
+      "d": 0.0
+     },
+     "c0_1_at": {
+      "b": 5,
+      "d": 0.15
+     },
+     "c0_2_at": {
+      "b": 5,
+      "d": 0.3
+     },
+     "x0_2_at": {
+      "b": 5,
+      "w": 10
+     },
+     "c0_3_at": {
+      "b": 5,
+      "d": 0.44999999999999996
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 165,
+     "y": 805,
+     "s": 0.7,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "NOW ONLY 3 CARDS COUNT",
+     "y": 1180,
+     "at": {
+      "b": 5,
+      "w": 12
+     },
+     "size": 42,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 690
+    },
+    {
+     "type": "label",
+     "text": "SAME SUIT?",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "card_rows",
+     "at": 6,
+     "rows": [
+      {
+       "y": 600,
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "Q",
+         "s": "h"
+        },
+        {
+         "r": "J",
+         "s": "d"
+        },
+        {
+         "r": "10",
+         "s": "c"
+        }
+       ],
+       "x0": 470,
+       "label": "4 CARDS"
+      },
+      {
+       "y": 960,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "2",
+         "s": "s"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        },
+        {
+         "r": "5",
+         "s": "d"
+        }
+       ],
+       "x0": 470,
+       "label": "3 CARDS"
+      }
+     ],
+     "c0_0_at": {
+      "b": 6,
+      "w": 11,
+      "d": 0.0
+     },
+     "c0_1_at": {
+      "b": 6,
+      "w": 12,
+      "d": 0.15
+     },
+     "c0_2_at": {
+      "b": 6,
+      "w": 13,
+      "d": 0.3
+     },
+     "c0_3_at": {
+      "b": 6,
+      "w": 14,
+      "d": 0.44999999999999996
+     },
+     "c1_0_at": {
+      "b": 6,
+      "w": 15,
+      "d": 0.0
+     },
+     "c1_1_at": {
+      "b": 6,
+      "w": 16,
+      "d": 0.15
+     },
+     "c1_2_at": {
+      "b": 6,
+      "w": 17,
+      "d": 0.3
+     },
+     "c1_3_at": {
+      "b": 6,
+      "w": 17,
+      "d": 0.25
+     },
+     "x1_3_at": {
+      "b": 6,
+      "w": 18
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 165,
+     "y": 805,
+     "s": 0.7,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "stamp",
+     "text": "4 CARDS WIN",
+     "x": 640,
+     "y": 800,
+     "size": 90,
+     "rot": -10,
+     "at": {
+      "b": 6,
+      "w": 18,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "label",
+     "text": "4 BEATS 3",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 7,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "3 DRAWS",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 6,
+      "d": 0.0
+     },
+     "text": "SWAP UP TO 4",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE DRAWS",
+     "y": 300,
+     "at": 7,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "YOU VS PLAYERS",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "NOT THE HOUSE",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE CATCH",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 9,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "A CUT OF EACH POT",
+     "font": "Inter-Black",
+     "size": 66,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "2.5% TO 10%",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE RAKE",
+     "y": 300,
+     "at": 9,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 10,
+     "text": "LUCK",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 10,
+      "w": 5
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 11
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 10,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #1",
+  "big": "BADUGI",
+  "sub": "THE LOWEST HAND WINS"
+ },
+ "sources": [
+  {
+   "name": "Washington State Gambling Commission, Badugi Game Rules (four cards, three draws, pairs count once, four-card badugi beats three-card hands, lowest wins)",
+   "url": "https://wsgc.wa.gov/sites/default/files/2023-11/Badugi Game Rules 5-25-23.pdf",
+   "fetched": "2026-12-07"
+  },
+  {
+   "name": "Wikipedia, Badugi (aces low, best hand A234 of four suits, name from a Korean word for a black and white spotted dog)",
+   "url": "https://en.wikipedia.org/wiki/Badugi",
+   "fetched": "2026-12-07"
+  },
+  {
+   "name": "Pagat, Badugi (rules, best hand A-2-3-4 of four suits, origin of the name)",
+   "url": "https://pagat.com/poker/variants/badugi.html",
+   "fetched": "2026-12-07"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (house does not wager against players; rake generally 2.5% to 10% of each pot)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-07"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-07T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 1: Badugi, the poker game where the lowest cards win.\n\nEveryone gets four cards and wants four low cards in four different suits. Two cards of the same suit? Only the lower one counts. The best hand is ace, 2, 3, 4 in four suits. And in a casino poker room, the house never plays against you: it takes a cut of each pot, called the rake.\n\nEducation only. Not gambling advice. 18+\n\nWhich weird poker game should Ace teach next?\n\n#theriggedgame #poker #badugi #cardgames #pokerrules",
+  "youtube_title": "Badugi: The Weird Poker Game Where The Lowest Hand Wins",
+  "youtube_description": "Weird Poker, part 1: Badugi. Four cards, four different suits, and the lowest hand wins. The name comes from a Korean word for a black and white spotted dog. And the catch: in a casino poker room the house never plays against you, it takes a cut of each pot called the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Washington State Gambling Commission, \"Badugi Game Rules\"\n• Wikipedia, \"Badugi\"\n• Pagat, \"Badugi\"\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #Badugi #Shorts"
+ },
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four cards dealt, four suits (WSGC rules)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three draws; three-card hand"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "card rank 2 in A-2-3-4"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "episode #1 of Weird Poker"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "ten card; rake up to 10%"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake from 2.5% (Wikipedia, Rake (poker))"
+  },
+  {
+   "expr": "4 - 1",
+   "expect": 3,
+   "note": "3h 6s 8h Kd: hearts twice, only the 3h counts, so 3 cards count"
+  }
+ ]
+}
