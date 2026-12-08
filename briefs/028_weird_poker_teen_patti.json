@@ -1,0 +1,605 @@
+{
+ "id": "028_weird_poker_teen_patti",
+ "episode": "29",
+ "series": "Weird Poker",
+ "keywords": [
+  "Teen",
+  "Patti",
+  "straight",
+  "flush",
+  "blind",
+  "show",
+  "rake",
+  "cut",
+  "three",
+  "pot",
+  "fold"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game from India, the worst straight beats the best flush.",
+   "cap": "In this poker game from India,|the worst straight|beats the best flush.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #5",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "h"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "c"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "5",
+        "s": "s"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "8",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "c"
+       }
+      ],
+      "you": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "4",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "d"
+       },
+       {
+        "r": "2",
+        "s": "s"
+       }
+      ],
+      "up": true
+     }
+    ],
+    "note": "STRAIGHT BEATS FLUSH",
+    "note_at": {
+     "beat": 0,
+     "word": 9
+    }
+   }
+  },
+  {
+   "say": "It is called Teen Patti, which means three cards. Everyone gets three, and nothing is shared.",
+   "cap": "It is called Teen Patti,|which means three cards.|Everyone gets three,|and nothing is shared.",
+   "show": {
+    "kind": "table",
+    "header": "TEEN PATTI",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "h"
+       }
+      ],
+      "up": true,
+      "deal_at": {
+       "beat": 0,
+       "word": 9,
+       "delay": 0.0
+      }
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "c"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "5",
+        "s": "s"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 9,
+       "delay": 0.15
+      }
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "8",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "you": true,
+      "deal_at": {
+       "beat": 0,
+       "word": 9,
+       "delay": 0.3
+      }
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "4",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "d"
+       },
+       {
+        "r": "2",
+        "s": "s"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 9,
+       "delay": 0.44999999999999996
+      }
+     }
+    ],
+    "note": "3 CARDS EACH, NO SHARED CARDS",
+    "note_at": {
+     "beat": 0,
+     "word": 13
+    }
+   }
+  },
+  {
+   "say": "Three of a kind is the top hand. Then comes a straight, and only then a flush.",
+   "cap": "Three of a kind is the top hand.|Then comes a straight,|and only then a flush.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE ORDER",
+    "pose": "present",
+    "items": [
+     {
+      "text": "STRAIGHT",
+      "size": 110,
+      "word": 11
+     },
+     {
+      "text": "BEATS FLUSH",
+      "size": 96,
+      "word": 16,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "With three cards, there are one thousand ninety six flushes, but only seven hundred twenty straights.",
+   "cap": "With three cards, there are|1,096 flushes,|but only 720 straights.",
+   "show": {
+    "kind": "teach_card",
+    "header": "WHY?",
+    "pose": "point",
+    "items": [
+     {
+      "text": "FLUSHES: 1,096",
+      "size": 84,
+      "word": 9
+     },
+     {
+      "text": "STRAIGHTS: 720",
+      "size": 84,
+      "word": 15,
+      "card": "gold"
+     }
+    ],
+    "stamp": "RARER WINS",
+    "stamp_at": {
+     "beat": 0,
+     "word": 15,
+     "delay": 0.4
+    }
+   }
+  },
+  {
+   "say": "Leo plays blind. He never looks at his cards, so he bets half as much.",
+   "cap": "Leo plays blind.|He never looks at his cards,|so he bets half as much.",
+   "show": {
+    "kind": "table",
+    "header": "ONE REAL HAND",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "h"
+       }
+      ],
+      "up": true,
+      "tag": "FLUSH",
+      "tag_at": {
+       "beat": 4,
+       "word": 4
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 5,
+         "word": 4,
+         "delay": 0.15
+        },
+        "kind": "shock",
+        "text": "?!",
+        "hold": 1.6
+       },
+       {
+        "at": {
+         "beat": 6,
+         "word": 6
+        },
+        "kind": "say",
+        "text": "MY FLUSH!?",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "c"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "5",
+        "s": "s"
+       }
+      ],
+      "fold_at": {
+       "beat": 2,
+       "word": 7
+      },
+      "tag": "BLIND",
+      "tag_at": {
+       "beat": 0,
+       "word": 2
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 2,
+         "delay": 0.2
+        },
+        "kind": "say",
+        "text": "NO PEEKING.",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "8",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "you": true,
+      "fold_at": {
+       "beat": 1,
+       "word": 7
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 7
+        },
+        "kind": "say",
+        "text": "I'M OUT.",
+        "hold": 1.6
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "4",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "d"
+       },
+       {
+        "r": "2",
+        "s": "s"
+       }
+      ],
+      "flip_at": {
+       "beat": 3,
+       "word": 11
+      },
+      "tag": "STRAIGHT",
+      "tag_at": {
+       "beat": 5,
+       "word": 4
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 6,
+       "word": 11
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 6,
+         "word": 11
+        },
+        "kind": "cheer",
+        "text": "THANKS, MAX!",
+        "hold": 2.4
+       }
+      ]
+     }
+    ],
+    "pot_at": "start",
+    "rake_at": {
+     "beat": 7,
+     "word": 17
+    },
+    "note": "THE RAKE: 2.5% TO 10%, CAPPED",
+    "note_y": 440,
+    "note_at": {
+     "beat": 7,
+     "word": 11
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 8,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.4
+     }
+    ],
+    "sfx": [
+     {
+      "beat": 5,
+      "word": 4,
+      "kind": "scratch"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A pair of eights? Not tonight, I fold.",
+   "cap": "A pair of eights?|Not tonight, I fold.",
+   "who": "you"
+  },
+  {
+   "say": "I never even looked at them. I fold.",
+   "cap": "I never even looked at them.|I fold.",
+   "who": "leo"
+  },
+  {
+   "say": "Two players are left, so they can ask for a show. Cards up.",
+   "cap": "Two players are left,|so they can ask for a show.|Cards up."
+  },
+  {
+   "say": "Ace, king, nine, all hearts! Pay me now!",
+   "cap": "Ace, king, nine,|all hearts! Pay me now!",
+   "who": "max"
+  },
+  {
+   "say": "Two, three, four. A straight, my friend.",
+   "cap": "Two, three, four.|A straight, my friend.",
+   "who": "ray"
+  },
+  {
+   "say": "Ray's tiny straight beats Max's big flush, and Ray takes the pot.",
+   "cap": "Ray's tiny straight|beats Max's big flush,|and Ray takes the pot."
+  },
+  {
+   "say": "But the card room never plays a hand. It takes a cut of every pot, called the rake.",
+   "cap": "But the card room|never plays a hand.|It takes a cut of every pot,|called the rake."
+  },
+  {
+   "say": "Thank you, gentlemen. The rake thanks you too.",
+   "cap": "Thank you, gentlemen.|The rake thanks you too.",
+   "who": "ace",
+   "pause": 0.35
+  },
+  {
+   "say": "Ray beat the flush. Nobody beats the rake.",
+   "cap": "Ray beat the flush.|Nobody beats the rake.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCK",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 4
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 7
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #5",
+  "big": "3",
+  "sub": "TEEN PATTI: STRAIGHT BEATS FLUSH"
+ },
+ "sources": [
+  {
+   "name": "Pagat (John McLeod), Teen Patti: Indian gambling game, 3 cards each; ranking trio, straight run, normal run, colour, pair, high card (\"the lowest run 4-3-2 beats the best colour A-K-J\"); seen players bet twice as much as blind players; a show only when two players remain",
+   "url": "https://pagat.com/vying/teen_patti.html",
+   "fetched": "2026-12-09"
+  },
+  {
+   "name": "Wikipedia, Rake (poker): commission taken by the cardroom, generally 2.5% to 10% of the pot up to a maximum; the house does not wager against players",
+   "url": "https://wikiwand.com/en/Rake_(poker)",
+   "fetched": "2026-12-09"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:47-20.37, Method of collecting poker revenue (the \"rake\", not to exceed 10 percent; maximum rake must be posted)",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-47/subchapter-20/section-13-47-20-37",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three cards each (Pagat)"
+  },
+  {
+   "expr": "4*(13*12*11//6 - 12)",
+   "expect": 1096,
+   "note": "flushes (colour, not a run): 4 suits x (286 - 12 runs); also counted by brute force over all 22,100 hands in Python"
+  },
+  {
+   "expr": "12*(4**3 - 4)",
+   "expect": 720,
+   "note": "straights (normal runs): 12 runs (A-2-3 to Q-K-A) x 60 suit mixes; brute force in Python agrees"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia; NJ cap 10 percent)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "Weird Poker part 5"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "blind bets half: seen players bet twice as much (Pagat); hand check: 4c3d2s normal run beats AhKh9h colour (Python evaluator)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-09T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 5: Teen Patti, the Indian three card game where the worst straight beats the best flush.\n\nWith only three cards there are 1,096 flushes but only 720 straights, so the straight ranks higher. Ray's two, three, four beat Max's ace high flush. And when a card room runs the game, it never plays a hand: it takes a cut of the pot, called the rake.\n\nEducation only. Not gambling advice. 18+\n\nDid you know a straight beats a flush in Teen Patti?\n\n#theriggedgame #poker #teenpatti #cardgames #pokerrules",
+  "youtube_title": "Teen Patti: Where The Worst Straight Beats The Best Flush",
+  "youtube_description": "Weird Poker, part 5: Teen Patti, the Indian three card game. With three cards there are more flushes than straights, so a straight ranks higher. Leo plays blind, Max shows an ace high flush, and Ray wins with two, three, four. The catch: the card room never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat (John McLeod), \"Teen Patti\"\n• Wikipedia, \"Rake (poker)\"\n• New Jersey Administrative Code 13:47-20.37\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #TeenPatti #Shorts"
+ }
+}

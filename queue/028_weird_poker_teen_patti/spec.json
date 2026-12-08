@@ -1,0 +1,895 @@
+{
+ "id": "028_weird_poker_teen_patti",
+ "episode": "29",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Teen",
+  "Patti",
+  "straight",
+  "flush",
+  "blind",
+  "show",
+  "rake",
+  "cut",
+  "three",
+  "pot",
+  "fold"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game from India, the worst straight beats the best flush.",
+   "cap": "In this poker game from India,|the worst straight|beats the best flush.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Teen Patti, which means three cards. Everyone gets three, and nothing is shared.",
+   "cap": "It is called Teen Patti,|which means three cards.|Everyone gets three,|and nothing is shared.",
+   "pause": 0.45
+  },
+  {
+   "say": "Three of a kind is the top hand. Then comes a straight, and only then a flush.",
+   "cap": "Three of a kind is the top hand.|Then comes a straight,|and only then a flush.",
+   "pause": 0.45
+  },
+  {
+   "say": "With three cards, there are one thousand ninety six flushes, but only seven hundred twenty straights.",
+   "cap": "With three cards, there are|1,096 flushes,|but only 720 straights.",
+   "pause": 0.45
+  },
+  {
+   "say": "Leo plays blind. He never looks at his cards, so he bets half as much.",
+   "cap": "Leo plays blind.|He never looks at his cards,|so he bets half as much.",
+   "pause": 0.45
+  },
+  {
+   "say": "A pair of eights? Not tonight, I fold.",
+   "cap": "A pair of eights?|Not tonight, I fold.",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "I never even looked at them. I fold.",
+   "cap": "I never even looked at them.|I fold.",
+   "pause": 0.45,
+   "voice": "am_echo",
+   "who": "leo"
+  },
+  {
+   "say": "Two players are left, so they can ask for a show. Cards up.",
+   "cap": "Two players are left,|so they can ask for a show.|Cards up.",
+   "pause": 0.45
+  },
+  {
+   "say": "Ace, king, nine, all hearts! Pay me now!",
+   "cap": "Ace, king, nine,|all hearts! Pay me now!",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "Two, three, four. A straight, my friend.",
+   "cap": "Two, three, four.|A straight, my friend.",
+   "pause": 0.45,
+   "voice": "bm_lewis",
+   "who": "ray"
+  },
+  {
+   "say": "Ray's tiny straight beats Max's big flush, and Ray takes the pot.",
+   "cap": "Ray's tiny straight|beats Max's big flush,|and Ray takes the pot.",
+   "pause": 0.45
+  },
+  {
+   "say": "But the card room never plays a hand. It takes a cut of every pot, called the rake.",
+   "cap": "But the card room|never plays a hand.|It takes a cut of every pot,|called the rake.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. The rake thanks you too.",
+   "cap": "Thank you, gentlemen.|The rake thanks you too.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "Ray beat the flush. Nobody beats the rake.",
+   "cap": "Ray beat the flush.|Nobody beats the rake.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "9",
+         "s": "h"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "c"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "5",
+         "s": "s"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "8",
+         "s": "s"
+        },
+        {
+         "r": "8",
+         "s": "d"
+        },
+        {
+         "r": "J",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "4",
+         "s": "c"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        },
+        {
+         "r": "2",
+         "s": "s"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1
+    },
+    {
+     "type": "label",
+     "text": "STRAIGHT BEATS FLUSH",
+     "y": 700,
+     "at": {
+      "b": 0,
+      "w": 9
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #5",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "9",
+         "s": "h"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "c"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "5",
+         "s": "s"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "8",
+         "s": "s"
+        },
+        {
+         "r": "8",
+         "s": "d"
+        },
+        {
+         "r": "J",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "4",
+         "s": "c"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        },
+        {
+         "r": "2",
+         "s": "s"
+        }
+       ]
+      }
+     ],
+     "board": [],
+     "d0_at": {
+      "b": 1,
+      "w": 9,
+      "d": 0.0
+     },
+     "d1_at": {
+      "b": 1,
+      "w": 9,
+      "d": 0.15
+     },
+     "d2_at": {
+      "b": 1,
+      "w": 9,
+      "d": 0.3
+     },
+     "d3_at": {
+      "b": 1,
+      "w": 9,
+      "d": 0.44999999999999996
+     }
+    },
+    {
+     "type": "label",
+     "text": "3 CARDS EACH, NO SHARED CARDS",
+     "y": 700,
+     "at": {
+      "b": 1,
+      "w": 13
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "TEEN PATTI",
+     "y": 150,
+     "at": 1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 11,
+      "d": 0.2
+     },
+     "text": "STRAIGHT",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 16,
+      "d": 0.0
+     },
+     "text": "BEATS FLUSH",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE ORDER",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 9,
+      "d": 0.2
+     },
+     "text": "FLUSHES: 1,096",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 15,
+      "d": 0.0
+     },
+     "text": "STRAIGHTS: 720",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "RARER WINS",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 3,
+      "w": 15,
+      "d": 0.4
+     }
+    },
+    {
+     "type": "label",
+     "text": "WHY?",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "9",
+         "s": "h"
+        }
+       ],
+       "tag": "FLUSH",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "shock",
+         "text": "?!",
+         "hold": 1.6
+        },
+        {
+         "kind": "say",
+         "text": "MY FLUSH!?",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "c"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "5",
+         "s": "s"
+        }
+       ],
+       "tag": "BLIND",
+       "tag_bg": "ink",
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "NO PEEKING.",
+         "hold": 1.8
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "8",
+         "s": "s"
+        },
+        {
+         "r": "8",
+         "s": "d"
+        },
+        {
+         "r": "J",
+         "s": "c"
+        }
+       ],
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I'M OUT.",
+         "hold": 1.6
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "4",
+         "s": "c"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        },
+        {
+         "r": "2",
+         "s": "s"
+        }
+       ],
+       "tag": "STRAIGHT",
+       "tag_bg": "rust",
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "THANKS, MAX!",
+         "hold": 2.4
+        }
+       ]
+      }
+     ],
+     "board": [],
+     "r0_0_at": {
+      "b": 9,
+      "w": 4,
+      "d": 0.15
+     },
+     "r0_1_at": {
+      "b": 10,
+      "w": 6
+     },
+     "d0_at": -1,
+     "g0_at": {
+      "b": 8,
+      "w": 4
+     },
+     "r1_0_at": {
+      "b": 4,
+      "w": 2,
+      "d": 0.2
+     },
+     "d1_at": -1,
+     "o1_at": {
+      "b": 6,
+      "w": 7
+     },
+     "g1_at": {
+      "b": 4,
+      "w": 2
+     },
+     "r2_0_at": {
+      "b": 5,
+      "w": 7
+     },
+     "d2_at": -1,
+     "o2_at": {
+      "b": 5,
+      "w": 7
+     },
+     "r3_0_at": {
+      "b": 10,
+      "w": 11
+     },
+     "d3_at": -1,
+     "f3_at": {
+      "b": 7,
+      "w": 11
+     },
+     "w3_at": {
+      "b": 10,
+      "w": 11
+     },
+     "g3_at": {
+      "b": 9,
+      "w": 4
+     },
+     "dealer_reacts": [
+      {
+       "text": "THANK YOU!",
+       "hold": 2.4
+      }
+     ],
+     "dr0_at": {
+      "b": 12,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 11,
+      "w": 17
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE RAKE: 2.5% TO 10%, CAPPED",
+     "y": 440,
+     "at": {
+      "b": 11,
+      "w": 11
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ONE REAL HAND",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    },
+    {
+     "type": "sfx",
+     "kind": "scratch",
+     "at": {
+      "b": 9,
+      "w": 4
+     },
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "start": 13,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 13,
+     "text": "LUCK",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 13,
+      "w": 4
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 13,
+      "w": 7
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 13,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #5",
+  "big": "3",
+  "sub": "TEEN PATTI: STRAIGHT BEATS FLUSH"
+ },
+ "sources": [
+  {
+   "name": "Pagat (John McLeod), Teen Patti: Indian gambling game, 3 cards each; ranking trio, straight run, normal run, colour, pair, high card (\"the lowest run 4-3-2 beats the best colour A-K-J\"); seen players bet twice as much as blind players; a show only when two players remain",
+   "url": "https://pagat.com/vying/teen_patti.html",
+   "fetched": "2026-12-09"
+  },
+  {
+   "name": "Wikipedia, Rake (poker): commission taken by the cardroom, generally 2.5% to 10% of the pot up to a maximum; the house does not wager against players",
+   "url": "https://wikiwand.com/en/Rake_(poker)",
+   "fetched": "2026-12-09"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:47-20.37, Method of collecting poker revenue (the \"rake\", not to exceed 10 percent; maximum rake must be posted)",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-47/subchapter-20/section-13-47-20-37",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-09T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 5: Teen Patti, the Indian three card game where the worst straight beats the best flush.\n\nWith only three cards there are 1,096 flushes but only 720 straights, so the straight ranks higher. Ray's two, three, four beat Max's ace high flush. And when a card room runs the game, it never plays a hand: it takes a cut of the pot, called the rake.\n\nEducation only. Not gambling advice. 18+\n\nDid you know a straight beats a flush in Teen Patti?\n\n#theriggedgame #poker #teenpatti #cardgames #pokerrules",
+  "youtube_title": "Teen Patti: Where The Worst Straight Beats The Best Flush",
+  "youtube_description": "Weird Poker, part 5: Teen Patti, the Indian three card game. With three cards there are more flushes than straights, so a straight ranks higher. Leo plays blind, Max shows an ace high flush, and Ray wins with two, three, four. The catch: the card room never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat (John McLeod), \"Teen Patti\"\n• Wikipedia, \"Rake (poker)\"\n• New Jersey Administrative Code 13:47-20.37\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #TeenPatti #Shorts"
+ },
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three cards each (Pagat)"
+  },
+  {
+   "expr": "4*(13*12*11//6 - 12)",
+   "expect": 1096,
+   "note": "flushes (colour, not a run): 4 suits x (286 - 12 runs); also counted by brute force over all 22,100 hands in Python"
+  },
+  {
+   "expr": "12*(4**3 - 4)",
+   "expect": 720,
+   "note": "straights (normal runs): 12 runs (A-2-3 to Q-K-A) x 60 suit mixes; brute force in Python agrees"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia; NJ cap 10 percent)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "Weird Poker part 5"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "blind bets half: seen players bet twice as much (Pagat); hand check: 4c3d2s normal run beats AhKh9h colour (Python evaluator)"
+  }
+ ]
+}

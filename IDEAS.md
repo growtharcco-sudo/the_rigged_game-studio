@@ -60,6 +60,6 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - Three Card Poker: a house-banked game (show the house edge).
 - Let It Ride: you can take back two of your three bets (house-banked).
 - Caribbean Stud: you play only against the dealer (house-banked).
-- Teen Patti: India's three card game (education only, never real-money apps).
+- [used 028_weird_poker_teen_patti] Teen Patti: India's three card game (education only, never real-money apps).
 - Double Board Omaha: two boards, the pot is split.
 - Telesina: Italian stud with a shared card.
