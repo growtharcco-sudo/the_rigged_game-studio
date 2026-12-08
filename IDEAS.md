@@ -35,16 +35,16 @@ Mark a line `[used <id>]` when it becomes a Reel.
 
 ## Weird Poker series (one variant per Reel: weird name as the hook, rules made simple, end on the rake or house edge. Never tips to win.)
 - [used 023_weird_poker_badugi] Badugi: four cards, four suits, lowest wins.
-- Razz: seven card stud where the lowest hand wins.
+- Razz: seven card stud where the lowest hand wins. (needs 7 cards per player; the table scene holds 3, so skipped for now)
 - [used 025_weird_poker_crazy_pineapple] Crazy Pineapple: three hole cards, throw one away after the flop.
 - Anaconda (pass the trash): pass cards to your neighbour.
 - Follow the Queen: wild cards that change mid-hand.
 - Chinese Poker: 13 cards split into three hands.
 - Kansas City Lowball (2-7): aces are high and straights count against you.
-- Short Deck (Six Plus): no 2s to 5s, a flush beats a full house.
+- [used 024_weird_poker_short_deck] Short Deck (Six Plus): no 2s to 5s, a flush beats a full house.
 - Indian Poker (Blind Man's Bluff): your card on your forehead.
 - Big O: five card Omaha.
-- Mississippi Stud: a house-banked poker game (show the house edge).
+- [used 026_weird_poker_mississippi_stud] Mississippi Stud: a house-banked poker game (show the house edge).
 - Lazy Pineapple (Tahoe): keep all three cards until after the river.
 - Omaha: four hole cards, but you must use exactly two of them.
 - Seven Card Stud: no shared cards, some of yours face up.

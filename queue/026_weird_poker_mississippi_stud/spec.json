@@ -1,0 +1,875 @@
+{
+ "id": "026_weird_poker_mississippi_stud",
+ "episode": "27",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Mississippi",
+  "Stud",
+  "price",
+  "list",
+  "fold",
+  "jacks",
+  "push",
+  "straight",
+  "house",
+  "ante",
+  "table",
+  "raise"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, nobody at the table can beat you. You play a price list.",
+   "cap": "In this poker game,|nobody at the table|can beat you.|You play a price list.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Mississippi Stud. You pay an ante and get two cards, and three shared cards are turned one at a time.",
+   "cap": "It is called Mississippi Stud.|You pay an ante|and get 2 cards,|and 3 shared cards|are turned one at a time.",
+   "pause": 0.45
+  },
+  {
+   "say": "Before each one, you raise one to three times your ante, or you fold.",
+   "cap": "Before each one,|you raise 1 to 3 times your ante,|or you fold.",
+   "pause": 0.45
+  },
+  {
+   "say": "Your five cards are paid from a price list. Jacks or better win, sixes to tens push.",
+   "cap": "Your 5 cards are paid|from a price list.|Jacks or better win,|sixes to tens push.",
+   "pause": 0.45
+  },
+  {
+   "say": "A two and a three? I fold right now.",
+   "cap": "A two and a three?|I fold right now.",
+   "pause": 0.45,
+   "voice": "am_echo",
+   "who": "leo"
+  },
+  {
+   "say": "The first shared card is a four.",
+   "cap": "The first shared card|is a four.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then a five, and a six. Leo folded a straight.",
+   "cap": "Then a five, and a six.|Leo folded a straight.",
+   "pause": 0.45
+  },
+  {
+   "say": "Two to six, a straight! That pays four to one!",
+   "cap": "Two to six, a straight!|That pays 4 to 1!",
+   "pause": 0.45,
+   "voice": "am_echo",
+   "who": "leo"
+  },
+  {
+   "say": "Max has a pair of sevens, so his bets just come back.",
+   "cap": "Max has a pair of sevens,|so his bets just come back.",
+   "pause": 0.45
+  },
+  {
+   "say": "All that sweating just to break even?",
+   "cap": "All that sweating|just to break even?",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "You have a pair of jacks, the smallest pair that wins, and every bet pays one to one.",
+   "cap": "You have a pair of jacks,|the smallest pair that wins,|and every bet pays 1 to 1.",
+   "pause": 0.45
+  },
+  {
+   "say": "Nobody here played the others. Even with perfect play, the price list keeps about four point nine percent of every ante.",
+   "cap": "Nobody here|played the others.|Even with perfect play,|the price list keeps about 4.9%|of every ante.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Same prices tomorrow.",
+   "cap": "Thank you, gentlemen.|Same prices tomorrow.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "In Mississippi Stud, you never beat the table. You only pay it.",
+   "cap": "In Mississippi Stud,|you never beat the table.|You only pay it.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "7",
+         "s": "c"
+        },
+        {
+         "r": "7",
+         "s": "h"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "2",
+         "s": "c"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "J",
+         "s": "d"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "9",
+         "s": "c"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1
+    },
+    {
+     "type": "label",
+     "text": "NO OPPONENTS",
+     "y": 700,
+     "at": {
+      "b": 0,
+      "w": 9
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #4",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "7",
+         "s": "c"
+        },
+        {
+         "r": "7",
+         "s": "h"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "2",
+         "s": "c"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "J",
+         "s": "d"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "9",
+         "s": "c"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [],
+     "d0_at": {
+      "b": 1,
+      "w": 11,
+      "d": 0.0
+     },
+     "d1_at": {
+      "b": 1,
+      "w": 11,
+      "d": 0.15
+     },
+     "d2_at": {
+      "b": 1,
+      "w": 11,
+      "d": 0.3
+     },
+     "d3_at": {
+      "b": 1,
+      "w": 11,
+      "d": 0.44999999999999996
+     }
+    },
+    {
+     "type": "label",
+     "text": "3 SHARED CARDS, ONE BY ONE",
+     "y": 700,
+     "at": {
+      "b": 1,
+      "w": 14
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "MISSISSIPPI STUD",
+     "y": 150,
+     "at": 1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "RAISE 1x TO 3x",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "OR FOLD",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "BEFORE EACH CARD",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 9,
+      "d": 0.2
+     },
+     "text": "JACKS+: WIN",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "6s TO 10s: PUSH",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE PRICE LIST",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "7",
+         "s": "c"
+        },
+        {
+         "r": "7",
+         "s": "h"
+        }
+       ],
+       "tag": "PUSH",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "SEVENS!",
+         "hold": 1.6
+        },
+        {
+         "kind": "shock",
+         "text": "BREAK EVEN?!",
+         "hold": 2.4
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "2",
+         "s": "c"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        }
+       ],
+       "tag": "A STRAIGHT",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I'M OUT.",
+         "hold": 1.6
+        },
+        {
+         "kind": "shock",
+         "text": "?!",
+         "hold": 1.4
+        },
+        {
+         "kind": "say",
+         "text": "MY STRAIGHT!?",
+         "hold": 2.6
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "J",
+         "s": "d"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ],
+       "tag": "PAID 1 TO 1",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "JACKS WIN!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "9",
+         "s": "c"
+        }
+       ],
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I FOLD TOO.",
+         "hold": 1.6
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "4",
+       "s": "h"
+      },
+      {
+       "r": "5",
+       "s": "c"
+      },
+      {
+       "r": "6",
+       "s": "s"
+      }
+     ],
+     "r0_0_at": {
+      "b": 8,
+      "w": 5
+     },
+     "r0_1_at": {
+      "b": 9,
+      "w": 0
+     },
+     "d0_at": -1,
+     "g0_at": {
+      "b": 8,
+      "w": 5
+     },
+     "r1_0_at": {
+      "b": 4,
+      "w": 6
+     },
+     "r1_1_at": {
+      "b": 6,
+      "w": 9,
+      "d": 0.1
+     },
+     "r1_2_at": {
+      "b": 7,
+      "w": 0
+     },
+     "d1_at": -1,
+     "o1_at": {
+      "b": 4,
+      "w": 6
+     },
+     "g1_at": {
+      "b": 6,
+      "w": 9
+     },
+     "r2_0_at": {
+      "b": 10,
+      "w": 14,
+      "d": 0.2
+     },
+     "d2_at": -1,
+     "w2_at": {
+      "b": 10,
+      "w": 14
+     },
+     "g2_at": {
+      "b": 10,
+      "w": 14
+     },
+     "r3_0_at": {
+      "b": 5,
+      "w": 6,
+      "d": 0.6
+     },
+     "d3_at": -1,
+     "o3_at": {
+      "b": 5,
+      "w": 6,
+      "d": 0.6
+     },
+     "b0_at": {
+      "b": 5,
+      "w": 6
+     },
+     "b1_at": {
+      "b": 6,
+      "w": 2
+     },
+     "b2_at": {
+      "b": 6,
+      "w": 5
+     },
+     "dealer_reacts": [
+      {
+       "text": "THANK YOU!",
+       "hold": 2.4
+      }
+     ],
+     "dr0_at": {
+      "b": 12,
+      "w": 0
+     }
+    },
+    {
+     "type": "label",
+     "text": "HOUSE EDGE: 4.9% OF EVERY ANTE",
+     "y": 440,
+     "at": {
+      "b": 11,
+      "w": 14
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ONE REAL HAND",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    },
+    {
+     "type": "sfx",
+     "kind": "scratch",
+     "at": {
+      "b": 6,
+      "w": 9
+     },
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "start": 13,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 13,
+     "text": "LUCK",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 13,
+      "w": 5
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 13,
+      "w": 10
+     },
+     "text": "TABLE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 13,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #4",
+  "big": "STUD",
+  "sub": "MISSISSIPPI: NO OPPONENTS"
+ },
+ "sources": [
+  {
+   "name": "Massachusetts Gaming Commission, Mississippi Stud rules (two hole cards, three community cards turned one at a time, raises of 1, 2 or 3 times the ante or fold, pay table from push on 6s to 10s up to 500 to 1)",
+   "url": "https://massgaming.com/wp-content/uploads/Rules-Mississippi-Stud-10-08-2020.pdf",
+   "fetched": "2026-12-09"
+  },
+  {
+   "name": "Wikipedia, Mississippi Stud (house-banked; hands are not compared to a dealer, only against a payout table)",
+   "url": "https://en.wikipedia.org/wiki/Mississippi_Stud",
+   "fetched": "2026-12-09"
+  },
+  {
+   "name": "House edge 4.9% of the ante: exact enumeration of the Massachusetts pay table with best play, computed in Python/C for this Reel (-0.04915 units per ante)",
+   "url": "https://massgaming.com/wp-content/uploads/Rules-Mississippi-Stud-10-08-2020.pdf",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-09T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 4: Mississippi Stud, the poker game where nobody at the table can beat you.\n\nYou get two cards, three shared cards are turned one at a time, and before each one you raise one to three times your ante or fold. Your five cards are paid from a fixed price list: jacks or better win, sixes to tens push. Even with perfect play, the house keeps about 4.9% of every ante.\n\nEducation only. Not gambling advice. 18+\n\nWould you have folded Leo's two and three?\n\n#theriggedgame #poker #mississippistud #houseedge #cardgames",
+  "youtube_title": "Mississippi Stud: The Poker Game With No Opponents",
+  "youtube_description": "Weird Poker, part 4: Mississippi Stud. You never play the other players, only a fixed pay table. Leo folds a two and a three and the board makes him a straight, Max pushes with sevens, and jacks win even money. With perfect play the house still keeps about 4.9% of every ante.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Massachusetts Gaming Commission, \"Mississippi Stud\" rules\n• Wikipedia, \"Mississippi Stud\"\n• House edge: exact calculation from the published pay table\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #MississippiStud #Shorts"
+ },
+ "math": [
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two hole cards (MGC)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three community cards; raise up to 3 times the ante (MGC)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "raise at least 1 times the ante; pair of jacks or better pays 1 to 1 (MGC)"
+  },
+  {
+   "expr": "2 + 3",
+   "expect": 5,
+   "note": "best five cards = 2 hole + 3 shared"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "straight pays 4 to 1 (MGC); Leo 2c3d + 4h5c6s = straight (Python evaluator)"
+  },
+  {
+   "expr": "round(4.915, 1)",
+   "expect": 4.9,
+   "note": "house edge per ante with best play: exact enumeration over all 1,326 starts x 50x49x48 cards = -0.04915 (C program, verified)"
+  },
+  {
+   "expr": "500",
+   "expect": 500,
+   "note": "royal flush pays 500 to 1 (MGC), caption only"
+  }
+ ]
+}
