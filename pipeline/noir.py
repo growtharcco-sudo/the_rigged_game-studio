@@ -650,6 +650,136 @@ def d_carpet(cv, e, lt, R):
                     cv.drawPath(stain_path(cx, cy, 70 * (0.4 + 0.6 * back_out(g)), 3 + side * 0.01), paint('#3a2414', al))
     if a < 1: cv.restore()
 
+# ---------- top-down poker table (Weird Poker) ----------
+TABLE_SEATS = [   # player position, card centre, card rotation, name-tag position, hand-tag position
+    dict(p=(68, 900), c=(240, 850), rot=90, name=(92, 1040), tag=(240, 712)),
+    dict(p=(1012, 900), c=(840, 850), rot=-90, name=(988, 1040), tag=(840, 712)),
+    dict(p=(360, 1238), c=(360, 1090), rot=0, name=(125, 1245), tag=(360, 978)),
+    dict(p=(720, 1238), c=(720, 1090), rot=0, name=(955, 1245), tag=(720, 978)),
+]
+DEALER = (540, 250); POT = (540, 830); RAKE_TRAY = (690, 370); BOARD_Y = 565
+COATS = {'rust': RUST, 'brown': BROWN, 'navy': '#34405a', 'green': '#3d5e3f', 'plum': '#5a3550', 'ink': '#2a2118'}
+
+def player_top(cv, x, y, ang, hat='cap', coat=BROWN, a=1.0, sc=1.0):
+    """a player seen from above, facing the table (ang = direction to the table, degrees)"""
+    if a < 1: cv.saveLayerAlpha(None, int(255 * clamp(a)))
+    cv.save(); cv.translate(x, y); cv.rotate(ang - 90); cv.scale(sc, sc)
+    sh = skia.Path(); sh.addOval(skia.Rect(-92, -48, 92, 48))
+    sh.addOval(skia.Rect(-108, -10, -60, 60)); sh.addOval(skia.Rect(60, -10, 108, 60))   # arms reach to the rail
+    cut(cv, sh, coat, 8, 11, 0.5)
+    if hat == 'top':     # Ace: top hat seen from above, gold band
+        b = skia.Path(); b.addCircle(0, 4, 66); cut(cv, b, SHADOW, 6, 9, 0.5)
+        cv.drawCircle(0, 4, 44, paint(GOLD)); cv.drawCircle(0, 4, 38, paint('#0b0705'))
+        cv.drawCircle(-10, -6, 12, paint('#ffffff', 0.08))
+    elif hat == 'cap':
+        b = skia.Path(); b.addCircle(0, 0, 42); b.addOval(skia.Rect(-30, 20, 30, 66)); cut(cv, b, '#c9a15a', 6, 9, 0.5)
+        cv.drawLine(0, -40, 0, 18, paint(INKD, 0.35, 'stroke', 4)); cv.drawCircle(0, -2, 6, paint(INKD, 0.5))
+    elif hat == 'fedora':
+        b = skia.Path(); b.addOval(skia.Rect(-62, -52, 62, 56)); cut(cv, b, '#3a2a20', 6, 9, 0.5)
+        cv.drawOval(skia.Rect(-38, -32, 38, 36), paint('#2a1c14')); cv.drawOval(skia.Rect(-40, -34, 40, 38), paint(RUST, 1, 'stroke', 7))
+        cv.drawLine(0, -26, 0, 30, paint('#120a06', 0.8, 'stroke', 5))
+    else:   # bald / bowler
+        b = skia.Path(); b.addCircle(0, 0, 44); cut(cv, b, '#1a1410' if hat == 'bowler' else '#c58f6a', 6, 9, 0.5)
+        if hat == 'bowler': cv.drawCircle(0, 0, 30, paint('#3a2c22', 1, 'stroke', 6))
+        else: cv.drawCircle(-12, -10, 10, paint('#ffffff', 0.2))
+    cv.restore()
+    if a < 1: cv.restore()
+
+def chip_stack(cv, x, y, n=4, r=26, colors=(RUST, GOLD, '#34405a', GREEN)):
+    for k in range(n):
+        chip_face(cv, x + (k % 2) * 4, y - k * 9, r, colors[k % len(colors)], rot=k * 17)
+
+@drawer('poker_table')
+def d_poker_table(cv, e, lt, R):
+    tab = skia.Path(); tab.addRRect(skia.RRect.MakeRectXY(skia.Rect(36, 300, 1044, 1250), 360, 360))
+    cut(cv, tab, '#5a3a24', 12, 18, 0.6)
+    cv.drawRRect(skia.RRect.MakeRectXY(skia.Rect(74, 338, 1006, 1212), 322, 322), paint('#26553a'))
+    glow(cv, 540, 760, 460, '#7fd39a', 0.10)
+    cv.drawRRect(skia.RRect.MakeRectXY(skia.Rect(118, 382, 962, 1168), 278, 278), paint(GOLD, 0.35, 'stroke', 3))
+    # dealer: Ace
+    player_top(cv, DEALER[0], DEALER[1], 90, 'top', '#1a120d')
+    label_card(cv, 'ACE, DEALER', DEALER[0] + 240, DEALER[1] - 10, 32, INKD, GOLD, rot=3)
+    seats = e['seats']
+    winner = None
+    for i, st in enumerate(seats):
+        if f'_w{i}_at' in e and R(f'w{i}') > 0: winner = i
+    # players and their cards
+    for i, st in enumerate(seats):
+        g = TABLE_SEATS[i]
+        px, py = g['p']; ang = math.degrees(math.atan2(760 - py, 540 - px))
+        fold = clamp(R(f'o{i}') / 0.5) if f'_o{i}_at' in e and R(f'o{i}') > 0 else 0.0
+        if winner == i:
+            glow(cv, px, py, 190, GOLD, 0.55 * ease_out(R(f'w{i}') / 0.4))
+        player_top(cv, px, py, ang, st.get('hat', 'cap'), COATS.get(st.get('coat', 'brown'), st.get('coat', BROWN)), 1 - 0.45 * fold)
+        label_card(cv, st['name'], *g['name'], 34, INKD, GOLD if st.get('you') else PAPER, rot=-3 if i % 2 else 3, a=1 - 0.4 * fold)
+        rd = R(f'd{i}') if f'_d{i}_at' in e else -1
+        for j, cd in enumerate(st.get('cards', [])):
+            u = clamp((rd - j * 0.14) / 0.35) if rd > -50 else 1.0
+            if f'_d{i}_at' in e and e[f'_d{i}_at'] < -50: u = 1.0
+            if u <= 0: continue
+            cx0, cy0 = g['c']
+            off = (j - (len(st['cards']) - 1) / 2) * 74
+            tx = cx0 + (off if g['rot'] == 0 else 0); ty = cy0 + (off if g['rot'] != 0 else 0)
+            m = ease_out(u)
+            x = DEALER[0] + (tx - DEALER[0]) * m; y = DEALER[1] + 90 + (ty - DEALER[1] - 90) * m
+            if fold:
+                x += (POT[0] - x) * ease_in_out(fold); y += (POT[1] - y) * ease_in_out(fold)
+            face = 0.0
+            if f'_f{i}_at' in e and R(f'f{i}') > 0: face = clamp(R(f'f{i}') / 0.35)
+            if st.get('up'): face = 1.0
+            a = 1 - fold
+            if a <= 0.02: continue
+            cv.save()
+            if a < 1: cv.saveLayerAlpha(None, int(255 * a))
+            cv.translate(x, y); cv.rotate(g['rot'] + (j - 0.5) * 5 + (1 - m) * 30); cv.translate(-x, -y)
+            play_card(cv, x, y, cd['r'], cd.get('s', 's'), face, sc=0.74)
+            if a < 1: cv.restore()
+            cv.restore()
+    # board
+    for k, cd in enumerate(e.get('board', [])):
+        if f'_b{k}_at' not in e or R(f'b{k}') <= 0: continue
+        rb = R(f'b{k}'); m = ease_out(clamp(rb / 0.35))
+        tx = 540 + (k - (len(e['board']) - 1) / 2) * 132
+        x = DEALER[0] + (tx - DEALER[0]) * m; y = DEALER[1] + 90 + (BOARD_Y - DEALER[1] - 90) * m
+        cv.save(); cv.translate(x, y); cv.rotate((1 - m) * -25); cv.translate(-x, -y)
+        play_card(cv, x, y, cd['r'], cd.get('s', 's'), clamp((rb - 0.1) / 0.35), sc=0.8)
+        if f'_x{k}_at' in e and R(f'x{k}') > 0:
+            q = ease_out(R(f'x{k}') / 0.3); L_ = 62 * q
+            cv.drawRoundRect(skia.Rect(x - 60, y - 85, x + 60, y + 85), 14, 14, paint(INKD, 0.45 * q))
+            cv.drawLine(x - L_, y - L_, x + L_, y + L_, paint(RUST, 1, 'stroke', 14))
+            cv.drawLine(x + L_, y - L_, x - L_, y + L_, paint(RUST, 1, 'stroke', 14))
+        if cd.get('hl') and f'_hl_at' in e and R('hl') > 0:
+            cv.drawRoundRect(skia.Rect(x - 64, y - 89, x + 64, y + 89), 14, 14,
+                             paint(GOLD, ease_out(R('hl') / 0.3), 'stroke', 7))
+        cv.restore()
+    # pot, winner's chips, rake
+    if '_pot_at' in e and R('pot') > 0:
+        k = back_out(clamp(R('pot') / 0.4))
+        if winner is None:
+            cv.save(); cv.translate(POT[0], POT[1]); cv.scale(k, k); cv.translate(-POT[0], -POT[1])
+            chip_stack(cv, POT[0] - 40, POT[1], 5); chip_stack(cv, POT[0] + 38, POT[1] + 6, 4)
+            cv.restore()
+        else:
+            mv = ease_in_out(clamp((R(f'w{winner}') - 0.3) / 0.7))
+            wx, wy = TABLE_SEATS[winner]['p']; tx = POT[0] + (wx - POT[0]) * 0.55; ty = POT[1] + (wy - 70 - POT[1]) * 0.55
+            x = POT[0] + (tx - POT[0]) * mv; y = POT[1] + (ty - POT[1]) * mv
+            chip_stack(cv, x - 40, y, 5); chip_stack(cv, x + 38, y + 6, 4)
+    if '_rake_at' in e and R('rake') > 0:
+        mv = ease_in_out(clamp(R('rake') / 0.8))
+        if winner is not None:
+            wx, wy = TABLE_SEATS[winner]['p']; sx_ = POT[0] + (wx - POT[0]) * 0.55; sy_ = POT[1] + (wy - 70 - POT[1]) * 0.55 - 40
+        else:
+            sx_, sy_ = POT[0], POT[1] - 40
+        x = sx_ + (RAKE_TRAY[0] - sx_) * mv; y = sy_ + (RAKE_TRAY[1] - sy_) * mv - 120 * math.sin(math.pi * mv)
+        chip_face(cv, x, y, 30, GOLD, rot=mv * 300)
+        if mv >= 1: glow(cv, x, y, 90, GOLD, 0.35)
+    # hand tags
+    for i, st in enumerate(seats):
+        if st.get('tag') and f'_g{i}_at' in e and R(f'g{i}') > 0:
+            a = ease_out(R(f'g{i}') / 0.3)
+            label_card(cv, st['tag'], *TABLE_SEATS[i]['tag'], 40, col(st.get('tag_bg', 'ink')), PAPER if st.get('tag_bg') else GOLD,
+                       rot=-4 if i % 2 else 4, fname='Inter-Black', a=a, s=0.6 + 0.4 * back_out(a))
+
 @drawer('nobet_eye')
 def d_nobet_eye(cv, e, lt, R):
     """crossed-out chip ('no bet') that turns into an eye ('just watched') at eye_at"""
@@ -1186,6 +1316,12 @@ def texts(e):
         x0, y0, x1, y1 = e.get('box', (120, 440, 960, 1170)); mx = (x0 + x1) / 2
         out.append((e.get('left', 'PLAIN'), 'Mono-Bold', 40, (x0 + mx) / 2, y0 + 70, 56, (mx - x0) - 20))
         out.append((e.get('right', 'BUSY'), 'Mono-Bold', 40, (mx + x1) / 2, y0 + 70, 56, (x1 - mx) - 20))
+    elif t == 'poker_table':
+        out.append(('ACE, DEALER', 'Mono-Bold', 32, 780, 240, 56, 1000))
+        for i, st in enumerate(e['seats']):
+            g = TABLE_SEATS[i]
+            out.append((st['name'], 'Mono-Bold', 34, g['name'][0], g['name'][1], 56, 1000))
+            if st.get('tag'): out.append((st['tag'], 'Inter-Black', 40, g['tag'][0], g['tag'][1], 56, 1000))
     elif t == 'card_rows':
         for r in e['rows']:
             if r.get('label'): out.append((r['label'], 'Mono-Bold', 32, r.get('x0', 500) + 20, r['y'] - 165, 56, 1000))

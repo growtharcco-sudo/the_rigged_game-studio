@@ -42,6 +42,10 @@ Scene kinds (all in the noir paper-cutout style; legacy/ has the episodes they c
   carpet     mode ("busy" | "split"), header, note, note_at, stamp, stamp_at, spill_at, hide_at, left, right
              busy: Ace points at a swatch of loud casino carpet. split: plain vs busy, a spill lands on both
              at spill_at and fades into the pattern on the busy side at hide_at
+  table      top-down poker table (Weird Poker): Ace deals at the top, up to 4 players.
+             seats=[{name, hat (cap|fedora|bowler|bald), coat (brown|rust|navy|green|plum), you, cards=[{r, s}],
+                     deal_at, flip_at, fold_at, win_at, tag, tag_at, tag_bg}], board=[{r, s, at, hl}], hl_at,
+             pot_at, rake_at, header, note, note_at. A seat with no deal_at already has its cards (face down).
   teach_card   header, pose, items=[{text, beat, word, delay, strike_at}] (max 2 big cards), stamp, stamp_at
   countdown  n, sub                                                        big flipping number card (#5 ... #1)
   cards      items=[{text, icon, beat, word, delay}] (max 3), stamp, stamp_at   paper cards slide in. icons: clock,
@@ -152,6 +156,31 @@ def block(kind, s, b, nb):
         if s.get('year'): els.append(L(s['year'], 330, A, size=64, font='Inter-Black', pop='big'))
         if s.get('boss'): els.append(dict(L(s['boss'], 470, bt, size=34, bg='ink', rot=3), x=W / 2 + 230, delay=0.2))
         els.append(G(1255))
+        return els
+    if kind == 'table':
+        t = {'type': 'poker_table', 'at': A, 'seats': [], 'board': []}
+        keys = {'deal_at': 'd', 'flip_at': 'f', 'fold_at': 'o', 'win_at': 'w', 'tag_at': 'g'}
+        for i, st in enumerate(s['seats'][:4]):
+            t['seats'].append({k: st[k] for k in ('name', 'hat', 'coat', 'you', 'cards', 'tag', 'tag_bg', 'up') if k in st})
+            t[f'd{i}_at'] = at(st['deal_at']) if 'deal_at' in st else -1
+            for k, short in keys.items():
+                if k != 'deal_at' and k in st: t[f'{short}{i}_at'] = at(st[k])
+        for k, cd in enumerate(s.get('board', [])[:5]):
+            t['board'].append({'r': cd['r'], 's': cd.get('s', 's'), **({'hl': True} if cd.get('hl') else {})})
+            t[f'b{k}_at'] = -1 if cd.get('at') == 'start' else at(cd.get('at', 0))
+            if 'x_at' in cd: t[f'x{k}_at'] = at(cd['x_at'])
+        for k in ('pot_at', 'rake_at', 'hl_at'):
+            if k in s: t[k] = -1 if s[k] == 'start' else at(s[k])
+        els = [{'type': 'bg', 'look': 'dark'}, t]
+        for i, it in enumerate(s.get('items', [])[:2]):   # big words on the felt (scenes with no board)
+            ref = {'beat': it.get('beat', 0), 'delay': it.get('delay', 0.2), **({'word': it['word']} if 'word' in it else {})}
+            els.append({'type': 'word', 'at': at(ref), 'text': it['text'], 'font': 'Inter-Black', 'size': it.get('size', 80),
+                        'x': 540, 'y': [600, 790][i], 'rot': -3 if i == 0 else 2, 'pop': 'back',
+                        'card': it.get('card', 'paper'), 'ink': it.get('ink', 'ink')})
+        if s.get('note'):
+            els.append(L(s['note'], s.get('note_y', 700), at(s.get('note_at', 0)), size=40, bg='ink', fg='gold', rot=2, delay=0.2, x=540))
+        if s.get('header'):
+            els.append(L(s['header'], 150, A, size=50, bg='ink', fg='gold', font='Inter-Black', rot=-2))
         return els
     if kind == 'carpet':
         busy = s.get('mode', 'busy') == 'busy'

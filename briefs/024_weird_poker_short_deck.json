@@ -1,0 +1,750 @@
+{
+ "id": "024_weird_poker_short_deck",
+ "episode": "25",
+ "series": "Weird Poker",
+ "keywords": [
+  "sixteen",
+  "flush",
+  "full",
+  "house",
+  "Short",
+  "Deck",
+  "pulled",
+  "shared",
+  "weird",
+  "common",
+  "flip",
+  "hearts",
+  "kings",
+  "pot",
+  "house",
+  "rake"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, they throw away sixteen cards, and a flush beats a full house.",
+   "cap": "In this poker game,|they throw away 16 cards,|and a flush beats|a full house.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #2",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "9",
+        "s": "c"
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "s"
+       },
+       {
+        "r": "10",
+        "s": "d"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "8",
+        "s": "h"
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "h",
+      "hl": true,
+      "at": "start"
+     },
+     {
+      "r": "K",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "9",
+      "s": "h",
+      "hl": true,
+      "at": "start"
+     },
+     {
+      "r": "7",
+      "s": "h",
+      "hl": true,
+      "at": "start"
+     },
+     {
+      "r": "Q",
+      "s": "s",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "FLUSH BEATS FULL HOUSE",
+    "note_at": {
+     "beat": 0,
+     "word": 11
+    }
+   }
+  },
+  {
+   "say": "It is called Short Deck. Every two, three, four and five is pulled out, leaving just thirty six cards.",
+   "cap": "It is called Short Deck.|Every 2, 3, 4 and 5|is pulled out,|leaving just 36 cards.",
+   "show": {
+    "kind": "table",
+    "header": "SHORT DECK",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "9",
+        "s": "c"
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "s"
+       },
+       {
+        "r": "10",
+        "s": "d"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "8",
+        "s": "h"
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "2",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 6
+      },
+      "x_at": {
+       "beat": 0,
+       "word": 12
+      }
+     },
+     {
+      "r": "3",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 7
+      },
+      "x_at": {
+       "beat": 0,
+       "word": 12,
+       "delay": 0.12
+      }
+     },
+     {
+      "r": "4",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 8
+      },
+      "x_at": {
+       "beat": 0,
+       "word": 12,
+       "delay": 0.24
+      }
+     },
+     {
+      "r": "5",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 10
+      },
+      "x_at": {
+       "beat": 0,
+       "word": 12,
+       "delay": 0.36
+      }
+     }
+    ],
+    "note": "52 - 16 = 36 CARDS",
+    "note_at": {
+     "beat": 0,
+     "word": 16
+    }
+   }
+  },
+  {
+   "say": "The rest plays like Texas Holdem: two cards each, then five shared cards in the middle.",
+   "cap": "The rest plays like|Texas Hold'em: two cards each,|then five shared cards|in the middle.",
+   "show": {
+    "kind": "table",
+    "header": "SAME AS HOLD'EM",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "9",
+        "s": "c"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 6,
+       "delay": 0.0
+      }
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "s"
+       },
+       {
+        "r": "10",
+        "s": "d"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 6,
+       "delay": 0.15
+      }
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "8",
+        "s": "h"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 6,
+       "delay": 0.3
+      }
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 6,
+       "delay": 0.44999999999999996
+      }
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "h",
+      "hl": true,
+      "at": {
+       "beat": 0,
+       "word": 10
+      }
+     },
+     {
+      "r": "K",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 11,
+       "delay": 0.1
+      }
+     },
+     {
+      "r": "9",
+      "s": "h",
+      "hl": true,
+      "at": {
+       "beat": 0,
+       "word": 12
+      }
+     },
+     {
+      "r": "7",
+      "s": "h",
+      "hl": true,
+      "at": {
+       "beat": 0,
+       "word": 13
+      }
+     },
+     {
+      "r": "Q",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 14
+      }
+     }
+    ],
+    "pot_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  },
+  {
+   "say": "Here is why it gets weird. With fewer cards, a full house is now more than three times as common as a flush.",
+   "cap": "Here is why it gets weird.|With fewer cards,|a full house is now|more than 3 times|as common as a flush.",
+   "show": {
+    "kind": "table",
+    "header": "WAYS TO MAKE IT",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "9",
+        "s": "c"
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "s"
+       },
+       {
+        "r": "10",
+        "s": "d"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "8",
+        "s": "h"
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       }
+      ]
+     }
+    ],
+    "pot_at": "start",
+    "items": [
+     {
+      "text": "FULL HOUSE: 1,728",
+      "word": 10,
+      "size": 70
+     },
+     {
+      "text": "FLUSH: ONLY 480",
+      "word": 22,
+      "size": 76,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So the rules flip: a flush now beats a full house. Watch this hand.",
+   "cap": "So the rules flip:|a flush now beats|a full house.|Watch this hand.",
+   "show": {
+    "kind": "table",
+    "header": "THE SHOWDOWN",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "9",
+        "s": "c"
+       }
+      ],
+      "flip_at": {
+       "beat": 1,
+       "word": 1
+      },
+      "tag": "FULL HOUSE",
+      "tag_at": {
+       "beat": 1,
+       "word": 8
+      },
+      "tag_bg": "ink"
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "s"
+       },
+       {
+        "r": "10",
+        "s": "d"
+       }
+      ],
+      "fold_at": {
+       "beat": 0,
+       "word": 12
+      }
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "8",
+        "s": "h"
+       }
+      ],
+      "flip_at": {
+       "beat": 1,
+       "word": 10
+      },
+      "tag": "FLUSH",
+      "tag_at": {
+       "beat": 1,
+       "word": 14
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 2,
+       "word": 10
+      }
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       }
+      ],
+      "fold_at": {
+       "beat": 0,
+       "word": 13
+      }
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "h",
+      "hl": true,
+      "at": "start"
+     },
+     {
+      "r": "K",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "9",
+      "s": "h",
+      "hl": true,
+      "at": "start"
+     },
+     {
+      "r": "7",
+      "s": "h",
+      "hl": true,
+      "at": "start"
+     },
+     {
+      "r": "Q",
+      "s": "s",
+      "at": "start"
+     }
+    ],
+    "hl_at": {
+     "beat": 1,
+     "word": 12
+    },
+    "pot_at": "start",
+    "rake_at": {
+     "beat": 3,
+     "word": 11
+    },
+    "note": "THE RAKE: 2.5% TO 10%",
+    "note_at": {
+     "beat": 3,
+     "word": 17
+    },
+    "note_y": 440
+   }
+  },
+  {
+   "say": "Max flips three kings and two nines, a full house. You have five hearts, a flush.",
+   "cap": "Max flips three kings|and two nines, a full house.|You have five hearts, a flush."
+  },
+  {
+   "say": "In normal poker, Max would win. In Short Deck, your flush takes the pot.",
+   "cap": "In normal poker, Max would win.|In Short Deck,|your flush takes the pot."
+  },
+  {
+   "say": "But the house never plays a single hand. The dealer just takes a cut from the pot, called the rake.",
+   "cap": "But the house never plays|a single hand. The dealer|just takes a cut from the pot,|called the rake."
+  },
+  {
+   "say": "They changed the cards. They never change the rake.",
+   "cap": "They changed the cards.|They never change the rake.",
+   "show": {
+    "kind": "ending",
+    "wrong": "CARDS",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 3
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #2",
+  "big": "6+",
+  "sub": "A FLUSH BEATS A FULL HOUSE"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, Six-plus hold 'em (2 through 5 removed, 16 cards, 36-card deck, flush ranks above full house, A-6-7-8-9 straight)",
+   "url": "https://en.wikipedia.org/wiki/Six-plus_hold_%27em",
+   "fetched": "2026-12-08"
+  },
+  {
+   "name": "GameRules, Short Deck Poker (36 cards, flush beats full house, plays like Texas Hold'em)",
+   "url": "https://gamerules.com/?p=3313",
+   "fetched": "2026-12-08"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (house does not wager against players; rake generally 2.5% to 10% of the pot)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-08"
+  }
+ ],
+ "math": [
+  {
+   "expr": "52 - 4 * 4",
+   "expect": 36,
+   "note": "remove four ranks (2 to 5) of four suits"
+  },
+  {
+   "expr": "4 * 4",
+   "expect": 16,
+   "note": "16 cards removed"
+  },
+  {
+   "expr": "52",
+   "expect": 52,
+   "note": "a normal deck"
+  },
+  {
+   "expr": "9 * 4 * 8 * 6",
+   "expect": 1728,
+   "note": "full houses in a 36-card deck: 9 ranks x C(4,3) x 8 ranks x C(4,2); brute-forced in Python"
+  },
+  {
+   "expr": "4 * 126 - 4 * 6",
+   "expect": 480,
+   "note": "flushes: 4 suits x C(9,5)=126, minus 6 straight flushes per suit; brute-forced in Python"
+  },
+  {
+   "expr": "1728 // 480",
+   "expect": 3,
+   "note": "more than 3 times as common (3.6)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "rank 2 removed; two hole cards; episode 2"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "rank 5 removed; five shared cards"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "6+ is the other name (Six-plus), lowest card"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-08T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 2: Short Deck, where they throw away 16 cards and a flush beats a full house.\n\nEvery 2, 3, 4 and 5 is pulled out, leaving 36 cards. With fewer cards, a full house becomes more than three times as common as a flush, so the rules flip. And like every casino poker game, the house never plays a hand: it takes a cut of the pot, called the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you rather have the flush or the full house?\n\n#theriggedgame #poker #shortdeck #cardgames #pokerrules",
+  "youtube_title": "Short Deck Poker: Why A Flush Beats A Full House",
+  "youtube_description": "Weird Poker, part 2: Short Deck (Six Plus Hold'em). Every 2 to 5 is removed, leaving 36 cards, and a full house becomes more than three times as common as a flush (1,728 ways vs 480), so a flush wins. The catch: the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Six-plus hold 'em\"\n• GameRules, \"Short Deck Poker\"\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #ShortDeck #Shorts"
+ }
+}

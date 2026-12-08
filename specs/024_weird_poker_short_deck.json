@@ -1,0 +1,989 @@
+{
+ "id": "024_weird_poker_short_deck",
+ "episode": "25",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "sixteen",
+  "flush",
+  "full",
+  "house",
+  "Short",
+  "Deck",
+  "pulled",
+  "shared",
+  "weird",
+  "common",
+  "flip",
+  "hearts",
+  "kings",
+  "pot",
+  "house",
+  "rake"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, they throw away sixteen cards, and a flush beats a full house.",
+   "cap": "In this poker game,|they throw away 16 cards,|and a flush beats|a full house.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Short Deck. Every two, three, four and five is pulled out, leaving just thirty six cards.",
+   "cap": "It is called Short Deck.|Every 2, 3, 4 and 5|is pulled out,|leaving just 36 cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "The rest plays like Texas Holdem: two cards each, then five shared cards in the middle.",
+   "cap": "The rest plays like|Texas Hold'em: two cards each,|then five shared cards|in the middle.",
+   "pause": 0.45
+  },
+  {
+   "say": "Here is why it gets weird. With fewer cards, a full house is now more than three times as common as a flush.",
+   "cap": "Here is why it gets weird.|With fewer cards,|a full house is now|more than 3 times|as common as a flush.",
+   "pause": 0.45
+  },
+  {
+   "say": "So the rules flip: a flush now beats a full house. Watch this hand.",
+   "cap": "So the rules flip:|a flush now beats|a full house.|Watch this hand.",
+   "pause": 0.45
+  },
+  {
+   "say": "Max flips three kings and two nines, a full house. You have five hearts, a flush.",
+   "cap": "Max flips three kings|and two nines, a full house.|You have five hearts, a flush.",
+   "pause": 0.45
+  },
+  {
+   "say": "In normal poker, Max would win. In Short Deck, your flush takes the pot.",
+   "cap": "In normal poker, Max would win.|In Short Deck,|your flush takes the pot.",
+   "pause": 0.45
+  },
+  {
+   "say": "But the house never plays a single hand. The dealer just takes a cut from the pot, called the rake.",
+   "cap": "But the house never plays|a single hand. The dealer|just takes a cut from the pot,|called the rake.",
+   "pause": 0.45
+  },
+  {
+   "say": "They changed the cards. They never change the rake.",
+   "cap": "They changed the cards.|They never change the rake.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "d"
+        },
+        {
+         "r": "9",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "J",
+         "s": "s"
+        },
+        {
+         "r": "10",
+         "s": "d"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "8",
+         "s": "h"
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "6",
+         "s": "c"
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "K",
+       "s": "s"
+      },
+      {
+       "r": "9",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "7",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "Q",
+       "s": "s"
+      }
+     ],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": -1,
+     "b4_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "FLUSH BEATS FULL HOUSE",
+     "y": 700,
+     "at": {
+      "b": 0,
+      "w": 11
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #2",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "d"
+        },
+        {
+         "r": "9",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "J",
+         "s": "s"
+        },
+        {
+         "r": "10",
+         "s": "d"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "8",
+         "s": "h"
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "6",
+         "s": "c"
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "2",
+       "s": "s"
+      },
+      {
+       "r": "3",
+       "s": "h"
+      },
+      {
+       "r": "4",
+       "s": "d"
+      },
+      {
+       "r": "5",
+       "s": "c"
+      }
+     ],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "b0_at": {
+      "b": 1,
+      "w": 6
+     },
+     "x0_at": {
+      "b": 1,
+      "w": 12
+     },
+     "b1_at": {
+      "b": 1,
+      "w": 7
+     },
+     "x1_at": {
+      "b": 1,
+      "w": 12,
+      "d": 0.12
+     },
+     "b2_at": {
+      "b": 1,
+      "w": 8
+     },
+     "x2_at": {
+      "b": 1,
+      "w": 12,
+      "d": 0.24
+     },
+     "b3_at": {
+      "b": 1,
+      "w": 10
+     },
+     "x3_at": {
+      "b": 1,
+      "w": 12,
+      "d": 0.36
+     }
+    },
+    {
+     "type": "label",
+     "text": "52 - 16 = 36 CARDS",
+     "y": 700,
+     "at": {
+      "b": 1,
+      "w": 16
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "SHORT DECK",
+     "y": 150,
+     "at": 1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 2,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "d"
+        },
+        {
+         "r": "9",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "J",
+         "s": "s"
+        },
+        {
+         "r": "10",
+         "s": "d"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "8",
+         "s": "h"
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "6",
+         "s": "c"
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "K",
+       "s": "s"
+      },
+      {
+       "r": "9",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "7",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "Q",
+       "s": "s"
+      }
+     ],
+     "d0_at": {
+      "b": 2,
+      "w": 6,
+      "d": 0.0
+     },
+     "d1_at": {
+      "b": 2,
+      "w": 6,
+      "d": 0.15
+     },
+     "d2_at": {
+      "b": 2,
+      "w": 6,
+      "d": 0.3
+     },
+     "d3_at": {
+      "b": 2,
+      "w": 6,
+      "d": 0.44999999999999996
+     },
+     "b0_at": {
+      "b": 2,
+      "w": 10
+     },
+     "b1_at": {
+      "b": 2,
+      "w": 11,
+      "d": 0.1
+     },
+     "b2_at": {
+      "b": 2,
+      "w": 12
+     },
+     "b3_at": {
+      "b": 2,
+      "w": 13
+     },
+     "b4_at": {
+      "b": 2,
+      "w": 14
+     },
+     "pot_at": {
+      "b": 2,
+      "w": 8
+     }
+    },
+    {
+     "type": "label",
+     "text": "SAME AS HOLD'EM",
+     "y": 150,
+     "at": 2,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 3,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "d"
+        },
+        {
+         "r": "9",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "J",
+         "s": "s"
+        },
+        {
+         "r": "10",
+         "s": "d"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "8",
+         "s": "h"
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "6",
+         "s": "c"
+        }
+       ]
+      }
+     ],
+     "board": [],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 10,
+      "d": 0.2
+     },
+     "text": "FULL HOUSE: 1,728",
+     "font": "Inter-Black",
+     "size": 70,
+     "x": 540,
+     "y": 600,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 22,
+      "d": 0.2
+     },
+     "text": "FLUSH: ONLY 480",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 540,
+     "y": 790,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "WAYS TO MAKE IT",
+     "y": 150,
+     "at": 3,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "d"
+        },
+        {
+         "r": "9",
+         "s": "c"
+        }
+       ],
+       "tag": "FULL HOUSE",
+       "tag_bg": "ink"
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "J",
+         "s": "s"
+        },
+        {
+         "r": "10",
+         "s": "d"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "8",
+         "s": "h"
+        }
+       ],
+       "tag": "FLUSH",
+       "tag_bg": "rust"
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "6",
+         "s": "c"
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "K",
+       "s": "s"
+      },
+      {
+       "r": "9",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "7",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "Q",
+       "s": "s"
+      }
+     ],
+     "d0_at": -1,
+     "f0_at": {
+      "b": 5,
+      "w": 1
+     },
+     "g0_at": {
+      "b": 5,
+      "w": 8
+     },
+     "d1_at": -1,
+     "o1_at": {
+      "b": 4,
+      "w": 12
+     },
+     "d2_at": -1,
+     "f2_at": {
+      "b": 5,
+      "w": 10
+     },
+     "w2_at": {
+      "b": 6,
+      "w": 10
+     },
+     "g2_at": {
+      "b": 5,
+      "w": 14
+     },
+     "d3_at": -1,
+     "o3_at": {
+      "b": 4,
+      "w": 13
+     },
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": -1,
+     "b4_at": -1,
+     "pot_at": -1,
+     "rake_at": {
+      "b": 7,
+      "w": 11
+     },
+     "hl_at": {
+      "b": 5,
+      "w": 12
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE RAKE: 2.5% TO 10%",
+     "y": 440,
+     "at": {
+      "b": 7,
+      "w": 17
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "THE SHOWDOWN",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 8,
+     "text": "CARDS",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 8,
+      "w": 3
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 8
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 8,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #2",
+  "big": "6+",
+  "sub": "A FLUSH BEATS A FULL HOUSE"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, Six-plus hold 'em (2 through 5 removed, 16 cards, 36-card deck, flush ranks above full house, A-6-7-8-9 straight)",
+   "url": "https://en.wikipedia.org/wiki/Six-plus_hold_%27em",
+   "fetched": "2026-12-08"
+  },
+  {
+   "name": "GameRules, Short Deck Poker (36 cards, flush beats full house, plays like Texas Hold'em)",
+   "url": "https://gamerules.com/?p=3313",
+   "fetched": "2026-12-08"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (house does not wager against players; rake generally 2.5% to 10% of the pot)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-08"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-08T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 2: Short Deck, where they throw away 16 cards and a flush beats a full house.\n\nEvery 2, 3, 4 and 5 is pulled out, leaving 36 cards. With fewer cards, a full house becomes more than three times as common as a flush, so the rules flip. And like every casino poker game, the house never plays a hand: it takes a cut of the pot, called the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you rather have the flush or the full house?\n\n#theriggedgame #poker #shortdeck #cardgames #pokerrules",
+  "youtube_title": "Short Deck Poker: Why A Flush Beats A Full House",
+  "youtube_description": "Weird Poker, part 2: Short Deck (Six Plus Hold'em). Every 2 to 5 is removed, leaving 36 cards, and a full house becomes more than three times as common as a flush (1,728 ways vs 480), so a flush wins. The catch: the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Six-plus hold 'em\"\n• GameRules, \"Short Deck Poker\"\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #ShortDeck #Shorts"
+ },
+ "math": [
+  {
+   "expr": "52 - 4 * 4",
+   "expect": 36,
+   "note": "remove four ranks (2 to 5) of four suits"
+  },
+  {
+   "expr": "4 * 4",
+   "expect": 16,
+   "note": "16 cards removed"
+  },
+  {
+   "expr": "52",
+   "expect": 52,
+   "note": "a normal deck"
+  },
+  {
+   "expr": "9 * 4 * 8 * 6",
+   "expect": 1728,
+   "note": "full houses in a 36-card deck: 9 ranks x C(4,3) x 8 ranks x C(4,2); brute-forced in Python"
+  },
+  {
+   "expr": "4 * 126 - 4 * 6",
+   "expect": 480,
+   "note": "flushes: 4 suits x C(9,5)=126, minus 6 straight flushes per suit; brute-forced in Python"
+  },
+  {
+   "expr": "1728 // 480",
+   "expect": 3,
+   "note": "more than 3 times as common (3.6)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "rank 2 removed; two hole cards; episode 2"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "rank 5 removed; five shared cards"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "6+ is the other name (Six-plus), lowest card"
+  }
+ ]
+}
