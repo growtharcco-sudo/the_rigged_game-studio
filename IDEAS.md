@@ -36,7 +36,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 ## Weird Poker series (one variant per Reel: weird name as the hook, rules made simple, end on the rake or house edge. Never tips to win.)
 - [used 023_weird_poker_badugi] Badugi: four cards, four suits, lowest wins.
 - Razz: seven card stud where the lowest hand wins.
-- Crazy Pineapple: three hole cards, throw one away after the flop.
+- [used 025_weird_poker_crazy_pineapple] Crazy Pineapple: three hole cards, throw one away after the flop.
 - Anaconda (pass the trash): pass cards to your neighbour.
 - Follow the Queen: wild cards that change mid-hand.
 - Chinese Poker: 13 cards split into three hands.

@@ -90,7 +90,7 @@ def events(tl):
                 for i, st in enumerate(e['seats']):
                     d = e.get(f'_d{i}_at', -100)
                     for j in range(len(st.get('cards', []))): add(d + j * 0.14, 'flick', 0.8)
-                    add(e.get(f'_f{i}_at'), 'flick'); add(e.get(f'_o{i}_at'), 'flick', 0.7)
+                    add(e.get(f'_f{i}_at'), 'flick'); add(e.get(f'_o{i}_at'), 'flick', 0.7); add(e.get(f'_k{i}_at'), 'flick')
                     w = e.get(f'_w{i}_at');  add(None if w is None else w + 0.3, 'chips')
                     for n, r in enumerate(st.get('reacts', [])):
                         add(e.get(f'_r{i}_{n}_at'), 'boing' if r['kind'] == 'shock' else 'pop', 0.9)

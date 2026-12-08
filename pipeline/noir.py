@@ -657,7 +657,7 @@ TABLE_SEATS = [   # player position, card centre, card rotation, name-tag positi
     dict(p=(360, 1238), c=(360, 1090), rot=0, name=(125, 1245), tag=(360, 978)),
     dict(p=(720, 1238), c=(720, 1090), rot=0, name=(955, 1245), tag=(720, 978)),
 ]
-DEALER = (540, 250); POT = (540, 830); RAKE_TRAY = (690, 370); BOARD_Y = 565
+DEALER = (540, 250); POT = (540, 830); RAKE_TRAY = (690, 370); BOARD_Y = 565; MUCK = (885, 395)
 COATS = {'rust': RUST, 'brown': BROWN, 'navy': '#34405a', 'green': '#3d5e3f', 'plum': '#5a3550', 'ink': '#2a2118'}
 
 def player_top(cv, x, y, ang, hat='cap', coat=BROWN, a=1.0, sc=1.0):
@@ -776,6 +776,10 @@ def d_poker_table(cv, e, lt, R):
             x = DEALER[0] + (tx - DEALER[0]) * m; y = DEALER[1] + 90 + (ty - DEALER[1] - 90) * m
             if fold:
                 x += (POT[0] - x) * ease_in_out(fold); y += (POT[1] - y) * ease_in_out(fold)
+            dk = 0.0
+            if st.get('discard') == j and f'_k{i}_at' in e and R(f'k{i}') > 0:
+                dk = ease_in_out(clamp(R(f'k{i}') / 0.55))
+                x += (MUCK[0] - x) * dk; y += (MUCK[1] - y) * dk - 160 * math.sin(math.pi * dk)
             face = 0.0
             if f'_f{i}_at' in e and R(f'f{i}') > 0: face = clamp(R(f'f{i}') / 0.35)
             if st.get('up'): face = 1.0
@@ -783,8 +787,8 @@ def d_poker_table(cv, e, lt, R):
             if a <= 0.02: continue
             cv.save()
             if a < 1: cv.saveLayerAlpha(None, int(255 * a))
-            cv.translate(x, y); cv.rotate(g['rot'] + (j - 0.5) * 5 + (1 - m) * 30); cv.translate(-x, -y)
-            play_card(cv, x, y, cd['r'], cd.get('s', 's'), face, sc=0.74)
+            cv.translate(x, y); cv.rotate((g['rot'] + (j - 0.5) * 5 + (1 - m) * 30) * (1 - dk) + dk * (380 + 12 * i)); cv.translate(-x, -y)
+            play_card(cv, x, y, cd['r'], cd.get('s', 's'), face, sc=0.74 - 0.08 * dk)
             if a < 1: cv.restore()
             cv.restore()
     # board

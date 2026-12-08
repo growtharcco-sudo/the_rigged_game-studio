@@ -1,0 +1,529 @@
+{
+ "id": "025_weird_poker_crazy_pineapple",
+ "episode": "26",
+ "series": "Weird Poker",
+ "keywords": [
+  "three",
+  "throw",
+  "Crazy",
+  "Pineapple",
+  "seven",
+  "aces",
+  "nine",
+  "kings",
+  "win",
+  "four",
+  "kind",
+  "house",
+  "rake",
+  "cut"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, you get three cards, and then you have to throw one away.",
+   "cap": "In this poker game,|you get 3 cards, and then|you have to throw one away.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #3",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "Q",
+        "s": "c"
+       },
+       {
+        "r": "7",
+        "s": "h"
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "s"
+       },
+       {
+        "r": "10",
+        "s": "d"
+       },
+       {
+        "r": "4",
+        "s": "h"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "A",
+        "s": "c"
+       },
+       {
+        "r": "9",
+        "s": "h"
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "s"
+       }
+      ]
+     }
+    ],
+    "pot_at": "start",
+    "note": "3 CARDS, KEEP 2",
+    "note_at": {
+     "beat": 0,
+     "word": 13
+    }
+   }
+  },
+  {
+   "say": "It is called Crazy Pineapple. It plays like Texas Holdem, but everyone starts with three cards instead of two.",
+   "cap": "It is called Crazy Pineapple.|It plays like Texas Hold'em,|but everyone starts with|3 cards instead of 2.",
+   "show": {
+    "kind": "table",
+    "header": "CRAZY PINEAPPLE",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "Q",
+        "s": "c"
+       },
+       {
+        "r": "7",
+        "s": "h"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 12
+      },
+      "discard": 2,
+      "discard_at": {
+       "beat": 2,
+       "word": 7
+      },
+      "tag": "KINGS FULL",
+      "tag_at": {
+       "beat": 6,
+       "word": 6
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 7
+        },
+        "kind": "say",
+        "text": "BYE, SEVEN!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 4,
+         "word": 12,
+         "delay": 0.15
+        },
+        "kind": "shock",
+        "text": "?!",
+        "hold": 1.6
+       },
+       {
+        "at": {
+         "beat": 5,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "MY SEVEN!?",
+        "hold": 2.6
+       },
+       {
+        "at": {
+         "beat": 7,
+         "word": 10
+        },
+        "kind": "say",
+        "text": "PLEASE STOP.",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "s"
+       },
+       {
+        "r": "10",
+        "s": "d"
+       },
+       {
+        "r": "4",
+        "s": "h"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 12,
+       "delay": 0.15
+      },
+      "fold_at": {
+       "beat": 1,
+       "word": 7
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 7
+        },
+        "kind": "say",
+        "text": "I'M OUT.",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "A",
+        "s": "c"
+       },
+       {
+        "r": "9",
+        "s": "h"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 12,
+       "delay": 0.3
+      },
+      "discard": 2,
+      "discard_at": {
+       "beat": 3,
+       "word": 9
+      },
+      "tag": "ACES FULL",
+      "tag_at": {
+       "beat": 6,
+       "word": 13
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 6,
+       "word": 19
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 6,
+         "word": 19
+        },
+        "kind": "cheer",
+        "text": "THANKS, MAX!",
+        "hold": 2.4
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "s"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 12,
+       "delay": 0.45
+      },
+      "fold_at": {
+       "beat": 1,
+       "word": 8
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 8,
+         "delay": 0.3
+        },
+        "kind": "say",
+        "text": "ME TOO.",
+        "hold": 1.8
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "s",
+      "at": {
+       "beat": 1,
+       "word": 2
+      }
+     },
+     {
+      "r": "7",
+      "s": "d",
+      "at": {
+       "beat": 1,
+       "word": 3
+      }
+     },
+     {
+      "r": "2",
+      "s": "c",
+      "at": {
+       "beat": 1,
+       "word": 4
+      }
+     },
+     {
+      "r": "7",
+      "s": "s",
+      "at": {
+       "beat": 4,
+       "word": 8
+      }
+     },
+     {
+      "r": "7",
+      "s": "c",
+      "at": {
+       "beat": 4,
+       "word": 12
+      }
+     }
+    ],
+    "pot_at": {
+     "beat": 0,
+     "word": 14
+    },
+    "rake_at": {
+     "beat": 8,
+     "word": 9
+    },
+    "note": "THE RAKE: 2.5% TO 10%, CAPPED",
+    "note_y": 440,
+    "note_at": {
+     "beat": 8,
+     "word": 17
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 9,
+       "word": 0
+      },
+      "text": "SEE YOU TOMORROW!",
+      "hold": 2.6
+     }
+    ],
+    "sfx": [
+     {
+      "beat": 4,
+      "word": 12,
+      "kind": "scratch"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then the first three shared cards come out, and only after that, everyone must throw one card away.",
+   "cap": "Then the first 3 shared cards|come out, and only after that,|everyone must throw|one card away."
+  },
+  {
+   "who": "max",
+   "say": "A seven? I do not need a seven.",
+   "cap": "A seven?|I do not need a seven."
+  },
+  {
+   "say": "You keep your two aces and throw away the nine.",
+   "cap": "You keep your two aces|and throw away the nine."
+  },
+  {
+   "say": "Now the last two cards come out. A seven, and then another seven.",
+   "cap": "Now the last two cards|come out. A seven,|and then another seven."
+  },
+  {
+   "who": "max",
+   "say": "Wait, that was my seven! I threw it away!",
+   "cap": "Wait, that was my seven!|I threw it away!"
+  },
+  {
+   "say": "Max still has a full house, sevens full of kings. But you have sevens full of aces, and you win the pot.",
+   "cap": "Max still has a full house,|sevens full of kings.|But you have|sevens full of aces,|and you win the pot."
+  },
+  {
+   "say": "If Max had kept that seven, he would have had four of a kind.",
+   "cap": "If Max had kept that seven,|he would have had|4 of a kind."
+  },
+  {
+   "say": "And the house never plays a hand. It just takes a cut of the pot, called the rake.",
+   "cap": "And the house|never plays a hand.|It just takes a cut of the pot,|called the rake."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Same time tomorrow?",
+   "cap": "Thank you, gentlemen.|Same time tomorrow?",
+   "pause": 0.35
+  },
+  {
+   "say": "Max threw away a seven. The house never throws away its cut.",
+   "cap": "Max threw away a seven.|The house never|throws away its cut.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCK",
+    "right": "CUT",
+    "strike_at": {
+     "beat": 0,
+     "word": 4
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 11
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #3",
+  "big": "CRAZY",
+  "sub": "PINEAPPLE: KEEP 2 OF 3"
+ },
+ "sources": [
+  {
+   "name": "New Jersey Division of Gaming Enforcement, Pineapple and Crazy Pineapple rules (each player discards one card after the flop betting round in Crazy Pineapple)",
+   "url": "https://nj.gov/oag/ge/docs/TempRegs/pineappletext.pdf",
+   "fetched": "2026-12-08"
+  },
+  {
+   "name": "Pagat, Texas Hold'em variants: Crazy Pineapple (three cards dealt, one discarded before the turn)",
+   "url": "https://pagat.com/poker/variants/texasholdem.html",
+   "fetched": "2026-12-08"
+  },
+  {
+   "name": "GameRules, Pineapple (Crazy Pineapple: keep three cards through the flop, discard one before the turn)",
+   "url": "https://gamerules.com/rules/pineapple-card-game/",
+   "fetched": "2026-12-08"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (2.5% to 10% of the pot, up to a predetermined maximum)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-08"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three hole cards; episode 3; three flop cards"
+  },
+  {
+   "expr": "3 - 1",
+   "expect": 2,
+   "note": "keep two after the discard"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four of a kind: K7 + K 7 2 7 7 = four sevens (checked by brute force in Python)"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "7",
+   "expect": 7,
+   "note": "the seven; sevens full: KQ + K72 77 = 777KK, AA + board = 777AA wins (Python)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-08T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 3: Crazy Pineapple, where everyone gets three cards and has to throw one away.\n\nYou keep all three through the flop, then discard one before the turn. Max threw away his seven. Then the turn and the river were both sevens. And like every casino poker game, the house never plays a hand: it takes a cut of the pot, called the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you have thrown away the seven too?\n\n#theriggedgame #poker #crazypineapple #cardgames #pokerrules",
+  "youtube_title": "Crazy Pineapple: The Poker Game Where You Throw A Card Away",
+  "youtube_description": "Weird Poker, part 3: Crazy Pineapple. Everyone gets three cards, keeps them through the flop, then throws one away before the turn. Max threw away a seven, and then two more sevens came. The catch: the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• New Jersey Division of Gaming Enforcement, Pineapple rules\n• Pagat, \"Texas Hold'em\" (Crazy Pineapple)\n• GameRules, \"Pineapple\"\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CrazyPineapple #Shorts"
+ }
+}

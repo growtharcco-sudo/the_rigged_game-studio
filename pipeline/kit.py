@@ -43,8 +43,9 @@ Scene kinds (all in the noir paper-cutout style; legacy/ has the episodes they c
              busy: Ace points at a swatch of loud casino carpet. split: plain vs busy, a spill lands on both
              at spill_at and fades into the pattern on the busy side at hide_at
   table      top-down poker table (Weird Poker): Ace deals at the top, up to 4 players.
-             seats=[{name, hat (cap|fedora|bowler|bald), coat (brown|rust|navy|green|plum), you, cards=[{r, s}],
-                     deal_at, flip_at, fold_at, win_at, tag, tag_at, tag_bg}], board=[{r, s, at, hl}], hl_at,
+             seats=[{name, hat (cap|fedora|bowler|bald), coat (brown|rust|navy|green|plum), you, cards=[{r, s}] (2 to 3),
+                     up (face up for viewers), deal_at, flip_at, fold_at, win_at, tag, tag_at, tag_bg,
+                     discard (card index) + discard_at (it flies to the discard pile and stays visible)}], board=[{r, s, at, hl}], hl_at,
              pot_at, rake_at, header, note, note_at, note_y, items (big words on the felt).
              Fun: seat "reacts": [{at, kind: say|shock|cheer, text, hold}] (shock shakes, sweats, a fedora flies off),
              "dealer_reacts": [{at, text}] for Ace. Beats may set "who": max|you|ace|leo|ray (voice from channel.json cast).
@@ -170,9 +171,9 @@ def block(kind, s, b, nb):
         return els
     if kind == 'table':
         t = {'type': 'poker_table', 'at': A, 'seats': [], 'board': []}
-        keys = {'deal_at': 'd', 'flip_at': 'f', 'fold_at': 'o', 'win_at': 'w', 'tag_at': 'g'}
+        keys = {'deal_at': 'd', 'flip_at': 'f', 'fold_at': 'o', 'win_at': 'w', 'tag_at': 'g', 'discard_at': 'k'}
         for i, st in enumerate(s['seats'][:4]):
-            t['seats'].append({k: st[k] for k in ('name', 'hat', 'coat', 'you', 'cards', 'tag', 'tag_bg', 'up', 'hat_flies') if k in st})
+            t['seats'].append({k: st[k] for k in ('name', 'hat', 'coat', 'you', 'cards', 'tag', 'tag_bg', 'up', 'hat_flies', 'discard') if k in st})
             if st.get('reacts'):
                 t['seats'][-1]['reacts'] = [{k: v for k, v in r.items() if k != 'at'} for r in st['reacts']]
                 for n, r in enumerate(st['reacts']): t[f'r{i}_{n}_at'] = at(r['at'])
