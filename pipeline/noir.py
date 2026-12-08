@@ -652,8 +652,8 @@ def d_carpet(cv, e, lt, R):
 
 # ---------- top-down poker table (Weird Poker) ----------
 TABLE_SEATS = [   # player position, card centre, card rotation, name-tag position, hand-tag position
-    dict(p=(68, 900), c=(240, 850), rot=90, name=(92, 1040), tag=(240, 712)),
-    dict(p=(1012, 900), c=(840, 850), rot=-90, name=(988, 1040), tag=(840, 712)),
+    dict(p=(68, 900), c=(240, 850), rot=90, name=(80, 770), tag=(240, 712)),
+    dict(p=(1012, 900), c=(840, 850), rot=-90, name=(1000, 770), tag=(840, 712)),
     dict(p=(360, 1238), c=(360, 1090), rot=0, name=(125, 1245), tag=(360, 978)),
     dict(p=(720, 1238), c=(720, 1090), rot=0, name=(955, 1245), tag=(720, 978)),
 ]
@@ -685,6 +685,41 @@ def player_top(cv, x, y, ang, hat='cap', coat=BROWN, a=1.0, sc=1.0):
     cv.restore()
     if a < 1: cv.restore()
 
+BUBBLES = [(160, 1035), (920, 1035), (585, 1170), (905, 1150)]; DEALER_BUBBLE = (300, 252)
+
+def speech_bubble(cv, text, bx, by, tx, ty, a=1.0, sc=1.0, size=40, big=False):
+    f = font('Inter-Black', size * (1.5 if big else 1)); w = f.measureText(text) + 52; h = size * (1.5 if big else 1) + 40
+    cv.save(); cv.translate(bx, by); cv.scale(sc, sc)
+    if a < 1: cv.saveLayerAlpha(None, int(255 * clamp(a)))
+    p = skia.Path(); p.addRRect(skia.RRect.MakeRectXY(skia.Rect(-w / 2, -h / 2, w / 2, h / 2), h / 2, h / 2))
+    ang = math.atan2(ty - by, tx - bx); ex, ey = math.cos(ang), math.sin(ang)
+    bxl = (w / 2 - 20) * ex; byl = (h / 2 - 8) * ey
+    p.moveTo(bxl - 18 * ey, byl + 18 * ex); p.lineTo(bxl + ex * 48, byl + ey * 48); p.lineTo(bxl + 18 * ey, byl - 18 * ex); p.close()
+    p.setFillType(skia.PathFillType.kWinding)
+    cut(cv, p, PAPER, 6, 9, 0.5)
+    cv.drawPath(p, paint(INKD, 1, 'stroke', 4))
+    cv.drawString(text, -f.measureText(text) / 2, size * (1.5 if big else 1) * 0.36, f, paint(INKD))
+    if a < 1: cv.restore()
+    cv.restore()
+
+def flying_hat(cv, x, y, rot, a=1.0):
+    if a < 1: cv.saveLayerAlpha(None, int(255 * clamp(a)))
+    cv.save(); cv.translate(x, y); cv.rotate(rot)
+    b = skia.Path(); b.addOval(skia.Rect(-62, -52, 62, 56)); cut(cv, b, '#3a2a20', 10, 16, 0.5)
+    cv.drawOval(skia.Rect(-38, -32, 38, 36), paint('#2a1c14')); cv.drawOval(skia.Rect(-40, -34, 40, 38), paint(RUST, 1, 'stroke', 7))
+    cv.restore()
+    if a < 1: cv.restore()
+
+def seat_react(e, R, i, st):
+    """(current reaction, seconds since it started, shocked-at seconds or None)"""
+    cur, since, shock = None, 0.0, None
+    for n, r in enumerate(st.get('reacts', [])):
+        k = f'r{i}_{n}'
+        if f'_{k}_at' in e and R(k) > 0:
+            cur, since = r, R(k)
+            if r['kind'] == 'shock': shock = R(k)
+    return cur, since, shock
+
 def chip_stack(cv, x, y, n=4, r=26, colors=(RUST, GOLD, '#34405a', GREEN)):
     for k in range(n):
         chip_face(cv, x + (k % 2) * 4, y - k * 9, r, colors[k % len(colors)], rot=k * 17)
@@ -710,7 +745,24 @@ def d_poker_table(cv, e, lt, R):
         fold = clamp(R(f'o{i}') / 0.5) if f'_o{i}_at' in e and R(f'o{i}') > 0 else 0.0
         if winner == i:
             glow(cv, px, py, 190, GOLD, 0.55 * ease_out(R(f'w{i}') / 0.4))
-        player_top(cv, px, py, ang, st.get('hat', 'cap'), COATS.get(st.get('coat', 'brown'), st.get('coat', BROWN)), 1 - 0.45 * fold)
+        cur, since, shock = seat_react(e, R, i, st)
+        jx = jy = 0.0; scl = 1.0; hat = st.get('hat', 'cap')
+        if shock is not None:
+            jx = 14 * math.sin(shock * 60) * max(0.0, 1 - shock / 0.6)
+            if hat == 'fedora' or st.get('hat_flies'):
+                hat = 'bald'
+                u = clamp(shock / 0.9); hx = px + 120 * u + 40 * math.sin(u * 3); hy = py - 330 * ease_out(u) + 260 * u * u
+                flying_hat(cv, hx, hy, 540 * u, 1 - clamp((shock - 0.9) / 0.3))
+        if cur and cur['kind'] == 'cheer' and since < 1.4:
+            scl = 1 + 0.09 * abs(math.sin(since * 9)) * (1 - since / 1.4)
+        player_top(cv, px + jx, py + jy, ang, hat, COATS.get(st.get('coat', 'brown'), st.get('coat', BROWN)), 1 - 0.45 * fold, scl)
+        if shock is not None and shock < 1.6:   # sweat drops
+            for d in range(3):
+                u = clamp((shock - d * 0.18) / 0.9)
+                if 0 < u < 1:
+                    dx = px + (-60 + 60 * d) + jx; dy = py - 70 + 120 * u
+                    drop = skia.Path(); drop.moveTo(dx, dy - 16); drop.quadTo(dx + 12, dy + 4, dx, dy + 10); drop.quadTo(dx - 12, dy + 4, dx, dy - 16)
+                    cv.drawPath(drop, paint('#9fd8ff', 1 - u))
         label_card(cv, st['name'], *g['name'], 34, INKD, GOLD if st.get('you') else PAPER, rot=-3 if i % 2 else 3, a=1 - 0.4 * fold)
         rd = R(f'd{i}') if f'_d{i}_at' in e else -1
         for j, cd in enumerate(st.get('cards', [])):
@@ -773,12 +825,30 @@ def d_poker_table(cv, e, lt, R):
         x = sx_ + (RAKE_TRAY[0] - sx_) * mv; y = sy_ + (RAKE_TRAY[1] - sy_) * mv - 120 * math.sin(math.pi * mv)
         chip_face(cv, x, y, 30, GOLD, rot=mv * 300)
         if mv >= 1: glow(cv, x, y, 90, GOLD, 0.35)
+    # hand tags drawn after bubbles below; bubbles go on top of everything
+    bubbles = []
+    for i, st in enumerate(seats):
+        cur, since, shock = seat_react(e, R, i, st)
+        if cur and cur.get('text') and since < cur.get('hold', 2.6):
+            a = clamp(since / 0.15) * (1 - clamp((since - cur.get('hold', 2.6) + 0.3) / 0.3))
+            bx, by = cur.get('at_xy', BUBBLES[i])
+            bubbles.append((cur['text'], bx, by, *TABLE_SEATS[i]['p'], a, 0.6 + 0.4 * back_out(clamp(since / 0.3)), cur['kind'] == 'shock'))
+    for n, r in enumerate(e.get('dealer_reacts', [])):
+        if f'_dr{n}_at' in e and 0 < R(f'dr{n}') < r.get('hold', 2.6):
+            since = R(f'dr{n}'); a = clamp(since / 0.15) * (1 - clamp((since - r.get('hold', 2.6) + 0.3) / 0.3))
+            bubbles.append((r['text'], *DEALER_BUBBLE, *DEALER, a, 0.6 + 0.4 * back_out(clamp(since / 0.3)), False))
     # hand tags
     for i, st in enumerate(seats):
         if st.get('tag') and f'_g{i}_at' in e and R(f'g{i}') > 0:
             a = ease_out(R(f'g{i}') / 0.3)
             label_card(cv, st['tag'], *TABLE_SEATS[i]['tag'], 40, col(st.get('tag_bg', 'ink')), PAPER if st.get('tag_bg') else GOLD,
                        rot=-4 if i % 2 else 4, fname='Inter-Black', a=a, s=0.6 + 0.4 * back_out(a))
+    for text, bx, by, tx, ty, a, sc, big in bubbles:
+        speech_bubble(cv, text, bx, by, tx, ty, a, sc, 38, big)
+
+@drawer('sfx')
+def d_sfx(cv, e, lt, R):
+    pass   # sound only (pipeline/sfx.py)
 
 @drawer('nobet_eye')
 def d_nobet_eye(cv, e, lt, R):

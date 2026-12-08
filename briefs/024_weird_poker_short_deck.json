@@ -18,7 +18,9 @@
   "kings",
   "pot",
   "house",
-  "rake"
+  "rake",
+  "Max",
+  "Sorry"
  ],
  "beats": [
   {
@@ -282,7 +284,18 @@
        "beat": 0,
        "word": 6,
        "delay": 0.0
-      }
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 15
+        },
+        "kind": "say",
+        "text": "LOVE THIS HAND.",
+        "hold": 2.2
+       }
+      ]
      },
      {
       "name": "LEO",
@@ -418,6 +431,17 @@
         "r": "9",
         "s": "c"
        }
+      ],
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 11
+        },
+        "kind": "say",
+        "text": "FULL HOUSE? NICE.",
+        "hold": 2.4
+       }
       ]
      },
      {
@@ -506,14 +530,35 @@
       ],
       "flip_at": {
        "beat": 1,
-       "word": 1
+       "word": 0
       },
       "tag": "FULL HOUSE",
       "tag_at": {
        "beat": 1,
-       "word": 8
+       "word": 3
       },
-      "tag_bg": "ink"
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 4
+        },
+        "kind": "say",
+        "text": "PAY ME!",
+        "hold": 2.4
+       },
+       {
+        "at": {
+         "beat": 3,
+         "word": 7,
+         "delay": 0.15
+        },
+        "kind": "shock",
+        "text": "?!",
+        "hold": 2.2
+       }
+      ]
      },
      {
       "name": "LEO",
@@ -532,7 +577,18 @@
       "fold_at": {
        "beat": 0,
        "word": 12
-      }
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 12
+        },
+        "kind": "say",
+        "text": "I FOLD.",
+        "hold": 1.8
+       }
+      ]
      },
      {
       "name": "YOU",
@@ -550,19 +606,30 @@
        }
       ],
       "flip_at": {
-       "beat": 1,
-       "word": 10
+       "beat": 2,
+       "word": 7
       },
       "tag": "FLUSH",
       "tag_at": {
-       "beat": 1,
-       "word": 14
+       "beat": 2,
+       "word": 11
       },
       "tag_bg": "rust",
       "win_at": {
-       "beat": 2,
-       "word": 10
-      }
+       "beat": 3,
+       "word": 6
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 3,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "SORRY, MAX!",
+        "hold": 2.2
+       }
+      ]
      },
      {
       "name": "RAY",
@@ -581,7 +648,19 @@
       "fold_at": {
        "beat": 0,
        "word": 13
-      }
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 13,
+         "delay": 0.3
+        },
+        "kind": "say",
+        "text": "ME TOO.",
+        "hold": 1.8
+       }
+      ]
      }
     ],
     "board": [
@@ -615,33 +694,62 @@
      }
     ],
     "hl_at": {
-     "beat": 1,
-     "word": 12
+     "beat": 2,
+     "word": 9
     },
     "pot_at": "start",
     "rake_at": {
-     "beat": 3,
+     "beat": 4,
      "word": 11
     },
     "note": "THE RAKE: 2.5% TO 10%",
+    "note_y": 440,
     "note_at": {
-     "beat": 3,
+     "beat": 4,
      "word": 17
     },
-    "note_y": 440
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 5,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.4
+     }
+    ],
+    "sfx": [
+     {
+      "beat": 2,
+      "word": 5,
+      "kind": "scratch"
+     }
+    ]
    }
   },
   {
-   "say": "Max flips three kings and two nines, a full house. You have five hearts, a flush.",
-   "cap": "Max flips three kings|and two nines, a full house.|You have five hearts, a flush."
+   "who": "max",
+   "say": "Kings full of nines, everybody. Pay me.",
+   "cap": "Kings full of nines,|everybody. Pay me."
   },
   {
-   "say": "In normal poker, Max would win. In Short Deck, your flush takes the pot.",
-   "cap": "In normal poker, Max would win.|In Short Deck,|your flush takes the pot."
+   "say": "Max has a full house. But you have five hearts, a flush.",
+   "cap": "Max has a full house.|But you have five hearts,|a flush."
+  },
+  {
+   "who": "you",
+   "say": "Sorry Max, in Short Deck, my flush wins.",
+   "cap": "Sorry Max, in Short Deck,|my flush wins."
   },
   {
    "say": "But the house never plays a single hand. The dealer just takes a cut from the pot, called the rake.",
    "cap": "But the house never plays|a single hand. The dealer|just takes a cut from the pot,|called the rake."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Please, come back soon.",
+   "cap": "Thank you, gentlemen.|Please, come back soon.",
+   "pause": 0.35
   },
   {
    "say": "They changed the cards. They never change the rake.",

@@ -9,7 +9,8 @@ Hard rules:
   no "how to win". Every caption says "Education only. Not gambling advice. 18+".
 - Write a brief and build the spec with `pipeline/kit.py`; never hand-write scene coordinates or edit specs.
   Check with ONE `make_reel.py --sheet` image, not single stills.
-- Voice is Kokoro `am_liam` at speed 1.0, one full line per beat, never spliced. No lone short lines.
+- Narrator is Kokoro `am_liam` at speed 1.0, one full line per beat, never spliced. No lone short lines.
+  Character lines (Weird Poker table players, Ace) use the voices in channel.json `cast` via `"who"`, 5+ words each.
 - Every fact from a reputable source fetched the same day; every number in `math`, checked in Python.
 - No em dashes or en dashes. Instagram caption ends with a real question, then exactly 5 hashtags including
   #theriggedgame. YouTube description has a Sources list and 3 hashtags including #Shorts.

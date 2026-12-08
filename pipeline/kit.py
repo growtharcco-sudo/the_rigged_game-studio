@@ -45,7 +45,10 @@ Scene kinds (all in the noir paper-cutout style; legacy/ has the episodes they c
   table      top-down poker table (Weird Poker): Ace deals at the top, up to 4 players.
              seats=[{name, hat (cap|fedora|bowler|bald), coat (brown|rust|navy|green|plum), you, cards=[{r, s}],
                      deal_at, flip_at, fold_at, win_at, tag, tag_at, tag_bg}], board=[{r, s, at, hl}], hl_at,
-             pot_at, rake_at, header, note, note_at. A seat with no deal_at already has its cards (face down).
+             pot_at, rake_at, header, note, note_at, note_y, items (big words on the felt).
+             Fun: seat "reacts": [{at, kind: say|shock|cheer, text, hold}] (shock shakes, sweats, a fedora flies off),
+             "dealer_reacts": [{at, text}] for Ace. Beats may set "who": max|you|ace|leo|ray (voice from channel.json cast).
+             Sound effects are automatic (deals, flips, chips, rake ka-ching, stamps); add more with "sfx". A seat with no deal_at already has its cards (face down).
   teach_card   header, pose, items=[{text, beat, word, delay, strike_at}] (max 2 big cards), stamp, stamp_at
   countdown  n, sub                                                        big flipping number card (#5 ... #1)
   cards      items=[{text, icon, beat, word, delay}] (max 3), stamp, stamp_at   paper cards slide in. icons: clock,
@@ -74,6 +77,14 @@ def kinds_doc():
 
 
 def block(kind, s, b, nb):
+    if s.get('sfx') and not s.get('_sfx_done'):
+        s2 = dict(s); s2['_sfx_done'] = True
+        def at_(v):
+            out = {'b': b + min(int(v.get('beat', 0)), nb - 1)}
+            if 'word' in v: out['w'] = int(v['word'])
+            if 'delay' in v: out['d'] = v['delay']
+            return out
+        return block(kind, s2, b, nb) + [{'type': 'sfx', 'kind': x['kind'], 'at': at_(x), 'gain': x.get('gain', 1.0)} for x in s['sfx']]
     """elements for one scene. b = global index of the scene's first beat, nb = beats in the scene"""
     def at(v=0, default_delay=0.0):
         if isinstance(v, dict):
@@ -161,7 +172,10 @@ def block(kind, s, b, nb):
         t = {'type': 'poker_table', 'at': A, 'seats': [], 'board': []}
         keys = {'deal_at': 'd', 'flip_at': 'f', 'fold_at': 'o', 'win_at': 'w', 'tag_at': 'g'}
         for i, st in enumerate(s['seats'][:4]):
-            t['seats'].append({k: st[k] for k in ('name', 'hat', 'coat', 'you', 'cards', 'tag', 'tag_bg', 'up') if k in st})
+            t['seats'].append({k: st[k] for k in ('name', 'hat', 'coat', 'you', 'cards', 'tag', 'tag_bg', 'up', 'hat_flies') if k in st})
+            if st.get('reacts'):
+                t['seats'][-1]['reacts'] = [{k: v for k, v in r.items() if k != 'at'} for r in st['reacts']]
+                for n, r in enumerate(st['reacts']): t[f'r{i}_{n}_at'] = at(r['at'])
             t[f'd{i}_at'] = at(st['deal_at']) if 'deal_at' in st else -1
             for k, short in keys.items():
                 if k != 'deal_at' and k in st: t[f'{short}{i}_at'] = at(st[k])
@@ -169,6 +183,9 @@ def block(kind, s, b, nb):
             t['board'].append({'r': cd['r'], 's': cd.get('s', 's'), **({'hl': True} if cd.get('hl') else {})})
             t[f'b{k}_at'] = -1 if cd.get('at') == 'start' else at(cd.get('at', 0))
             if 'x_at' in cd: t[f'x{k}_at'] = at(cd['x_at'])
+        if s.get('dealer_reacts'):
+            t['dealer_reacts'] = [{k: v for k, v in r.items() if k != 'at'} for r in s['dealer_reacts']]
+            for n, r in enumerate(s['dealer_reacts']): t[f'dr{n}_at'] = at(r['at'])
         for k in ('pot_at', 'rake_at', 'hl_at'):
             if k in s: t[k] = -1 if s[k] == 'start' else at(s[k])
         els = [{'type': 'bg', 'look': 'dark'}, t]
@@ -346,7 +363,11 @@ def build_spec(brief):
     for i, bt in enumerate(beats):
         ph = {'say': bt['say']}
         if bt.get('cap'): ph['cap'] = bt['cap']
-        ph['pause'] = bt.get('pause', 0.45); phrases.append(ph)
+        ph['pause'] = bt.get('pause', 0.45)
+        if bt.get('who') and bt['who'] != 'narrator':
+            cast = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'channel.json')))['cast']
+            ph['voice'] = cast[bt['who']]; ph['who'] = bt['who']
+        phrases.append(ph)
         sh = bt.get('show')
         for j, one in enumerate(sh if isinstance(sh, list) else ([sh] if sh else [])):
             if j and 'from_word' not in one: raise ValueError(f'beat {i}: extra shows need "from_word"')

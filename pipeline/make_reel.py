@@ -29,6 +29,9 @@ def check_spec(spec, allow_old_sources=False):
     if EM_DASH in every: errs.append('em dash found (channel rule: no em dashes)')
     if EN_DASH in every: errs.append("en dash found (use a comma, colon, 'to' or a hyphen)")
     if spec.get('voice', CHANNEL['voice']) != CHANNEL['voice']: errs.append(f"voice must be {CHANNEL['voice']}")
+    for i, ph in enumerate(spec['phrases']):
+        if ph.get('voice') and ph['voice'] not in CHANNEL.get('cast', {}).values():
+            errs.append(f"beat {i}: voice {ph['voice']} is not in channel.json cast")
     post = spec.get('post', {})
     for k in ('post_at', 'slot', 'instagram_caption', 'youtube_title', 'youtube_description'):
         if not post.get(k): errs.append(f'post.{k} is missing')
@@ -125,6 +128,9 @@ def main():
         print('check sheet:', os.path.relpath(p, ROOT), f'({tl.dur:.1f}s, frames at {", ".join(f"{t:.1f}" for t in ts)})')
         return
     mp4 = os.path.join(out, 'video.mp4')
+    if spec.get('sfx', True):
+        import sfx
+        print('sound effects:', sfx.mix(wav, sfx.events(tl)))
     noir.render_video(os.path.abspath(path), timing, wav, mp4, tl.dur)
     noir.cover(spec, os.path.join(out, 'cover.png'))
     os.remove(wav)

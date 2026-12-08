@@ -21,7 +21,9 @@
   "kings",
   "pot",
   "house",
-  "rake"
+  "rake",
+  "Max",
+  "Sorry"
  ],
  "phrases": [
   {
@@ -50,19 +52,35 @@
    "pause": 0.45
   },
   {
-   "say": "Max flips three kings and two nines, a full house. You have five hearts, a flush.",
-   "cap": "Max flips three kings|and two nines, a full house.|You have five hearts, a flush.",
+   "say": "Kings full of nines, everybody. Pay me.",
+   "cap": "Kings full of nines,|everybody. Pay me.",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "Max has a full house. But you have five hearts, a flush.",
+   "cap": "Max has a full house.|But you have five hearts,|a flush.",
    "pause": 0.45
   },
   {
-   "say": "In normal poker, Max would win. In Short Deck, your flush takes the pot.",
-   "cap": "In normal poker, Max would win.|In Short Deck,|your flush takes the pot.",
-   "pause": 0.45
+   "say": "Sorry Max, in Short Deck, my flush wins.",
+   "cap": "Sorry Max, in Short Deck,|my flush wins.",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
   },
   {
    "say": "But the house never plays a single hand. The dealer just takes a cut from the pot, called the rake.",
    "cap": "But the house never plays|a single hand. The dealer|just takes a cut from the pot,|called the rake.",
    "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Please, come back soon.",
+   "cap": "Thank you, gentlemen.|Please, come back soon.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
   },
   {
    "say": "They changed the cards. They never change the rake.",
@@ -396,6 +414,13 @@
          "r": "9",
          "s": "c"
         }
+       ],
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "LOVE THIS HAND.",
+         "hold": 2.2
+        }
        ]
       },
       {
@@ -470,6 +495,10 @@
        "s": "s"
       }
      ],
+     "r0_0_at": {
+      "b": 2,
+      "w": 15
+     },
      "d0_at": {
       "b": 2,
       "w": 6,
@@ -554,6 +583,13 @@
          "r": "9",
          "s": "c"
         }
+       ],
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "FULL HOUSE? NICE.",
+         "hold": 2.4
+        }
        ]
       },
       {
@@ -604,6 +640,10 @@
       }
      ],
      "board": [],
+     "r0_0_at": {
+      "b": 3,
+      "w": 11
+     },
      "d0_at": -1,
      "d1_at": -1,
      "d2_at": -1,
@@ -684,7 +724,19 @@
         }
        ],
        "tag": "FULL HOUSE",
-       "tag_bg": "ink"
+       "tag_bg": "ink",
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "PAY ME!",
+         "hold": 2.4
+        },
+        {
+         "kind": "shock",
+         "text": "?!",
+         "hold": 2.2
+        }
+       ]
       },
       {
        "name": "LEO",
@@ -698,6 +750,13 @@
         {
          "r": "10",
          "s": "d"
+        }
+       ],
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I FOLD.",
+         "hold": 1.8
         }
        ]
       },
@@ -717,7 +776,14 @@
         }
        ],
        "tag": "FLUSH",
-       "tag_bg": "rust"
+       "tag_bg": "rust",
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "SORRY, MAX!",
+         "hold": 2.2
+        }
+       ]
       },
       {
        "name": "RAY",
@@ -731,6 +797,13 @@
         {
          "r": "6",
          "s": "c"
+        }
+       ],
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "ME TOO.",
+         "hold": 1.8
         }
        ]
       }
@@ -760,32 +833,54 @@
        "s": "s"
       }
      ],
+     "r0_0_at": {
+      "b": 5,
+      "w": 4
+     },
+     "r0_1_at": {
+      "b": 7,
+      "w": 7,
+      "d": 0.15
+     },
      "d0_at": -1,
      "f0_at": {
       "b": 5,
-      "w": 1
+      "w": 0
      },
      "g0_at": {
       "b": 5,
-      "w": 8
+      "w": 3
+     },
+     "r1_0_at": {
+      "b": 4,
+      "w": 12
      },
      "d1_at": -1,
      "o1_at": {
       "b": 4,
       "w": 12
      },
+     "r2_0_at": {
+      "b": 7,
+      "w": 0
+     },
      "d2_at": -1,
      "f2_at": {
-      "b": 5,
-      "w": 10
+      "b": 6,
+      "w": 7
      },
      "w2_at": {
-      "b": 6,
-      "w": 10
+      "b": 7,
+      "w": 6
      },
      "g2_at": {
-      "b": 5,
-      "w": 14
+      "b": 6,
+      "w": 11
+     },
+     "r3_0_at": {
+      "b": 4,
+      "w": 13,
+      "d": 0.3
      },
      "d3_at": -1,
      "o3_at": {
@@ -797,14 +892,24 @@
      "b2_at": -1,
      "b3_at": -1,
      "b4_at": -1,
+     "dealer_reacts": [
+      {
+       "text": "THANK YOU!",
+       "hold": 2.4
+      }
+     ],
+     "dr0_at": {
+      "b": 9,
+      "w": 0
+     },
      "pot_at": -1,
      "rake_at": {
-      "b": 7,
+      "b": 8,
       "w": 11
      },
      "hl_at": {
-      "b": 5,
-      "w": 12
+      "b": 6,
+      "w": 9
      }
     },
     {
@@ -812,7 +917,7 @@
      "text": "THE RAKE: 2.5% TO 10%",
      "y": 440,
      "at": {
-      "b": 7,
+      "b": 8,
       "w": 17
      },
      "size": 40,
@@ -833,11 +938,20 @@
      "fg": "gold",
      "rot": -2,
      "font": "Inter-Black"
+    },
+    {
+     "type": "sfx",
+     "kind": "scratch",
+     "at": {
+      "b": 6,
+      "w": 5
+     },
+     "gain": 1.0
     }
    ]
   },
   {
-   "start": 8,
+   "start": 10,
    "kind": "ending",
    "els": [
     {
@@ -848,21 +962,21 @@
     },
     {
      "type": "word",
-     "at": 8,
+     "at": 10,
      "text": "CARDS",
      "font": "Inter-Black",
      "size": 190,
      "y": 560,
      "rot": -3,
      "strike_at": {
-      "b": 8,
+      "b": 10,
       "w": 3
      }
     },
     {
      "type": "word",
      "at": {
-      "b": 8,
+      "b": 10,
       "w": 8
      },
      "text": "RAKE",
@@ -881,7 +995,7 @@
     {
      "type": "text",
      "at": {
-      "b": 8,
+      "b": 10,
       "d": 1.0
      },
      "text": "THE RIGGED GAME",

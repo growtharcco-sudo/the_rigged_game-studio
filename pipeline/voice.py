@@ -1,4 +1,5 @@
 """Free voiceover with Kokoro (Apache-2.0, commercial use allowed). Channel voice: am_liam, speed 1.0.
+A beat may set "voice" (a character from channel.json "cast"); the narrator stays am_liam.
 
 Each beat (one full spoken line) is generated in ONE call and never cut or spliced, so the voice flows
 naturally. Inserting silence inside a line made the voice sound like it was breaking; generating tiny
@@ -55,12 +56,14 @@ def synth(phrases, out_wav, voice="am_liam", speed=1.0, lead=0.15, tail=0.6):
         if i:
             gap = float(ph.get("pause", 0.45))
             chunks.append(np.zeros(int(gap * SR), np.float32)); t += gap
-        a, sr = k.create(ph["say"], voice=voice, speed=float(ph.get("speed", speed)), lang=lang)
+        v = ph.get("voice", voice); lg = "en-gb" if v.startswith("b") else "en-us"
+        a, sr = k.create(ph["say"], voice=v, speed=float(ph.get("speed", speed)), lang=lg)
         a = np.asarray(a, np.float32)
+        a = a / (np.sqrt(np.mean(a[np.abs(a) > 0.02] ** 2)) + 1e-6) * 0.16   # match loudness between voices
         nz = np.where(np.abs(a) > 0.01 * np.abs(a).max())[0]
         a = a[max(0, nz[0] - 600):min(len(a), nz[-1] + 1200)]          # trim silence, keep soft edges
         d = len(a) / SR
-        ws = ph["say"].split(); wt = word_weights(k, ws, lang); tot = sum(wt); x = t; wl = []
+        ws = ph["say"].split(); wt = word_weights(k, ws, lg); tot = sum(wt); x = t; wl = []
         for w, n in zip(ws, wt):
             wl.append((w, round(x, 3), round(x + d * n / tot, 3))); x += d * n / tot
         chunks.append(a); times.append((round(t, 3), round(t + d, 3))); words.append(wl); t += d

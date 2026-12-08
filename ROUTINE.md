@@ -23,6 +23,9 @@ Slots (all IST) are in `channel.json`:
   1. *Countdown:* "Casinos use five hidden tricks... number one is the sneakiest." (kinds `fan` + `countdown`)
   2. *Story:* a person, a beaten casino, a big number. (kind `title`)
   3. *Question:* "Ever seen a clock in a casino?" (kind `clock_hunt`, or `cards`)
+- **Weird Poker** Reels use the `table` kind (top-down table, Ace deals): give the players short spoken lines
+  (`"who"`: max, you, ace, leo, ray; 5+ words), reactions (`reacts`: say, shock, cheer) and let Ace thank
+  everyone when he takes the rake. Sound effects are automatic. Template: `briefs/024_weird_poker_short_deck.json`.
 - **Ace** (the top-hat gambler) is the channel's teacher. Game explainers use the kinds `teach_wheel` and
   `teach_card`, where Ace points, presents or holds up a chip. Never swap him for another character.
 - Save the payoff for the last 8 to 12 seconds; end on one short shareable line. The `ending` kind holds the
