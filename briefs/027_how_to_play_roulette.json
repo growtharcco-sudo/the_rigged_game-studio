@@ -1,0 +1,359 @@
+{
+ "id": "027_how_to_play_roulette",
+ "episode": "28",
+ "series": "How To Play",
+ "keywords": [
+  "inside",
+  "outside",
+  "zero",
+  "catch",
+  "house",
+  "edge",
+  "dozen",
+  "column",
+  "even",
+  "money",
+  "corner",
+  "lose",
+  "pocket"
+ ],
+ "beats": [
+  {
+   "say": "Roulette has ten main kinds of bets, and every one of them loses to the same green pocket.",
+   "cap": "Roulette has ten main|kinds of bets,|and every one of them loses|to the same green pocket.",
+   "show": {
+    "kind": "teach_wheel",
+    "header": "HOW TO PLAY: ROULETTE",
+    "pose": "point",
+    "zero_at": {
+     "beat": 0,
+     "word": 16
+    }
+   }
+  },
+  {
+   "say": "A European wheel has thirty seven pockets: the numbers one to thirty six, and a single zero.",
+   "cap": "A European wheel|has 37 pockets:|the numbers 1 to 36,|and a single zero.",
+   "show": {
+    "kind": "teach_wheel",
+    "header": "EUROPEAN WHEEL",
+    "pose": "present",
+    "note": "1 TO 36 + ZERO = 37",
+    "note_at": {
+     "beat": 0,
+     "word": 6
+    },
+    "zero_at": {
+     "beat": 0,
+     "word": 16
+    }
+   }
+  },
+  {
+   "say": "Inside bets go on the numbers. One number pays thirty five to one, and two numbers pay seventeen to one.",
+   "cap": "Inside bets go on the numbers.|One number pays 35 to 1,|and two numbers pay 17 to 1.",
+   "show": {
+    "kind": "teach_card",
+    "header": "INSIDE BETS",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "1 NUMBER: 35 TO 1",
+      "size": 72,
+      "word": 6
+     },
+     {
+      "text": "2 NUMBERS: 17 TO 1",
+      "size": 72,
+      "word": 17,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Outside bets cover big groups. A dozen or a column of numbers pays two to one.",
+   "cap": "Outside bets cover big groups.|A dozen or a column|of numbers|pays 2 to 1.",
+   "show": {
+    "kind": "teach_card",
+    "header": "OUTSIDE BETS",
+    "pose": "present",
+    "items": [
+     {
+      "text": "DOZEN: 2 TO 1",
+      "size": 80,
+      "word": 6
+     },
+     {
+      "text": "COLUMN: 2 TO 1",
+      "size": 80,
+      "word": 9,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Red or black, odd or even, low or high: those all pay even money.",
+   "cap": "Red or black, odd or even,|low or high:|those all pay even money.",
+   "show": {
+    "kind": "teach_card",
+    "header": "EVEN MONEY",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "RED OR BLACK",
+      "size": 90,
+      "word": 0
+     },
+     {
+      "text": "PAYS 1 TO 1",
+      "size": 96,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is the catch. Every payout is set as if the zero was not there.",
+   "cap": "Here is the catch.|Every payout is set|as if the zero was not there.",
+   "show": {
+    "kind": "teach_wheel",
+    "header": "THE CATCH",
+    "pose": "point",
+    "zero_at": {
+     "beat": 0,
+     "word": 11
+    },
+    "note": "PAID AS IF THERE WERE 36",
+    "note_at": {
+     "beat": 0,
+     "word": 7
+    }
+   }
+  },
+  {
+   "say": "Put one chip on all thirty seven numbers. The winner pays thirty five, plus your chip back. That is thirty six.",
+   "cap": "Put one chip|on all 37 numbers.|The winner pays 35,|plus your chip back.|That is 36.",
+   "show": {
+    "kind": "teach_card",
+    "header": "BET EVERY NUMBER",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "BET 37 CHIPS",
+      "size": 96,
+      "word": 1
+     },
+     {
+      "text": "GET 36 BACK",
+      "size": 96,
+      "word": 17,
+      "card": "gold"
+     }
+    ],
+    "stamp": "1 CHIP GONE",
+    "stamp_at": {
+     "beat": 0,
+     "word": 20
+    }
+   }
+  },
+  {
+   "say": "That one chip in every thirty seven is a house edge of two point seven percent.",
+   "cap": "That one chip in every 37|is a house edge of 2.7%.",
+   "show": {
+    "kind": "counter",
+    "value": 2.7,
+    "decimals": 1,
+    "suffix": "%",
+    "unit": "HOUSE EDGE",
+    "count_at": {
+     "beat": 0,
+     "word": 10
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "Do that sum for any bet on the table, and the edge is exactly the same.",
+   "cap": "Do that sum for any bet|on the table, and the edge|is exactly the same.",
+   "show": {
+    "kind": "teach_card",
+    "header": "EVERY BET",
+    "pose": "present",
+    "items": [
+     {
+      "text": "1 NUMBER: 2.7%",
+      "size": 84,
+      "word": 4
+     },
+     {
+      "text": "RED: 2.7%",
+      "size": 96,
+      "word": 13,
+      "card": "gold"
+     }
+    ],
+    "stamp": "SAME EDGE",
+    "stamp_at": {
+     "beat": 0,
+     "word": 15
+    }
+   }
+  },
+  {
+   "say": "And when the ball lands on zero, red, black, odd, even, low and high all lose.",
+   "cap": "And when the ball|lands on zero,|red, black, odd, even,|low and high all lose.",
+   "show": {
+    "kind": "teach_wheel",
+    "header": "ZERO LANDS",
+    "pose": "point",
+    "ball_at": {
+     "beat": 0,
+     "word": 6
+    },
+    "note": "OUTSIDE BETS LOSE",
+    "note_at": {
+     "beat": 0,
+     "word": 15
+    }
+   }
+  },
+  {
+   "say": "You can pick any bet on the table. The zero is already on all of them.",
+   "cap": "You can pick any bet on the table.|The zero is already|on all of them.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCK",
+    "right": "ZERO",
+    "strike_at": {
+     "beat": 0,
+     "word": 7
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 9
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "0",
+  "sub": "EVERY ROULETTE BET, ONE EDGE"
+ },
+ "sources": [
+  {
+   "name": "New Jersey Administrative Code 13:47-20.32, Rules of the game of roulette (payout odds: 35, 17, 11, 8, 5, 2 and 1 to 1)",
+   "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-47-20-32",
+   "fetched": "2026-12-09"
+  },
+  {
+   "name": "Massachusetts Gaming Commission, Roulette rules (same payout table; on a single-zero wheel, red, black, odd, even, 1 to 18 and 19 to 36 wagers are lost when the ball lands on 0)",
+   "url": "https://massgaming.com/wp-content/uploads/RULES-Roulette-2-1-18.pdf",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "math": [
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "ten bet types: straight, split, street, corner, six line, column, dozen, red/black, odd/even, low/high (NJ 13:47-20.32 payout table)"
+  },
+  {
+   "expr": "36 + 1",
+   "expect": 37,
+   "note": "single-zero wheel: 1 to 36 plus 0"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "numbers start at 1; even money 1 to 1"
+  },
+  {
+   "expr": "36",
+   "expect": 36,
+   "note": "highest number; 35 + 1 chip back"
+  },
+  {
+   "expr": "35",
+   "expect": 35,
+   "note": "straight up pays 35 to 1 (NJ, MGC)"
+  },
+  {
+   "expr": "17",
+   "expect": 17,
+   "note": "split pays 17 to 1 (NJ, MGC)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two numbers; dozen and column pay 2 to 1 (NJ, MGC)"
+  },
+  {
+   "expr": "35 + 1",
+   "expect": 36,
+   "note": "win 35 plus your chip back = 36 of 37 chips"
+  },
+  {
+   "expr": "37 - 36",
+   "expect": 1,
+   "note": "one chip lost per 37"
+  },
+  {
+   "expr": "round(100/37, 1)",
+   "expect": 2.7,
+   "note": "house edge 1/37 = 2.70%"
+  },
+  {
+   "expr": "round(-100*(35*1 - 36)/37, 1)",
+   "expect": 2.7,
+   "note": "one number: 1 win x35, 36 lose"
+  },
+  {
+   "expr": "round(-100*(17*2 - 35)/37, 1)",
+   "expect": 2.7,
+   "note": "split"
+  },
+  {
+   "expr": "round(-100*(11*3 - 34)/37, 1)",
+   "expect": 2.7,
+   "note": "street"
+  },
+  {
+   "expr": "round(-100*(8*4 - 33)/37, 1)",
+   "expect": 2.7,
+   "note": "corner"
+  },
+  {
+   "expr": "round(-100*(5*6 - 31)/37, 1)",
+   "expect": 2.7,
+   "note": "six line"
+  },
+  {
+   "expr": "round(-100*(2*12 - 25)/37, 1)",
+   "expect": 2.7,
+   "note": "dozen or column"
+  },
+  {
+   "expr": "round(-100*(1*18 - 19)/37, 1)",
+   "expect": 2.7,
+   "note": "red: 18 win, 19 lose (incl. zero) = 2.7%"
+  },
+  {
+   "expr": "0",
+   "expect": 0,
+   "note": "the zero pocket"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-09T18:30:00+05:30",
+  "instagram_caption": "Every bet on a roulette table loses to the same green pocket.\n\nInside bets on single numbers pay up to 35 to 1, and outside bets like dozens, red or black pay 2 to 1 or even money. But every payout is set as if the wheel had 36 pockets, when a European wheel has 37. Do the sum for any bet and the house edge is the same 2.7%.\n\nEducation only. Not gambling advice. 18+\n\nWhich roulette bet did you think had the best odds?\n\n#theriggedgame #roulette #houseedge #casino #howtoplay",
+  "youtube_title": "How To Play Roulette: Every Bet Has The Same Catch",
+  "youtube_description": "Ace explains roulette: inside bets on numbers pay 35, 17, 11 or 8 to 1, outside bets pay 2 to 1 or even money. The catch is that every payout is set for 36 pockets on a 37 pocket wheel, so every bet carries the same 2.7% house edge, and even money bets lose when the zero lands.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• New Jersey Administrative Code 13:47-20.32, \"Rules of the game of roulette\"\n• Massachusetts Gaming Commission, \"Roulette\" rules\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Roulette #Shorts"
+ }
+}

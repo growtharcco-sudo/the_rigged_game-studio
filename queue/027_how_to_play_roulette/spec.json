@@ -1,0 +1,896 @@
+{
+ "id": "027_how_to_play_roulette",
+ "episode": "28",
+ "series": "How To Play",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "inside",
+  "outside",
+  "zero",
+  "catch",
+  "house",
+  "edge",
+  "dozen",
+  "column",
+  "even",
+  "money",
+  "corner",
+  "lose",
+  "pocket"
+ ],
+ "phrases": [
+  {
+   "say": "Roulette has ten main kinds of bets, and every one of them loses to the same green pocket.",
+   "cap": "Roulette has ten main|kinds of bets,|and every one of them loses|to the same green pocket.",
+   "pause": 0.45
+  },
+  {
+   "say": "A European wheel has thirty seven pockets: the numbers one to thirty six, and a single zero.",
+   "cap": "A European wheel|has 37 pockets:|the numbers 1 to 36,|and a single zero.",
+   "pause": 0.45
+  },
+  {
+   "say": "Inside bets go on the numbers. One number pays thirty five to one, and two numbers pay seventeen to one.",
+   "cap": "Inside bets go on the numbers.|One number pays 35 to 1,|and two numbers pay 17 to 1.",
+   "pause": 0.45
+  },
+  {
+   "say": "Outside bets cover big groups. A dozen or a column of numbers pays two to one.",
+   "cap": "Outside bets cover big groups.|A dozen or a column|of numbers|pays 2 to 1.",
+   "pause": 0.45
+  },
+  {
+   "say": "Red or black, odd or even, low or high: those all pay even money.",
+   "cap": "Red or black, odd or even,|low or high:|those all pay even money.",
+   "pause": 0.45
+  },
+  {
+   "say": "Here is the catch. Every payout is set as if the zero was not there.",
+   "cap": "Here is the catch.|Every payout is set|as if the zero was not there.",
+   "pause": 0.45
+  },
+  {
+   "say": "Put one chip on all thirty seven numbers. The winner pays thirty five, plus your chip back. That is thirty six.",
+   "cap": "Put one chip|on all 37 numbers.|The winner pays 35,|plus your chip back.|That is 36.",
+   "pause": 0.45
+  },
+  {
+   "say": "That one chip in every thirty seven is a house edge of two point seven percent.",
+   "cap": "That one chip in every 37|is a house edge of 2.7%.",
+   "pause": 0.45
+  },
+  {
+   "say": "Do that sum for any bet on the table, and the edge is exactly the same.",
+   "cap": "Do that sum for any bet|on the table, and the edge|is exactly the same.",
+   "pause": 0.45
+  },
+  {
+   "say": "And when the ball lands on zero, red, black, odd, even, low and high all lose.",
+   "cap": "And when the ball|lands on zero,|red, black, odd, even,|low and high all lose.",
+   "pause": 0.45
+  },
+  {
+   "say": "You can pick any bet on the table. The zero is already on all of them.",
+   "cap": "You can pick any bet on the table.|The zero is already|on all of them.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "teach_wheel",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "wheel_show",
+     "at": -1,
+     "x": 655,
+     "y": 690,
+     "r": 245,
+     "american": false,
+     "zero_at": {
+      "b": 0,
+      "w": 16
+     },
+     "now": true
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "pose_now": true
+    },
+    {
+     "type": "label",
+     "text": "HOW TO PLAY: ROULETTE",
+     "y": 300,
+     "at": -1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_wheel",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "wheel_show",
+     "at": 1,
+     "x": 655,
+     "y": 690,
+     "r": 245,
+     "american": false,
+     "zero_at": {
+      "b": 1,
+      "w": 16
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "1 TO 36 + ZERO = 37",
+     "y": 1135,
+     "at": {
+      "b": 1,
+      "w": 6
+     },
+     "size": 44,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.3,
+     "x": 660
+    },
+    {
+     "type": "label",
+     "text": "EUROPEAN WHEEL",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "1 NUMBER: 35 TO 1",
+     "font": "Inter-Black",
+     "size": 72,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 17,
+      "d": 0.0
+     },
+     "text": "2 NUMBERS: 17 TO 1",
+     "font": "Inter-Black",
+     "size": 72,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "INSIDE BETS",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "DOZEN: 2 TO 1",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 9,
+      "d": 0.0
+     },
+     "text": "COLUMN: 2 TO 1",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "OUTSIDE BETS",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 0,
+      "d": 0.2
+     },
+     "text": "RED OR BLACK",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "PAYS 1 TO 1",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "EVEN MONEY",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_wheel",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "wheel_show",
+     "at": 5,
+     "x": 655,
+     "y": 690,
+     "r": 245,
+     "american": false,
+     "zero_at": {
+      "b": 5,
+      "w": 11
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "PAID AS IF THERE WERE 36",
+     "y": 1135,
+     "at": {
+      "b": 5,
+      "w": 7
+     },
+     "size": 44,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.3,
+     "x": 660
+    },
+    {
+     "type": "label",
+     "text": "THE CATCH",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 1,
+      "d": 0.2
+     },
+     "text": "BET 37 CHIPS",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 17,
+      "d": 0.0
+     },
+     "text": "GET 36 BACK",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "1 CHIP GONE",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 6,
+      "w": 20
+     }
+    },
+    {
+     "type": "label",
+     "text": "BET EVERY NUMBER",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 7,
+     "value": 2.7,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 1,
+     "count_at": {
+      "b": 7,
+      "w": 10
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "HOUSE EDGE"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "1 NUMBER: 2.7%",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "RED: 2.7%",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "SAME EDGE",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 8,
+      "w": 15
+     }
+    },
+    {
+     "type": "label",
+     "text": "EVERY BET",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "teach_wheel",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "wheel_show",
+     "at": 9,
+     "x": 655,
+     "y": 690,
+     "r": 245,
+     "american": false,
+     "ball_at": {
+      "b": 9,
+      "w": 6
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 9,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "OUTSIDE BETS LOSE",
+     "y": 1135,
+     "at": {
+      "b": 9,
+      "w": 15
+     },
+     "size": 44,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.3,
+     "x": 660
+    },
+    {
+     "type": "label",
+     "text": "ZERO LANDS",
+     "y": 300,
+     "at": 9,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 10,
+     "text": "LUCK",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 10,
+      "w": 7
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 9
+     },
+     "text": "ZERO",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 10,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "0",
+  "sub": "EVERY ROULETTE BET, ONE EDGE"
+ },
+ "sources": [
+  {
+   "name": "New Jersey Administrative Code 13:47-20.32, Rules of the game of roulette (payout odds: 35, 17, 11, 8, 5, 2 and 1 to 1)",
+   "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-47-20-32",
+   "fetched": "2026-12-09"
+  },
+  {
+   "name": "Massachusetts Gaming Commission, Roulette rules (same payout table; on a single-zero wheel, red, black, odd, even, 1 to 18 and 19 to 36 wagers are lost when the ball lands on 0)",
+   "url": "https://massgaming.com/wp-content/uploads/RULES-Roulette-2-1-18.pdf",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-09T18:30:00+05:30",
+  "instagram_caption": "Every bet on a roulette table loses to the same green pocket.\n\nInside bets on single numbers pay up to 35 to 1, and outside bets like dozens, red or black pay 2 to 1 or even money. But every payout is set as if the wheel had 36 pockets, when a European wheel has 37. Do the sum for any bet and the house edge is the same 2.7%.\n\nEducation only. Not gambling advice. 18+\n\nWhich roulette bet did you think had the best odds?\n\n#theriggedgame #roulette #houseedge #casino #howtoplay",
+  "youtube_title": "How To Play Roulette: Every Bet Has The Same Catch",
+  "youtube_description": "Ace explains roulette: inside bets on numbers pay 35, 17, 11 or 8 to 1, outside bets pay 2 to 1 or even money. The catch is that every payout is set for 36 pockets on a 37 pocket wheel, so every bet carries the same 2.7% house edge, and even money bets lose when the zero lands.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• New Jersey Administrative Code 13:47-20.32, \"Rules of the game of roulette\"\n• Massachusetts Gaming Commission, \"Roulette\" rules\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Roulette #Shorts"
+ },
+ "math": [
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "ten bet types: straight, split, street, corner, six line, column, dozen, red/black, odd/even, low/high (NJ 13:47-20.32 payout table)"
+  },
+  {
+   "expr": "36 + 1",
+   "expect": 37,
+   "note": "single-zero wheel: 1 to 36 plus 0"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "numbers start at 1; even money 1 to 1"
+  },
+  {
+   "expr": "36",
+   "expect": 36,
+   "note": "highest number; 35 + 1 chip back"
+  },
+  {
+   "expr": "35",
+   "expect": 35,
+   "note": "straight up pays 35 to 1 (NJ, MGC)"
+  },
+  {
+   "expr": "17",
+   "expect": 17,
+   "note": "split pays 17 to 1 (NJ, MGC)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two numbers; dozen and column pay 2 to 1 (NJ, MGC)"
+  },
+  {
+   "expr": "35 + 1",
+   "expect": 36,
+   "note": "win 35 plus your chip back = 36 of 37 chips"
+  },
+  {
+   "expr": "37 - 36",
+   "expect": 1,
+   "note": "one chip lost per 37"
+  },
+  {
+   "expr": "round(100/37, 1)",
+   "expect": 2.7,
+   "note": "house edge 1/37 = 2.70%"
+  },
+  {
+   "expr": "round(-100*(35*1 - 36)/37, 1)",
+   "expect": 2.7,
+   "note": "one number: 1 win x35, 36 lose"
+  },
+  {
+   "expr": "round(-100*(17*2 - 35)/37, 1)",
+   "expect": 2.7,
+   "note": "split"
+  },
+  {
+   "expr": "round(-100*(11*3 - 34)/37, 1)",
+   "expect": 2.7,
+   "note": "street"
+  },
+  {
+   "expr": "round(-100*(8*4 - 33)/37, 1)",
+   "expect": 2.7,
+   "note": "corner"
+  },
+  {
+   "expr": "round(-100*(5*6 - 31)/37, 1)",
+   "expect": 2.7,
+   "note": "six line"
+  },
+  {
+   "expr": "round(-100*(2*12 - 25)/37, 1)",
+   "expect": 2.7,
+   "note": "dozen or column"
+  },
+  {
+   "expr": "round(-100*(1*18 - 19)/37, 1)",
+   "expect": 2.7,
+   "note": "red: 18 win, 19 lose (incl. zero) = 2.7%"
+  },
+  {
+   "expr": "0",
+   "expect": 0,
+   "note": "the zero pocket"
+  }
+ ]
+}
