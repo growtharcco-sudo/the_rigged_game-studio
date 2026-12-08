@@ -45,3 +45,21 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - Indian Poker (Blind Man's Bluff): your card on your forehead.
 - Big O: five card Omaha.
 - Mississippi Stud: a house-banked poker game (show the house edge).
+- Lazy Pineapple (Tahoe): keep all three cards until after the river.
+- Omaha: four hole cards, but you must use exactly two of them.
+- Seven Card Stud: no shared cards, some of yours face up.
+- Five Card Draw: the classic Western saloon game.
+- 2-7 Triple Draw: the worst hand wins and aces count high.
+- Badeucy: half the pot to the best badugi, half to the best 2-7 low.
+- Courchevel: Omaha with five cards and one flop card shown before betting.
+- Irish Poker: four cards, then throw two away after the flop.
+- Baseball: 3s and 9s are wild, a 4 face up buys an extra card.
+- Guts: everyone decides at once whether they are in.
+- Open-Face Chinese Poker: build three hands face up, card by card.
+- Pai Gow Poker: split seven cards into a five and a two card hand (house-banked, show the commission).
+- Three Card Poker: a house-banked game (show the house edge).
+- Let It Ride: you can take back two of your three bets (house-banked).
+- Caribbean Stud: you play only against the dealer (house-banked).
+- Teen Patti: India's three card game (education only, never real-money apps).
+- Double Board Omaha: two boards, the pot is split.
+- Telesina: Italian stud with a shared card.

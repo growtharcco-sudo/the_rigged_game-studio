@@ -109,9 +109,20 @@ the topic, the hero fact and its source, the slot and post time.
 
 ---
 
-## A. Two-day run (about 3 AM IST, every other day): 4 Reels
-Make one Reel per slot in `channel.json` (except `test`) for TODAY and for TOMORROW (4 Reels), soonest `post_at`
-first, steps 1 to 7 for each. Skip any slot that already has a Reel in queue/ (no SKIP file). 4 different topics.
+## A. Daily run (about 3:37 AM IST): 3 Reels for today
+One Reel per slot in `channel.json` (except `test`), for TODAY, soonest `post_at` first, steps 1 to 7 for each.
+Skip any slot that already has a Reel in queue/ for that post_at (no SKIP file) or whose time has passed.
+| Slot | post_at | Series |
+|---|---|---|
+| `morning` | 07:30 | **Weird Poker**: the next open variant in IDEAS.md, on the poker table (template `briefs/025_weird_poker_crazy_pineapple.json`) |
+| `day` | 18:30 | **Casino**: How To Play (Ace teaches), a secret, a myth, a story or history. Not poker. |
+| `evening` | 23:30 | **Weird Poker**: a different variant from the morning one |
+Weird Poker rules: hook = the weird name or the weird rule; teach the rules with ONE real hand played out at the table
+(Max, Leo, You, Ray; Ace deals); a funny turn (a bad discard, a rule that flips the winner, a bluff); players speak
+short lines in their cast voices (5+ words) and react; end on the catch (the rake, or the house edge in a
+house-banked game). Check every hand you show with a Python hand evaluator before you build it.
+Part numbers: count the posted Weird Poker Reels; the cover kicker is "WEIRD POKER #<n>".
+If IDEAS.md runs out of variants, research new real ones (rules from a regulator, Pagat, Wikipedia) and add them.
 Then ONE SendUserMessage listing them:
 "<id>: <topic>, posts <time>. Reply skip <id>, or tell me what to change. No reply = it posts."
 
