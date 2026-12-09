@@ -1,0 +1,276 @@
+{
+ "id": "030_slot_par_myth",
+ "episode": "31",
+ "series": "Casino Myths",
+ "keywords": [
+  "par",
+  "slot",
+  "machine",
+  "keeps",
+  "myth",
+  "feel",
+  "tight",
+  "UNLV",
+  "identical",
+  "Sydney",
+  "months",
+  "cheaper",
+  "moving",
+  "revenues",
+  "pay"
+ ],
+ "beats": [
+  {
+   "say": "Could you tell if a slot machine was set to keep more of your money?",
+   "cap": "Could you tell|if a slot machine was set|to keep more of your money?",
+   "show": {
+    "kind": "teach_card",
+    "header": "CAN YOU TELL?",
+    "pose": "point",
+    "items": [
+     {
+      "text": "SAME SLOT",
+      "size": 110,
+      "word": 0,
+      "delay": 0.0
+     },
+     {
+      "text": "KEEPS MORE?",
+      "size": 100,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Every slot has a par. That is the share of all the money played that it keeps over time.",
+   "cap": "Every slot has a par.|That is the share|of all the money played|that it keeps over time.",
+   "show": {
+    "kind": "teach_card",
+    "header": "EVERY SLOT HAS A PAR",
+    "pose": "present",
+    "items": [
+     {
+      "text": "PAR",
+      "size": 130,
+      "word": 4
+     },
+     {
+      "text": "= WHAT IT KEEPS",
+      "size": 80,
+      "word": 16,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "With a ten percent par, it keeps about ten dollars of every hundred played, on average.",
+   "cap": "With a 10% par,|it keeps about $10|of every $100 played,|on average.",
+   "show": {
+    "kind": "teach_card",
+    "header": "A 10% PAR",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "$100 PLAYED",
+      "size": 100,
+      "word": 11
+     },
+     {
+      "text": "$10 KEPT",
+      "size": 110,
+      "word": 6,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Many players believe they can feel a tight machine. A UNLV professor put that to the test.",
+   "cap": "Many players believe|they can feel a tight machine.|A UNLV professor|put that to the test.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE MYTH",
+    "pose": "point",
+    "items": [
+     {
+      "text": "I CAN FEEL IT",
+      "size": 84,
+      "word": 5
+     }
+    ],
+    "stamp": "TESTED",
+    "stamp_at": {
+     "beat": 0,
+     "word": 16
+    }
+   }
+  },
+  {
+   "say": "Anthony Lucas and his team took identical slot machines in similar spots, and changed only the par.",
+   "cap": "Anthony Lucas and his team|took identical slot machines|in similar spots,|and changed only the par.",
+   "show": {
+    "kind": "title",
+    "big": "UNLV",
+    "tag": "PROFESSOR ANTHONY LUCAS"
+   }
+  },
+  {
+   "say": "At a casino near Sydney, they tracked the pairs every day for nine months.",
+   "cap": "At a casino near Sydney,|they tracked the pairs|every day for 9 months.",
+   "show": {
+    "kind": "counter",
+    "value": 9,
+    "unit": "MONTHS NEAR SYDNEY",
+    "count_at": {
+     "beat": 0,
+     "word": 12
+    },
+    "dur": 1.0,
+    "chips": false
+   }
+  },
+  {
+   "say": "The pars ranged from about eight percent all the way up to almost fifteen percent.",
+   "cap": "The pars ranged|from about 8%|all the way up to|almost 15%.",
+   "show": {
+    "kind": "teach_card",
+    "header": "SAME MACHINE, DIFFERENT PAR",
+    "pose": "present",
+    "items": [
+     {
+      "text": "LOW: 7.98%",
+      "size": 100,
+      "word": 5
+     },
+     {
+      "text": "HIGH: 14.93%",
+      "size": 100,
+      "word": 13,
+      "card": "gold"
+     }
+    ],
+    "stamp": "CAN THEY TELL?",
+    "stamp_at": {
+     "beat": 1,
+     "word": 11
+    }
+   }
+  },
+  {
+   "say": "If players could feel the difference, they would move to the cheaper machines.",
+   "cap": "If players could feel|the difference, they would move|to the cheaper machines."
+  },
+  {
+   "say": "They did not. The study found no sign of players moving away from the high par games.",
+   "cap": "They did not.|The study found no sign|of players moving away|from the high par games.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RESULT",
+    "pose": "point",
+    "items": [
+     {
+      "text": "NOBODY MOVED",
+      "size": 76,
+      "word": 6
+     },
+     {
+      "text": "HOUSE WON MORE",
+      "size": 70,
+      "beat": 1,
+      "word": 3,
+      "card": "gold"
+     }
+    ],
+    "stamp": "MYTH BUSTED",
+    "stamp_at": {
+     "beat": 2,
+     "word": 3
+    }
+   }
+  },
+  {
+   "say": "So the high par machines simply won more money for the casino.",
+   "cap": "So the high par machines|simply won more money|for the casino."
+  },
+  {
+   "say": "In the professor's own words, greater pars produce greater revenues.",
+   "cap": "In the professor's own words,|greater pars|produce greater revenues."
+  },
+  {
+   "say": "You cannot feel the par. You can only pay it.",
+   "cap": "You cannot feel the par.|You can only pay it.",
+   "show": {
+    "kind": "ending",
+    "wrong": "FEEL",
+    "right": "PAY",
+    "strike_at": {
+     "beat": 0,
+     "word": 2
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "CASINO MYTH",
+  "big": "PAR",
+  "sub": "YOU CAN'T FEEL A TIGHT SLOT"
+ },
+ "sources": [
+  {
+   "name": "UNLV News Center, \"Myth-Busting UNLV Study Reveals that Gamblers Can't Detect Slot Machine Payout Percentages\" (July 12, 2019): Anthony Lucas (UNLV) and Katherine Spilde (San Diego State), International Journal of Contemporary Hospitality Management; two identical machines in similar places, only the par varied; locals casino in suburban Sydney, nine months; pars 7.98% to 14.93%; no play migration; high par games had greater T-win; \"greater pars produce greater revenues\"; par = percent of coin-in kept over time, 10% par keeps $10 of every $100",
+   "url": "https://www.unlv.edu/news/release/myth-busting-unlv-study-reveals-gamblers-cant-detect-slot-machine-payout-percentages",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "math": [
+  {
+   "expr": "100 * 0.10",
+   "expect": 10,
+   "note": "10% par keeps $10 of every $100 (UNLV example)"
+  },
+  {
+   "expr": "100",
+   "expect": 100,
+   "note": "$100 played (UNLV example)"
+  },
+  {
+   "expr": "9",
+   "expect": 9,
+   "note": "nine month study (UNLV)"
+  },
+  {
+   "expr": "round(7.98)",
+   "expect": 8,
+   "note": "low par 7.98% = about 8% (UNLV)"
+  },
+  {
+   "expr": "round(14.93)",
+   "expect": 15,
+   "note": "high par 14.93% = almost 15% (UNLV)"
+  },
+  {
+   "expr": "7.98",
+   "expect": 7.98,
+   "note": "low par (UNLV)"
+  },
+  {
+   "expr": "14.93",
+   "expect": 14.93,
+   "note": "high par (UNLV)"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-10T18:30:00+05:30",
+  "instagram_caption": "Could you tell if a slot machine was set to keep more of your money?\n\nA UNLV study put identical slot machines side by side in a casino near Sydney and changed only the par, the share of money each machine keeps. For nine months, players did not move away from the high par games, so those games simply won more for the casino.\n\nEducation only. Not gambling advice. 18+\n\nDid you think you could feel a tight slot machine?\n\n#theriggedgame #slotmachine #casinomyths #houseedge #casino",
+  "youtube_title": "Can You Feel A Tight Slot Machine? A UNLV Study Says No",
+  "youtube_description": "Every slot machine has a par: the share of all the money played that it keeps over time. UNLV professor Anthony Lucas compared identical machines with different pars, from 7.98% to 14.93%, for nine months near Sydney. Players never moved away from the high par games, and those games won more for the casino.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• UNLV News Center, \"Myth-Busting UNLV Study Reveals that Gamblers Can't Detect Slot Machine Payout Percentages\" (2019)\n• Lucas and Spilde, \"Impacts of increased house advantages on reel slots\", International Journal of Contemporary Hospitality Management\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #SlotMachine #Shorts"
+ }
+}

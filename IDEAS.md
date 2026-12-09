@@ -9,6 +9,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - American vs European roulette: what one extra green pocket does to your odds.
 - [used 005_monte_carlo_1913] The gambler's fallacy: Monte Carlo, 1913, black came up 26 times in a row.
 - Why every slot machine has a payback percentage, and who sets it.
+- [used 030_slot_par_myth] Myth: you can feel a tight slot machine (UNLV par study: players did not move away from high par games).
 - [used 016_mit_blackjack_team] The MIT blackjack team: card counting, and why casinos can ask counters to leave.
 - [used 011_martingale_myth] The Martingale "system" (doubling your bet): why table limits break it.
 - [used 018_why_casinos_use_chips] Why casinos use chips: the history and the psychology.
