@@ -1,0 +1,917 @@
+{
+ "id": "031_weird_poker_three_card_poker",
+ "episode": "32",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Three",
+  "Card",
+  "Poker",
+  "dealer",
+  "ante",
+  "play",
+  "fold",
+  "queen",
+  "qualify",
+  "flush",
+  "house",
+  "edge",
+  "count",
+  "counts"
+ ],
+ "phrases": [
+  {
+   "say": "In this casino poker game, the dealer's hand can be too weak to even count.",
+   "cap": "In this casino poker game,|the dealer's hand can be|too weak to even count.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Three Card Poker. Everyone puts out an ante and gets three cards, and so does the dealer.",
+   "cap": "It is called Three Card Poker.|Everyone puts out an ante|and gets 3 cards,|and so does the dealer.",
+   "pause": 0.45
+  },
+  {
+   "say": "After you look, you either fold and lose your ante, or add a play bet of the same size.",
+   "cap": "After you look, you either|fold and lose your ante,|or add a play bet|of the same size.",
+   "pause": 0.45
+  },
+  {
+   "say": "But the dealer only counts with a queen high or better. If not, your ante is paid and your play bet comes back.",
+   "cap": "But the dealer only counts|with a queen high or better.|If not, your ante is paid|and your play bet comes back.",
+   "pause": 0.45
+  },
+  {
+   "say": "Ten, seven, three? I am out of here.",
+   "cap": "Ten, seven, three?|I am out of here.",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "A pair of twos is good enough.",
+   "cap": "A pair of twos|is good enough.",
+   "pause": 0.45,
+   "voice": "am_echo",
+   "who": "leo"
+  },
+  {
+   "say": "Ace, king, nine, all hearts. I play!",
+   "cap": "Ace, king, nine,|all hearts. I play!",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "Ray plays his queen high. Then Ace turns over a jack, an eight and a four.",
+   "cap": "Ray plays his queen high.|Then Ace turns over a jack,|an eight and a four.",
+   "pause": 0.45
+  },
+  {
+   "say": "Jack high. The dealer does not qualify, so every ante is paid one to one, and every play bet just comes back.",
+   "cap": "Jack high.|The dealer does not qualify,|so every ante is paid 1 to 1,|and every play bet|just comes back.",
+   "pause": 0.45
+  },
+  {
+   "say": "My flush gets paid the same as Ray's queen high?",
+   "cap": "My flush gets paid the same|as Ray's queen high?",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "Wait, my ten high would have won too!",
+   "cap": "Wait, my ten high|would have won too!",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "And even with perfect play, this game keeps about three point four percent of every ante.",
+   "cap": "And even with perfect play,|this game keeps about 3.4%|of every ante.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "The dealer's hand did not even count. The house edge always counts.",
+   "cap": "The dealer's hand|did not even count.|The house edge always counts.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "10",
+         "s": "s"
+        },
+        {
+         "r": "7",
+         "s": "d"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "2",
+         "s": "c"
+        },
+        {
+         "r": "2",
+         "s": "d"
+        },
+        {
+         "r": "6",
+         "s": "h"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "9",
+         "s": "h"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "c"
+        },
+        {
+         "r": "5",
+         "s": "d"
+        },
+        {
+         "r": "3",
+         "s": "h"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1
+    },
+    {
+     "type": "label",
+     "text": "THE DEALER'S HAND MAY NOT COUNT",
+     "y": 700,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #7",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "10",
+         "s": "s"
+        },
+        {
+         "r": "7",
+         "s": "d"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "2",
+         "s": "c"
+        },
+        {
+         "r": "2",
+         "s": "d"
+        },
+        {
+         "r": "6",
+         "s": "h"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "9",
+         "s": "h"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "c"
+        },
+        {
+         "r": "5",
+         "s": "d"
+        },
+        {
+         "r": "3",
+         "s": "h"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [],
+     "d0_at": {
+      "b": 1,
+      "w": 12,
+      "d": 0.0
+     },
+     "d1_at": {
+      "b": 1,
+      "w": 12,
+      "d": 0.15
+     },
+     "d2_at": {
+      "b": 1,
+      "w": 12,
+      "d": 0.3
+     },
+     "d3_at": {
+      "b": 1,
+      "w": 12,
+      "d": 0.44999999999999996
+     }
+    },
+    {
+     "type": "label",
+     "text": "YOU VS THE DEALER",
+     "y": 700,
+     "at": {
+      "b": 1,
+      "w": 19
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "THREE CARD POKER",
+     "y": 150,
+     "at": 1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "FOLD",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "OR PLAY = ANTE",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "AFTER YOU LOOK",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "DEALER NEEDS",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 7,
+      "d": 0.0
+     },
+     "text": "QUEEN HIGH",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "OR NO GAME",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 3,
+      "w": 12
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "10",
+         "s": "s"
+        },
+        {
+         "r": "7",
+         "s": "d"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ],
+       "tag": "FOLDED",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I'M OUT.",
+         "hold": 1.6
+        },
+        {
+         "kind": "shock",
+         "text": "I'D HAVE WON?!",
+         "hold": 2.6
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "2",
+         "s": "c"
+        },
+        {
+         "r": "2",
+         "s": "d"
+        },
+        {
+         "r": "6",
+         "s": "h"
+        }
+       ],
+       "tag": "ANTE PAID",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I PLAY.",
+         "hold": 1.6
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "9",
+         "s": "h"
+        }
+       ],
+       "tag": "FLUSH: ANTE PAID",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "FLUSH!",
+         "hold": 1.8
+        },
+        {
+         "kind": "shock",
+         "text": "THE SAME?!",
+         "hold": 2.4
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "c"
+        },
+        {
+         "r": "5",
+         "s": "d"
+        },
+        {
+         "r": "3",
+         "s": "h"
+        }
+       ],
+       "tag": "ANTE PAID",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I PLAY TOO.",
+         "hold": 1.8
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "J",
+       "s": "c"
+      },
+      {
+       "r": "8",
+       "s": "d"
+      },
+      {
+       "r": "4",
+       "s": "s"
+      }
+     ],
+     "r0_0_at": {
+      "b": 4,
+      "w": 0
+     },
+     "r0_1_at": {
+      "b": 10,
+      "w": 0
+     },
+     "d0_at": -1,
+     "o0_at": {
+      "b": 4,
+      "w": 5
+     },
+     "g0_at": {
+      "b": 4,
+      "w": 5
+     },
+     "r1_0_at": {
+      "b": 5,
+      "w": 0
+     },
+     "d1_at": -1,
+     "g1_at": {
+      "b": 8,
+      "w": 11
+     },
+     "r2_0_at": {
+      "b": 6,
+      "w": 5
+     },
+     "r2_1_at": {
+      "b": 9,
+      "w": 0
+     },
+     "d2_at": -1,
+     "g2_at": {
+      "b": 8,
+      "w": 11,
+      "d": 0.15
+     },
+     "r3_0_at": {
+      "b": 7,
+      "w": 0
+     },
+     "d3_at": -1,
+     "g3_at": {
+      "b": 8,
+      "w": 11,
+      "d": 0.3
+     },
+     "b0_at": {
+      "b": 7,
+      "w": 10
+     },
+     "b1_at": {
+      "b": 7,
+      "w": 12
+     },
+     "b2_at": {
+      "b": 7,
+      "w": 15
+     },
+     "dealer_reacts": [
+      {
+       "text": "JACK HIGH. NO GAME!",
+       "hold": 2.4
+      },
+      {
+       "text": "THANK YOU!",
+       "hold": 2.2
+      }
+     ],
+     "dr0_at": {
+      "b": 8,
+      "w": 0
+     },
+     "dr1_at": {
+      "b": 12,
+      "w": 0
+     }
+    },
+    {
+     "type": "label",
+     "text": "HOUSE EDGE: ABOUT 3.4% OF EVERY ANTE",
+     "y": 440,
+     "at": {
+      "b": 11,
+      "w": 9
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ONE REAL HAND",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    },
+    {
+     "type": "sfx",
+     "kind": "scratch",
+     "at": {
+      "b": 9,
+      "w": 0
+     },
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "start": 13,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 13,
+     "text": "HAND",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 13,
+      "w": 6
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 13,
+      "w": 11
+     },
+     "text": "EDGE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 13,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #7",
+  "big": "Q?",
+  "sub": "3 CARD POKER: DEALER MUST QUALIFY"
+ },
+ "sources": [
+  {
+   "name": "Massachusetts Gaming Commission, Three Card Poker rules (ante wager, then a play wager equal to the ante or forfeit the ante; dealer must hold queen high or better; if not, the ante is paid 1 to 1 and the play wager is returned; hand ranks: straight flush, three of a kind, straight, flush, pair)",
+   "url": "https://massgaming.com/wp-content/uploads/Three-Card-Poker-7-26-18.pdf",
+   "fetched": "2026-12-10"
+  },
+  {
+   "name": "Maryland Lottery and Gaming, Three Card Poker Standard Rules v1.4 (\"Dealer Plays with Queen High or Better\"; if lower, pay each Ante Wager and return the Play Wager; Ante Bonus Paytable A: straight flush 5 to 1, three of a kind 4 to 1, straight 1 to 1, paid regardless of the dealer's hand)",
+   "url": "https://www.mdgaming.com/wp-content/uploads/2020/12/Three-Card-Poker-Standard-Rules-Version-1.4.pdf",
+   "fetched": "2026-12-10"
+  },
+  {
+   "name": "House edge about 3.4% of the ante: exact enumeration of all 22,100 player hands against all 18,424 dealer hands with best play and Maryland Paytable A, computed in C for this Reel (-0.03373 per ante)",
+   "url": "https://www.mdgaming.com/wp-content/uploads/2020/12/Three-Card-Poker-Standard-Rules-Version-1.4.pdf",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-10T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 7: Three Card Poker, where the dealer's hand can be too weak to even count.\n\nYou put out an ante, look at three cards, then fold or add a play bet of the same size. The dealer needs a queen high or better. If he misses, every ante is paid 1 to 1 and every play bet just comes back, so your flush is paid the same as a queen high. With perfect play, the game still keeps about 3.4% of every ante.\n\nEducation only. Not gambling advice. 18+\n\nDid you know the dealer has to qualify in Three Card Poker?\n\n#theriggedgame #poker #threecardpoker #houseedge #cardgames",
+  "youtube_title": "Three Card Poker: When The Dealer's Hand Doesn't Count",
+  "youtube_description": "Weird Poker, part 7: Three Card Poker. You play against the dealer, but the dealer needs a queen high or better to qualify. Ace shows jack high, so your flush is paid the same as Ray's queen high, and Max folded a ten high that would have won his ante. With perfect play the house still keeps about 3.4% of every ante.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Massachusetts Gaming Commission, \"Three Card Poker\" rules\n• Maryland Lottery and Gaming, \"Three Card Poker Standard Rules\"\n• House edge: exact calculation from the published rules\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #ThreeCardPoker #Shorts"
+ },
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three cards each (Mass Gaming)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "ante paid 1 to 1 when the dealer does not qualify (Mass Gaming, Maryland); play bet equal to the ante"
+  },
+  {
+   "expr": "round(3.373, 1)",
+   "expect": 3.4,
+   "note": "house edge per ante with best play: exact enumeration 22,100 x 18,424 hands = -0.033730 (C program)"
+  },
+  {
+   "expr": "7",
+   "expect": 7,
+   "note": "Weird Poker part 7; dealer Jc 8d 4s = jack high, below queen, does not qualify; You AhKh9h flush, Leo pair of 2s, Ray queen high, Max 10s7d3c ten high (Python evaluator)"
+  }
+ ]
+}

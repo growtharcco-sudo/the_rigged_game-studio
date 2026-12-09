@@ -58,7 +58,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - Guts: everyone decides at once whether they are in.
 - Open-Face Chinese Poker: build three hands face up, card by card.
 - Pai Gow Poker: split seven cards into a five and a two card hand (house-banked, show the commission).
-- Three Card Poker: a house-banked game (show the house edge).
+- [used 031_weird_poker_three_card_poker] Three Card Poker: a house-banked game (show the house edge).
 - [used 029_weird_poker_let_it_ride] Let It Ride: you can take back two of your three bets (house-banked).
 - Caribbean Stud: you play only against the dealer (house-banked).
 - [used 028_weird_poker_teen_patti] Teen Patti: India's three card game (education only, never real-money apps).
