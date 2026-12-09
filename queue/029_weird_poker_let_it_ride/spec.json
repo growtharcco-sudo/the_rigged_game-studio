@@ -1,0 +1,949 @@
+{
+ "id": "029_weird_poker_let_it_ride",
+ "episode": "30",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Let",
+  "It",
+  "Ride",
+  "take",
+  "back",
+  "bet",
+  "bets",
+  "stays",
+  "price",
+  "list",
+  "dealer",
+  "straight",
+  "queens",
+  "house",
+  "edge"
+ ],
+ "phrases": [
+  {
+   "say": "In this casino poker game, you can take back your bets after you see your cards.",
+   "cap": "In this casino poker game,|you can take back your bets|after you see your cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Let It Ride. You put out three equal bets, and you get three cards.",
+   "cap": "It is called Let It Ride.|You put out 3 equal bets,|and you get 3 cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "After your cards, you may take back one bet, and after the first shared card, another. The third bet always stays.",
+   "cap": "After your cards,|you may take back one bet,|and after the first|shared card, another.|The third bet always stays.",
+   "pause": 0.45
+  },
+  {
+   "say": "There is no dealer hand. Two shared cards finish your hand, and a price list pays from a pair of tens up.",
+   "cap": "There is no dealer hand.|2 shared cards finish your hand,|and a price list pays|from a pair of 10s up.",
+   "pause": 0.45
+  },
+  {
+   "say": "King, four and two? I let it all ride!",
+   "cap": "King, four and two?|I let it all ride!",
+   "pause": 0.45,
+   "voice": "am_echo",
+   "who": "leo"
+  },
+  {
+   "say": "Seven, eight, nine? I am taking one back.",
+   "cap": "Seven, eight, nine?|I am taking one back.",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "Ray takes one back too. The first shared card is a ten.",
+   "cap": "Ray takes one back too.|The first shared card|is a 10.",
+   "pause": 0.45
+  },
+  {
+   "say": "A pair of queens. Let it ride, Ace.",
+   "cap": "A pair of queens.|Let it ride, Ace.",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "You take back your second bet as well. Then the last card is a jack.",
+   "cap": "You take back|your second bet as well.|Then the last card|is a jack.",
+   "pause": 0.45
+  },
+  {
+   "say": "A straight! And I only have one bet left!",
+   "cap": "A straight!|And I only have|one bet left!",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "Your straight pays five to one, but on one bet. Max is paid on three, and Leo loses three.",
+   "cap": "Your straight pays 5 to 1,|but on one bet.|Max is paid on three,|and Leo loses three.",
+   "pause": 0.45
+  },
+  {
+   "say": "And even with perfect play, the price list keeps about three and a half percent of each bet unit.",
+   "cap": "And even with perfect play,|the price list keeps|about 3.5%|of each bet unit.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Let it ride again tomorrow.",
+   "cap": "Thank you, gentlemen.|Let it ride again tomorrow.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "You can take back two bets. The house never takes back its edge.",
+   "cap": "You can take back two bets.|The house never|takes back its edge.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "s"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "K",
+         "s": "c"
+        },
+        {
+         "r": "4",
+         "s": "h"
+        },
+        {
+         "r": "2",
+         "s": "s"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "7",
+         "s": "h"
+        },
+        {
+         "r": "8",
+         "s": "s"
+        },
+        {
+         "r": "9",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "2",
+         "s": "d"
+        },
+        {
+         "r": "6",
+         "s": "c"
+        },
+        {
+         "r": "5",
+         "s": "h"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1
+    },
+    {
+     "type": "label",
+     "text": "TAKE BACK YOUR BETS",
+     "y": 700,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #6",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "s"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "K",
+         "s": "c"
+        },
+        {
+         "r": "4",
+         "s": "h"
+        },
+        {
+         "r": "2",
+         "s": "s"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "7",
+         "s": "h"
+        },
+        {
+         "r": "8",
+         "s": "s"
+        },
+        {
+         "r": "9",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "2",
+         "s": "d"
+        },
+        {
+         "r": "6",
+         "s": "c"
+        },
+        {
+         "r": "5",
+         "s": "h"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [],
+     "d0_at": {
+      "b": 1,
+      "w": 15,
+      "d": 0.0
+     },
+     "d1_at": {
+      "b": 1,
+      "w": 15,
+      "d": 0.15
+     },
+     "d2_at": {
+      "b": 1,
+      "w": 15,
+      "d": 0.3
+     },
+     "d3_at": {
+      "b": 1,
+      "w": 15,
+      "d": 0.44999999999999996
+     }
+    },
+    {
+     "type": "label",
+     "text": "3 EQUAL BETS, 3 CARDS",
+     "y": 700,
+     "at": {
+      "b": 1,
+      "w": 10
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "LET IT RIDE",
+     "y": 150,
+     "at": 1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "TAKE BACK BET 1",
+     "font": "Inter-Black",
+     "size": 70,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 15,
+      "d": 0.0
+     },
+     "text": "TAKE BACK BET 2",
+     "font": "Inter-Black",
+     "size": 70,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "BET 3 STAYS",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 2,
+      "w": 20
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "NO DEALER HAND",
+     "font": "Inter-Black",
+     "size": 70,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 20,
+      "d": 0.0
+     },
+     "text": "PAIR OF 10s+",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE PRICE LIST",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "s"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ],
+       "tag": "PAID x3",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "QUEENS!",
+         "hold": 1.8
+        },
+        {
+         "kind": "cheer",
+         "text": "ALL THREE!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "K",
+         "s": "c"
+        },
+        {
+         "r": "4",
+         "s": "h"
+        },
+        {
+         "r": "2",
+         "s": "s"
+        }
+       ],
+       "tag": "LOSES 3",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "LET IT RIDE!",
+         "hold": 2.2
+        },
+        {
+         "kind": "shock",
+         "text": "ALL THREE?!",
+         "hold": 2.4
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "7",
+         "s": "h"
+        },
+        {
+         "r": "8",
+         "s": "s"
+        },
+        {
+         "r": "9",
+         "s": "d"
+        }
+       ],
+       "tag": "STRAIGHT x1",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "ONE BACK.",
+         "hold": 1.6
+        },
+        {
+         "kind": "say",
+         "text": "ANOTHER BACK.",
+         "hold": 1.8
+        },
+        {
+         "kind": "shock",
+         "text": "?!",
+         "hold": 1.6
+        },
+        {
+         "kind": "say",
+         "text": "ONLY ONE BET!?",
+         "hold": 2.4
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "2",
+         "s": "d"
+        },
+        {
+         "r": "6",
+         "s": "c"
+        },
+        {
+         "r": "5",
+         "s": "h"
+        }
+       ],
+       "tag": "LOSES 1",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "ME TOO.",
+         "hold": 1.6
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "10",
+       "s": "c"
+      },
+      {
+       "r": "J",
+       "s": "h"
+      }
+     ],
+     "r0_0_at": {
+      "b": 7,
+      "w": 0
+     },
+     "r0_1_at": {
+      "b": 10,
+      "w": 10,
+      "d": 0.3
+     },
+     "d0_at": -1,
+     "w0_at": {
+      "b": 10,
+      "w": 10
+     },
+     "g0_at": {
+      "b": 10,
+      "w": 10
+     },
+     "r1_0_at": {
+      "b": 4,
+      "w": 0
+     },
+     "r1_1_at": {
+      "b": 10,
+      "w": 16,
+      "d": 0.3
+     },
+     "d1_at": -1,
+     "g1_at": {
+      "b": 10,
+      "w": 16
+     },
+     "r2_0_at": {
+      "b": 5,
+      "w": 3
+     },
+     "r2_1_at": {
+      "b": 8,
+      "w": 4
+     },
+     "r2_2_at": {
+      "b": 9,
+      "w": 1,
+      "d": 0.1
+     },
+     "r2_3_at": {
+      "b": 10,
+      "w": 3
+     },
+     "d2_at": -1,
+     "g2_at": {
+      "b": 9,
+      "w": 1
+     },
+     "r3_0_at": {
+      "b": 6,
+      "w": 0
+     },
+     "d3_at": -1,
+     "g3_at": {
+      "b": 10,
+      "w": 16,
+      "d": 0.6
+     },
+     "b0_at": {
+      "b": 6,
+      "w": 11
+     },
+     "b1_at": {
+      "b": 8,
+      "w": 14
+     },
+     "dealer_reacts": [
+      {
+       "text": "THANK YOU!",
+       "hold": 2.4
+      }
+     ],
+     "dr0_at": {
+      "b": 12,
+      "w": 0
+     }
+    },
+    {
+     "type": "label",
+     "text": "HOUSE EDGE: ABOUT 3.5%",
+     "y": 440,
+     "at": {
+      "b": 11,
+      "w": 10
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ONE REAL HAND",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    },
+    {
+     "type": "sfx",
+     "kind": "scratch",
+     "at": {
+      "b": 9,
+      "w": 0
+     },
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "start": 13,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 13,
+     "text": "LUCK",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 13,
+      "w": 5
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 13,
+      "w": 12
+     },
+     "text": "EDGE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 13,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #6",
+  "big": "RIDE",
+  "sub": "LET IT RIDE: TAKE YOUR BETS BACK"
+ },
+ "sources": [
+  {
+   "name": "Maryland Lottery and Gaming, Let It Ride Poker Standard Rules (three equal, separate wagers; Bet Number 1 and Bet Number 2 may be withdrawn; community cards; each player's highest five-card hand)",
+   "url": "https://mdgaming.com/wp-content/uploads/Let-It-Ride-Poker-Standard-Rules-Final.pdf",
+   "fetched": "2026-12-10"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:47-20.27, Rules of the game of let it ride (three equal bets; pay table: pair of 10s or better 1 to 1, straight 5 to 1; below a pair of tens loses)",
+   "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-47-20-27",
+   "fetched": "2026-12-10"
+  },
+  {
+   "name": "Pagat, Let It Ride (three equal stakes; three cards each and two face down; withdraw one stake after your cards and one after the first shared card)",
+   "url": "https://www.pagat.com/banking/letitride.html",
+   "fetched": "2026-12-10"
+  },
+  {
+   "name": "Wikipedia, Let It Ride (card game) (standard pay table and optimal strategy: house edge 3.51%); confirmed by exact enumeration in C for this Reel (-0.035057 per bet unit)",
+   "url": "https://en.wikipedia.org/wiki/Let_It_Ride_(card_game)",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-10T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 6: Let It Ride, the casino poker game where you can take back your bets after you see your cards.\n\nYou put out three equal bets and get three cards. You may take back one bet after your cards and another after the first shared card, but the third bet always stays. There is no dealer hand: you are paid from a price list, and you need at least a pair of tens. Even with perfect play, the house keeps about 3.5% of each bet unit.\n\nEducation only. Not gambling advice. 18+\n\nWould you have taken back your bets with seven, eight, nine?\n\n#theriggedgame #poker #letitride #houseedge #cardgames",
+  "youtube_title": "Let It Ride: The Poker Game Where You Take Your Bets Back",
+  "youtube_description": "Weird Poker, part 6: Let It Ride. Three equal bets, three cards, two shared cards, and you can take back two of your bets along the way. You take back two and then hit a straight, Max rides his queens, and Leo loses all three bets. With perfect play the house still keeps about 3.5% of each bet unit.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Maryland Lottery and Gaming, \"Let It Ride Poker Standard Rules\"\n• New Jersey Administrative Code 13:47-20.27, \"Rules of the game of let it ride\"\n• Pagat, \"Let It Ride\"\n• Wikipedia, \"Let It Ride (card game)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #LetItRide #Shorts"
+ },
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three equal bets, three cards each (Pagat, NJ)"
+  },
+  {
+   "expr": "3 - 1",
+   "expect": 2,
+   "note": "two shared cards; two bets can be taken back (Maryland, Pagat)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "pair of 10s or better pays (NJ pay table)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "pair of 10s or better pays 1 to 1 (NJ); You keep one bet"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "straight pays 5 to 1 (NJ); You 7h8s9d + 10c Jh = straight 7 to J (Python evaluator); Max QsQd3c = pair of queens; Leo and Ray high card"
+  },
+  {
+   "expr": "round(3.5057, 1)",
+   "expect": 3.5,
+   "note": "house edge per bet unit with best play: exact enumeration of all 2,598,960 hands = -0.035057 (C program); Wikipedia 3.51%"
+  },
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "Weird Poker part 6 (5 posted before)"
+  }
+ ]
+}
