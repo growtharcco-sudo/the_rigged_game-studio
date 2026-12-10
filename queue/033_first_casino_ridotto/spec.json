@@ -1,0 +1,831 @@
+{
+ "id": "033_first_casino_ridotto",
+ "episode": "34",
+ "series": "Casino History",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Ridotto",
+  "Venice",
+  "casino",
+  "government",
+  "masks",
+  "nobles",
+  "biribi",
+  "house",
+  "fair",
+  "closed"
+ ],
+ "phrases": [
+  {
+   "say": "In sixteen thirty eight, Venice opened what many call the world's first casino.",
+   "cap": "In 1638, Venice opened|what many call|the world's first casino.",
+   "pause": 0.45
+  },
+  {
+   "say": "It was called the Ridotto, and it was owned by the government of Venice.",
+   "cap": "It was called the Ridotto,|and it was owned|by the government|of Venice.",
+   "pause": 0.45
+  },
+  {
+   "say": "The Great Council opened it for the spring carnival, in a wing of a palace.",
+   "cap": "The Great Council opened it|for the spring carnival,|in a wing of a palace.",
+   "pause": 0.45
+  },
+  {
+   "say": "Anyone could walk in, but players had to wear masks and three cornered hats.",
+   "cap": "Anyone could walk in,|but players had to wear masks|and three cornered hats.",
+   "pause": 0.45
+  },
+  {
+   "say": "With the high stakes and the dress code, only nobles could really afford to play.",
+   "cap": "With the high stakes|and the dress code, only nobles|could really afford to play.",
+   "pause": 0.45
+  },
+  {
+   "say": "One of its games was biribi. You bet on one of seventy possible outcomes.",
+   "cap": "One of its games was biribi.|You bet on one|of 70 possible outcomes.",
+   "pause": 0.45
+  },
+  {
+   "say": "If you won, you collected sixty four times your bet. A fair game would pay seventy.",
+   "cap": "If you won, you collected|64 times your bet.|A fair game would pay 70.",
+   "pause": 0.45
+  },
+  {
+   "say": "So over time, the house kept about eight point six percent of every bet.",
+   "cap": "So over time, the house kept|about 8.6%|of every bet.",
+   "pause": 0.45
+  },
+  {
+   "say": "In seventeen seventy four, a reformer named Giorgio Pisani moved to close it, to protect piety and moderate behavior.",
+   "cap": "In 1774, a reformer|named Giorgio Pisani|moved to close it, to protect|piety and|moderate behavior.",
+   "pause": 0.45
+  },
+  {
+   "say": "His motion passed by an overwhelming majority, and the Ridotto shut its doors that same year.",
+   "cap": "His motion passed|by an overwhelming|majority,|and the Ridotto shut its doors|that same year.",
+   "pause": 0.45
+  },
+  {
+   "say": "The first casino lasted one hundred and thirty six years.",
+   "cap": "The first casino lasted|136 years.",
+   "pause": 0.45
+  },
+  {
+   "say": "The masks are gone. Paying you less than the fair price never went anywhere.",
+   "cap": "The masks are gone.|Paying you less|than the fair price|never went anywhere.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "1638",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "VENICE",
+     "y": 520,
+     "at": -1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "RIDOTTO",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 8,
+      "d": 0.0
+     },
+     "text": "STATE OWNED",
+     "font": "Inter-Black",
+     "size": 82,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "IL RIDOTTO",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "GREAT COUNCIL",
+     "font": "Inter-Black",
+     "size": 74,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 8,
+      "d": 0.0
+     },
+     "text": "CARNIVAL",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "OPENING NIGHT",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 9,
+      "d": 0.2
+     },
+     "text": "MASKS ON",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "3 CORNER HATS",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE DRESS CODE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "HIGH STAKES",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 9,
+      "d": 0.0
+     },
+     "text": "NOBLES",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "WHO PLAYED",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "BIRIBI",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "1 IN 70",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "A GAME CALLED BIRIBI",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "PAID: 64x",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 15,
+      "d": 0.0
+     },
+     "text": "FAIR: 70x",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "SHORT PAID",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 6,
+      "w": 15
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE PAYOUT",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 7,
+     "value": 8.6,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 1,
+     "count_at": {
+      "b": 7,
+      "w": 7
+     },
+     "dur": 1.2,
+     "chips": false,
+     "unit": "KEPT BY THE HOUSE"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": 8,
+     "text": "1774",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "GIORGIO PISANI",
+     "y": 520,
+     "at": 8,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 9,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "PASSED",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 760,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "CLOSED",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 9,
+      "w": 10
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE VOTE",
+     "y": 300,
+     "at": 9,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 10,
+     "value": 136,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0,
+     "count_at": {
+      "b": 10,
+      "w": 4
+     },
+     "dur": 1.2,
+     "chips": false,
+     "unit": "YEARS: 1638 TO 1774"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 11,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 11,
+     "text": "MASKS",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 11,
+      "w": 1
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 11,
+      "w": 9
+     },
+     "text": "EDGE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 11,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "THE FIRST CASINO",
+  "big": "1638",
+  "sub": "VENICE, MASKS REQUIRED"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, Ridotto: the Great Council of Venice opened its Ridotto in 1638 for the Spring Carnival; converted into a government-owned gambling-house in a wing of Palazzo Dandolo; open to the public by charter but with high stakes and a formal dress code only nobles could afford to play; players had to wear three-cornered hats and masks; biribi had 70 possible outcomes and a winner collected 64 times the bet (8.6% vigorish); in 1774 Giorgio Pisani proposed closing it to preserve piety, sound discipline and moderate behavior; the motion passed by an overwhelming majority and it closed the same year",
+   "url": "https://en.wikipedia.org/wiki/Ridotto",
+   "fetched": "2026-12-11"
+  },
+  {
+   "name": "Far & Wide (via AOL), The World's First Casino Was Established in Venice, Italy: in 1638 the city officially opened what is widely regarded as the world's first casino, a state-sanctioned venue with enforced dress codes",
+   "url": "https://www.aol.com/articles/world-first-casino-established-venice-180453231.html",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-11T18:30:00+05:30",
+  "instagram_caption": "In 1638, Venice opened what many call the world's first casino, and the government owned it.\n\nThe Ridotto required masks and three cornered hats, and its game biribi paid 64 times your bet on a 1 in 70 chance, so the house kept about 8.6% of every bet. In 1774 a reformer's motion closed it after 136 years.\n\nEducation only. Not gambling advice. 18+\n\nShould a government ever own a casino?\n\n#theriggedgame #casinohistory #venice #gamblinghistory #houseedge",
+  "youtube_title": "The World's First Casino: Venice, 1638, Masks Required",
+  "youtube_description": "In 1638 the Great Council of Venice opened the Ridotto, a government-owned gambling house where players wore masks and three cornered hats. Its game biribi paid 64 times your bet on a 1 in 70 chance, so the house kept about 8.6%. In 1774 Giorgio Pisani's motion closed it after 136 years.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Ridotto\"\n• Far & Wide, \"The World's First Casino Was Established in Venice, Italy\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #CasinoHistory #Shorts"
+ },
+ "math": [
+  {
+   "expr": "1638",
+   "expect": 1638,
+   "note": "Ridotto opened (Wikipedia; Far & Wide)"
+  },
+  {
+   "expr": "70",
+   "expect": 70,
+   "note": "biribi outcomes (Wikipedia)"
+  },
+  {
+   "expr": "64",
+   "expect": 64,
+   "note": "biribi winner collected 64 times the bet (Wikipedia)"
+  },
+  {
+   "expr": "round((1-64/70)*100,1)",
+   "expect": 8.6,
+   "note": "house keeps 6 of every 70 units: 8.6% (matches Wikipedia's 8.6% vigorish)"
+  },
+  {
+   "expr": "1774",
+   "expect": 1774,
+   "note": "Pisani motion and closure (Wikipedia)"
+  },
+  {
+   "expr": "1774-1638",
+   "expect": 136,
+   "note": "years open"
+  }
+ ]
+}
