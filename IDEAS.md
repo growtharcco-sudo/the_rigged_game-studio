@@ -47,7 +47,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - Indian Poker (Blind Man's Bluff): your card on your forehead.
 - Big O: five card Omaha.
 - [used 026_weird_poker_mississippi_stud] Mississippi Stud: a house-banked poker game (show the house edge).
-- Lazy Pineapple (Tahoe): keep all three cards until after the river.
+- [used 034_weird_poker_lazy_pineapple] Lazy Pineapple (Tahoe): keep all three cards until after the river.
 - Omaha: four hole cards, but you must use exactly two of them.
 - Seven Card Stud: no shared cards, some of yours face up.
 - Five Card Draw: the classic Western saloon game.

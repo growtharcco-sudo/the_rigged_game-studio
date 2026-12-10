@@ -1,0 +1,671 @@
+{
+ "id": "034_weird_poker_lazy_pineapple",
+ "episode": "35",
+ "series": "Weird Poker",
+ "keywords": [
+  "Lazy",
+  "Pineapple",
+  "sevens",
+  "pair",
+  "nines",
+  "rake",
+  "house",
+  "throw",
+  "cut"
+ ],
+ "beats": [
+  {
+   "say": "You get dealt three sevens, and in this poker game, they are only worth a pair.",
+   "cap": "You get dealt three sevens,|and in this poker game,|they are only worth a pair.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #9",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "3",
+        "s": "c"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "8",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "s"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "d"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "you": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "9",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "c"
+       },
+       {
+        "r": "5",
+        "s": "d"
+       }
+      ],
+      "up": true
+     }
+    ],
+    "pot_at": "start",
+    "note": "777 = ONE PAIR?",
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Lazy Pineapple. It plays like Texas Holdem, but everyone gets three cards.",
+   "cap": "It is called Lazy Pineapple.|It plays like Texas Hold'em,|but everyone gets 3 cards.",
+   "show": {
+    "kind": "table",
+    "header": "LAZY PINEAPPLE",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "3",
+        "s": "c"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 13,
+       "delay": 0.0
+      }
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "8",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "s"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 13,
+       "delay": 0.15
+      }
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "d"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "you": true,
+      "deal_at": {
+       "beat": 0,
+       "word": 13,
+       "delay": 0.3
+      }
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "9",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "c"
+       },
+       {
+        "r": "5",
+        "s": "d"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 13,
+       "delay": 0.45
+      }
+     }
+    ],
+    "pot_at": {
+     "beat": 0,
+     "word": 10
+    },
+    "note": "3 CARDS EACH",
+    "note_at": {
+     "beat": 0,
+     "word": 14
+    }
+   }
+  },
+  {
+   "say": "The lazy part is that you keep all three cards through every round of betting.",
+   "cap": "The lazy part is that|you keep all 3 cards|through every round of betting.",
+   "show": {
+    "kind": "teach_card",
+    "header": "WHY LAZY?",
+    "pose": "present",
+    "items": [
+     {
+      "text": "KEEP ALL 3",
+      "size": 110,
+      "word": 6
+     },
+     {
+      "text": "EVERY ROUND",
+      "size": 96,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Only when all the betting is done does everyone throw one card away.",
+   "cap": "Only when all the betting is done|does everyone throw|one card away.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "BETTING DONE",
+      "size": 80,
+      "word": 4
+     },
+     {
+      "text": "THROW 1",
+      "size": 110,
+      "word": 9,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "who": "you",
+   "say": "Three sevens! I am never folding this hand.",
+   "cap": "Three sevens!|I am never folding this hand.",
+   "show": {
+    "kind": "table",
+    "header": "ONE REAL HAND",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "3",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "discard": 2,
+      "discard_at": {
+       "beat": 4,
+       "word": 8
+      },
+      "tag": "PAIR OF KINGS",
+      "tag_at": {
+       "beat": 6,
+       "word": 4
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 9
+        },
+        "kind": "cheer",
+        "text": "MY KING!",
+        "hold": 1.8
+       },
+       {
+        "at": {
+         "beat": 6,
+         "word": 15
+        },
+        "kind": "shock",
+        "text": "NINES?!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "8",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "s"
+       }
+      ],
+      "up": true,
+      "fold_at": {
+       "beat": 1,
+       "word": 5
+      },
+      "tag": "FOLDED",
+      "tag_at": {
+       "beat": 1,
+       "word": 5
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "I'M OUT.",
+        "hold": 1.6
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "d"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "you": true,
+      "discard": 2,
+      "discard_at": {
+       "beat": 5,
+       "word": 6
+      },
+      "tag": "PAIR OF 7s",
+      "tag_at": {
+       "beat": 6,
+       "word": 10
+      },
+      "tag_bg": "rust",
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "THREE 7s!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 3,
+         "word": 8
+        },
+        "kind": "shock",
+        "text": "NO SEVEN?!",
+        "hold": 2.2
+       },
+       {
+        "at": {
+         "beat": 5,
+         "word": 0
+        },
+        "kind": "shock",
+        "text": "MY SEVEN!",
+        "hold": 2.4
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "9",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "c"
+       },
+       {
+        "r": "5",
+        "s": "d"
+       }
+      ],
+      "up": true,
+      "discard": 2,
+      "discard_at": {
+       "beat": 4,
+       "word": 9,
+       "delay": 0.3
+      },
+      "tag": "THREE 9s",
+      "tag_at": {
+       "beat": 6,
+       "word": 14
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 6,
+       "word": 17
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 7,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "LUCKY ME!",
+        "hold": 2.2
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "s",
+      "at": {
+       "beat": 2,
+       "word": 3
+      }
+     },
+     {
+      "r": "9",
+      "s": "d",
+      "at": {
+       "beat": 2,
+       "word": 4
+      }
+     },
+     {
+      "r": "4",
+      "s": "c",
+      "at": {
+       "beat": 2,
+       "word": 5
+      }
+     },
+     {
+      "r": "2",
+      "s": "h",
+      "at": {
+       "beat": 3,
+       "word": 2
+      }
+     },
+     {
+      "r": "J",
+      "s": "s",
+      "at": {
+       "beat": 3,
+       "word": 5
+      }
+     }
+    ],
+    "pot_at": "start",
+    "rake_at": {
+     "beat": 8,
+     "word": 8
+    },
+    "note": "NEW JERSEY: RAKE UP TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 8,
+     "word": 14
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 4,
+       "word": 0
+      },
+      "text": "EVERYONE, THROW ONE!",
+      "hold": 2.4
+     },
+     {
+      "at": {
+       "beat": 9,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.2
+     }
+    ],
+    "sfx": [
+     {
+      "beat": 5,
+      "word": 0,
+      "kind": "scratch"
+     }
+    ]
+   }
+  },
+  {
+   "who": "leo",
+   "say": "Eight, six, three? I am out.",
+   "cap": "Eight, six, three?|I am out."
+  },
+  {
+   "say": "The flop is king, nine, four. Max likes his king, and Ray quietly likes his nines.",
+   "cap": "The flop is king, nine, four.|Max likes his king,|and Ray quietly likes his nines."
+  },
+  {
+   "say": "Then a two, and a jack. There is no seven on the board.",
+   "cap": "Then a two, and a jack.|There is no seven on the board."
+  },
+  {
+   "say": "The betting is done, so now everyone must throw one card away.",
+   "cap": "The betting is done,|so now everyone must|throw one card away."
+  },
+  {
+   "who": "you",
+   "say": "Wait, I have to throw away a seven?",
+   "cap": "Wait, I have to|throw away a seven?"
+  },
+  {
+   "say": "Max has a pair of kings. You have a pair of sevens. Ray has three nines and wins the pot.",
+   "cap": "Max has a pair of kings.|You have a pair of sevens.|Ray has three nines|and wins the pot."
+  },
+  {
+   "who": "ray",
+   "say": "My nines found a friend. Lucky me.",
+   "cap": "My nines found a friend.|Lucky me."
+  },
+  {
+   "say": "The house plays no hand. It takes a cut of the pot, the rake, up to ten percent in New Jersey.",
+   "cap": "The house plays no hand.|It takes a cut of the pot,|the rake, up to 10%|in New Jersey."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. See you tomorrow night.",
+   "cap": "Thank you, gentlemen.|See you tomorrow night.",
+   "pause": 0.35
+  },
+  {
+   "say": "Three sevens made only a pair. The rake got paid anyway.",
+   "cap": "Three sevens made only a pair.|The rake got paid anyway.",
+   "show": {
+    "kind": "ending",
+    "wrong": "SEVENS",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 1
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 7
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #9",
+  "big": "777",
+  "sub": "LAZY PINEAPPLE: ONLY A PAIR"
+ },
+ "sources": [
+  {
+   "name": "GameRules, Pineapple: players start with three hole cards instead of two; Lazy Pineapple or Tahoe Pineapple, where players do not have to discard until the betting is all done",
+   "url": "https://gamerules.com/rules/pineapple-card-game/",
+   "fetched": "2026-12-11"
+  },
+  {
+   "name": "New Jersey proposed rule N.J.A.C. 13:69F-14.10(k): Pineapple and Crazy Pineapple are variations of hold 'em with three hole cards and one discard",
+   "url": "https://nj.gov/oag/ge/docs/TempRegs/pineappletext.pdf",
+   "fetched": "2026-12-11"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three hole cards (GameRules); three sevens"
+  },
+  {
+   "expr": "3-1",
+   "expect": 2,
+   "note": "throw one away after the betting, keep two (GameRules)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "9",
+   "expect": 9,
+   "note": "Weird Poker part 9; board Ks 9d 4c 2h Js; Ray 9h9c (5d out) = three nines wins; Max AhKd (3c out) = pair of kings; You 7h7d (7c out) = pair of sevens; Leo 8d6c3s folded (Python evaluator, best two of three)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-11T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 9: Lazy Pineapple, where three sevens can be worth only a pair.\n\nIt plays like Texas Hold'em, but everyone gets three cards and keeps all three until the betting is done. Then everyone throws one away, so you can never use all three. And the house plays no hand at all: it takes a cut of the pot called the rake.\n\nEducation only. Not gambling advice. 18+\n\nWhich seven would you have thrown away?\n\n#theriggedgame #poker #lazypineapple #cardgames #pokervariants",
+  "youtube_title": "Lazy Pineapple: Three Sevens Worth Only A Pair",
+  "youtube_description": "Weird Poker, part 9: Lazy Pineapple. Everyone gets three cards and keeps them through every round of betting, then throws one away. You hold three sevens, but no seven hits the board, so you end with a pair while Ray's nines become three of a kind. The house plays no hand and takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n\u2022 GameRules, \"Pineapple\"\n\u2022 New Jersey Division of Gaming Enforcement, Pineapple rule proposal\n\u2022 New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #LazyPineapple #Shorts"
+ }
+}
