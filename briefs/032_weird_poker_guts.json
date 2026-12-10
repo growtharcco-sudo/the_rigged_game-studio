@@ -1,0 +1,649 @@
+{
+ "id": "032_weird_poker_guts",
+ "episode": "33",
+ "series": "Weird Poker",
+ "keywords": [
+  "Guts",
+  "pot",
+  "in",
+  "out",
+  "fist",
+  "rake",
+  "house",
+  "straight",
+  "kind",
+  "cut"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, if you stay in and lose, you pay the whole pot.",
+   "cap": "In this poker game,|if you stay in and lose,|you pay the whole pot.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #8",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       },
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "4",
+        "s": "c"
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "up": true,
+      "cards": [
+       {
+        "r": "J",
+        "s": "h"
+       },
+       {
+        "r": "8",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "d"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "up": true,
+      "cards": [
+       {
+        "r": "5",
+        "s": "h"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "7",
+        "s": "d"
+       }
+      ],
+      "you": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "up": true,
+      "cards": [
+       {
+        "r": "2",
+        "s": "c"
+       },
+       {
+        "r": "2",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "s"
+       }
+      ]
+     }
+    ],
+    "pot_at": "start",
+    "note": "LOSE = PAY THE WHOLE POT",
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Guts. Everyone antes one chip, and Ace deals three cards each.",
+   "cap": "It is called Guts.|Everyone antes one chip,|and Ace deals 3 cards each.",
+   "show": {
+    "kind": "table",
+    "header": "GUTS",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       },
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "4",
+        "s": "c"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 10,
+       "delay": 0.0
+      }
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "up": true,
+      "cards": [
+       {
+        "r": "J",
+        "s": "h"
+       },
+       {
+        "r": "8",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "d"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 10,
+       "delay": 0.15
+      }
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "up": true,
+      "cards": [
+       {
+        "r": "5",
+        "s": "h"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "7",
+        "s": "d"
+       }
+      ],
+      "you": true,
+      "deal_at": {
+       "beat": 0,
+       "word": 10,
+       "delay": 0.3
+      }
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "up": true,
+      "cards": [
+       {
+        "r": "2",
+        "s": "c"
+       },
+       {
+        "r": "2",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "s"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 10,
+       "delay": 0.45
+      }
+     }
+    ],
+    "pot_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "note": "3 CARDS EACH",
+    "note_at": {
+     "beat": 0,
+     "word": 12
+    }
+   }
+  },
+  {
+   "say": "Then everyone decides at once, in or out, with a chip hidden in a fist.",
+   "cap": "Then everyone decides at once,|in or out, with a chip|hidden in a fist.",
+   "show": {
+    "kind": "teach_card",
+    "header": "IN OR OUT?",
+    "pose": "present",
+    "items": [
+     {
+      "text": "IN OR OUT",
+      "size": 110,
+      "word": 5
+     },
+     {
+      "text": "ALL AT ONCE",
+      "size": 96,
+      "word": 3,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The best hand takes the pot. Everyone else who stayed in pays the whole pot again.",
+   "cap": "The best hand takes the pot.|Everyone else who stayed in|pays the whole pot again.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "BEST HAND",
+      "size": 110,
+      "word": 2
+     },
+     {
+      "text": "LOSERS PAY",
+      "size": 110,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In most games, three of a kind ranks highest, even above a straight flush.",
+   "cap": "In most games, 3 of a kind|ranks highest, even above|a straight flush.",
+   "show": {
+    "kind": "teach_card",
+    "header": "3 CARD RANKS",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "3 OF A KIND",
+      "size": 100,
+      "word": 3
+     },
+     {
+      "text": "BEATS ALL",
+      "size": 100,
+      "word": 7,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "who": "max",
+   "say": "A pair of kings? I am in, obviously.",
+   "cap": "A pair of kings?|I am in, obviously.",
+   "show": {
+    "kind": "table",
+    "header": "ONE REAL HAND",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       },
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "4",
+        "s": "c"
+       }
+      ],
+      "tag": "PAIR OF KINGS",
+      "tag_at": {
+       "beat": 4,
+       "word": 7
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "I'M IN.",
+        "hold": 1.6
+       },
+       {
+        "at": {
+         "beat": 5,
+         "word": 0
+        },
+        "kind": "shock",
+        "text": "FOUR CHIPS?!",
+        "hold": 2.4
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "up": true,
+      "cards": [
+       {
+        "r": "J",
+        "s": "h"
+       },
+       {
+        "r": "8",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "d"
+       }
+      ],
+      "fold_at": {
+       "beat": 1,
+       "word": 5
+      },
+      "tag": "OUT",
+      "tag_at": {
+       "beat": 1,
+       "word": 5
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "I'M OUT.",
+        "hold": 1.6
+       },
+       {
+        "at": {
+         "beat": 4,
+         "word": 9
+        },
+        "kind": "cheer",
+        "text": "PHEW!",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "up": true,
+      "cards": [
+       {
+        "r": "5",
+        "s": "h"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "7",
+        "s": "d"
+       }
+      ],
+      "you": true,
+      "tag": "STRAIGHT",
+      "tag_at": {
+       "beat": 4,
+       "word": 6
+      },
+      "tag_bg": "rust",
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 4
+        },
+        "kind": "cheer",
+        "text": "STRAIGHT!",
+        "hold": 1.8
+       },
+       {
+        "at": {
+         "beat": 4,
+         "word": 3
+        },
+        "kind": "shock",
+        "text": "THREE 2s?!",
+        "hold": 2.4
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "up": true,
+      "cards": [
+       {
+        "r": "2",
+        "s": "c"
+       },
+       {
+        "r": "2",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "s"
+       }
+      ],
+      "tag": "THREE 2s",
+      "tag_at": {
+       "beat": 3,
+       "word": 11
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 4,
+       "word": 10
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 3,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "I'M IN.",
+        "hold": 1.6
+       },
+       {
+        "at": {
+         "beat": 4,
+         "word": 11
+        },
+        "kind": "cheer",
+        "text": "MY POT!",
+        "hold": 2.2
+       }
+      ]
+     }
+    ],
+    "pot_at": "start",
+    "rake_at": {
+     "beat": 7,
+     "word": 9
+    },
+    "note": "NEW JERSEY: RAKE UP TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 7,
+     "word": 15
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 6,
+       "word": 0
+      },
+      "text": "NEXT POT: 8 CHIPS!",
+      "hold": 2.4
+     },
+     {
+      "at": {
+       "beat": 8,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.2
+     }
+    ],
+    "sfx": [
+     {
+      "beat": 5,
+      "word": 0,
+      "kind": "scratch"
+     }
+    ]
+   }
+  },
+  {
+   "who": "leo",
+   "say": "Jack high? No thanks, I am out.",
+   "cap": "Jack high?|No thanks, I am out."
+  },
+  {
+   "who": "you",
+   "say": "Five, six, seven. A straight! I am in.",
+   "cap": "Five, six, seven.|A straight! I am in."
+  },
+  {
+   "say": "The fists open. Max, you and Ray are in. Ray shows three twos.",
+   "cap": "The fists open.|Max, you and Ray are in.|Ray shows three twos."
+  },
+  {
+   "say": "Three twos beat your straight and Max's kings, so Ray takes the pot.",
+   "cap": "Three twos beat your straight|and Max's kings,|so Ray takes the pot."
+  },
+  {
+   "who": "max",
+   "say": "Wait, we both owe four chips now?",
+   "cap": "Wait, we both owe|4 chips now?"
+  },
+  {
+   "say": "Yes. You each pay four chips, so the next pot starts at eight.",
+   "cap": "Yes. You each pay 4 chips,|so the next pot starts at 8."
+  },
+  {
+   "say": "In a casino card room, the house takes a cut of the pot, the rake. In New Jersey, up to ten percent.",
+   "cap": "In a casino card room,|the house takes a cut of the pot,|the rake.|In New Jersey, up to 10%."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35
+  },
+  {
+   "say": "In Guts, the losers pay the pot. The house takes its cut either way.",
+   "cap": "In Guts,|the losers pay the pot.|The house takes its cut|either way.",
+   "show": {
+    "kind": "ending",
+    "wrong": "GUTS",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 1
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #8",
+  "big": "GUTS",
+  "sub": "LOSE AND YOU PAY THE POT"
+ },
+ "sources": [
+  {
+   "name": "Pagat (John McLeod), Guts: three-card variant (each player is dealt three cards); players declare in or out, simultaneously with a chip held in a closed fist; players who said in but do not have the highest hand must each pay an amount equal to the whole pot, forming the next pot; three-card ranking usually three of a kind, straight flush, straight, flush, pair, nothing",
+   "url": "https://www.pagat.com/poker/variants/guts.html",
+   "fetched": "2026-12-11"
+  },
+  {
+   "name": "Wikipedia, Guts (card game): a gambling game of 2, 3 or 4 card deals; the winner takes the pot and the losers match it",
+   "url": "https://en.wikipedia.org/wiki/Guts_(card_game)",
+   "fetched": "2026-12-11"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three cards each (Pagat three-card Guts); three 2s"
+  },
+  {
+   "expr": "1*4",
+   "expect": 4,
+   "note": "four players ante one chip each: 4 chip pot"
+  },
+  {
+   "expr": "4+4",
+   "expect": 8,
+   "note": "Max and You each pay the whole pot (4): next pot 8 (Pagat rule)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "8",
+   "expect": 8,
+   "note": "Weird Poker part 8; hands checked in Python with Pagat ranks: Ray 2c2h2s trips > You 5h6c7d straight > Max KsKd4c pair > Leo Jh8c3d jack high"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-11T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 8: Guts, the poker game where losing a hand means paying the whole pot.\n\nEveryone gets three cards and decides at the same moment, in or out. The best hand that stayed in takes the pot, and every other player who stayed in pays the whole pot again, so the next pot keeps growing. In a casino card room, the house takes its own cut, the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you have stayed in with Max's pair of kings?\n\n#theriggedgame #poker #guts #cardgames #pokervariants",
+  "youtube_title": "Guts: The Poker Game Where Losers Pay The Whole Pot",
+  "youtube_description": "Weird Poker, part 8: Guts. Everyone gets three cards and decides in or out at the same moment. Ray's three twos beat your straight and Max's kings, and because you both stayed in, you each pay the whole pot again. In a casino card room the house takes a cut of the pot called the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n\u2022 Pagat, \"Guts\"\n\u2022 Wikipedia, \"Guts (card game)\"\n\u2022 New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #Guts #Shorts"
+ }
+}

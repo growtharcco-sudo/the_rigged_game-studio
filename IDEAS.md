@@ -20,6 +20,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 022_powerball_odds_countdown] Lottery odds: how unlikely a jackpot really is, compared with everyday events.
 - [used 009_edward_thorp] Edward Thorp: the maths professor who wrote "Beat the Dealer".
 - Why casinos give "free" hotel rooms, meals and shows (comps).
+- [used 033_first_casino_ridotto] The Ridotto: Venice, 1638, the first government-owned casino (masks required, biribi paid 64x on 1 in 70).
 - [used 014_casino_carpet_myth] The carpet trick: why casino carpets are so loud.
 
 ## How To Play series (Ace teaches the rules simply, then the catch that gives the casino its edge. Never tips to win.)
@@ -55,7 +56,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - Courchevel: Omaha with five cards and one flop card shown before betting.
 - Irish Poker: four cards, then throw two away after the flop.
 - Baseball: 3s and 9s are wild, a 4 face up buys an extra card.
-- Guts: everyone decides at once whether they are in.
+- [used 032_weird_poker_guts] Guts: everyone decides at once whether they are in.
 - Open-Face Chinese Poker: build three hands face up, card by card.
 - Pai Gow Poker: split seven cards into a five and a two card hand (house-banked, show the commission).
 - [used 031_weird_poker_three_card_poker] Three Card Poker: a house-banked game (show the house edge).
