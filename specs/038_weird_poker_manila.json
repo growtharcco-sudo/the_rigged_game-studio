@@ -1,0 +1,880 @@
+{
+ "id": "038_weird_poker_manila",
+ "episode": "39",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Manila",
+  "hearts",
+  "flush",
+  "both",
+  "straight",
+  "rake",
+  "house",
+  "32",
+  "sevens"
+ ],
+ "phrases": [
+  {
+   "say": "Four hearts on the board, a heart in your hand, and it is still not a flush.",
+   "cap": "Four hearts on the board,|a heart in your hand,|and it is still not a flush.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Manila, from Australian casinos. It plays like Texas Holdem with two cards each.",
+   "cap": "It is called Manila,|from Australian casinos.|It plays like Texas Hold'em|with two cards each.",
+   "pause": 0.45
+  },
+  {
+   "say": "But every card from two to six is taken out, so the deck has just thirty two cards.",
+   "cap": "But every card|from two to six|is taken out,|so the deck has just 32 cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "The weird rule is that you must use both of your cards, plus exactly three from the board.",
+   "cap": "The weird rule is that|you must use|both of your cards,|plus exactly three|from the board.",
+   "pause": 0.45
+  },
+  {
+   "say": "Ten and jack. I just need a seven and an eight.",
+   "cap": "Ten and jack.|I just need a seven|and an eight.",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "Four hearts out there, and I hold a heart. Flush!",
+   "cap": "Four hearts out there,|and I hold a heart.|Flush!",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "The last card is the eight of clubs. Max makes his straight.",
+   "cap": "The last card is|the eight of clubs.|Max makes his straight.",
+   "pause": 0.45
+  },
+  {
+   "say": "But you hold only one heart, and in Manila you must use both cards. You have just ace high.",
+   "cap": "But you hold only one heart,|and in Manila|you must use both cards.|You have just ace high.",
+   "pause": 0.45
+  },
+  {
+   "say": "Max has a straight and Leo has three nines. Ray uses both his hearts for a flush and wins the pot.",
+   "cap": "Max has a straight|and Leo has three nines.|Ray uses both his hearts|for a flush|and wins the pot.",
+   "pause": 0.45
+  },
+  {
+   "say": "In Texas Holdem, your ace high flush would have won this pot.",
+   "cap": "In Texas Hold'em,|your ace high flush|would have won this pot.",
+   "pause": 0.45
+  },
+  {
+   "say": "In a casino card room, the house plays no hand. It takes the rake, up to ten percent in New Jersey.",
+   "cap": "In a casino card room,|the house plays no hand.|It takes the rake,|up to 10% in New Jersey.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "Your heart did not count. The rake always does.",
+   "cap": "Your heart did not count.|The rake always does.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "10",
+         "s": "d"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "9",
+         "s": "c"
+        },
+        {
+         "r": "9",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "Q",
+         "s": "h"
+        },
+        {
+         "r": "J",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "J",
+         "s": "h"
+        },
+        {
+         "r": "10",
+         "s": "h"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [
+      {
+       "r": "A",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "K",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "9",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "7",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "8",
+       "s": "c"
+      }
+     ],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": -1,
+     "b4_at": -1,
+     "pot_at": -1,
+     "hl_at": -1
+    },
+    {
+     "type": "label",
+     "text": "4 HEARTS + 1 = NO FLUSH?",
+     "y": 440,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #13",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "10",
+         "s": "d"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "9",
+         "s": "c"
+        },
+        {
+         "r": "9",
+         "s": "d"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "Q",
+         "s": "h"
+        },
+        {
+         "r": "J",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "J",
+         "s": "h"
+        },
+        {
+         "r": "10",
+         "s": "h"
+        }
+       ]
+      }
+     ],
+     "board": [],
+     "d0_at": {
+      "b": 1,
+      "w": 13,
+      "d": 0.0
+     },
+     "d1_at": {
+      "b": 1,
+      "w": 13,
+      "d": 0.15
+     },
+     "d2_at": {
+      "b": 1,
+      "w": 13,
+      "d": 0.3
+     },
+     "d3_at": {
+      "b": 1,
+      "w": 13,
+      "d": 0.45
+     },
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "2 CARDS EACH",
+     "y": 700,
+     "at": {
+      "b": 1,
+      "w": 14
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "MANILA",
+     "y": 150,
+     "at": 1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "NO 2s TO 6s",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 15,
+      "d": 0.0
+     },
+     "text": "32 CARDS",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "A SHORT DECK",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "USE BOTH CARDS",
+     "font": "Inter-Black",
+     "size": 78,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "+ EXACTLY 3",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "10",
+         "s": "d"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ],
+       "tag": "STRAIGHT",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "STRAIGHT DRAW!",
+         "hold": 1.8
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "9",
+         "s": "c"
+        },
+        {
+         "r": "9",
+         "s": "d"
+        }
+       ],
+       "tag": "THREE 9s",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "THREE NINES!",
+         "hold": 1.8
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "Q",
+         "s": "h"
+        },
+        {
+         "r": "J",
+         "s": "c"
+        }
+       ],
+       "tag": "ACE HIGH",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "FLUSH!",
+         "hold": 1.8
+        },
+        {
+         "kind": "shock",
+         "text": "NO FLUSH?!",
+         "hold": 2.4
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "J",
+         "s": "h"
+        },
+        {
+         "r": "10",
+         "s": "h"
+        }
+       ],
+       "tag": "FLUSH",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "TWO HEARTS!",
+         "hold": 2.2
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "A",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "K",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "9",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "7",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "8",
+       "s": "c"
+      }
+     ],
+     "r0_0_at": {
+      "b": 4,
+      "w": 0
+     },
+     "d0_at": -1,
+     "g0_at": {
+      "b": 8,
+      "w": 3
+     },
+     "r1_0_at": {
+      "b": 8,
+      "w": 8
+     },
+     "d1_at": -1,
+     "g1_at": {
+      "b": 8,
+      "w": 8
+     },
+     "r2_0_at": {
+      "b": 5,
+      "w": 9
+     },
+     "r2_1_at": {
+      "b": 7,
+      "w": 10
+     },
+     "d2_at": -1,
+     "g2_at": {
+      "b": 7,
+      "w": 17
+     },
+     "r3_0_at": {
+      "b": 8,
+      "w": 18
+     },
+     "d3_at": -1,
+     "w3_at": {
+      "b": 8,
+      "w": 18
+     },
+     "g3_at": {
+      "b": 8,
+      "w": 16
+     },
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": {
+      "b": 5,
+      "w": 0
+     },
+     "b4_at": {
+      "b": 6,
+      "w": 5
+     },
+     "dealer_reacts": [
+      {
+       "text": "BOTH CARDS, PLEASE!",
+       "hold": 2.4
+      },
+      {
+       "text": "THANK YOU!",
+       "hold": 2.2
+      }
+     ],
+     "dr0_at": {
+      "b": 7,
+      "w": 6
+     },
+     "dr1_at": {
+      "b": 11,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 10,
+      "w": 13
+     },
+     "hl_at": {
+      "b": 7,
+      "w": 4
+     }
+    },
+    {
+     "type": "label",
+     "text": "NEW JERSEY: RAKE UP TO 10%",
+     "y": 440,
+     "at": {
+      "b": 10,
+      "w": 19
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ONE REAL HAND",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    },
+    {
+     "type": "sfx",
+     "kind": "scratch",
+     "at": {
+      "b": 7,
+      "w": 10
+     },
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "start": 12,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 12,
+     "text": "HEART",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 12,
+      "w": 1
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 12,
+      "w": 6
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 12,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #13",
+  "big": "BOTH",
+  "sub": "MANILA: USE BOTH CARDS"
+ },
+ "sources": [
+  {
+   "name": "Bicycle Cards, Manila Hold Em Poker: the 52-card pack is stripped of all cards below 7 to make 32 cards; two hole cards each; the player must use their two hole cards and three of the five community cards; a flush beats a full house",
+   "url": "https://bicyclecards.com/how-to-play/manila-hold-em-poker/",
+   "fetched": "2026-12-12"
+  },
+  {
+   "name": "GameRules, Manila: a community card poker game from Australian casinos; remove every 2, 3, 4, 5 and 6, leaving 32 cards; each player must combine both hole cards with exactly three of the five shared cards; a flush beats a full house",
+   "url": "https://gamerules.com/rules/manila-card-game/",
+   "fetched": "2026-12-12"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-12"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-13T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 13: Manila, where four hearts on the board plus a heart in your hand is not a flush.\n\nManila comes from Australian casinos. The deck has no 2s to 6s, just 32 cards, and you must use both of your cards plus exactly three from the board. In a casino card room, the house plays no hand and takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you have spotted that your flush did not count?\n\n#theriggedgame #poker #manilapoker #cardgames #pokervariants",
+  "youtube_title": "Manila Poker: Four Hearts On The Board, Still No Flush",
+  "youtube_description": "Weird Poker, part 13: Manila, a poker game from Australian casinos. Every card from two to six is removed, leaving 32 cards, and you must use both of your cards plus exactly three from the board. You hold one heart with four on the board and end with ace high, while Ray's two hearts make the winning flush. The house takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Bicycle Cards, \"Manila Hold Em Poker\"\n• GameRules, \"Manila\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #ManilaPoker #Shorts"
+ },
+ "math": [
+  {
+   "expr": "52 - 5*4",
+   "expect": 32,
+   "note": "no 2s to 6s: 5 ranks x 4 suits removed (Bicycle, GameRules)"
+  },
+  {
+   "expr": "2 + 3",
+   "expect": 5,
+   "note": "both hole cards plus exactly three board cards"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "13",
+   "expect": 13,
+   "note": "Weird Poker part 13; board Ah Kh 9h 7h 8c; Manila (2 hole + 3 board, flush > full house): Ray JhTh flush A-K-J-10-9 wins > Max TdJs straight 7 to J > Leo 9c9d three nines > You QhJc ace high; in Hold'em You would have an A-K-Q-9-7 flush, beating Ray's A-K-J-10-9 (Python evaluator)"
+  }
+ ]
+}

@@ -1,0 +1,983 @@
+{
+ "id": "037_weird_poker_casino_holdem",
+ "episode": "38",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Casino",
+  "Hold'em",
+  "dealer",
+  "ante",
+  "call",
+  "qualify",
+  "fours",
+  "threes",
+  "house",
+  "edge",
+  "push"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, the dealer can hold a pair and still not count.",
+   "cap": "In this poker game,|the dealer can hold a pair|and still not count.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Casino Holdem. You play against the house, and everyone puts out an ante.",
+   "cap": "It is called Casino Hold'em.|You play against the house,|and everyone puts out an ante.",
+   "pause": 0.45
+  },
+  {
+   "say": "You and the dealer get two cards, then the flop is shown.",
+   "cap": "You and the dealer|get two cards,|then the flop is shown.",
+   "pause": 0.45
+  },
+  {
+   "say": "Now you fold and lose your ante, or call with a bet twice as big.",
+   "cap": "Now you fold and lose your ante,|or call with a bet|twice as big.",
+   "pause": 0.45
+  },
+  {
+   "say": "The flop is king, nine, two. Max and Ray call with their pairs.",
+   "cap": "The flop is king, nine, two.|Max and Ray call|with their pairs.",
+   "pause": 0.45
+  },
+  {
+   "say": "Eight, six, nothing. I fold my hand.",
+   "cap": "Eight, six, nothing.|I fold my hand.",
+   "pause": 0.45,
+   "voice": "am_echo",
+   "who": "leo"
+  },
+  {
+   "say": "Two hearts on the board. I call for the flush!",
+   "cap": "Two hearts on the board.|I call for the flush!",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "Then a seven and a three. No heart comes, so you have just ace high.",
+   "cap": "Then a seven and a three.|No heart comes,|so you have just ace high.",
+   "pause": 0.45
+  },
+  {
+   "say": "Ace turns over a three and a five. That makes a pair of threes.",
+   "cap": "Ace turns over a three and a five.|That makes a pair of threes.",
+   "pause": 0.45
+  },
+  {
+   "say": "But the dealer only counts with a pair of fours or better.",
+   "cap": "But the dealer only counts|with a pair of fours or better.",
+   "pause": 0.45
+  },
+  {
+   "say": "Threes are not enough, so the dealer does not qualify. Every ante is paid, and every call just comes back.",
+   "cap": "Threes are not enough,|so the dealer does not qualify.|Every ante is paid,|and every call just comes back.",
+   "pause": 0.45
+  },
+  {
+   "say": "Wait, I folded and I would have been paid?",
+   "cap": "Wait, I folded|and I would have been paid?",
+   "pause": 0.45,
+   "voice": "am_echo",
+   "who": "leo"
+  },
+  {
+   "say": "With the standard pay table, this game keeps about two point one six percent of every ante.",
+   "cap": "With the standard|pay table, this game|keeps about 2.16%|of every ante.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "The dealer's pair did not count. The house edge always counts.",
+   "cap": "The dealer's pair did not count.|The house edge always counts.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "4",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "8",
+         "s": "c"
+        },
+        {
+         "r": "6",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "Q",
+         "s": "h"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "J",
+         "s": "c"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "A PAIR THAT DOES NOT COUNT",
+     "y": 700,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #12",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "4",
+         "s": "d"
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "8",
+         "s": "c"
+        },
+        {
+         "r": "6",
+         "s": "d"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "Q",
+         "s": "h"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "J",
+         "s": "c"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ]
+      }
+     ],
+     "board": [],
+     "d0_at": {
+      "b": 1,
+      "w": 10,
+      "d": 0.0
+     },
+     "d1_at": {
+      "b": 1,
+      "w": 10,
+      "d": 0.15
+     },
+     "d2_at": {
+      "b": 1,
+      "w": 10,
+      "d": 0.3
+     },
+     "d3_at": {
+      "b": 1,
+      "w": 10,
+      "d": 0.45
+     },
+     "pot_at": {
+      "b": 1,
+      "w": 13
+     }
+    },
+    {
+     "type": "label",
+     "text": "YOU VS THE DEALER",
+     "y": 700,
+     "at": {
+      "b": 1,
+      "w": 8
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "CASINO HOLD'EM",
+     "y": 150,
+     "at": 1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "2 CARDS EACH",
+     "font": "Inter-Black",
+     "size": 94,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 9,
+      "d": 0.0
+     },
+     "text": "+ THE FLOP",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE DEAL",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "FOLD = LOSE ANTE",
+     "font": "Inter-Black",
+     "size": 74,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 9,
+      "d": 0.0
+     },
+     "text": "CALL = 2x ANTE",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "FOLD OR CALL",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "4",
+         "s": "d"
+        }
+       ],
+       "tag": "KINGS: CALL",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I CALL.",
+         "hold": 1.6
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "8",
+         "s": "c"
+        },
+        {
+         "r": "6",
+         "s": "d"
+        }
+       ],
+       "tag": "FOLDED",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I FOLD.",
+         "hold": 1.6
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "Q",
+         "s": "h"
+        }
+       ],
+       "tag": "ACE HIGH: CALL",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "FLUSH DRAW!",
+         "hold": 1.8
+        },
+        {
+         "kind": "shock",
+         "text": "NO HEART?!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "J",
+         "s": "c"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ],
+       "tag": "JACKS: CALL",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "ME TOO.",
+         "hold": 1.4
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "h"
+      },
+      {
+       "r": "9",
+       "s": "h"
+      },
+      {
+       "r": "2",
+       "s": "c"
+      },
+      {
+       "r": "7",
+       "s": "s"
+      },
+      {
+       "r": "3",
+       "s": "d"
+      }
+     ],
+     "r0_0_at": {
+      "b": 4,
+      "w": 6
+     },
+     "d0_at": -1,
+     "g0_at": {
+      "b": 4,
+      "w": 9
+     },
+     "r1_0_at": {
+      "b": 5,
+      "w": 4
+     },
+     "d1_at": -1,
+     "o1_at": {
+      "b": 5,
+      "w": 4
+     },
+     "g1_at": {
+      "b": 5,
+      "w": 4
+     },
+     "r2_0_at": {
+      "b": 6,
+      "w": 0
+     },
+     "r2_1_at": {
+      "b": 7,
+      "w": 6
+     },
+     "d2_at": -1,
+     "g2_at": {
+      "b": 6,
+      "w": 6
+     },
+     "r3_0_at": {
+      "b": 4,
+      "w": 8
+     },
+     "d3_at": -1,
+     "g3_at": {
+      "b": 4,
+      "w": 9,
+      "d": 0.2
+     },
+     "b0_at": {
+      "b": 4,
+      "w": 3
+     },
+     "b1_at": {
+      "b": 4,
+      "w": 4
+     },
+     "b2_at": {
+      "b": 4,
+      "w": 5
+     },
+     "b3_at": {
+      "b": 7,
+      "w": 2
+     },
+     "b4_at": {
+      "b": 7,
+      "w": 5
+     },
+     "dealer_reacts": [
+      {
+       "text": "TURN AND RIVER!",
+       "hold": 2.0
+      }
+     ],
+     "dr0_at": {
+      "b": 7,
+      "w": 0
+     },
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "ONE REAL HAND",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    },
+    {
+     "type": "sfx",
+     "kind": "scratch",
+     "at": {
+      "b": 7,
+      "w": 6
+     },
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "card_rows",
+     "at": 8,
+     "rows": [
+      {
+       "y": 600,
+       "cards": [
+        {
+         "r": "3",
+         "s": "c"
+        },
+        {
+         "r": "5",
+         "s": "s"
+        }
+       ],
+       "x0": 500,
+       "label": "ACE",
+       "total": "PAIR OF 3s"
+      },
+      {
+       "y": 960,
+       "cards": [
+        {
+         "r": "4",
+         "s": "c"
+        },
+        {
+         "r": "4",
+         "s": "d"
+        }
+       ],
+       "x0": 500,
+       "label": "NEEDS",
+       "total": "PAIR OF 4s"
+      }
+     ],
+     "t0_at": {
+      "b": 8,
+      "w": 11
+     },
+     "c0_0_at": {
+      "b": 8,
+      "w": 4,
+      "d": 0.0
+     },
+     "c0_1_at": {
+      "b": 8,
+      "w": 7,
+      "d": 0.15
+     },
+     "t1_at": {
+      "b": 9,
+      "w": 9,
+      "d": 0.5
+     },
+     "c1_0_at": {
+      "b": 9,
+      "w": 9,
+      "d": 0.0
+     },
+     "c1_1_at": {
+      "b": 9,
+      "w": 9,
+      "d": 0.2
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 165,
+     "y": 805,
+     "s": 0.7,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "stamp",
+     "text": "NO GAME",
+     "x": 640,
+     "y": 800,
+     "size": 110,
+     "rot": -10,
+     "at": {
+      "b": 10,
+      "w": 3
+     }
+    },
+    {
+     "type": "label",
+     "text": "ACE'S HAND",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 12,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 12,
+     "value": 2.16,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 2,
+     "count_at": {
+      "b": 12,
+      "w": 6
+     },
+     "dur": 1.6,
+     "chips": false,
+     "unit": "HOUSE EDGE ON EVERY ANTE"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 14,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 14,
+     "text": "PAIR",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 14,
+      "w": 2
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 14,
+      "w": 9
+     },
+     "text": "EDGE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 14,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #12",
+  "big": "33?",
+  "sub": "CASINO HOLD'EM: DEALER MUST QUALIFY"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, Casino hold 'em: player and dealer get two cards, three board cards, then fold or call double the ante; the dealer must have a pair of 4s or better to qualify; if not, the ante pays by the pay table and the call is a push; house edge 2.16% with the standard ante pay table",
+   "url": "https://en.wikipedia.org/wiki/Casino_hold_%27em",
+   "fetched": "2026-12-12"
+  },
+  {
+   "name": "Pagat, Casino games based on Texas Hold'em: Casino Hold'em play bet is twice the ante; the house qualifies with a pair of 4's or better; if it fails, the play bet is returned and the ante is paid; ante pays 1:1 for a straight or less",
+   "url": "https://pagat.com/banking/holdem.html",
+   "fetched": "2026-12-12"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-13T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 12: Casino Hold'em, where the dealer can hold a pair and still not count.\n\nYou play against the house. After the flop you fold or call with twice your ante, and the dealer only counts with a pair of fours or better. A pair of threes is not enough. Even so, with the standard pay table the game keeps about 2.16% of every ante.\n\nEducation only. Not gambling advice. 18+\n\nDid you know the dealer has to qualify in some casino games?\n\n#theriggedgame #poker #casinoholdem #houseedge #cardgames",
+  "youtube_title": "Casino Hold'em: The Dealer's Pair That Does Not Count",
+  "youtube_description": "Weird Poker, part 12: Casino Hold'em. You play against the house: two cards each, a three card flop, then fold or call with twice your ante. The dealer only qualifies with a pair of fours or better, so a pair of threes means every ante is paid and every call comes back. With the standard pay table, the house edge is about 2.16% of every ante.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Casino hold 'em\"\n• Pagat, \"Casino games based on Texas Hold'em\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CasinoHoldem #Shorts"
+ },
+ "math": [
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two cards each; call bet is 2x the ante (Wikipedia, Pagat)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three board cards before the decision"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "dealer qualifies with a pair of 4s or better (Wikipedia, Pagat)"
+  },
+  {
+   "expr": "2.16",
+   "expect": 2.16,
+   "note": "house edge with the standard ante pay table, reported by Wikipedia"
+  },
+  {
+   "expr": "12",
+   "expect": 12,
+   "note": "Weird Poker part 12; board Kh 9h 2c 7s 3d; dealer 3c 5s = pair of 3s, below 4s, does not qualify; Max Ks4d pair of kings, Ray JcJs pair of jacks, You AhQh ace high (only 4 hearts, no flush), Leo 8c6d king high folded (Python evaluator)"
+  }
+ ]
+}
