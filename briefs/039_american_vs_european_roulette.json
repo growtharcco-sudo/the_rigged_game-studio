@@ -1,0 +1,331 @@
+{
+ "id": "039_american_vs_european_roulette",
+ "episode": "40",
+ "series": "Casino Secrets",
+ "keywords": [
+  "american",
+  "european",
+  "zero",
+  "double",
+  "pocket",
+  "pockets",
+  "house",
+  "edge",
+  "payouts",
+  "worse",
+  "doubles"
+ ],
+ "beats": [
+  {
+   "say": "Why does an American roulette wheel have one extra green pocket?",
+   "cap": "Why does an American|roulette wheel have|one extra green pocket?",
+   "show": {
+    "kind": "teach_wheel",
+    "header": "ONE EXTRA POCKET?",
+    "pose": "point",
+    "american": true,
+    "zero_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  },
+  {
+   "say": "A European wheel has thirty seven pockets: the numbers one to thirty six, and a single zero.",
+   "cap": "A European wheel|has 37 pockets:|the numbers 1 to 36,|and a single zero.",
+   "show": {
+    "kind": "teach_wheel",
+    "header": "EUROPEAN WHEEL",
+    "pose": "present",
+    "note": "1 TO 36 + 0 = 37",
+    "note_at": {
+     "beat": 0,
+     "word": 4
+    },
+    "zero_at": {
+     "beat": 0,
+     "word": 16
+    }
+   }
+  },
+  {
+   "say": "An American wheel adds a double zero, so it has thirty eight pockets.",
+   "cap": "An American wheel|adds a double zero,|so it has 38 pockets.",
+   "show": {
+    "kind": "teach_wheel",
+    "header": "AMERICAN WHEEL",
+    "pose": "point",
+    "american": true,
+    "zero_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "note": "1 TO 36 + 0 + 00 = 38",
+    "note_at": {
+     "beat": 0,
+     "word": 10
+    }
+   }
+  },
+  {
+   "say": "But the payouts are the same. One number still pays thirty five to one on both wheels.",
+   "cap": "But the payouts are the same.|One number still pays 35 to 1|on both wheels.",
+   "show": {
+    "kind": "teach_card",
+    "header": "SAME PAYOUTS",
+    "pose": "present",
+    "items": [
+     {
+      "text": "EUROPE: 35 TO 1",
+      "size": 76,
+      "word": 9
+     },
+     {
+      "text": "AMERICA: 35 TO 1",
+      "size": 76,
+      "word": 15,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Put one chip on all thirty eight numbers. The winner pays thirty five, plus your chip back. That is thirty six.",
+   "cap": "Put one chip|on all 38 numbers.|The winner pays 35,|plus your chip back.|That is 36.",
+   "show": {
+    "kind": "teach_card",
+    "header": "BET EVERY NUMBER",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "BET 38 CHIPS",
+      "size": 96,
+      "word": 4
+     },
+     {
+      "text": "GET 36 BACK",
+      "size": 96,
+      "word": 19,
+      "card": "gold"
+     }
+    ],
+    "stamp": "2 CHIPS GONE",
+    "stamp_at": {
+     "beat": 0,
+     "word": 20
+    }
+   }
+  },
+  {
+   "say": "Two chips gone in every thirty eight is a house edge of five point two six percent.",
+   "cap": "Two chips gone in every 38|is a house edge of 5.26%.",
+   "show": {
+    "kind": "counter",
+    "value": 5.26,
+    "decimals": 2,
+    "suffix": "%",
+    "unit": "AMERICAN HOUSE EDGE",
+    "count_at": {
+     "beat": 0,
+     "word": 12
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "The European wheel keeps one chip in thirty seven, which is two point seven percent. The extra pocket almost doubles it.",
+   "cap": "The European wheel keeps|one chip in 37,|which is 2.7%.|The extra pocket|almost doubles it.",
+   "show": {
+    "kind": "teach_card",
+    "header": "EUROPE VS AMERICA",
+    "pose": "point",
+    "items": [
+     {
+      "text": "EUROPE 2.7%",
+      "size": 84,
+      "word": 11
+     },
+     {
+      "text": "USA 5.26%",
+      "size": 84,
+      "word": 15,
+      "card": "gold"
+     }
+    ],
+    "stamp": "ALMOST DOUBLE",
+    "stamp_at": {
+     "beat": 0,
+     "word": 18
+    }
+   }
+  },
+  {
+   "say": "And one American bet is even worse: zero, double zero, one, two and three, paying six to one.",
+   "cap": "And one American bet|is even worse:|0, 00, 1, 2 and 3,|paying 6 to 1.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE FIVE NUMBER BET",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "0, 00, 1, 2, 3",
+      "size": 84,
+      "word": 7
+     },
+     {
+      "text": "PAYS 6 TO 1",
+      "size": 96,
+      "word": 15,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "That five number bet carries a house edge of seven point eight nine percent.",
+   "cap": "That five number bet carries|a house edge of 7.89%.",
+   "show": {
+    "kind": "counter",
+    "value": 7.89,
+    "decimals": 2,
+    "suffix": "%",
+    "unit": "FIVE NUMBER BET EDGE",
+    "count_at": {
+     "beat": 0,
+     "word": 9
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "Same ball, same payouts. One extra green pocket almost doubles what the house keeps.",
+   "cap": "Same ball, same payouts.|One extra green pocket|almost doubles|what the house keeps.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCK",
+    "right": "00",
+    "strike_at": {
+     "beat": 0,
+     "word": 4
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 5
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "CASINO SECRETS",
+  "big": "00",
+  "sub": "ONE POCKET, ALMOST DOUBLE EDGE"
+ },
+ "sources": [
+  {
+   "name": "Maryland Lottery and Gaming Control Agency, Standard Rules: Roulette, Version 1.5 (single zero wheel 37 compartments, double zero wheel 38; straight up 35 to 1; First Five Numbers 0, 00, 1, 2, 3 pays 6 to 1)",
+   "url": "https://www.mdgaming.com/wp-content/uploads/2026/04/Roulette-Standard-Rules-Version-1.5-accessible.pdf",
+   "fetched": "2026-12-12"
+  },
+  {
+   "name": "Encyclopaedia Britannica, Roulette: House odds (double zero about 5.26 percent, single zero about 2.7 percent, 5-number bet about 7.89 percent)",
+   "url": "https://www.britannica.com/topic/roulette-gambling-game/House-odds",
+   "fetched": "2026-12-12"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:47-20.32, Rules of the game of roulette (wheel with 36 numbers and the symbols 0 and 00; first five numbers pays 6 to 1)",
+   "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-47-20-32",
+   "fetched": "2026-12-12"
+  }
+ ],
+ "math": [
+  {
+   "expr": "36 + 1",
+   "expect": 37,
+   "note": "single zero wheel: 1 to 36 plus 0 (MLGCA: 37 compartments)"
+  },
+  {
+   "expr": "36 + 2",
+   "expect": 38,
+   "note": "double zero wheel: 1 to 36 plus 0 and 00 (MLGCA: 38 compartments)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "numbers start at 1; one extra pocket; one chip"
+  },
+  {
+   "expr": "36",
+   "expect": 36,
+   "note": "highest number; 35 + 1 chip back"
+  },
+  {
+   "expr": "35",
+   "expect": 35,
+   "note": "straight up pays 35 to 1 on both wheels (MLGCA, NJ)"
+  },
+  {
+   "expr": "35 + 1",
+   "expect": 36,
+   "note": "win 35 plus your chip back"
+  },
+  {
+   "expr": "38 - 36",
+   "expect": 2,
+   "note": "two chips lost per 38 on the American wheel"
+  },
+  {
+   "expr": "round(100*2/38, 2)",
+   "expect": 5.26,
+   "note": "American house edge 2/38 (Britannica: about 5.26 percent)"
+  },
+  {
+   "expr": "round(100/37, 1)",
+   "expect": 2.7,
+   "note": "European house edge 1/37 (Britannica: about 2.7 percent)"
+  },
+  {
+   "expr": "round((2/38)/(1/37), 2)",
+   "expect": 1.95,
+   "note": "American edge is 1.95 times the European: almost double"
+  },
+  {
+   "expr": "3 + 2",
+   "expect": 5,
+   "note": "five number bet covers 0, 00, 1, 2, 3 (MLGCA, NJ)"
+  },
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "five number bet pays 6 to 1 (MLGCA, NJ)"
+  },
+  {
+   "expr": "round(-100*(5*6 - 33)/38, 2)",
+   "expect": 7.89,
+   "note": "five number bet: 5 ways to win 6, 33 ways to lose 1 (Britannica: about 7.89 percent)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "1, 2 on the five number bet; two chips"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "number 3 on the five number bet"
+  },
+  {
+   "expr": "0",
+   "expect": 0,
+   "note": "the zero pocket (and 00)"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-12T18:30:00+05:30",
+  "instagram_caption": "An American roulette wheel has one extra green pocket, and it almost doubles the house edge.\n\nA European wheel has 37 pockets and an American wheel has 38, but a single number pays 35 to 1 on both. That puts the house edge at 2.7% on the European wheel and 5.26% on the American one, and the American five number bet on 0, 00, 1, 2 and 3 carries 7.89%.\n\nEducation only. Not gambling advice. 18+\n\nDid you know both wheels pay exactly the same?\n\n#theriggedgame #roulette #houseedge #casino #casinosecrets",
+  "youtube_title": "American Vs European Roulette: The Extra Green Pocket",
+  "youtube_description": "An American roulette wheel adds a double zero, so it has 38 pockets instead of 37, but every payout stays the same. That takes the house edge from 2.7% to 5.26%, and the American five number bet on 0, 00, 1, 2 and 3 carries 7.89%.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Maryland Lottery and Gaming Control Agency, \"Standard Rules: Roulette\"\n• Encyclopaedia Britannica, \"Roulette: House odds\"\n• New Jersey Administrative Code 13:47-20.32, \"Rules of the game of roulette\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Roulette #Shorts"
+ }
+}
