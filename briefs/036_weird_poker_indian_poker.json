@@ -1,0 +1,538 @@
+{
+ "id": "036_weird_poker_indian_poker",
+ "episode": "37",
+ "series": "Weird Poker",
+ "keywords": [
+  "Indian",
+  "Poker",
+  "forehead",
+  "ace",
+  "king",
+  "fold",
+  "rake",
+  "house",
+  "own"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, you can see every card at the table except your own.",
+   "cap": "In this poker game,|you can see every card at the table|except your own.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #11",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "4",
+        "s": "d"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       }
+      ],
+      "you": true,
+      "up": false
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "c"
+       }
+      ],
+      "up": true
+     }
+    ],
+    "pot_at": "start",
+    "note": "YOU CAN'T SEE YOUR OWN CARD",
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Indian Poker. Everyone antes and gets just one card, and nobody looks at it.",
+   "cap": "It is called Indian Poker.|Everyone antes|and gets just one card,|and nobody looks at it.",
+   "show": {
+    "kind": "table",
+    "header": "INDIAN POKER",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 10,
+       "delay": 0.0
+      },
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "4",
+        "s": "d"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 10,
+       "delay": 0.15
+      },
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       }
+      ],
+      "you": true,
+      "deal_at": {
+       "beat": 0,
+       "word": 10,
+       "delay": 0.3
+      },
+      "up": false
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "c"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 10,
+       "delay": 0.45
+      },
+      "up": true
+     }
+    ],
+    "pot_at": {
+     "beat": 0,
+     "word": 6
+    },
+    "note": "ONE CARD EACH",
+    "note_at": {
+     "beat": 0,
+     "word": 11
+    }
+   }
+  },
+  {
+   "say": "You hold it on your forehead, facing out, so everyone else can read it.",
+   "cap": "You hold it on your forehead,|facing out, so everyone else|can read it.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "present",
+    "items": [
+     {
+      "text": "ON YOUR FOREHEAD",
+      "size": 68,
+      "word": 5
+     },
+     {
+      "text": "FACING OUT",
+      "size": 100,
+      "word": 7,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then you bet. The highest card wins the pot, and aces are high.",
+   "cap": "Then you bet.|The highest card wins the pot,|and aces are high.",
+   "show": {
+    "kind": "teach_card",
+    "header": "HIGH CARD WINS",
+    "pose": "point",
+    "items": [
+     {
+      "text": "HIGHEST CARD",
+      "size": 90,
+      "word": 4
+     },
+     {
+      "text": "ACES HIGH",
+      "size": 110,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Despite the name, the game has nothing to do with India.",
+   "cap": "Despite the name,|the game has nothing to do|with India.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE NAME?",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "NOTHING TO DO",
+      "size": 84,
+      "word": 6
+     },
+     {
+      "text": "WITH INDIA",
+      "size": 100,
+      "word": 9,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "who": "leo",
+   "say": "I see an ace and a king. I fold.",
+   "cap": "I see an ace and a king.|I fold.",
+   "show": {
+    "kind": "table",
+    "header": "ONE REAL HAND",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       }
+      ],
+      "tag": "KING WINS",
+      "tag_at": {
+       "beat": 6,
+       "word": 1
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 6,
+       "word": 1
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 9
+        },
+        "kind": "say",
+        "text": "I BET!",
+        "hold": 1.6
+       },
+       {
+        "at": {
+         "beat": 6,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "LUCKY ME!",
+        "hold": 2.2
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "4",
+        "s": "d"
+       }
+      ],
+      "fold_at": {
+       "beat": 0,
+       "word": 7
+      },
+      "tag": "FOLDED",
+      "tag_at": {
+       "beat": 0,
+       "word": 7
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 7
+        },
+        "kind": "say",
+        "text": "I FOLD.",
+        "hold": 1.6
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       }
+      ],
+      "you": true,
+      "flip_at": {
+       "beat": 4,
+       "word": 5
+      },
+      "tag": "FOLDED",
+      "tag_at": {
+       "beat": 3,
+       "word": 9
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 3,
+         "word": 9
+        },
+        "kind": "say",
+        "text": "I FOLD.",
+        "hold": 1.4
+       },
+       {
+        "at": {
+         "beat": 4,
+         "word": 9
+        },
+        "kind": "shock",
+        "text": "AN ACE?!",
+        "hold": 2.4
+       }
+      ],
+      "up": false
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "c"
+       }
+      ],
+      "fold_at": {
+       "beat": 1,
+       "word": 5
+      },
+      "tag": "FOLDED",
+      "tag_at": {
+       "beat": 1,
+       "word": 5
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 5
+        },
+        "kind": "say",
+        "text": "I'M OUT.",
+        "hold": 1.6
+       }
+      ],
+      "up": true
+     }
+    ],
+    "pot_at": "start",
+    "rake_at": {
+     "beat": 7,
+     "word": 13
+    },
+    "note": "NEW JERSEY: RAKE UP TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 7,
+     "word": 19
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 4,
+       "word": 0
+      },
+      "text": "NOW LOOK!",
+      "hold": 2.0
+     },
+     {
+      "at": {
+       "beat": 8,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.2
+     }
+    ],
+    "sfx": [
+     {
+      "beat": 5,
+      "word": 0,
+      "kind": "scratch"
+     }
+    ]
+   }
+  },
+  {
+   "who": "ray",
+   "say": "Ace and king against me? I am out too.",
+   "cap": "Ace and king against me?|I am out too."
+  },
+  {
+   "who": "max",
+   "say": "Everyone is folding, so my card must be good. I bet.",
+   "cap": "Everyone is folding,|so my card must be good.|I bet."
+  },
+  {
+   "say": "You stare at Max's forehead. It is a king. You fold.",
+   "cap": "You stare at Max's forehead.|It is a king.|You fold."
+  },
+  {
+   "say": "Then you look at your own card. It was an ace.",
+   "cap": "Then you look at your own card.|It was an ace."
+  },
+  {
+   "who": "you",
+   "say": "I folded the best card at the table?",
+   "cap": "I folded the best card|at the table?"
+  },
+  {
+   "who": "max",
+   "say": "I won the pot with a card I never saw.",
+   "cap": "I won the pot|with a card I never saw."
+  },
+  {
+   "say": "In a casino card room, the house plays no hand. It takes the rake, up to ten percent in New Jersey.",
+   "cap": "In a casino card room,|the house plays no hand.|It takes the rake,|up to 10% in New Jersey."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35
+  },
+  {
+   "say": "You could see every card except your own. The rake sees every pot.",
+   "cap": "You could see every card|except your own.|The rake sees every pot.",
+   "show": {
+    "kind": "ending",
+    "wrong": "CARD",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 4
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 9
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #11",
+  "big": "ACE?",
+  "sub": "INDIAN POKER: WHAT IS YOURS?"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Indian Poker: players ante and are dealt one card each and hold it on their foreheads facing away, so they see all the other players' cards but not their own; the highest card wins; the game has nothing whatever to do with India",
+   "url": "https://pagat.com/poker/variants/indian.html",
+   "fetched": "2026-12-12"
+  },
+  {
+   "name": "Wikipedia, Blind man's bluff (poker): each player is dealt one card, traditionally stuck to the forehead facing outwards; in the standard version the highest card wins; ranks A K Q J 10 ... 2",
+   "url": "https://en.wikipedia.org/wiki/Blind_man%27s_bluff_(poker)",
+   "fetched": "2026-12-12"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-12"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "one card each (Pagat, Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "max([13,4,14,12])",
+   "expect": 14,
+   "note": "Weird Poker part 11; cards Max K=13, Leo 4, You A=14 (aces high, Wikipedia), Ray Q=12: your ace was the best card; after Leo, Ray and you fold, Max wins with the king"
+  },
+  {
+   "expr": "11",
+   "expect": 11,
+   "note": "Weird Poker part number"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-12T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 11: Indian Poker, where you can see every card except your own.\n\nEveryone gets one card and holds it on their forehead, facing out. The highest card wins, and you bet without ever seeing yours. Despite the name, the game has nothing to do with India. In a casino card room, the house plays no hand and takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you have folded after seeing Max's king?\n\n#theriggedgame #poker #indianpoker #cardgames #pokervariants",
+  "youtube_title": "Indian Poker: You See Every Card Except Your Own",
+  "youtube_description": "Weird Poker, part 11: Indian Poker, also called Blind Man's Bluff. Everyone holds one card on their forehead, facing out, and the highest card wins. You see Max's king and fold, then find out you had the ace. The house plays no hand and takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Indian Poker\"\n• Wikipedia, \"Blind man's bluff (poker)\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #IndianPoker #Shorts"
+ }
+}

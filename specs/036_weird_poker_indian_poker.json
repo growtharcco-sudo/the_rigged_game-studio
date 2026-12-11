@@ -1,0 +1,873 @@
+{
+ "id": "036_weird_poker_indian_poker",
+ "episode": "37",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Indian",
+  "Poker",
+  "forehead",
+  "ace",
+  "king",
+  "fold",
+  "rake",
+  "house",
+  "own"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, you can see every card at the table except your own.",
+   "cap": "In this poker game,|you can see every card at the table|except your own.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Indian Poker. Everyone antes and gets just one card, and nobody looks at it.",
+   "cap": "It is called Indian Poker.|Everyone antes|and gets just one card,|and nobody looks at it.",
+   "pause": 0.45
+  },
+  {
+   "say": "You hold it on your forehead, facing out, so everyone else can read it.",
+   "cap": "You hold it on your forehead,|facing out, so everyone else|can read it.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then you bet. The highest card wins the pot, and aces are high.",
+   "cap": "Then you bet.|The highest card wins the pot,|and aces are high.",
+   "pause": 0.45
+  },
+  {
+   "say": "Despite the name, the game has nothing to do with India.",
+   "cap": "Despite the name,|the game has nothing to do|with India.",
+   "pause": 0.45
+  },
+  {
+   "say": "I see an ace and a king. I fold.",
+   "cap": "I see an ace and a king.|I fold.",
+   "pause": 0.45,
+   "voice": "am_echo",
+   "who": "leo"
+  },
+  {
+   "say": "Ace and king against me? I am out too.",
+   "cap": "Ace and king against me?|I am out too.",
+   "pause": 0.45,
+   "voice": "bm_lewis",
+   "who": "ray"
+  },
+  {
+   "say": "Everyone is folding, so my card must be good. I bet.",
+   "cap": "Everyone is folding,|so my card must be good.|I bet.",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "You stare at Max's forehead. It is a king. You fold.",
+   "cap": "You stare at Max's forehead.|It is a king.|You fold.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then you look at your own card. It was an ace.",
+   "cap": "Then you look at your own card.|It was an ace.",
+   "pause": 0.45
+  },
+  {
+   "say": "I folded the best card at the table?",
+   "cap": "I folded the best card|at the table?",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "I won the pot with a card I never saw.",
+   "cap": "I won the pot|with a card I never saw.",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "In a casino card room, the house plays no hand. It takes the rake, up to ten percent in New Jersey.",
+   "cap": "In a casino card room,|the house plays no hand.|It takes the rake,|up to 10% in New Jersey.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "You could see every card except your own. The rake sees every pot.",
+   "cap": "You could see every card|except your own.|The rake sees every pot.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "4",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        }
+       ],
+       "up": false
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "c"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "YOU CAN'T SEE YOUR OWN CARD",
+     "y": 700,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #11",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "4",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        }
+       ],
+       "up": false
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "c"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [],
+     "d0_at": {
+      "b": 1,
+      "w": 10,
+      "d": 0.0
+     },
+     "d1_at": {
+      "b": 1,
+      "w": 10,
+      "d": 0.15
+     },
+     "d2_at": {
+      "b": 1,
+      "w": 10,
+      "d": 0.3
+     },
+     "d3_at": {
+      "b": 1,
+      "w": 10,
+      "d": 0.45
+     },
+     "pot_at": {
+      "b": 1,
+      "w": 6
+     }
+    },
+    {
+     "type": "label",
+     "text": "ONE CARD EACH",
+     "y": 700,
+     "at": {
+      "b": 1,
+      "w": 11
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "INDIAN POKER",
+     "y": 150,
+     "at": 1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "ON YOUR FOREHEAD",
+     "font": "Inter-Black",
+     "size": 68,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 7,
+      "d": 0.0
+     },
+     "text": "FACING OUT",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "HIGHEST CARD",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "ACES HIGH",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "HIGH CARD WINS",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "NOTHING TO DO",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 9,
+      "d": 0.0
+     },
+     "text": "WITH INDIA",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE NAME?",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 5,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        }
+       ],
+       "tag": "KING WINS",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I BET!",
+         "hold": 1.6
+        },
+        {
+         "kind": "cheer",
+         "text": "LUCKY ME!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "4",
+         "s": "d"
+        }
+       ],
+       "tag": "FOLDED",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I FOLD.",
+         "hold": 1.6
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        }
+       ],
+       "tag": "FOLDED",
+       "tag_bg": "ink",
+       "up": false,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I FOLD.",
+         "hold": 1.4
+        },
+        {
+         "kind": "shock",
+         "text": "AN ACE?!",
+         "hold": 2.4
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "c"
+        }
+       ],
+       "tag": "FOLDED",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I'M OUT.",
+         "hold": 1.6
+        }
+       ]
+      }
+     ],
+     "board": [],
+     "r0_0_at": {
+      "b": 7,
+      "w": 9
+     },
+     "r0_1_at": {
+      "b": 11,
+      "w": 0
+     },
+     "d0_at": -1,
+     "w0_at": {
+      "b": 11,
+      "w": 1
+     },
+     "g0_at": {
+      "b": 11,
+      "w": 1
+     },
+     "r1_0_at": {
+      "b": 5,
+      "w": 7
+     },
+     "d1_at": -1,
+     "o1_at": {
+      "b": 5,
+      "w": 7
+     },
+     "g1_at": {
+      "b": 5,
+      "w": 7
+     },
+     "r2_0_at": {
+      "b": 8,
+      "w": 9
+     },
+     "r2_1_at": {
+      "b": 9,
+      "w": 9
+     },
+     "d2_at": -1,
+     "f2_at": {
+      "b": 9,
+      "w": 5
+     },
+     "g2_at": {
+      "b": 8,
+      "w": 9
+     },
+     "r3_0_at": {
+      "b": 6,
+      "w": 5
+     },
+     "d3_at": -1,
+     "o3_at": {
+      "b": 6,
+      "w": 5
+     },
+     "g3_at": {
+      "b": 6,
+      "w": 5
+     },
+     "dealer_reacts": [
+      {
+       "text": "NOW LOOK!",
+       "hold": 2.0
+      },
+      {
+       "text": "THANK YOU!",
+       "hold": 2.2
+      }
+     ],
+     "dr0_at": {
+      "b": 9,
+      "w": 0
+     },
+     "dr1_at": {
+      "b": 13,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 12,
+      "w": 13
+     }
+    },
+    {
+     "type": "label",
+     "text": "NEW JERSEY: RAKE UP TO 10%",
+     "y": 440,
+     "at": {
+      "b": 12,
+      "w": 19
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ONE REAL HAND",
+     "y": 150,
+     "at": 5,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    },
+    {
+     "type": "sfx",
+     "kind": "scratch",
+     "at": {
+      "b": 10,
+      "w": 0
+     },
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "start": 14,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 14,
+     "text": "CARD",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 14,
+      "w": 4
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 14,
+      "w": 9
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 14,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #11",
+  "big": "ACE?",
+  "sub": "INDIAN POKER: WHAT IS YOURS?"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Indian Poker: players ante and are dealt one card each and hold it on their foreheads facing away, so they see all the other players' cards but not their own; the highest card wins; the game has nothing whatever to do with India",
+   "url": "https://pagat.com/poker/variants/indian.html",
+   "fetched": "2026-12-12"
+  },
+  {
+   "name": "Wikipedia, Blind man's bluff (poker): each player is dealt one card, traditionally stuck to the forehead facing outwards; in the standard version the highest card wins; ranks A K Q J 10 ... 2",
+   "url": "https://en.wikipedia.org/wiki/Blind_man%27s_bluff_(poker)",
+   "fetched": "2026-12-12"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-12"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-12T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 11: Indian Poker, where you can see every card except your own.\n\nEveryone gets one card and holds it on their forehead, facing out. The highest card wins, and you bet without ever seeing yours. Despite the name, the game has nothing to do with India. In a casino card room, the house plays no hand and takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you have folded after seeing Max's king?\n\n#theriggedgame #poker #indianpoker #cardgames #pokervariants",
+  "youtube_title": "Indian Poker: You See Every Card Except Your Own",
+  "youtube_description": "Weird Poker, part 11: Indian Poker, also called Blind Man's Bluff. Everyone holds one card on their forehead, facing out, and the highest card wins. You see Max's king and fold, then find out you had the ace. The house plays no hand and takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Indian Poker\"\n• Wikipedia, \"Blind man's bluff (poker)\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #IndianPoker #Shorts"
+ },
+ "math": [
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "one card each (Pagat, Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "max([13,4,14,12])",
+   "expect": 14,
+   "note": "Weird Poker part 11; cards Max K=13, Leo 4, You A=14 (aces high, Wikipedia), Ray Q=12: your ace was the best card; after Leo, Ray and you fold, Max wins with the king"
+  },
+  {
+   "expr": "11",
+   "expect": 11,
+   "note": "Weird Poker part number"
+  }
+ ]
+}
