@@ -44,7 +44,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - Chinese Poker: 13 cards split into three hands.
 - Kansas City Lowball (2-7): aces are high and straights count against you.
 - [used 024_weird_poker_short_deck] Short Deck (Six Plus): no 2s to 5s, a flush beats a full house.
-- Indian Poker (Blind Man's Bluff): your card on your forehead.
+- [used 036_weird_poker_indian_poker] Indian Poker (Blind Man's Bluff): your card on your forehead.
 - Big O: five card Omaha.
 - [used 026_weird_poker_mississippi_stud] Mississippi Stud: a house-banked poker game (show the house edge).
 - [used 034_weird_poker_lazy_pineapple] Lazy Pineapple (Tahoe): keep all three cards until after the river.
@@ -65,3 +65,6 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 028_weird_poker_teen_patti] Teen Patti: India's three card game (education only, never real-money apps).
 - Double Board Omaha: two boards, the pot is split.
 - Telesina: Italian stud with a shared card.
+- [used 035_weird_poker_three_card_brag] Three Card Brag: Britain's old three card game, three 3s is the best hand and a run beats a flush.
+- [used 037_weird_poker_casino_holdem] Casino Hold'em: you play the house, the dealer must qualify with a pair of 4s (house edge 2.16%).
+- [used 038_weird_poker_manila] Manila: 32-card Australian hold'em, you must use both hole cards, a flush beats a full house.

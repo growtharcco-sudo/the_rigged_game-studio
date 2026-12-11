@@ -1,0 +1,956 @@
+{
+ "id": "035_weird_poker_three_card_brag",
+ "episode": "36",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Brag",
+  "prial",
+  "threes",
+  "aces",
+  "run",
+  "flush",
+  "rake",
+  "house",
+  "British"
+ ],
+ "phrases": [
+  {
+   "say": "In this old British card game, three threes beat three aces.",
+   "cap": "In this old British card game,|three threes|beat three aces.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Three Card Brag. Everyone antes, and Ace deals three cards each, face down.",
+   "cap": "It is called Three Card Brag.|Everyone antes, and Ace deals|3 cards each, face down.",
+   "pause": 0.45
+  },
+  {
+   "say": "Its rules were already in print in seventeen twenty one, in The Compleat Gamester.",
+   "cap": "Its rules were already in print|in 1721,|in The Compleat Gamester.",
+   "pause": 0.45
+  },
+  {
+   "say": "The best hand is a prial, three of a kind, and three threes is the very best.",
+   "cap": "The best hand is a prial,|three of a kind,|and three threes is the very best.",
+   "pause": 0.45
+  },
+  {
+   "say": "And unlike poker, a run of three cards in a row beats a flush.",
+   "cap": "And unlike poker,|a run of three cards in a row|beats a flush.",
+   "pause": 0.45
+  },
+  {
+   "say": "Three aces! Nobody at this table beats me.",
+   "cap": "Three aces!|Nobody at this table beats me.",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "Nine, eight, six, all spades. A flush!",
+   "cap": "Nine, eight, six, all spades.|A flush!",
+   "pause": 0.45,
+   "voice": "am_echo",
+   "who": "leo"
+  },
+  {
+   "say": "Four, five, six. I have a run!",
+   "cap": "Four, five, six.|I have a run!",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "Then the cards are shown. Your run beats Leo's flush, and Max's aces beat your run.",
+   "cap": "Then the cards are shown.|Your run beats Leo's flush,|and Max's aces beat your run.",
+   "pause": 0.45
+  },
+  {
+   "say": "But Ray turns over three threes, the best hand in the game.",
+   "cap": "But Ray turns over|three threes,|the best hand in the game.",
+   "pause": 0.45
+  },
+  {
+   "say": "Three threes beat my aces? Who made these rules?",
+   "cap": "Three threes beat my aces?|Who made these rules?",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "In a casino card room, the house plays no hand. It takes the rake, up to ten percent in New Jersey.",
+   "cap": "In a casino card room,|the house plays no hand.|It takes the rake,|up to 10% in New Jersey.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "Three aces lost to three threes. The rake never loses.",
+   "cap": "Three aces lost to three threes.|The rake never loses.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "A",
+         "s": "d"
+        },
+        {
+         "r": "A",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "9",
+         "s": "s"
+        },
+        {
+         "r": "8",
+         "s": "s"
+        },
+        {
+         "r": "6",
+         "s": "s"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "4",
+         "s": "h"
+        },
+        {
+         "r": "5",
+         "s": "c"
+        },
+        {
+         "r": "6",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "3",
+         "s": "c"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        },
+        {
+         "r": "3",
+         "s": "s"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "3 THREES BEAT 3 ACES",
+     "y": 700,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #10",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "A",
+         "s": "d"
+        },
+        {
+         "r": "A",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "9",
+         "s": "s"
+        },
+        {
+         "r": "8",
+         "s": "s"
+        },
+        {
+         "r": "6",
+         "s": "s"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "4",
+         "s": "h"
+        },
+        {
+         "r": "5",
+         "s": "c"
+        },
+        {
+         "r": "6",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "3",
+         "s": "c"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        },
+        {
+         "r": "3",
+         "s": "s"
+        }
+       ]
+      }
+     ],
+     "board": [],
+     "d0_at": {
+      "b": 1,
+      "w": 10,
+      "d": 0.0
+     },
+     "d1_at": {
+      "b": 1,
+      "w": 10,
+      "d": 0.15
+     },
+     "d2_at": {
+      "b": 1,
+      "w": 10,
+      "d": 0.3
+     },
+     "d3_at": {
+      "b": 1,
+      "w": 10,
+      "d": 0.45
+     },
+     "pot_at": {
+      "b": 1,
+      "w": 7
+     }
+    },
+    {
+     "type": "label",
+     "text": "3 CARDS EACH",
+     "y": 700,
+     "at": {
+      "b": 1,
+      "w": 12
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "THREE CARD BRAG",
+     "y": 150,
+     "at": 1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "IN PRINT",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 7,
+      "d": 0.0
+     },
+     "text": "1721",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "AN OLD GAME",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "PRIAL",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "THREE 3s TOP",
+     "font": "Inter-Black",
+     "size": 88,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE TOP HAND",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 1,
+      "d": 0.2
+     },
+     "text": "UNLIKE POKER",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "RUN BEATS FLUSH",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 5,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "A",
+         "s": "d"
+        },
+        {
+         "r": "A",
+         "s": "c"
+        }
+       ],
+       "tag": "THREE ACES",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "THREE ACES!",
+         "hold": 2.0
+        },
+        {
+         "kind": "shock",
+         "text": "THREES?!",
+         "hold": 2.4
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "9",
+         "s": "s"
+        },
+        {
+         "r": "8",
+         "s": "s"
+        },
+        {
+         "r": "6",
+         "s": "s"
+        }
+       ],
+       "tag": "FLUSH",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "FLUSH!",
+         "hold": 1.8
+        },
+        {
+         "kind": "shock",
+         "text": "A RUN WINS?!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "4",
+         "s": "h"
+        },
+        {
+         "r": "5",
+         "s": "c"
+        },
+        {
+         "r": "6",
+         "s": "d"
+        }
+       ],
+       "tag": "RUN",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "A RUN!",
+         "hold": 1.8
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "3",
+         "s": "c"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        },
+        {
+         "r": "3",
+         "s": "s"
+        }
+       ],
+       "tag": "THREE 3s",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I RAISE.",
+         "hold": 1.6
+        },
+        {
+         "kind": "cheer",
+         "text": "LUCKY THREES!",
+         "hold": 2.2
+        }
+       ]
+      }
+     ],
+     "board": [],
+     "r0_0_at": {
+      "b": 5,
+      "w": 0
+     },
+     "r0_1_at": {
+      "b": 10,
+      "w": 0
+     },
+     "d0_at": -1,
+     "g0_at": {
+      "b": 8,
+      "w": 12
+     },
+     "r1_0_at": {
+      "b": 6,
+      "w": 0
+     },
+     "r1_1_at": {
+      "b": 8,
+      "w": 7
+     },
+     "d1_at": -1,
+     "g1_at": {
+      "b": 8,
+      "w": 9
+     },
+     "r2_0_at": {
+      "b": 7,
+      "w": 0
+     },
+     "d2_at": -1,
+     "g2_at": {
+      "b": 8,
+      "w": 6
+     },
+     "r3_0_at": {
+      "b": 7,
+      "w": 6
+     },
+     "r3_1_at": {
+      "b": 9,
+      "w": 8
+     },
+     "d3_at": -1,
+     "w3_at": {
+      "b": 9,
+      "w": 6
+     },
+     "g3_at": {
+      "b": 9,
+      "w": 4
+     },
+     "dealer_reacts": [
+      {
+       "text": "SHOW YOUR CARDS!",
+       "hold": 2.4
+      },
+      {
+       "text": "THANK YOU!",
+       "hold": 2.2
+      }
+     ],
+     "dr0_at": {
+      "b": 8,
+      "w": 0
+     },
+     "dr1_at": {
+      "b": 12,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 11,
+      "w": 13
+     }
+    },
+    {
+     "type": "label",
+     "text": "NEW JERSEY: RAKE UP TO 10%",
+     "y": 440,
+     "at": {
+      "b": 11,
+      "w": 19
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ONE REAL HAND",
+     "y": 150,
+     "at": 5,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    },
+    {
+     "type": "sfx",
+     "kind": "scratch",
+     "at": {
+      "b": 10,
+      "w": 0
+     },
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "start": 13,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 13,
+     "text": "ACES",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 13,
+      "w": 1
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 13,
+      "w": 7
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 13,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #10",
+  "big": "333",
+  "sub": "THREE CARD BRAG: 3s BEAT ACES"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Brag: three cards each; ranking prial, running flush, run, flush, pair, high card; the best prial is threes, then A-A-A, K-K-K; run and flush rank in the opposite order to Poker",
+   "url": "https://pagat.com/vying/brag.html",
+   "fetched": "2026-12-12"
+  },
+  {
+   "name": "Wikipedia, Brag (card game): an 18th-century British card game; rules first appear in 1721 in The Compleat Gamester; three 3s is usually the highest-ranking prial; a straight beats a flush",
+   "url": "https://en.wikipedia.org/wiki/Brag_(card_game)",
+   "fetched": "2026-12-12"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-12"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-12T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 10: Three Card Brag, where three threes beat three aces.\n\nBrag is an old British card game with three cards each. The best hand is three of a kind, and three threes is the very best, above three aces. And unlike poker, a run beats a flush. In a casino card room, the house plays no hand and takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWhich weird rule surprised you more, the threes or the run?\n\n#theriggedgame #poker #threecardbrag #cardgames #pokervariants",
+  "youtube_title": "Three Card Brag: Where Three Threes Beat Three Aces",
+  "youtube_description": "Weird Poker, part 10: Three Card Brag, an old British card game whose rules were in print by 1721. The best hand is a prial, three of a kind, and three threes is the very best. A run beats a flush. Max holds three aces and still loses to Ray's three threes, while the house takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Brag\"\n• Wikipedia, \"Brag (card game)\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #ThreeCardBrag #Shorts"
+ },
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three cards each (Pagat); three threes"
+  },
+  {
+   "expr": "1721",
+   "expect": 1721,
+   "note": "rules first printed in The Compleat Gamester (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "Weird Poker part 10; Pagat brag ranks checked in Python: Ray 3c3d3s prial of threes > Max AhAdAc prial of aces > You 4h5c6d run > Leo 9s8s6s flush"
+  }
+ ]
+}
