@@ -1,0 +1,603 @@
+{
+ "id": "040_slot_payback_minimum",
+ "episode": "41",
+ "series": "Casino Secrets",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "payback",
+  "minimum",
+  "law",
+  "program",
+  "approval",
+  "odds",
+  "code",
+  "keep",
+  "behind"
+ ],
+ "phrases": [
+  {
+   "say": "In Nevada, a slot machine only has to pay back seventy five percent of what goes in.",
+   "cap": "In Nevada, a slot machine|only has to pay back|75% of what goes in.",
+   "pause": 0.45
+  },
+  {
+   "say": "That is the legal minimum in Nevada rules, and New Jersey sets its floor at eighty three percent.",
+   "cap": "That is the legal minimum|in Nevada rules,|and New Jersey sets|its floor at 83%.",
+   "pause": 0.45
+  },
+  {
+   "say": "Payback means the share of all the money wagered that a machine is built to return in the long run.",
+   "cap": "Payback means the share|of all the money wagered|that a machine is built|to return in the long run.",
+   "pause": 0.45
+  },
+  {
+   "say": "So on a seventy five percent machine, every hundred dollars played is designed to leave twenty five behind.",
+   "cap": "So on a 75% machine,|every $100 played|is designed to leave|$25 behind.",
+   "pause": 0.45
+  },
+  {
+   "say": "That number is built into the program, and only a licensed maker can change it, with written approval from the state.",
+   "cap": "That number is built|into the program,|and only a licensed maker|can change it, with written|approval from the state.",
+   "pause": 0.45
+  },
+  {
+   "say": "And in Nevada, a machine is not allowed to change itself based on how much it has paid out lately.",
+   "cap": "And in Nevada, a machine|is not allowed to change itself|based on how much|it has paid out lately.",
+   "pause": 0.45
+  },
+  {
+   "say": "One night can swing up or down, but the percentage was set before you ever sat down.",
+   "cap": "One night can swing|up or down,|but the percentage|was set before|you ever sat down.",
+   "pause": 0.45
+  },
+  {
+   "say": "The machine is never lucky or unlucky. The house cut is written into its code.",
+   "cap": "The machine is never|lucky or unlucky.|The house cut is|written into its code.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "75%",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "NEVADA SLOT LAW",
+     "y": 520,
+     "at": -1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "NEVADA: 75%",
+     "font": "Inter-Black",
+     "size": 88,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 15,
+      "d": 0.0
+     },
+     "text": "NEW JERSEY: 83%",
+     "font": "Inter-Black",
+     "size": 68,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE LEGAL FLOOR",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "MONEY PLAYED",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "SHARE BACK",
+     "font": "Inter-Black",
+     "size": 88,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "WHAT PAYBACK MEANS",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 3,
+     "value": 25,
+     "prefix": "$",
+     "suffix": "",
+     "decimals": 0,
+     "count_at": {
+      "b": 3,
+      "w": 14
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "KEPT FROM EVERY $100"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "IN THE CODE",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 18,
+      "d": 0.0
+     },
+     "text": "STATE OK",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "WHO SETS IT",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 13,
+      "d": 0.2
+     },
+     "text": "PAID A LOT?",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 17,
+      "d": 0.0
+     },
+     "text": "SAME ODDS",
+     "font": "Inter-Black",
+     "size": 104,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "NOT DUE",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 5,
+      "w": 19
+     }
+    },
+    {
+     "type": "label",
+     "text": "NO HOT OR COLD",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "NIGHT: LUCK",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "LONG RUN: MATH",
+     "font": "Inter-Black",
+     "size": 70,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "SET IN ADVANCE",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 7,
+     "text": "LUCK",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 7,
+      "w": 5
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 13
+     },
+     "text": "CODE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 7,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "CASINO SECRETS",
+  "big": "75%",
+  "sub": "THE LEGAL MINIMUM SLOT PAYBACK"
+ },
+ "sources": [
+  {
+   "name": "Nevada Gaming Commission, Regulation 14 (Rev. 08/26): 14.040(1)(a) theoretical payout not less than 75 percent for each wager; 14.040(6) devices must not alter any function based on the actual hold percentage; 14.010(25) and 14.110 changes to theoretical hold are modifications, made only by a licensed manufacturer with prior written approval of the Chair",
+   "url": "https://www.gaming.nv.gov/contentassets/d6342a488e944e6aa02337fa9d3c94e5/regulation-14-as-of-08-26.pdf",
+   "fetched": "2026-12-13"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69E-1.28A, Standards for the approval of a slot machine game (theoretical return to player equal to or greater than 83 percent)",
+   "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-69E-1-28A",
+   "fetched": "2026-12-13"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-13T18:30:00+05:30",
+  "instagram_caption": "In Nevada, a slot machine only has to pay back 75% of what goes in.\n\nThat is the legal minimum in Nevada Gaming Commission rules, and New Jersey sets 83%. The payback is built into the approved program, only a licensed maker can change it with state approval, and Nevada bars a machine from changing itself based on what it has paid out lately.\n\nEducation only. Not gambling advice. 18+\n\nDid you think slot machines could run hot or cold?\n\n#theriggedgame #slots #houseedge #casino #casinosecrets",
+  "youtube_title": "The Legal Minimum A Slot Machine Has To Pay Back",
+  "youtube_description": "Nevada rules say a slot machine only has to pay back 75% of all money wagered in theory, and New Jersey sets 83%. The percentage is built into an approved program that only a licensed maker can change with state approval, and a Nevada machine may not change itself based on what it has paid out lately.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Nevada Gaming Commission, \"Regulation 14: Manufacturers, Distributors, Operators of Inter-Casino Linked Systems, Gaming Devices\"\n• New Jersey Administrative Code 13:69E-1.28A, \"Standards for the approval of a slot machine game\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Slots #Shorts"
+ },
+ "math": [
+  {
+   "expr": "75",
+   "expect": 75,
+   "note": "Nevada minimum theoretical payout percent (NGC Regulation 14.040(1)(a))"
+  },
+  {
+   "expr": "83",
+   "expect": 83,
+   "note": "New Jersey minimum theoretical RTP percent (N.J.A.C. 13:69E-1.28A(a))"
+  },
+  {
+   "expr": "100",
+   "expect": 100,
+   "note": "example: $100 played"
+  },
+  {
+   "expr": "100 - 75",
+   "expect": 25,
+   "note": "a 75% payback machine keeps $25 of every $100 in the long run"
+  },
+  {
+   "expr": "100 - 83",
+   "expect": 17,
+   "note": "a New Jersey minimum machine keeps $17 of every $100 (caption only, not on screen)"
+  }
+ ]
+}

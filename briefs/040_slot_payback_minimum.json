@@ -1,0 +1,227 @@
+{
+ "id": "040_slot_payback_minimum",
+ "episode": "41",
+ "series": "Casino Secrets",
+ "keywords": [
+  "payback",
+  "minimum",
+  "law",
+  "program",
+  "approval",
+  "odds",
+  "code",
+  "keep",
+  "behind"
+ ],
+ "beats": [
+  {
+   "say": "In Nevada, a slot machine only has to pay back seventy five percent of what goes in.",
+   "cap": "In Nevada, a slot machine|only has to pay back|75% of what goes in.",
+   "show": {
+    "kind": "title",
+    "big": "75%",
+    "tag": "NEVADA SLOT LAW"
+   }
+  },
+  {
+   "say": "That is the legal minimum in Nevada rules, and New Jersey sets its floor at eighty three percent.",
+   "cap": "That is the legal minimum|in Nevada rules,|and New Jersey sets|its floor at 83%.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE LEGAL FLOOR",
+    "pose": "present",
+    "items": [
+     {
+      "text": "NEVADA: 75%",
+      "size": 88,
+      "word": 4
+     },
+     {
+      "text": "NEW JERSEY: 83%",
+      "size": 68,
+      "word": 15,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Payback means the share of all the money wagered that a machine is built to return in the long run.",
+   "cap": "Payback means the share|of all the money wagered|that a machine is built|to return in the long run.",
+   "show": {
+    "kind": "teach_card",
+    "header": "WHAT PAYBACK MEANS",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "MONEY PLAYED",
+      "size": 80,
+      "word": 5
+     },
+     {
+      "text": "SHARE BACK",
+      "size": 88,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So on a seventy five percent machine, every hundred dollars played is designed to leave twenty five behind.",
+   "cap": "So on a 75% machine,|every $100 played|is designed to leave|$25 behind.",
+   "show": {
+    "kind": "counter",
+    "value": 25,
+    "prefix": "$",
+    "decimals": 0,
+    "unit": "KEPT FROM EVERY $100",
+    "count_at": {
+     "beat": 0,
+     "word": 14
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "That number is built into the program, and only a licensed maker can change it, with written approval from the state.",
+   "cap": "That number is built|into the program,|and only a licensed maker|can change it, with written|approval from the state.",
+   "show": {
+    "kind": "teach_card",
+    "header": "WHO SETS IT",
+    "pose": "point",
+    "items": [
+     {
+      "text": "IN THE CODE",
+      "size": 84,
+      "word": 5
+     },
+     {
+      "text": "STATE OK",
+      "size": 96,
+      "word": 18,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And in Nevada, a machine is not allowed to change itself based on how much it has paid out lately.",
+   "cap": "And in Nevada, a machine|is not allowed to change itself|based on how much|it has paid out lately.",
+   "show": {
+    "kind": "teach_card",
+    "header": "NO HOT OR COLD",
+    "pose": "present",
+    "items": [
+     {
+      "text": "PAID A LOT?",
+      "size": 96,
+      "word": 13
+     },
+     {
+      "text": "SAME ODDS",
+      "size": 104,
+      "word": 17,
+      "card": "gold"
+     }
+    ],
+    "stamp": "NOT DUE",
+    "stamp_at": {
+     "beat": 0,
+     "word": 19
+    }
+   }
+  },
+  {
+   "say": "One night can swing up or down, but the percentage was set before you ever sat down.",
+   "cap": "One night can swing|up or down,|but the percentage|was set before|you ever sat down.",
+   "show": {
+    "kind": "teach_card",
+    "header": "SET IN ADVANCE",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "NIGHT: LUCK",
+      "size": 84,
+      "word": 4
+     },
+     {
+      "text": "LONG RUN: MATH",
+      "size": 70,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The machine is never lucky or unlucky. The house cut is written into its code.",
+   "cap": "The machine is never|lucky or unlucky.|The house cut is|written into its code.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCK",
+    "right": "CODE",
+    "strike_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 13
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "CASINO SECRETS",
+  "big": "75%",
+  "sub": "THE LEGAL MINIMUM SLOT PAYBACK"
+ },
+ "sources": [
+  {
+   "name": "Nevada Gaming Commission, Regulation 14 (Rev. 08/26): 14.040(1)(a) theoretical payout not less than 75 percent for each wager; 14.040(6) devices must not alter any function based on the actual hold percentage; 14.010(25) and 14.110 changes to theoretical hold are modifications, made only by a licensed manufacturer with prior written approval of the Chair",
+   "url": "https://www.gaming.nv.gov/contentassets/d6342a488e944e6aa02337fa9d3c94e5/regulation-14-as-of-08-26.pdf",
+   "fetched": "2026-12-13"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69E-1.28A, Standards for the approval of a slot machine game (theoretical return to player equal to or greater than 83 percent)",
+   "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-69E-1-28A",
+   "fetched": "2026-12-13"
+  }
+ ],
+ "math": [
+  {
+   "expr": "75",
+   "expect": 75,
+   "note": "Nevada minimum theoretical payout percent (NGC Regulation 14.040(1)(a))"
+  },
+  {
+   "expr": "83",
+   "expect": 83,
+   "note": "New Jersey minimum theoretical RTP percent (N.J.A.C. 13:69E-1.28A(a))"
+  },
+  {
+   "expr": "100",
+   "expect": 100,
+   "note": "example: $100 played"
+  },
+  {
+   "expr": "100 - 75",
+   "expect": 25,
+   "note": "a 75% payback machine keeps $25 of every $100 in the long run"
+  },
+  {
+   "expr": "100 - 83",
+   "expect": 17,
+   "note": "a New Jersey minimum machine keeps $17 of every $100 (caption only, not on screen)"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-13T18:30:00+05:30",
+  "instagram_caption": "In Nevada, a slot machine only has to pay back 75% of what goes in.\n\nThat is the legal minimum in Nevada Gaming Commission rules, and New Jersey sets 83%. The payback is built into the approved program, only a licensed maker can change it with state approval, and Nevada bars a machine from changing itself based on what it has paid out lately.\n\nEducation only. Not gambling advice. 18+\n\nDid you think slot machines could run hot or cold?\n\n#theriggedgame #slots #houseedge #casino #casinosecrets",
+  "youtube_title": "The Legal Minimum A Slot Machine Has To Pay Back",
+  "youtube_description": "Nevada rules say a slot machine only has to pay back 75% of all money wagered in theory, and New Jersey sets 83%. The percentage is built into an approved program that only a licensed maker can change with state approval, and a Nevada machine may not change itself based on what it has paid out lately.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n\u2022 Nevada Gaming Commission, \"Regulation 14: Manufacturers, Distributors, Operators of Inter-Casino Linked Systems, Gaming Devices\"\n\u2022 New Jersey Administrative Code 13:69E-1.28A, \"Standards for the approval of a slot machine game\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Slots #Shorts"
+ }
+}

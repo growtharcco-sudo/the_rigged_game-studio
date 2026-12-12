@@ -8,7 +8,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 002_roulette_zero] Roulette explained: why the single green zero is the casino's whole profit (house edge 1/37).
 - [used 039_american_vs_european_roulette] American vs European roulette: what one extra green pocket does to your odds.
 - [used 005_monte_carlo_1913] The gambler's fallacy: Monte Carlo, 1913, black came up 26 times in a row.
-- Why every slot machine has a payback percentage, and who sets it.
+- [used 040_slot_payback_minimum] Why every slot machine has a payback percentage, and who sets it (Nevada 75% minimum, NJ 83%).
 - [used 030_slot_par_myth] Myth: you can feel a tight slot machine (UNLV par study: players did not move away from high par games).
 - [used 016_mit_blackjack_team] The MIT blackjack team: card counting, and why casinos can ask counters to leave.
 - [used 011_martingale_myth] The Martingale "system" (doubling your bet): why table limits break it.
