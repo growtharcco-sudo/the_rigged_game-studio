@@ -19,7 +19,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 013_las_vegas_countdown] How Las Vegas went from desert railroad stop to casino city.
 - [used 022_powerball_odds_countdown] Lottery odds: how unlikely a jackpot really is, compared with everyday events.
 - [used 009_edward_thorp] Edward Thorp: the maths professor who wrote "Beat the Dealer".
-- Why casinos give "free" hotel rooms, meals and shows (comps).
+- [used 045_casino_comps_secret] Why casinos give "free" hotel rooms, meals and shows (comps).
 - [used 033_first_casino_ridotto] The Ridotto: Venice, 1638, the first government-owned casino (masks required, biribi paid 64x on 1 in 70).
 - [used 014_casino_carpet_myth] The carpet trick: why casino carpets are so loud.
 
