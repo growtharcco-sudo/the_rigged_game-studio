@@ -1,0 +1,569 @@
+{
+ "id": "042_weird_poker_ultimate_texas_holdem",
+ "episode": "43",
+ "series": "Weird Poker",
+ "keywords": [
+  "Ultimate",
+  "ante",
+  "blind",
+  "dealer",
+  "four",
+  "times",
+  "fives",
+  "flush",
+  "straight",
+  "qualifies"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, you can bet four times your ante before you see one shared card.",
+   "cap": "In this poker game,|you can bet 4 times your ante|before you see|one shared card.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #15",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "K",
+        "s": "d"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "h"
+       },
+       {
+        "r": "J",
+        "s": "h"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "5",
+        "s": "s"
+       },
+       {
+        "r": "5",
+        "s": "c"
+       }
+      ],
+      "up": true
+     }
+    ],
+    "pot_at": "start",
+    "note": "BET 4x BEFORE THE FLOP",
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Ultimate Texas Holdem. You play the dealer, with an ante and a blind of the same size.",
+   "cap": "It is called|Ultimate Texas Hold'em.|You play the dealer,|with an ante and a blind|of the same size.",
+   "show": {
+    "kind": "table",
+    "header": "ULTIMATE TEXAS HOLD'EM",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "K",
+        "s": "d"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 9
+      }
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "h"
+       },
+       {
+        "r": "J",
+        "s": "h"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 9,
+       "delay": 0.15
+      }
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true,
+      "deal_at": {
+       "beat": 0,
+       "word": 9,
+       "delay": 0.3
+      }
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "5",
+        "s": "s"
+       },
+       {
+        "r": "5",
+        "s": "c"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 9,
+       "delay": 0.45
+      }
+     }
+    ],
+    "pot_at": {
+     "beat": 0,
+     "word": 12
+    },
+    "note": "ANTE = BLIND",
+    "note_at": {
+     "beat": 0,
+     "word": 15
+    }
+   }
+  },
+  {
+   "say": "You may bet four times before the flop, two times after it, or once after the river.",
+   "cap": "You may bet 4 times|before the flop,|2 times after it,|or once after the river.",
+   "show": {
+    "kind": "teach_card",
+    "header": "WHEN YOU BET",
+    "pose": "point",
+    "items": [
+     {
+      "text": "BEFORE FLOP: 4x",
+      "size": 80,
+      "word": 3
+     },
+     {
+      "text": "LATER: 2x, THEN 1x",
+      "size": 72,
+      "word": 8,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Max holds ace king and Ray holds two fives. Both bet four times right away.",
+   "cap": "Max holds ace king|and Ray holds two fives.|Both bet 4 times right away.",
+   "show": {
+    "kind": "table",
+    "header": "ONE REAL HAND",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "K",
+        "s": "d"
+       }
+      ],
+      "up": true,
+      "tag": "4x: KINGS",
+      "tag_at": {
+       "beat": 0,
+       "word": 11
+      },
+      "tag_bg": "ink",
+      "win_at": {
+       "beat": 5,
+       "word": 1
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 11
+        },
+        "kind": "say",
+        "text": "FOUR TIMES.",
+        "hold": 1.6
+       },
+       {
+        "at": {
+         "beat": 7,
+         "word": 14
+        },
+        "kind": "shock",
+        "text": "JUST BACK?!",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "h"
+       },
+       {
+        "r": "J",
+        "s": "h"
+       }
+      ],
+      "up": true,
+      "tag": "FLUSH",
+      "tag_at": {
+       "beat": 3,
+       "word": 12
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 8,
+       "word": 2
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 3,
+         "word": 1
+        },
+        "kind": "say",
+        "text": "CHECK.",
+        "hold": 1.4
+       },
+       {
+        "at": {
+         "beat": 8,
+         "word": 8
+        },
+        "kind": "cheer",
+        "text": "3 TO 2!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true,
+      "fold_at": {
+       "beat": 0,
+       "word": 5
+      },
+      "tag": "FOLDED",
+      "tag_at": {
+       "beat": 0,
+       "word": 5
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "I FOLD.",
+        "hold": 1.6
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "5",
+        "s": "s"
+       },
+       {
+        "r": "5",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "tag": "4x: FIVES",
+      "tag_at": {
+       "beat": 0,
+       "word": 11,
+       "delay": 0.2
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 5,
+         "word": 6
+        },
+        "kind": "shock",
+        "text": "?!",
+        "hold": 1.6
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "h",
+      "at": {
+       "beat": 2,
+       "word": 3
+      }
+     },
+     {
+      "r": "8",
+      "s": "h",
+      "at": {
+       "beat": 2,
+       "word": 4
+      }
+     },
+     {
+      "r": "3",
+      "s": "s",
+      "at": {
+       "beat": 2,
+       "word": 5
+      }
+     },
+     {
+      "r": "2",
+      "s": "d",
+      "at": {
+       "beat": 2,
+       "word": 6
+      }
+     },
+     {
+      "r": "10",
+      "s": "h",
+      "at": {
+       "beat": 2,
+       "word": 10
+      }
+     }
+    ],
+    "pot_at": "start",
+    "items": [],
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 4,
+       "word": 1
+      },
+      "text": "TWO NINES!",
+      "hold": 2.0
+     },
+     {
+      "at": {
+       "beat": 5,
+       "word": 4
+      },
+      "text": "I'LL TAKE THAT.",
+      "hold": 2.0
+     }
+    ],
+    "sfx": [
+     {
+      "beat": 5,
+      "word": 6,
+      "kind": "scratch"
+     }
+    ]
+   }
+  },
+  {
+   "who": "ray",
+   "say": "Two fives! Four times my ante, please!",
+   "cap": "Two fives!|Four times my ante, please!"
+  },
+  {
+   "say": "The board runs king, eight, three, two, and then the ten of hearts.",
+   "cap": "The board runs king, eight,|three, two,|and then the ten of hearts."
+  },
+  {
+   "say": "Leo checked all the way, and the river gives him a heart flush.",
+   "cap": "Leo checked all the way,|and the river|gives him a heart flush."
+  },
+  {
+   "say": "Ace turns over two nines. A pair is enough, so the dealer qualifies.",
+   "cap": "Ace turns over two nines.|A pair is enough,|so the dealer qualifies."
+  },
+  {
+   "say": "Max wins with kings. Ray's fives lose, and he loses six times his ante.",
+   "cap": "Max wins with kings.|Ray's fives lose,|and he loses 6 times his ante."
+  },
+  {
+   "who": "ray",
+   "say": "Four times my ante, and now it is gone!",
+   "cap": "Four times my ante,|and now it is gone!"
+  },
+  {
+   "say": "But the blind pays only on a straight or better. Max's blind just comes back.",
+   "cap": "But the blind pays only|on a straight or better.|Max's blind just comes back."
+  },
+  {
+   "say": "Leo's flush wins, and only his blind gets paid, three to two.",
+   "cap": "Leo's flush wins,|and only his blind gets paid,|3 to 2."
+  },
+  {
+   "say": "Ray bet big on two fives. The blind waited for a straight.",
+   "cap": "Ray bet big on two fives.|The blind waited|for a straight.",
+   "show": {
+    "kind": "ending",
+    "wrong": "4x",
+    "right": "BLIND",
+    "strike_at": {
+     "beat": 0,
+     "word": 2
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 7
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #15",
+  "big": "4x",
+  "sub": "ULTIMATE TEXAS HOLD'EM"
+ },
+ "sources": [
+  {
+   "name": "Massachusetts Gaming Commission, Ultimate Texas Hold Em rules: ante and blind equal; play wager of three or four times the ante before the flop, two times after the flop, equal to the ante after the river, or fold; dealer lower than a pair returns the ante; blind not paid unless the winning hand is a straight or higher; blind pay table: straight 1 to 1, flush 3 to 2, full house 3 to 1, four of a kind 10 to 1, straight flush 50 to 1, royal flush 500 to 1, less than a straight push",
+   "url": "https://massgaming.com/wp-content/uploads/Rules-Ultimate-Texas-Hold-Em-10-08-2020.pdf",
+   "fetched": "2026-12-14"
+  },
+  {
+   "name": "Wikipedia, Ultimate Texas Hold 'em: developed by Roger Snow of Bally Gaming; raise 3x or 4x preflop, 2x after the flop, 1x or fold after the river; dealer qualifies with at least a pair, otherwise the ante pushes",
+   "url": "https://en.wikipedia.org/wiki/Ultimate_Texas_Hold%27em",
+   "fetched": "2026-12-14"
+  }
+ ],
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "max play bet before the flop is 4x the ante (MGC rules 9(a))"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "play bet after the flop is 2x the ante (MGC 9(c))"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "play bet after the river is 1x the ante (MGC 9(e))"
+  },
+  {
+   "expr": "1 + 1 + 4",
+   "expect": 6,
+   "note": "Ray loses ante + blind + 4x play = 6 times his ante"
+  },
+  {
+   "expr": "3/2",
+   "expect": 1.5,
+   "note": "blind pays 3 to 2 on a flush (MGC pay table)"
+  },
+  {
+   "expr": "15",
+   "expect": 15,
+   "note": "Weird Poker part 15; board Kh 8h 3s 2d 10h; dealer 9c9d pair of nines qualifies; Max AsKd pair of kings wins (blind pushes, under a straight); Ray 5s5c pair of fives loses; Leo QhJh heart flush wins, blind 3 to 2; You 7h2c pair of twos folded (Python evaluator)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-14T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 15: Ultimate Texas Hold'em, where you can bet four times your ante before you see one shared card.\n\nYou play the dealer with an ante and a blind of the same size. You can bet 4x before the flop, 2x after it, or 1x after the river. The dealer needs a pair to qualify, and the blind pays only on a straight or better, so Max won with kings and his blind just came back.\n\nEducation only. Not gambling advice. 18+\n\nDid you know the blind only pays on a straight or better?\n\n#theriggedgame #poker #ultimatetexasholdem #houseedge #cardgames",
+  "youtube_title": "Ultimate Texas Hold'em: Bet 4x Before The Flop",
+  "youtube_description": "Weird Poker, part 15: Ultimate Texas Hold'em. You play the dealer with an equal ante and blind, and can bet 4x your ante before the flop, 2x after the flop, or 1x after the river. The dealer qualifies with a pair. Ray bets 4x on two fives and loses six times his ante, Max wins with kings but his blind only pushes, and only Leo's flush gets the blind paid at 3 to 2.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Massachusetts Gaming Commission, \"Ultimate Texas Hold Em rules\"\n• Wikipedia, \"Ultimate Texas Hold 'em\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #UltimateTexasHoldem #Shorts"
+ }
+}

@@ -1,0 +1,659 @@
+{
+ "id": "041_weird_poker_pineapple",
+ "episode": "42",
+ "series": "Weird Poker",
+ "keywords": [
+  "Pineapple",
+  "three",
+  "throw",
+  "flop",
+  "jack",
+  "jacks",
+  "sixes",
+  "full",
+  "house",
+  "rake"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, you must throw a card away before you see a single shared card.",
+   "cap": "In this poker game,|you must throw a card away|before you see|a single shared card.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #14",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "c"
+       },
+       {
+        "r": "Q",
+        "s": "c"
+       },
+       {
+        "r": "9",
+        "s": "d"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "6",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "h"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "3",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "d"
+       }
+      ],
+      "up": true
+     }
+    ],
+    "pot_at": "start",
+    "note": "3 CARDS, THROW 1 BLIND",
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Pineapple, the original one. Everyone gets three cards instead of two.",
+   "cap": "It is called Pineapple,|the original one.|Everyone gets 3 cards|instead of 2.",
+   "show": {
+    "kind": "table",
+    "header": "PINEAPPLE",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "c"
+       },
+       {
+        "r": "Q",
+        "s": "c"
+       },
+       {
+        "r": "9",
+        "s": "d"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 7
+      }
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "6",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "h"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 7,
+       "delay": 0.15
+      }
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true,
+      "deal_at": {
+       "beat": 0,
+       "word": 7,
+       "delay": 0.3
+      }
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "3",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "d"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 7,
+       "delay": 0.45
+      }
+     }
+    ],
+    "pot_at": {
+     "beat": 0,
+     "word": 13
+    },
+    "note": "3 CARDS EACH",
+    "note_at": {
+     "beat": 0,
+     "word": 9
+    }
+   }
+  },
+  {
+   "say": "After the first round of betting, each player throws one card away, before the flop.",
+   "cap": "After the first round of betting,|each player throws|one card away,|before the flop.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "THROW 1 CARD",
+      "size": 90,
+      "word": 8
+     },
+     {
+      "text": "BEFORE THE FLOP",
+      "size": 70,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then it plays just like Texas Holdem, with two cards each.",
+   "cap": "Then it plays just like|Texas Hold'em,|with 2 cards each.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THEN IT'S HOLD'EM",
+    "pose": "present",
+    "items": [
+     {
+      "text": "KEEP 2",
+      "size": 120,
+      "word": 8
+     },
+     {
+      "text": "5 ON THE BOARD",
+      "size": 70,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ray folds. Max throws a nine, you a seven, and Leo a jack.",
+   "cap": "Ray folds.|Max throws a nine,|you a seven, and Leo a jack.",
+   "show": {
+    "kind": "table",
+    "header": "ONE REAL HAND",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "c"
+       },
+       {
+        "r": "Q",
+        "s": "c"
+       },
+       {
+        "r": "9",
+        "s": "d"
+       }
+      ],
+      "up": true,
+      "discard": 2,
+      "discard_at": {
+       "beat": 0,
+       "word": 5
+      },
+      "fold_at": {
+       "beat": 4,
+       "word": 11
+      },
+      "tag": "FOLDED",
+      "tag_at": {
+       "beat": 4,
+       "word": 11
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 4,
+         "word": 8
+        },
+        "kind": "say",
+        "text": "I'M OUT.",
+        "hold": 1.6
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "6",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "h"
+       }
+      ],
+      "up": true,
+      "discard": 2,
+      "discard_at": {
+       "beat": 0,
+       "word": 12
+      },
+      "tag": "SIXES FULL",
+      "tag_at": {
+       "beat": 5,
+       "word": 10
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 6,
+       "word": 7
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 4
+        },
+        "kind": "shock",
+        "text": "MY JACK?!",
+        "hold": 2.2
+       },
+       {
+        "at": {
+         "beat": 5,
+         "word": 5
+        },
+        "kind": "cheer",
+        "text": "A SIX!",
+        "hold": 1.8
+       },
+       {
+        "at": {
+         "beat": 6,
+         "word": 7
+        },
+        "kind": "cheer",
+        "text": "LUCKY ME!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true,
+      "discard": 2,
+      "discard_at": {
+       "beat": 0,
+       "word": 8
+      },
+      "tag": "ACES UP",
+      "tag_at": {
+       "beat": 4,
+       "word": 4
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 5,
+         "word": 10
+        },
+        "kind": "shock",
+        "text": "NO WAY!",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "3",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "d"
+       }
+      ],
+      "up": true,
+      "fold_at": {
+       "beat": 0,
+       "word": 0
+      },
+      "tag": "FOLDED",
+      "tag_at": {
+       "beat": 0,
+       "word": 0
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "NOT TODAY.",
+        "hold": 1.6
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "J",
+      "s": "s",
+      "at": {
+       "beat": 2,
+       "word": 3
+      }
+     },
+     {
+      "r": "J",
+      "s": "d",
+      "at": {
+       "beat": 2,
+       "word": 4
+      }
+     },
+     {
+      "r": "4",
+      "s": "c",
+      "at": {
+       "beat": 2,
+       "word": 5
+      }
+     },
+     {
+      "r": "6",
+      "s": "h",
+      "at": {
+       "beat": 5,
+       "word": 5
+      }
+     },
+     {
+      "r": "2",
+      "s": "s",
+      "at": {
+       "beat": 6,
+       "word": 4
+      }
+     }
+    ],
+    "pot_at": "start",
+    "rake_at": {
+     "beat": 7,
+     "word": 8
+    },
+    "note": "NEW JERSEY: RAKE UP TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 7,
+     "word": 12
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 0,
+       "word": 2
+      },
+      "text": "ONE CARD EACH, PLEASE!",
+      "hold": 2.4
+     },
+     {
+      "at": {
+       "beat": 8,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.2
+     }
+    ],
+    "sfx": [
+     {
+      "beat": 2,
+      "word": 4,
+      "kind": "scratch"
+     }
+    ]
+   }
+  },
+  {
+   "who": "leo",
+   "say": "Two sixes beat one lonely jack, right?",
+   "cap": "Two sixes beat|one lonely jack, right?"
+  },
+  {
+   "say": "The flop is jack, jack, four. Leo threw away the third jack.",
+   "cap": "The flop is jack, jack, four.|Leo threw away|the third jack."
+  },
+  {
+   "who": "leo",
+   "say": "That jack would have given me three jacks!",
+   "cap": "That jack would have given me|three jacks!"
+  },
+  {
+   "say": "You have two pair, aces and jacks. Max gives up and folds.",
+   "cap": "You have two pair,|aces and jacks.|Max gives up and folds."
+  },
+  {
+   "say": "Then the turn is a six. Leo now has a full house, sixes full of jacks.",
+   "cap": "Then the turn is a six.|Leo now has a full house,|sixes full of jacks."
+  },
+  {
+   "say": "The river is a two, and Leo takes the whole pot.",
+   "cap": "The river is a two,|and Leo takes the whole pot."
+  },
+  {
+   "say": "The house plays no hand. It takes the rake, up to ten percent in New Jersey.",
+   "cap": "The house plays no hand.|It takes the rake,|up to 10% in New Jersey."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35
+  },
+  {
+   "say": "Leo guessed wrong and still won. The rake never has to guess.",
+   "cap": "Leo guessed wrong|and still won.|The rake never has to guess.",
+   "show": {
+    "kind": "ending",
+    "wrong": "GUESS",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 1
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 7
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #14",
+  "big": "3-1",
+  "sub": "PINEAPPLE: THROW A CARD BLIND"
+ },
+ "sources": [
+  {
+   "name": "New Jersey Division of Gaming Enforcement, Pineapple and Crazy Pineapple rules: three rounds of cards dealt face down; in Pineapple, after the opening round of betting and before the three community cards, each player must discard one card",
+   "url": "https://nj.gov/oag/ge/docs/TempRegs/pineappletext.pdf",
+   "fetched": "2026-12-14"
+  },
+  {
+   "name": "PokerNews, Pineapple Hold'em: players are dealt three hole cards instead of two; after a round of betting each player discards one before the flop; the rest is played like Texas Hold'em",
+   "url": "https://www.pokernews.com/pokerterms/pineapple-holdem.htm",
+   "fetched": "2026-12-14"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-14"
+  },
+  {
+   "name": "Wikipedia, Rake (poker): generally 2.5% to 10% of the pot in each hand, up to a predetermined maximum",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-14"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3 - 1",
+   "expect": 2,
+   "note": "three hole cards, discard one, keep two (NJ DGE, PokerNews)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "14",
+   "expect": 14,
+   "note": "Weird Poker part 14; board Js Jd 4c 6h 2s; Leo 6c6d = sixes full of jacks wins; You AsAd = aces and jacks two pair; Max KcQc pair of jacks folded; on the flop You (AAJJ) led Leo (JJ66); Leo with Jh kept would also have had a full house (Python evaluator)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-14T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 14: Pineapple, where you throw a card away before you see a single shared card.\n\nEveryone gets three cards, and after the first round of betting each player discards one before the flop. Then it plays like Texas Hold'em. Leo threw away a jack, the flop brought two jacks, and he still won with a full house. In a casino card room, the house plays no hand and takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWhich card would you have thrown away?\n\n#theriggedgame #poker #pineapplepoker #cardgames #pokervariants",
+  "youtube_title": "Pineapple Poker: Throw A Card Away Before The Flop",
+  "youtube_description": "Weird Poker, part 14: Pineapple, the original. Everyone gets three cards, and after the first round of betting each player throws one away before the flop. Then it plays like Texas Hold'em. Leo throws away a jack, sees two jacks on the flop, and still wins with sixes full of jacks. The house plays no hand and takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• New Jersey Division of Gaming Enforcement, \"Pineapple and Crazy Pineapple\"\n• PokerNews, \"Pineapple Hold'em\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #PineapplePoker #Shorts"
+ }
+}

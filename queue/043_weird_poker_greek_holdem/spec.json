@@ -1,0 +1,850 @@
+{
+ "id": "043_weird_poker_greek_holdem",
+ "episode": "44",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Greek",
+  "Hold'em",
+  "Memphis",
+  "straight",
+  "both",
+  "exactly",
+  "board",
+  "aces",
+  "rake"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, there is a straight on the board, and nobody can play it.",
+   "cap": "In this poker game,|there is a straight|on the board,|and nobody can play it.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Greek Holdem, played at a Greek club in Memphis in the nineteen sixties.",
+   "cap": "It is called Greek Hold'em,|played at a Greek club|in Memphis in the 1960s.",
+   "pause": 0.45
+  },
+  {
+   "say": "Everyone gets two cards, like Texas Holdem, and then five shared cards.",
+   "cap": "Everyone gets 2 cards,|like Texas Hold'em,|and then 5 shared cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "The weird rule is that you must use both of your cards, plus exactly three from the board.",
+   "cap": "The weird rule is that|you must use|both of your cards,|plus exactly three|from the board.",
+   "pause": 0.45
+  },
+  {
+   "say": "Here is one real hand. The board is ace, king, queen, jack, ten.",
+   "cap": "Here is one real hand.|The board is ace, king,|queen, jack, ten.",
+   "pause": 0.45
+  },
+  {
+   "say": "That is a straight! Everybody gets a straight!",
+   "cap": "That is a straight!|Everybody gets a straight!",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "In Texas Holdem, all four would play the board and split the pot.",
+   "cap": "In Texas Hold'em,|all four would play the board|and split the pot.",
+   "pause": 0.45
+  },
+  {
+   "say": "But here, your nine and three must both play. You have just ace high.",
+   "cap": "But here, your nine and three|must both play.|You have just ace high.",
+   "pause": 0.45
+  },
+  {
+   "say": "My two sevens still make a pair of sevens.",
+   "cap": "My two sevens still make|a pair of sevens.",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "Leo pairs his king. Ray pairs his ace, and his aces win the whole pot.",
+   "cap": "Leo pairs his king.|Ray pairs his ace,|and his aces win the whole pot.",
+   "pause": 0.45
+  },
+  {
+   "say": "One little ace was enough to take everything.",
+   "cap": "One little ace|was enough to take everything.",
+   "pause": 0.45,
+   "voice": "bm_lewis",
+   "who": "ray"
+  },
+  {
+   "say": "The house plays no hand. It takes the rake, up to ten percent in New Jersey.",
+   "cap": "The house plays no hand.|It takes the rake,|up to 10% in New Jersey.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "The straight belonged to nobody. The rake belongs to the house.",
+   "cap": "The straight belonged|to nobody.|The rake belongs to the house.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "7",
+         "s": "c"
+        },
+        {
+         "r": "7",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "2",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "9",
+         "s": "h"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "A",
+         "s": "d"
+        },
+        {
+         "r": "4",
+         "s": "s"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [
+      {
+       "r": "A",
+       "s": "s",
+       "hl": true
+      },
+      {
+       "r": "K",
+       "s": "d",
+       "hl": true
+      },
+      {
+       "r": "Q",
+       "s": "c",
+       "hl": true
+      },
+      {
+       "r": "J",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "10",
+       "s": "s",
+       "hl": true
+      }
+     ],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": -1,
+     "b4_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "A STRAIGHT NOBODY CAN PLAY",
+     "y": 440,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #16",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": 1,
+     "text": "1960s",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "MEMPHIS: GREEK HOLD'EM",
+     "y": 520,
+     "at": 1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 2,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "7",
+         "s": "c"
+        },
+        {
+         "r": "7",
+         "s": "d"
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "2",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "9",
+         "s": "h"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "A",
+         "s": "d"
+        },
+        {
+         "r": "4",
+         "s": "s"
+        }
+       ]
+      }
+     ],
+     "board": [],
+     "d0_at": {
+      "b": 2,
+      "w": 2
+     },
+     "d1_at": {
+      "b": 2,
+      "w": 2,
+      "d": 0.15
+     },
+     "d2_at": {
+      "b": 2,
+      "w": 2,
+      "d": 0.3
+     },
+     "d3_at": {
+      "b": 2,
+      "w": 2,
+      "d": 0.45
+     },
+     "pot_at": {
+      "b": 2,
+      "w": 9
+     }
+    },
+    {
+     "type": "label",
+     "text": "2 CARDS + 5 ON THE BOARD",
+     "y": 700,
+     "at": {
+      "b": 2,
+      "w": 9
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "GREEK HOLD'EM",
+     "y": 150,
+     "at": 2,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 8,
+      "d": 0.2
+     },
+     "text": "USE BOTH CARDS",
+     "font": "Inter-Black",
+     "size": 78,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "+ EXACTLY 3",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "7",
+         "s": "c"
+        },
+        {
+         "r": "7",
+         "s": "d"
+        }
+       ],
+       "tag": "PAIR OF 7s",
+       "tag_bg": "ink",
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "2",
+         "s": "c"
+        }
+       ],
+       "tag": "PAIR OF Ks",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "KINGS!",
+         "hold": 1.4
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "9",
+         "s": "h"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        }
+       ],
+       "tag": "ACE HIGH",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "shock",
+         "text": "MY THREE?!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "A",
+         "s": "d"
+        },
+        {
+         "r": "4",
+         "s": "s"
+        }
+       ],
+       "tag": "PAIR OF As",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "ACES!",
+         "hold": 2.0
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "A",
+       "s": "s",
+       "hl": true
+      },
+      {
+       "r": "K",
+       "s": "d",
+       "hl": true
+      },
+      {
+       "r": "Q",
+       "s": "c",
+       "hl": true
+      },
+      {
+       "r": "J",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "10",
+       "s": "s",
+       "hl": true
+      }
+     ],
+     "d0_at": -1,
+     "g0_at": {
+      "b": 8,
+      "w": 6
+     },
+     "r1_0_at": {
+      "b": 9,
+      "w": 1
+     },
+     "d1_at": -1,
+     "g1_at": {
+      "b": 9,
+      "w": 3
+     },
+     "r2_0_at": {
+      "b": 7,
+      "w": 3
+     },
+     "d2_at": -1,
+     "g2_at": {
+      "b": 7,
+      "w": 12
+     },
+     "r3_0_at": {
+      "b": 9,
+      "w": 11
+     },
+     "d3_at": -1,
+     "w3_at": {
+      "b": 9,
+      "w": 11
+     },
+     "g3_at": {
+      "b": 9,
+      "w": 7
+     },
+     "b0_at": {
+      "b": 4,
+      "w": 8
+     },
+     "b1_at": {
+      "b": 4,
+      "w": 9
+     },
+     "b2_at": {
+      "b": 4,
+      "w": 10
+     },
+     "b3_at": {
+      "b": 4,
+      "w": 11
+     },
+     "b4_at": {
+      "b": 4,
+      "w": 12
+     },
+     "dealer_reacts": [
+      {
+       "text": "BOTH CARDS, PLEASE!",
+       "hold": 2.4
+      },
+      {
+       "text": "THANK YOU!",
+       "hold": 2.2
+      }
+     ],
+     "dr0_at": {
+      "b": 7,
+      "w": 0
+     },
+     "dr1_at": {
+      "b": 12,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 11,
+      "w": 8
+     },
+     "hl_at": {
+      "b": 7,
+      "w": 7
+     }
+    },
+    {
+     "type": "label",
+     "text": "NEW JERSEY: RAKE UP TO 10%",
+     "y": 440,
+     "at": {
+      "b": 11,
+      "w": 12
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ONE REAL HAND",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    },
+    {
+     "type": "sfx",
+     "kind": "scratch",
+     "at": {
+      "b": 7,
+      "w": 12
+     },
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "start": 13,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 13,
+     "text": "BOARD",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 13,
+      "w": 1
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 13,
+      "w": 6
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 13,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #16",
+  "big": "A-10",
+  "sub": "GREEK HOLD'EM: NO STRAIGHT"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, Greek hold 'em: each player is dealt two cards as in Texas hold 'em and must use both hole cards with 3 of the community cards; commonly played during the 1960s in Memphis at the Greek club; a transitional game between Texas and Omaha hold 'em",
+   "url": "https://en.wikipedia.org/wiki/Greek_hold_%27em",
+   "fetched": "2026-12-14"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-14"
+  },
+  {
+   "name": "Wikipedia, Rake (poker): generally 2.5% to 10% of the pot in each hand, up to a predetermined maximum",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-14"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-15T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 16: Greek Hold'em, where there is a straight on the board and nobody can play it.\n\nEveryone gets two cards, but you must use both of them plus exactly three from the board. With ace to ten on the board, Texas Hold'em would split the pot four ways. Here, a pair of aces takes it all. In a casino card room, the house plays no hand and takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you have thought you had a straight?\n\n#theriggedgame #poker #greekholdem #cardgames #pokervariants",
+  "youtube_title": "Greek Hold'em: A Straight On The Board Nobody Can Play",
+  "youtube_description": "Weird Poker, part 16: Greek Hold'em, said to be played at a Greek club in Memphis in the 1960s. Everyone gets two cards and must use both, plus exactly three from the board. The board runs ace to ten, a straight that would split the pot in Texas Hold'em, but here Ray's pair of aces wins everything. The house plays no hand and takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Greek hold 'em\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #GreekHoldem #Shorts"
+ },
+ "math": [
+  {
+   "expr": "2 + 3",
+   "expect": 5,
+   "note": "both hole cards plus exactly three board cards (Wikipedia)"
+  },
+  {
+   "expr": "1960",
+   "expect": 1960,
+   "note": "played during the 1960s in Memphis (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "16",
+   "expect": 16,
+   "note": "Weird Poker part 16; board As Kd Qc Jh 10s; Greek rule (2 hole + 3 board): Ray Ad4s pair of aces wins > Leo Ks2c pair of kings > Max 7c7d pair of sevens > You 9h3d ace high; in Texas hold'em all four play the ace-high straight on the board (Python evaluator)"
+  }
+ ]
+}

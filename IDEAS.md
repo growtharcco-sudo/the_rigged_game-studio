@@ -68,3 +68,8 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 035_weird_poker_three_card_brag] Three Card Brag: Britain's old three card game, three 3s is the best hand and a run beats a flush.
 - [used 037_weird_poker_casino_holdem] Casino Hold'em: you play the house, the dealer must qualify with a pair of 4s (house edge 2.16%).
 - [used 038_weird_poker_manila] Manila: 32-card Australian hold'em, you must use both hole cards, a flush beats a full house.
+- [used 041_weird_poker_pineapple] Pineapple (the original): three hole cards, throw one away before the flop.
+- [used 042_weird_poker_ultimate_texas_holdem] Ultimate Texas Hold'em: bet 4x before the flop, the blind pays only on a straight or better (house-banked).
+- [used 043_weird_poker_greek_holdem] Greek Hold'em: two hole cards, must use both plus exactly three board cards (1960s Memphis).
+- [used 044_weird_poker_texas_holdem_bonus] Texas Hold'em Bonus: the ante pays only on a straight or better, even when you beat the dealer (house-banked).
+- Royal Hold'em: a 20 card deck, tens to aces only (find a solid source first).

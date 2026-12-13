@@ -1,0 +1,905 @@
+{
+ "id": "044_weird_poker_texas_holdem_bonus",
+ "episode": "45",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Bonus",
+  "ante",
+  "dealer",
+  "twice",
+  "straight",
+  "flush",
+  "queens",
+  "paid",
+  "Atlantic"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, you can beat the dealer and your first bet still is not paid.",
+   "cap": "In this poker game,|you can beat the dealer|and your first bet|still is not paid.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Texas Holdem Bonus. You play the dealer, and you start with an ante.",
+   "cap": "It is called Texas Hold'em Bonus.|You play the dealer,|and you start with an ante.",
+   "pause": 0.45
+  },
+  {
+   "say": "Before the flop, you fold, or you bet twice your ante.",
+   "cap": "Before the flop, you fold,|or you bet twice your ante.",
+   "pause": 0.45
+  },
+  {
+   "say": "On the turn and the river, you can check, or bet one more ante.",
+   "cap": "On the turn and the river,|you can check,|or bet one more ante.",
+   "pause": 0.45
+  },
+  {
+   "say": "Ray folds his nine and three. Everyone else bets twice their ante.",
+   "cap": "Ray folds his nine and three.|Everyone else bets|twice their ante.",
+   "pause": 0.45
+  },
+  {
+   "say": "Nine and three? I am out of here.",
+   "cap": "Nine and three?|I am out of here.",
+   "pause": 0.45,
+   "voice": "bm_lewis",
+   "who": "ray"
+  },
+  {
+   "say": "The board comes queen, six, five, then a king, then the two of diamonds.",
+   "cap": "The board comes queen, six, five,|then a king,|then the two of diamonds.",
+   "pause": 0.45
+  },
+  {
+   "say": "Five diamonds out there! That is a flush for me!",
+   "cap": "Five diamonds out there!|That is a flush for me!",
+   "pause": 0.45,
+   "voice": "am_echo",
+   "who": "leo"
+  },
+  {
+   "say": "Ace turns over two tens. Queens, jacks and Leo's flush all beat the dealer.",
+   "cap": "Ace turns over two tens.|Queens, jacks and Leo's flush|all beat the dealer.",
+   "pause": 0.45
+  },
+  {
+   "say": "We all won! So my ante gets paid, right?",
+   "cap": "We all won!|So my ante gets paid, right?",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "No. The ante pays only on a straight or better, so your queens just get it back.",
+   "cap": "No. The ante pays only|on a straight or better,|so your queens just get it back.",
+   "pause": 0.45
+  },
+  {
+   "say": "Only Leo's flush gets the ante paid. In Atlantic City, it takes a flush or better.",
+   "cap": "Only Leo's flush|gets the ante paid.|In Atlantic City,|it takes a flush or better.",
+   "pause": 0.45
+  },
+  {
+   "say": "Well done, gentlemen. Here are your antes back.",
+   "cap": "Well done, gentlemen.|Here are your antes back.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "You beat the dealer. Your ante still waited for a straight.",
+   "cap": "You beat the dealer.|Your ante still waited|for a straight.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "J",
+         "s": "c"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "8",
+         "s": "d"
+        },
+        {
+         "r": "7",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "9",
+         "s": "h"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "YOU WIN, THE ANTE DOESN'T",
+     "y": 700,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #17",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "J",
+         "s": "c"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "8",
+         "s": "d"
+        },
+        {
+         "r": "7",
+         "s": "d"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "9",
+         "s": "h"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ]
+      }
+     ],
+     "board": [],
+     "d0_at": {
+      "b": 1,
+      "w": 9
+     },
+     "d1_at": {
+      "b": 1,
+      "w": 9,
+      "d": 0.15
+     },
+     "d2_at": {
+      "b": 1,
+      "w": 9,
+      "d": 0.3
+     },
+     "d3_at": {
+      "b": 1,
+      "w": 9,
+      "d": 0.45
+     },
+     "pot_at": {
+      "b": 1,
+      "w": 15
+     }
+    },
+    {
+     "type": "label",
+     "text": "YOU VS THE DEALER",
+     "y": 700,
+     "at": {
+      "b": 1,
+      "w": 7
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "TEXAS HOLD'EM BONUS",
+     "y": 150,
+     "at": 1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "FOLD",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 8,
+      "d": 0.0
+     },
+     "text": "OR BET 2x",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "BEFORE THE FLOP",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 8,
+      "d": 0.2
+     },
+     "text": "CHECK",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "OR BET 1x",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "TURN AND RIVER",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "J",
+         "s": "c"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ],
+       "tag": "JACKS",
+       "tag_bg": "ink",
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "8",
+         "s": "d"
+        },
+        {
+         "r": "7",
+         "s": "d"
+        }
+       ],
+       "tag": "FLUSH",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "FLUSH WINS!",
+         "hold": 1.8
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        }
+       ],
+       "tag": "QUEENS",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "WE WIN!",
+         "hold": 1.8
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "9",
+         "s": "h"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ],
+       "tag": "FOLDED",
+       "tag_bg": "ink",
+       "up": true
+      }
+     ],
+     "board": [
+      {
+       "r": "Q",
+       "s": "s"
+      },
+      {
+       "r": "6",
+       "s": "d"
+      },
+      {
+       "r": "5",
+       "s": "d"
+      },
+      {
+       "r": "K",
+       "s": "c"
+      },
+      {
+       "r": "2",
+       "s": "d"
+      }
+     ],
+     "d0_at": -1,
+     "w0_at": {
+      "b": 8,
+      "w": 11
+     },
+     "g0_at": {
+      "b": 8,
+      "w": 6
+     },
+     "r1_0_at": {
+      "b": 8,
+      "w": 9
+     },
+     "d1_at": -1,
+     "w1_at": {
+      "b": 8,
+      "w": 9
+     },
+     "g1_at": {
+      "b": 7,
+      "w": 7
+     },
+     "r2_0_at": {
+      "b": 8,
+      "w": 11
+     },
+     "d2_at": -1,
+     "w2_at": {
+      "b": 8,
+      "w": 11,
+      "d": 0.2
+     },
+     "g2_at": {
+      "b": 8,
+      "w": 5
+     },
+     "d3_at": -1,
+     "o3_at": {
+      "b": 4,
+      "w": 1
+     },
+     "g3_at": {
+      "b": 4,
+      "w": 1
+     },
+     "b0_at": {
+      "b": 6,
+      "w": 3
+     },
+     "b1_at": {
+      "b": 6,
+      "w": 4
+     },
+     "b2_at": {
+      "b": 6,
+      "w": 5
+     },
+     "b3_at": {
+      "b": 6,
+      "w": 8
+     },
+     "b4_at": {
+      "b": 6,
+      "w": 11
+     },
+     "dealer_reacts": [
+      {
+       "text": "TWO TENS.",
+       "hold": 1.8
+      }
+     ],
+     "dr0_at": {
+      "b": 8,
+      "w": 1
+     },
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "DEALER: PAIR OF 10s",
+     "y": 440,
+     "at": {
+      "b": 8,
+      "w": 4
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ONE REAL HAND",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    },
+    {
+     "type": "sfx",
+     "kind": "scratch",
+     "at": {
+      "b": 8,
+      "w": 7
+     },
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 9,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 12,
+      "d": 0.2
+     },
+     "text": "QUEENS: PUSH",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 7,
+      "d": 0.0
+     },
+     "text": "STRAIGHT+ : PAID",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "JUST BACK",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 10,
+      "w": 16
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE ANTE",
+     "y": 300,
+     "at": 9,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 13,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 13,
+     "text": "WIN",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 13,
+      "w": 1
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 13,
+      "w": 5
+     },
+     "text": "ANTE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 13,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #17",
+  "big": "WIN?",
+  "sub": "HOLD'EM BONUS: ANTE CATCH"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, Texas Hold 'em Bonus Poker: play by betting double the ante; check or bet the amount of the ante on the turn and on the river; the player wins even money on the ante only if his hand is a straight or better, otherwise the ante pushes; in Atlantic City the ante needs a flush or better",
+   "url": "https://en.wikipedia.org/wiki/Texas_Hold%27em_Bonus_Poker",
+   "fetched": "2026-12-14"
+  },
+  {
+   "name": "Maryland Lottery and Gaming Control Agency, Texas Hold 'Em Bonus Poker Standard Rules: flop wager equal to twice the ante; turn and river wagers equal to the ante; ante returned if the winning hand is not a straight or higher (or a flush or higher, per the operator); winning ante, flop, turn and river wagers pay 1 to 1",
+   "url": "https://www.mdgaming.com/wp-content/uploads/Texas-Holdem-Bonus-Poker-Standard-Rules-Final.pdf",
+   "fetched": "2026-12-14"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-15T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 17: Texas Hold'em Bonus, where you can beat the dealer and your first bet still is not paid.\n\nYou play the dealer: an ante, then fold or bet twice your ante before the flop, then check or bet one more ante on the turn and the river. The ante pays only when you win with a straight or better, and in Atlantic City it takes a flush. Your queens beat the dealer and the ante just came back.\n\nEducation only. Not gambling advice. 18+\n\nDid you know a win can still leave a bet unpaid?\n\n#theriggedgame #poker #texasholdembonus #houseedge #cardgames",
+  "youtube_title": "Texas Hold'em Bonus: Beat The Dealer, Ante Not Paid",
+  "youtube_description": "Weird Poker, part 17: Texas Hold'em Bonus. You play the dealer: an ante, then fold or bet twice your ante before the flop, and check or bet one more ante on the turn and river. Everyone who stays in beats the dealer's tens, but the ante pays only on a straight or better, so only Leo's flush gets it paid. In Atlantic City the ante needs a flush or better.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Texas Hold 'em Bonus Poker\"\n• Maryland Lottery and Gaming Control Agency, \"Texas Hold 'Em Bonus Poker Standard Rules\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #TexasHoldemBonus #Shorts"
+ },
+ "math": [
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "pre-flop bet is twice the ante (Wikipedia, Maryland rules)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "turn and river bets equal one ante"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "five diamonds for Leo: 8d 7d + 6d 5d 2d"
+  },
+  {
+   "expr": "17",
+   "expect": 17,
+   "note": "Weird Poker part 17; board Qs 6d 5d Kc 2d; dealer 10c10h pair of tens; You AhQd pair of queens wins (ante pushes, under a straight); Max JcJs pair of jacks wins (ante pushes); Leo 8d7d diamond flush wins (ante paid); Ray 9h3c folded (Python evaluator)"
+  }
+ ]
+}
