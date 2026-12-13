@@ -62,7 +62,6 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 031_weird_poker_three_card_poker] Three Card Poker: a house-banked game (show the house edge).
 - [used 029_weird_poker_let_it_ride] Let It Ride: you can take back two of your three bets (house-banked).
 - Caribbean Stud: you play only against the dealer (house-banked).
-- [used 041_weird_poker_ultimate_texas_holdem] Ultimate Texas Hold'em: bet up to 4x your ante before the flop, the blind pays only on a straight or better (house edge 2.185% per ante).
 - [used 028_weird_poker_teen_patti] Teen Patti: India's three card game (education only, never real-money apps).
 - Double Board Omaha: two boards, the pot is split.
 - Telesina: Italian stud with a shared card.
