@@ -1,0 +1,780 @@
+{
+ "id": "041_weird_poker_ultimate_texas_holdem",
+ "episode": "42",
+ "series": "Weird Poker",
+ "keywords": [
+  "Ultimate",
+  "ante",
+  "blind",
+  "dealer",
+  "straight",
+  "edge",
+  "house",
+  "qualify",
+  "kings",
+  "eights"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, you can bet four times your ante before a single shared card comes out.",
+   "cap": "In this poker game,|you can bet four times your ante|before a single shared card|comes out.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #14",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "4",
+        "s": "s"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "6",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "5",
+        "s": "d"
+       }
+      ],
+      "you": true,
+      "up": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "J",
+        "s": "s"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       }
+      ],
+      "up": true
+     }
+    ],
+    "pot_at": "start",
+    "items": [
+     {
+      "text": "4x",
+      "size": 200,
+      "beat": 0,
+      "delay": 0.0,
+      "card": "gold"
+     }
+    ],
+    "note": "BEFORE THE FLOP",
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Ultimate Texas Holdem, and everyone plays against the dealer.",
+   "cap": "It is called|Ultimate Texas Hold'em,|and everyone plays|against the dealer.",
+   "show": {
+    "kind": "table",
+    "header": "ULTIMATE TEXAS HOLD'EM",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "4",
+        "s": "s"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 5,
+       "delay": 0.0
+      }
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "6",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 5,
+       "delay": 0.15
+      }
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "5",
+        "s": "d"
+       }
+      ],
+      "you": true,
+      "deal_at": {
+       "beat": 0,
+       "word": 5,
+       "delay": 0.3
+      },
+      "up": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "J",
+        "s": "s"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 5,
+       "delay": 0.44999999999999996
+      }
+     }
+    ],
+    "pot_at": {
+     "beat": 0,
+     "word": 9
+    },
+    "note": "YOU VS THE DEALER",
+    "note_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  },
+  {
+   "say": "You put out two equal bets, the ante and the blind, and get two cards.",
+   "cap": "You put out two equal bets,|the ante and the blind,|and get two cards.",
+   "show": {
+    "kind": "teach_card",
+    "header": "TWO BETS",
+    "pose": "present",
+    "items": [
+     {
+      "text": "ANTE = BLIND",
+      "size": 90,
+      "word": 8
+     },
+     {
+      "text": "2 CARDS EACH",
+      "size": 84,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bet four times before the flop, two times after it, one time at the end, or fold.",
+   "cap": "Bet four times before the flop,|two times after it,|one time at the end,|or fold.",
+   "show": {
+    "kind": "teach_card",
+    "header": "ONE BIG BET",
+    "pose": "point",
+    "items": [
+     {
+      "text": "4x  2x  1x",
+      "size": 110,
+      "word": 2
+     },
+     {
+      "text": "OR FOLD",
+      "size": 100,
+      "word": 15,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "who": "max",
+   "say": "An ace! Four times my ante, please!",
+   "cap": "An ace!|Four times my ante, please!",
+   "show": {
+    "kind": "table",
+    "header": "ONE REAL HAND",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "4",
+        "s": "s"
+       }
+      ],
+      "up": true,
+      "tag": "4x BET",
+      "tag_at": {
+       "beat": 0,
+       "word": 2
+      },
+      "tag_bg": "rust",
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "AN ACE!",
+        "hold": 1.6
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "6",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "fold_at": {
+       "beat": 2,
+       "word": 9
+      },
+      "tag": "FOLDED",
+      "tag_at": {
+       "beat": 2,
+       "word": 9
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 9
+        },
+        "kind": "say",
+        "text": "I FOLD.",
+        "hold": 1.6
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "5",
+        "s": "d"
+       }
+      ],
+      "you": true,
+      "up": true,
+      "tag": "KINGS: 2x BET",
+      "tag_at": {
+       "beat": 1,
+       "word": 8
+      },
+      "tag_bg": "rust",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 6
+        },
+        "kind": "cheer",
+        "text": "PAIR OF KINGS!",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "J",
+        "s": "s"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "tag": "STRAIGHT",
+      "tag_at": {
+       "beat": 2,
+       "word": 7
+      },
+      "tag_bg": "rust",
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 5
+        },
+        "kind": "cheer",
+        "text": "STRAIGHT!",
+        "hold": 1.3
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "c",
+      "at": {
+       "beat": 1,
+       "word": 3
+      },
+      "hl": true
+     },
+     {
+      "r": "8",
+      "s": "d",
+      "at": {
+       "beat": 1,
+       "word": 3
+      }
+     },
+     {
+      "r": "3",
+      "s": "h",
+      "at": {
+       "beat": 1,
+       "word": 3
+      }
+     },
+     {
+      "r": "9",
+      "s": "s",
+      "at": {
+       "beat": 2,
+       "word": 1
+      }
+     },
+     {
+      "r": "10",
+      "s": "h",
+      "at": {
+       "beat": 2,
+       "word": 4
+      }
+     }
+    ],
+    "hl_at": {
+     "beat": 1,
+     "word": 6
+    },
+    "pot_at": "start"
+   }
+  },
+  {
+   "say": "The flop is king, eight, three. You pair your king, and you bet two times.",
+   "cap": "The flop is king, eight, three.|You pair your king,|and you bet two times."
+  },
+  {
+   "say": "A nine and a ten give Ray a straight, and Leo folds.",
+   "cap": "A nine and a ten|give Ray a straight,|and Leo folds."
+  },
+  {
+   "say": "Ace turns over a queen and an eight. A pair of eights, so the dealer qualifies.",
+   "cap": "Ace turns over|a queen and an eight.|A pair of eights,|so the dealer qualifies.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "ACE'S HAND",
+    "pose": "present",
+    "rows": [
+     {
+      "label": "ACE",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "c",
+        "word": 3
+       },
+       {
+        "r": "8",
+        "s": "c",
+        "word": 7
+       }
+      ],
+      "total": "PAIR OF 8s",
+      "total_at": {
+       "beat": 0,
+       "word": 11
+      }
+     },
+     {
+      "label": "MAX",
+      "cards": [
+       {
+        "r": "A",
+        "s": "d",
+        "beat": 1,
+        "word": 0
+       },
+       {
+        "r": "4",
+        "s": "s",
+        "beat": 1,
+        "word": 0,
+        "delay": 0.2
+       }
+      ],
+      "total": "ACE HIGH",
+      "total_at": {
+       "beat": 1,
+       "word": 4
+      }
+     }
+    ],
+    "stamp": "QUALIFIES",
+    "stamp_at": {
+     "beat": 0,
+     "word": 14
+    }
+   }
+  },
+  {
+   "who": "max",
+   "say": "Ace high? I lose all three bets?",
+   "cap": "Ace high?|I lose all three bets?"
+  },
+  {
+   "say": "Your kings win, but the blind only pays on a straight or better.",
+   "cap": "Your kings win,|but the blind only pays|on a straight or better.",
+   "show": {
+    "kind": "table",
+    "header": "THE PAYOUT",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "4",
+        "s": "s"
+       }
+      ],
+      "up": true,
+      "tag": "LOSES ALL",
+      "tag_at": 0,
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 0
+        },
+        "kind": "shock",
+        "text": "ALL GONE?!",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "6",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "fold_at": 0
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "5",
+        "s": "d"
+       }
+      ],
+      "you": true,
+      "up": true,
+      "tag": "BLIND: PUSH",
+      "tag_at": {
+       "beat": 0,
+       "word": 8
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 0
+        },
+        "kind": "shock",
+        "text": "IT DID NOTHING?",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "J",
+        "s": "s"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "tag": "PAID ALL",
+      "tag_at": {
+       "beat": 2,
+       "word": 3
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 2,
+       "word": 3
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 3
+        },
+        "kind": "cheer",
+        "text": "PAID!",
+        "hold": 1.8
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "8",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "3",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "9",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "10",
+      "s": "h",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "BLIND PAYS ON A STRAIGHT OR BETTER",
+    "note_y": 440,
+    "note_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  },
+  {
+   "who": "you",
+   "say": "I won the hand, and my blind did nothing?",
+   "cap": "I won the hand,|and my blind did nothing?"
+  },
+  {
+   "say": "Ray's straight gets paid. But this game keeps about two point two percent of every ante.",
+   "cap": "Ray's straight gets paid.|But this game keeps|about 2.2%|of every ante.",
+   "show": [
+    {
+     "kind": "counter",
+     "value": 2.2,
+     "decimals": 1,
+     "suffix": "%",
+     "unit": "HOUSE EDGE ON EVERY ANTE",
+     "count_at": {
+      "beat": 0,
+      "word": 10
+     },
+     "dur": 1.4,
+     "chips": false,
+     "from_word": 4
+    }
+   ]
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35
+  },
+  {
+   "say": "Max bet four times his ante. The house edge bets on every hand.",
+   "cap": "Max bet four times his ante.|The house edge|bets on every hand.",
+   "show": {
+    "kind": "ending",
+    "wrong": "4x",
+    "right": "EDGE",
+    "strike_at": {
+     "beat": 0,
+     "word": 3
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #14",
+  "big": "4x",
+  "sub": "ULTIMATE TEXAS HOLD'EM"
+ },
+ "sources": [
+  {
+   "name": "Massachusetts Gaming Commission, Rules of the Game: Ultimate Texas Hold Em (9-23-21): ante equal to the blind; play wager of three or four times the ante before the flop, two times after the flop, or equal to the ante (or fold) after the last two cards; the dealer needs a pair or better, otherwise the ante is returned; the blind is not paid unless the player's winning hand is a straight or higher (pushes on less); straight pays 1 to 1; ante and play pay 1 to 1",
+   "url": "https://massgaming.com/wp-content/uploads/RULES-Ultimate-Texas-Hold-Em-9-23-21.pdf",
+   "fetched": "2026-12-14"
+  },
+  {
+   "name": "Wizard of Odds (Michael Shackleford), Ultimate Texas Hold 'Em: with optimal strategy the house edge is 2.185% per ante bet; blind pay table straight 1 to 1, flush 3 to 2, full house 3 to 1",
+   "url": "https://wizardofodds.com/games/ultimate-texas-hold-em/",
+   "fetched": "2026-12-14"
+  }
+ ],
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "maximum play wager before the flop is 4x the ante (Mass Gaming Commission rules)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "after the flop the play wager is 2x the ante; two hole cards each"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "after the river the play wager equals the ante (1x), or fold"
+  },
+  {
+   "expr": "round(2.185, 1)",
+   "expect": 2.2,
+   "note": "house edge per ante 2.185% (Wizard of Odds), shown as about 2.2%"
+  },
+  {
+   "expr": "14",
+   "expect": 14,
+   "note": "Weird Poker part 14; board Kc 8d 3h 9s Th; dealer Qc8c pair of 8s qualifies (pair needed); Max Ad4s ace high loses ante, blind and 4x play; You Kh5d pair of kings beats 8s, blind pushes (less than a straight); Ray Js7c straight 7 to J wins, blind pays 1 to 1; Leo 6h2c folds (Python evaluator)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-14T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 14: Ultimate Texas Hold'em, where you can bet four times your ante before a single shared card comes out.\n\nEveryone plays against the dealer, who needs a pair to qualify. You can win the hand and still see your blind bet just come back, because it only pays on a straight or better. With standard rules, the game keeps about 2.2% of every ante.\n\nEducation only. Not gambling advice. 18+\n\nDid you know the blind bet does nothing unless you hit a straight?\n\n#theriggedgame #poker #ultimatetexasholdem #houseedge #cardgames",
+  "youtube_title": "Ultimate Texas Hold'em: Bet 4x Before The Flop",
+  "youtube_description": "Weird Poker, part 14: Ultimate Texas Hold'em, a poker game where everyone plays the dealer and can bet up to four times the ante before the flop. Max bets big with an ace and loses everything, your pair of kings wins but the blind bet just comes back, and Ray's straight gets paid. With standard rules the house edge is about 2.2% of every ante.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Massachusetts Gaming Commission, \"Rules of the Game: Ultimate Texas Hold Em\"\n• Wizard of Odds, \"Ultimate Texas Hold 'Em\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #UltimateTexasHoldem #Shorts"
+ }
+}
