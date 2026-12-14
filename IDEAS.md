@@ -34,6 +34,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 017_how_to_play_sic_bo] How to play sic bo: three dice, small 4 to 10, big 11 to 17. Catch: any triple beats both (2.78% edge).
 - [used 019_how_to_play_big_six] How to play the Big Six wheel: bet a symbol, the clapper picks. Catch: every payout is below true odds (best bet 11.1% edge).
 - [used 021_how_to_play_casino_war] How to play Casino War: high card wins. Catch: the tie (war pays only your original bet).
+- [used 046_how_to_play_red_dog] How to play Red Dog (in between): two cards up, the third must land between them. Catch: small spreads are underpaid (house edge 2.8% with six decks).
 
 ## Weird Poker series (one variant per Reel: weird name as the hook, rules made simple, end on the rake or house edge. Never tips to win.)
 - [used 023_weird_poker_badugi] Badugi: four cards, four suits, lowest wins.

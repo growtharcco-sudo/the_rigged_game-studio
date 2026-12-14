@@ -1,0 +1,466 @@
+{
+ "id": "046_how_to_play_red_dog",
+ "episode": "47",
+ "series": "How To Play",
+ "keywords": [
+  "red",
+  "dog",
+  "gap",
+  "spread",
+  "between",
+  "raise",
+  "win",
+  "tie",
+  "pair",
+  "catch",
+  "edge",
+  "loses",
+  "house",
+  "rigged",
+  "pay",
+  "table"
+ ],
+ "beats": [
+  {
+   "say": "Two cards face up. Will the next one land in between? This is Red Dog.",
+   "cap": "Two cards face up.|Will the next one|land in between?|This is Red Dog.",
+   "show": {
+    "kind": "teach_card",
+    "header": "HOW TO PLAY: RED DOG",
+    "pose": "point",
+    "items": [
+     {
+      "text": "RED DOG",
+      "size": 120,
+      "delay": 0.0
+     },
+     {
+      "text": "IN BETWEEN?",
+      "size": 96,
+      "word": 8,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You bet first. Then the dealer turns two cards face up, and aces are high.",
+   "cap": "You bet first.|Then the dealer turns|two cards face up,|and aces are high.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "ACES ARE HIGH",
+    "pose": "present",
+    "rows": [
+     {
+      "label": "DEALER",
+      "cards": [
+       {
+        "r": "4",
+        "s": "h",
+        "word": 7
+       },
+       {
+        "r": "9",
+        "s": "s",
+        "word": 9
+       }
+      ]
+     }
+    ],
+    "note": "SPREAD: 4",
+    "note_at": {
+     "beat": 1,
+     "word": 10
+    }
+   }
+  },
+  {
+   "say": "Count the gap. A four and a nine leave a spread of four.",
+   "cap": "Count the gap.|A 4 and a 9 leave|a spread of 4."
+  },
+  {
+   "say": "Now you may raise, adding up to your first bet again.",
+   "cap": "Now you may raise,|adding up to|your first bet again.",
+   "show": {
+    "kind": "teach_card",
+    "header": "BEFORE CARD THREE",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "RAISE",
+      "size": 120,
+      "word": 3
+     },
+     {
+      "text": "UP TO x2",
+      "size": 110,
+      "word": 7,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The third card is a seven, inside the gap, so you win.",
+   "cap": "The third card is a 7,|inside the gap,|so you win.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "THE THIRD CARD",
+    "pose": "point",
+    "rows": [
+     {
+      "label": "FIRST TWO",
+      "cards": [
+       {
+        "r": "4",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "s"
+       }
+      ]
+     },
+     {
+      "label": "THIRD",
+      "cards": [
+       {
+        "r": "7",
+        "s": "c",
+        "word": 5
+       }
+      ],
+      "total": "WIN",
+      "total_at": {
+       "beat": 0,
+       "word": 11
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "A spread of one pays five to one, and a spread of two pays four to one.",
+   "cap": "A spread of 1 pays 5 to 1,|and a spread of 2|pays 4 to 1.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE PAYOUTS",
+    "pose": "present",
+    "items": [
+     {
+      "text": "GAP 1: 5 TO 1",
+      "size": 86,
+      "word": 4
+     },
+     {
+      "text": "GAP 2: 4 TO 1",
+      "size": 86,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A spread of three pays two to one. Four or more pays only even money.",
+   "cap": "A spread of 3 pays 2 to 1.|4 or more pays|only even money.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE PAYOUTS",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "GAP 3: 2 TO 1",
+      "size": 86,
+      "word": 4
+     },
+     {
+      "text": "GAP 4+: 1 TO 1",
+      "size": 82,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Back to back cards, like a jack and a queen, are a tie, and your bet comes back.",
+   "cap": "Back to back cards,|like a jack and a queen,|are a tie,|and your bet comes back.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "NO GAP",
+    "pose": "present",
+    "rows": [
+     {
+      "label": "DEALER",
+      "cards": [
+       {
+        "r": "J",
+        "s": "d",
+        "word": 6
+       },
+       {
+        "r": "Q",
+        "s": "c",
+        "word": 9
+       }
+      ]
+     }
+    ],
+    "note": "TIE: BET COMES BACK",
+    "note_at": {
+     "beat": 0,
+     "word": 12
+    }
+   }
+  },
+  {
+   "say": "A pair gets one more card. Three of a kind pays eleven to one, anything else is a tie.",
+   "cap": "A pair gets one more card.|Three of a kind pays 11 to 1,|anything else is a tie.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "A PAIR",
+    "pose": "point",
+    "rows": [
+     {
+      "label": "PAIR",
+      "cards": [
+       {
+        "r": "8",
+        "s": "h",
+        "word": 1
+       },
+       {
+        "r": "8",
+        "s": "s",
+        "word": 1,
+        "delay": 0.15
+       }
+      ]
+     },
+     {
+      "label": "THIRD",
+      "cards": [
+       {
+        "r": "8",
+        "s": "d",
+        "word": 6
+       }
+      ],
+      "total": "11 TO 1",
+      "total_at": {
+       "beat": 0,
+       "word": 10
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is the catch. A card that matches either edge, or falls outside, loses.",
+   "cap": "Here is the catch.|A card that matches|either edge,|or falls outside, loses.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "THE CATCH",
+    "pose": "point",
+    "rows": [
+     {
+      "label": "FIRST TWO",
+      "cards": [
+       {
+        "r": "4",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "s"
+       }
+      ]
+     },
+     {
+      "label": "THIRD",
+      "cards": [
+       {
+        "r": "9",
+        "s": "d",
+        "word": 5
+       }
+      ],
+      "total": "LOSE",
+      "total_at": {
+       "beat": 0,
+       "word": 13
+      }
+     }
+    ],
+    "note": "EDGE = LOSE",
+    "note_at": {
+     "beat": 0,
+     "word": 7
+    }
+   }
+  },
+  {
+   "say": "A spread of one wins about one time in thirteen, yet pays only five to one.",
+   "cap": "A spread of 1 wins|about 1 time in 13,|yet pays only 5 to 1.",
+   "show": {
+    "kind": "teach_card",
+    "header": "SMALL GAPS",
+    "pose": "present",
+    "items": [
+     {
+      "text": "WINS 1 IN 13",
+      "size": 90,
+      "word": 6
+     },
+     {
+      "text": "PAYS 5 TO 1",
+      "size": 96,
+      "word": 11,
+      "card": "gold"
+     }
+    ],
+    "stamp": "UNDERPAID",
+    "stamp_at": {
+     "beat": 0,
+     "word": 14
+    }
+   }
+  },
+  {
+   "say": "With six decks, the house keeps about two point eight percent of your first bet.",
+   "cap": "With six decks,|the house keeps about 2.8%|of your first bet.",
+   "show": {
+    "kind": "counter",
+    "value": 2.8,
+    "decimals": 1,
+    "suffix": "%",
+    "unit": "HOUSE EDGE",
+    "count_at": {
+     "beat": 0,
+     "word": 7
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "In Red Dog, the cards feel like luck, but the pay table is the rigged part.",
+   "cap": "In Red Dog,|the cards feel like luck,|but the pay table|is the rigged part.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCK",
+    "right": "PAY",
+    "strike_at": {
+     "beat": 0,
+     "word": 8
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 10
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "GAP?",
+  "sub": "RED DOG: THE IN BETWEEN GAME"
+ },
+ "sources": [
+  {
+   "name": "Massachusetts Gaming Commission, Red Dog rules (205 CMR): ace value 14, J 11, Q 12, K 13; all wagers before the first card; two cards dealt face up; consecutive cards are a tie hand; a pair gets a third card, three of a kind pays 11 to one, otherwise a tie; spread is the number of values between the first two cards, e.g. a 4 and a 7 give a spread of two; raise wager up to the original wager; third card must be between the two cards to win; spread 1 pays 5 to 1, 2 pays 4 to 1, 3 pays 2 to 1, 4 through 11 pays 1 to 1",
+   "url": "https://massgaming.com/wp-content/uploads/RULES-Red-Dog-2-1-18.pdf",
+   "fetched": "2026-12-15"
+  },
+  {
+   "name": "Wikipedia, \"Red dog (card game)\" (aces high, suit irrelevant; one to eight decks; consecutive cards push; pair: 11:1 on a match, otherwise push; payout table 5, 4, 2, 1 to 1; option to double before the third card; otherwise the bet is lost; house edge 2.798% with 6 decks, 3.155% with one deck, 2.751% with eight)",
+   "url": "https://en.wikipedia.org/wiki/Red_dog_(card_game)",
+   "fetched": "2026-12-15"
+  },
+  {
+   "name": "Pagat (John McLeod), \"In Between\" (casino version usually called Red Dog; raise up to the value of the ante; paid only if the third card is between the first two in rank; spread 1 pays 5 to 1, 2 pays 4 to 1, 3 pays 2 to 1, 4 or more 1 to 1)",
+   "url": "https://www.pagat.com/banking/yablon.html",
+   "fetched": "2026-12-15"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two cards dealt face up first (MGC rules, Wikipedia)"
+  },
+  {
+   "expr": "9-4-1",
+   "expect": 4,
+   "note": "a 4 and a 9 leave 5, 6, 7, 8 between them: spread 4 (MGC definition of spread)"
+  },
+  {
+   "expr": "4<7<9",
+   "expect": true,
+   "note": "the third card 7 lies between 4 and 9, so it wins"
+  },
+  {
+   "expr": "1+1",
+   "expect": 2,
+   "note": "raise up to the original wager, so the total bet is up to x2 (MGC rules)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "spread 1 pays 5 to 1 (MGC, Wikipedia, Pagat)"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "spread 2 pays 4 to 1 (MGC, Wikipedia, Pagat)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "spread 3 pays 2 to 1 (MGC, Wikipedia, Pagat)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "spread 4 or more pays 1 to 1, even money (MGC, Wikipedia, Pagat)"
+  },
+  {
+   "expr": "12-11",
+   "expect": 1,
+   "note": "jack 11 and queen 12 are consecutive: tie hand, wagers returned (MGC)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three of a kind after a pair (MGC)"
+  },
+  {
+   "expr": "11",
+   "expect": 11,
+   "note": "three of a kind pays 11 to one (MGC, Wikipedia)"
+  },
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "six decks, one of the deck counts in Wikipedia's house edge table"
+  },
+  {
+   "expr": "round((6*52-2)/(1*6*4))",
+   "expect": 13,
+   "note": "spread 1 wins on 4 cards per deck of those left: 6 decks 24 of 310 = 1 in 12.9, about 1 in 13 (1 deck 1 in 12.5, 8 decks 1 in 12.9)"
+  },
+  {
+   "expr": "round(2.798,1)",
+   "expect": 2.8,
+   "note": "house edge per initial bet with 6 decks, computed exactly in Python (raise on spreads of 7 or more): 2.798%; Wikipedia: 2.798%"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-15T18:30:00+05:30",
+  "instagram_caption": "Two cards face up. Will the next one land in between? That is Red Dog.\n\nThe gap between the first two cards is the spread: a spread of 1 pays 5 to 1, 2 pays 4 to 1, 3 pays 2 to 1, and 4 or more pays even money. A card that matches either edge loses, and with six decks the house keeps about 2.8% of your first bet.\n\nEducation only. Not gambling advice. 18+\n\nWould you have guessed a spread of 1 wins only about 1 time in 13?\n\n#theriggedgame #reddog #cardgames #howtoplay #houseedge",
+  "youtube_title": "How To Play Red Dog (The In Between Card Game)",
+  "youtube_description": "Red Dog explained in under a minute: two cards face up, aces high, and you win if the third card lands in between. A spread of 1 pays 5 to 1, 2 pays 4 to 1, 3 pays 2 to 1, and 4 or more pays even money. Consecutive cards are a tie, a pair pays 11 to 1 on three of a kind, and a card that matches either edge loses. With six decks the house edge is about 2.8%.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Massachusetts Gaming Commission, Red Dog rules\n• Wikipedia, \"Red dog (card game)\"\n• Pagat, \"In Between\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #RedDog #Shorts"
+ }
+}
