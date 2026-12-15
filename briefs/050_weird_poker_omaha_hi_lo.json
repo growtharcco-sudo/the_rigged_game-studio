@@ -1,0 +1,558 @@
+{
+ "id": "050_weird_poker_omaha_hi_lo",
+ "episode": "51",
+ "series": "Weird Poker",
+ "keywords": [
+  "Omaha",
+  "High",
+  "Low",
+  "half",
+  "eight",
+  "low",
+  "split",
+  "full",
+  "rake"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, the lowest hand at the table wins half the pot.",
+   "cap": "In this poker game,|the lowest hand at the table|wins half the pot.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #21",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "s"
+       },
+       {
+        "r": "9",
+        "s": "d"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "5",
+        "s": "d"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "Q",
+        "s": "c"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "3",
+        "s": "d"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "3",
+        "s": "s"
+       },
+       {
+        "r": "4",
+        "s": "h"
+       },
+       {
+        "r": "10",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "c"
+       }
+      ],
+      "up": true
+     }
+    ],
+    "board": [
+     {
+      "r": "A",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "2",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "7",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "K",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "K",
+      "s": "c",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "THE LOWEST HAND WINS HALF",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Omaha High Low, eight or better, and the pot gets cut in two.",
+   "cap": "It is called Omaha High Low,|8 or better,|and the pot gets cut in two.",
+   "show": {
+    "kind": "title",
+    "big": "HI-LO",
+    "tag": "OMAHA, 8 OR BETTER"
+   }
+  },
+  {
+   "say": "Half goes to the best high hand, and half goes to the best low hand.",
+   "cap": "Half goes to the best high hand,|and half goes|to the best low hand.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "present",
+    "items": [
+     {
+      "text": "HALF TO HIGH",
+      "size": 90,
+      "word": 5
+     },
+     {
+      "text": "HALF TO LOW",
+      "size": 90,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A low needs five different cards, eight or lower. Aces count low.",
+   "cap": "A low needs five different cards,|8 or lower.|Aces count low.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE LOW HAND",
+    "pose": "point",
+    "items": [
+     {
+      "text": "8 OR LOWER",
+      "size": 96,
+      "word": 6
+     },
+     {
+      "text": "ACE = 1",
+      "size": 100,
+      "word": 9,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Straights and flushes do not count, and you still use exactly two cards.",
+   "cap": "Straights and flushes|do not count,|and you still use|exactly two cards."
+  },
+  {
+   "say": "Here is one real hand. The board is ace, two, seven, king, king.",
+   "cap": "Here is one real hand.|The board is ace, two,|seven, king, king.",
+   "show": {
+    "kind": "table",
+    "header": "ONE REAL HAND",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "s"
+       },
+       {
+        "r": "9",
+        "s": "d"
+       }
+      ],
+      "up": true,
+      "tag": "ACES FULL",
+      "tag_at": {
+       "beat": 1,
+       "word": 7
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 3,
+       "word": 1
+      }
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "5",
+        "s": "d"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "Q",
+        "s": "c"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "3",
+        "s": "d"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true,
+      "tag": "KINGS FULL",
+      "tag_at": {
+       "beat": 5,
+       "word": 3
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 4,
+         "word": 0
+        },
+        "kind": "shock",
+        "text": "NOTHING?!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "3",
+        "s": "s"
+       },
+       {
+        "r": "4",
+        "s": "h"
+       },
+       {
+        "r": "10",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "tag": "BEST LOW",
+      "tag_at": {
+       "beat": 2,
+       "word": 11
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 3,
+       "word": 7
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 6,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "HALF!",
+        "hold": 2.0
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "A",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 8
+      }
+     },
+     {
+      "r": "2",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 9
+      }
+     },
+     {
+      "r": "7",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 10
+      }
+     },
+     {
+      "r": "K",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 11
+      }
+     },
+     {
+      "r": "K",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 12
+      }
+     }
+    ],
+    "pot_at": "start",
+    "rake_at": {
+     "beat": 7,
+     "word": 9
+    },
+    "note": "NEW JERSEY: RAKE UP TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 7,
+     "word": 12
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 3,
+       "word": 0
+      },
+      "text": "SPLIT IT!",
+      "hold": 1.8
+     },
+     {
+      "at": {
+       "beat": 8,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.2
+     }
+    ]
+   }
+  },
+  {
+   "say": "Max holds two aces. That is a full house, aces full of kings.",
+   "cap": "Max holds two aces.|That is a full house,|aces full of kings."
+  },
+  {
+   "say": "Ray holds a three and a four, for the best low, seven four three two ace.",
+   "cap": "Ray holds a three and a four,|for the best low,|7, 4, 3, 2, ace."
+  },
+  {
+   "say": "Max takes the high half, and Ray takes the low half.",
+   "cap": "Max takes the high half,|and Ray takes the low half."
+  },
+  {
+   "who": "you",
+   "say": "I had a full house and a low, and won nothing?",
+   "cap": "I had a full house and a low,|and won nothing?"
+  },
+  {
+   "say": "Your kings full lost to aces full, and your eight low lost to his seven.",
+   "cap": "Your kings full lost to aces full,|and your eight low|lost to his seven."
+  },
+  {
+   "who": "ray",
+   "say": "My little three and four just won half.",
+   "cap": "My little three and four|just won half."
+  },
+  {
+   "say": "The house plays no hand, but it takes the rake, up to ten percent in New Jersey.",
+   "cap": "The house plays no hand,|but it takes the rake,|up to 10% in New Jersey."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35
+  },
+  {
+   "say": "The players split the pot in half. The rake came out first.",
+   "cap": "The players split the pot in half.|The rake came out first.",
+   "show": {
+    "kind": "ending",
+    "wrong": "HALF",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 6
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #21",
+  "big": "HI-LO",
+  "sub": "OMAHA: THE LOW HAND WINS HALF"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Omaha Poker: each player receives four private cards and there are five community cards; exactly two private cards together with three community cards must be used; first introduced in the 1980s; also Omaha High-Low 8 or Better and Binglao",
+   "url": "https://pagat.com/poker/variants/omaha.html",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "Pagat, Rules of Poker: when poker is played in a casino, the house makes a charge, either a time collection or a rake, a percentage of each pot retained by the house",
+   "url": "https://www.pagat.com/poker/rules/",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-16"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1/2",
+   "expect": 0.5,
+   "note": "pot split equally between highest and lowest hand (Pagat, Omaha High-Low 8 or Better)"
+  },
+  {
+   "expr": "8",
+   "expect": 8,
+   "note": "a low hand has no card higher than 8, five different ranks, aces low, straights and flushes do not count (Pagat)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "five different cards for a low (Pagat)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "ace counts as low, 1 (Pagat)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "exactly two hole cards (Pagat)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "21",
+   "expect": 21,
+   "note": "Weird Poker part 21; board Ac 2d 7s Kh Kc; Omaha 2+3 (Python evaluator): high Max AdAh aces full of kings > You Kd2c kings full of twos > Leo two pair > Ray pair; low Ray 3s4h 7-4-3-2-A > Leo 6c5d 7-6-5-2-A > You 8s3d 8-7-3-2-A; Max no low. Max wins high half, Ray wins low half"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-17T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 21: Omaha High Low, where the lowest hand at the table wins half the pot.\n\nHalf the pot goes to the best high hand and half to the best low: five different cards, 8 or lower, aces count low. You had a full house and a low and won nothing, while Ray's little three and four took half. In a casino card room, the house plays no hand and takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you play for the high or the low?\n\n#theriggedgame #poker #omaha #cardgames #pokervariants",
+  "youtube_title": "Omaha Hi-Lo: The Lowest Hand Wins Half The Pot",
+  "youtube_description": "Weird Poker, part 21: Omaha High Low, 8 or better. The pot is split between the best high hand and the best low hand, five different cards 8 or lower with aces low. Max's aces full take the high half, Ray's seven low takes the low half, and your kings full and eight low win nothing. The house plays no hand and takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Omaha Poker: Omaha High-Low 8 or Better\"\n• Pagat, \"Rules of Poker\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #OmahaHiLo #Shorts"
+ }
+}

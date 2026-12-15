@@ -1,0 +1,863 @@
+{
+ "id": "049_weird_poker_binglao",
+ "episode": "50",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Binglao",
+  "die",
+  "four",
+  "five",
+  "six",
+  "Omaha",
+  "straight",
+  "exactly",
+  "rake"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, a roll of the die decides how many cards you get.",
+   "cap": "In this poker game,|a roll of the die decides|how many cards you get.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Binglao, an Omaha game played at a Norwegian poker week in Dublin.",
+   "cap": "It is called Binglao,|an Omaha game played|at a Norwegian poker week|in Dublin.",
+   "pause": 0.45
+  },
+  {
+   "say": "Before each deal, the dealer button rolls a die. One or four means four cards.",
+   "cap": "Before each deal,|the dealer button|rolls a die.|One or four means 4 cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "Two or five means five cards, and three or six means six cards.",
+   "cap": "Two or five means 5 cards,|and three or six|means 6 cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "Roll one, two or three, and the pot is split between high and low hands.",
+   "cap": "Roll 1, 2 or 3,|and the pot is split|between high and low hands.",
+   "pause": 0.45
+  },
+  {
+   "say": "Tonight the die shows a four, so four cards each, and the high hand wins.",
+   "cap": "Tonight the die shows a four,|so 4 cards each,|and the high hand wins.",
+   "pause": 0.45
+  },
+  {
+   "say": "Like all Omaha, you must use exactly two of yours and three from the board.",
+   "cap": "Like all Omaha,|you must use|exactly two of yours|and three from the board.",
+   "pause": 0.45
+  },
+  {
+   "say": "The board comes five, six, seven, eight, and a king.",
+   "cap": "The board comes five, six,|seven, eight, and a king.",
+   "pause": 0.45
+  },
+  {
+   "say": "Look at my nine! That is a straight for me!",
+   "cap": "Look at my nine!|That is a straight for me!",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "Not with one nine. Use two cards, and your kings make three of a kind.",
+   "cap": "Not with one nine.|Use two cards, and your kings|make three of a kind.",
+   "pause": 0.45
+  },
+  {
+   "say": "Leo plays his nine and ten, a real straight, and the pot is his.",
+   "cap": "Leo plays his nine and ten,|a real straight,|and the pot is his.",
+   "pause": 0.45
+  },
+  {
+   "say": "Nine and ten together. That is how Omaha works.",
+   "cap": "Nine and ten together.|That is how Omaha works.",
+   "pause": 0.45,
+   "voice": "am_echo",
+   "who": "leo"
+  },
+  {
+   "say": "The die changes your cards. It never changes the rake, up to ten percent in New Jersey.",
+   "cap": "The die changes your cards.|It never changes the rake,|up to 10% in New Jersey.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "The die picks your cards. The house always picks the rake.",
+   "cap": "The die picks your cards.|The house always picks the rake.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "8",
+         "s": "d"
+        },
+        {
+         "r": "8",
+         "s": "c"
+        },
+        {
+         "r": "Q",
+         "s": "h"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "9",
+         "s": "c"
+        },
+        {
+         "r": "10",
+         "s": "d"
+        },
+        {
+         "r": "2",
+         "s": "h"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "9",
+         "s": "h"
+        },
+        {
+         "r": "4",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "d"
+        },
+        {
+         "r": "K",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "A",
+         "s": "d"
+        },
+        {
+         "r": "2",
+         "s": "c"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        }
+       ]
+      }
+     ],
+     "board": [],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "ROLL THE DIE",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 540,
+     "y": 600,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "= YOUR CARDS",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 540,
+     "y": 790,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #20",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": 1,
+     "text": "DUBLIN",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "BINGLAO: OMAHA + A DIE",
+     "y": 520,
+     "at": 1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 9,
+      "d": 0.2
+     },
+     "text": "ROLL 1 OR 4",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "4 CARDS",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 0,
+      "d": 0.2
+     },
+     "text": "2 OR 5: 5 CARDS",
+     "font": "Inter-Black",
+     "size": 74,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 7,
+      "d": 0.0
+     },
+     "text": "3 OR 6: 6 CARDS",
+     "font": "Inter-Black",
+     "size": 74,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "1 TO 3: SPLIT POT",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": 4
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 5,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "8",
+         "s": "d"
+        },
+        {
+         "r": "8",
+         "s": "c"
+        },
+        {
+         "r": "Q",
+         "s": "h"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "9",
+         "s": "c"
+        },
+        {
+         "r": "10",
+         "s": "d"
+        },
+        {
+         "r": "2",
+         "s": "h"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ],
+       "tag": "STRAIGHT",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "STRAIGHT!",
+         "hold": 2.0
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "9",
+         "s": "h"
+        },
+        {
+         "r": "4",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "d"
+        },
+        {
+         "r": "K",
+         "s": "c"
+        }
+       ],
+       "tag": "3 KINGS",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "STRAIGHT!",
+         "hold": 1.8
+        },
+        {
+         "kind": "shock",
+         "text": "ONE NINE?!",
+         "hold": 2.0
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "A",
+         "s": "d"
+        },
+        {
+         "r": "2",
+         "s": "c"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [
+      {
+       "r": "5",
+       "s": "s"
+      },
+      {
+       "r": "6",
+       "s": "d"
+      },
+      {
+       "r": "7",
+       "s": "c"
+      },
+      {
+       "r": "8",
+       "s": "h"
+      },
+      {
+       "r": "K",
+       "s": "s"
+      }
+     ],
+     "d0_at": {
+      "b": 5,
+      "w": 7
+     },
+     "r1_0_at": {
+      "b": 10,
+      "w": 13
+     },
+     "d1_at": {
+      "b": 5,
+      "w": 7,
+      "d": 0.15
+     },
+     "w1_at": {
+      "b": 10,
+      "w": 13
+     },
+     "g1_at": {
+      "b": 10,
+      "w": 9
+     },
+     "r2_0_at": {
+      "b": 8,
+      "w": 0
+     },
+     "r2_1_at": {
+      "b": 9,
+      "w": 3
+     },
+     "d2_at": {
+      "b": 5,
+      "w": 7,
+      "d": 0.3
+     },
+     "g2_at": {
+      "b": 9,
+      "w": 11
+     },
+     "d3_at": {
+      "b": 5,
+      "w": 7,
+      "d": 0.45
+     },
+     "b0_at": {
+      "b": 7,
+      "w": 3
+     },
+     "b1_at": {
+      "b": 7,
+      "w": 4
+     },
+     "b2_at": {
+      "b": 7,
+      "w": 5
+     },
+     "b3_at": {
+      "b": 7,
+      "w": 6
+     },
+     "b4_at": {
+      "b": 7,
+      "w": 9
+     },
+     "dealer_reacts": [
+      {
+       "text": "A FOUR!",
+       "hold": 1.6
+      },
+      {
+       "text": "TWO CARDS!",
+       "hold": 2.0
+      },
+      {
+       "text": "THANK YOU!",
+       "hold": 2.2
+      }
+     ],
+     "dr0_at": {
+      "b": 5,
+      "w": 5
+     },
+     "dr1_at": {
+      "b": 9,
+      "w": 0
+     },
+     "dr2_at": {
+      "b": 13,
+      "w": 0
+     },
+     "pot_at": {
+      "b": 5,
+      "w": 7
+     },
+     "rake_at": {
+      "b": 12,
+      "w": 9
+     }
+    },
+    {
+     "type": "label",
+     "text": "NEW JERSEY: RAKE UP TO 10%",
+     "y": 440,
+     "at": {
+      "b": 12,
+      "w": 12
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ROLL: 4",
+     "y": 150,
+     "at": 5,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    },
+    {
+     "type": "sfx",
+     "kind": "scratch",
+     "at": {
+      "b": 9,
+      "w": 3
+     },
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "start": 14,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 14,
+     "text": "DIE",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 14,
+      "w": 2
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 14,
+      "w": 10
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 14,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #20",
+  "big": "1-6",
+  "sub": "BINGLAO: A DIE DEALS THE CARDS"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Omaha Poker: each player receives four private cards and there are five community cards; exactly two private cards together with three community cards must be used; first introduced in the 1980s; also Omaha High-Low 8 or Better and Binglao",
+   "url": "https://pagat.com/poker/variants/omaha.html",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "Pagat, Rules of Poker: when poker is played in a casino, the house makes a charge, either a time collection or a rake, a percentage of each pot retained by the house",
+   "url": "https://www.pagat.com/poker/rules/",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-16"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-17T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 20: Binglao, where a roll of the die decides how many cards you get.\n\nRoll 1 or 4 for four cards, 2 or 5 for five, 3 or 6 for six, and rolls 1 to 3 split the pot between high and low. Then it is Omaha: exactly two of your cards plus three from the board, so one nine never makes a straight. In a casino card room, the house plays no hand and takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you rather roll for four cards or six?\n\n#theriggedgame #poker #omaha #cardgames #pokervariants",
+  "youtube_title": "Binglao: The Poker Game Where A Die Deals Your Cards",
+  "youtube_description": "Weird Poker, part 20: Binglao, an Omaha game played at a Norwegian poker week in Dublin. Before each deal a die is rolled: 1 or 4 means four cards, 2 or 5 means five, 3 or 6 means six, and rolls 1 to 3 split the pot between high and low. Tonight's four gives four cards each; your one nine makes no straight, and Leo's nine and ten win. The house takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Omaha Poker: Binglao\"\n• Pagat, \"Rules of Poker\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #Binglao #Shorts"
+ },
+ "math": [
+  {
+   "expr": "1 + 4",
+   "expect": 5,
+   "note": "Binglao: die faces 1 and 4 both give 4 cards per player; also the 4 rolled tonight (Pagat)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "roll 2 or 5 = 5 cards; roll 5 (Pagat)"
+  },
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "roll 3 or 6 = 6 cards; die has 6 sides (Pagat)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "rolls 1, 2, 3 = PLO High/Low split pot; 4 to 6 = PLO High (Pagat)"
+  },
+  {
+   "expr": "2 + 3",
+   "expect": 5,
+   "note": "Omaha: exactly two hole cards plus three board cards (Pagat)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "20",
+   "expect": 20,
+   "note": "Weird Poker part 20; roll 4 = 4 cards, high only; board 5s 6d 7c 8h Ks; Omaha 2+3 (Python evaluator): Leo 9c10d straight 6-10 wins > You KdKc three kings (one nine cannot make a straight) > Max 8d8c three eights > Ray AsAd pair of aces"
+  }
+ ]
+}

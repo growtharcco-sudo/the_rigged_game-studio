@@ -1,0 +1,836 @@
+{
+ "id": "050_weird_poker_omaha_hi_lo",
+ "episode": "51",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Omaha",
+  "High",
+  "Low",
+  "half",
+  "eight",
+  "low",
+  "split",
+  "full",
+  "rake"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, the lowest hand at the table wins half the pot.",
+   "cap": "In this poker game,|the lowest hand at the table|wins half the pot.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Omaha High Low, eight or better, and the pot gets cut in two.",
+   "cap": "It is called Omaha High Low,|8 or better,|and the pot gets cut in two.",
+   "pause": 0.45
+  },
+  {
+   "say": "Half goes to the best high hand, and half goes to the best low hand.",
+   "cap": "Half goes to the best high hand,|and half goes|to the best low hand.",
+   "pause": 0.45
+  },
+  {
+   "say": "A low needs five different cards, eight or lower. Aces count low.",
+   "cap": "A low needs five different cards,|8 or lower.|Aces count low.",
+   "pause": 0.45
+  },
+  {
+   "say": "Straights and flushes do not count, and you still use exactly two cards.",
+   "cap": "Straights and flushes|do not count,|and you still use|exactly two cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "Here is one real hand. The board is ace, two, seven, king, king.",
+   "cap": "Here is one real hand.|The board is ace, two,|seven, king, king.",
+   "pause": 0.45
+  },
+  {
+   "say": "Max holds two aces. That is a full house, aces full of kings.",
+   "cap": "Max holds two aces.|That is a full house,|aces full of kings.",
+   "pause": 0.45
+  },
+  {
+   "say": "Ray holds a three and a four, for the best low, seven four three two ace.",
+   "cap": "Ray holds a three and a four,|for the best low,|7, 4, 3, 2, ace.",
+   "pause": 0.45
+  },
+  {
+   "say": "Max takes the high half, and Ray takes the low half.",
+   "cap": "Max takes the high half,|and Ray takes the low half.",
+   "pause": 0.45
+  },
+  {
+   "say": "I had a full house and a low, and won nothing?",
+   "cap": "I had a full house and a low,|and won nothing?",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "Your kings full lost to aces full, and your eight low lost to his seven.",
+   "cap": "Your kings full lost to aces full,|and your eight low|lost to his seven.",
+   "pause": 0.45
+  },
+  {
+   "say": "My little three and four just won half.",
+   "cap": "My little three and four|just won half.",
+   "pause": 0.45,
+   "voice": "bm_lewis",
+   "who": "ray"
+  },
+  {
+   "say": "The house plays no hand, but it takes the rake, up to ten percent in New Jersey.",
+   "cap": "The house plays no hand,|but it takes the rake,|up to 10% in New Jersey.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "The players split the pot in half. The rake came out first.",
+   "cap": "The players split the pot in half.|The rake came out first.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "A",
+         "s": "d"
+        },
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "9",
+         "s": "s"
+        },
+        {
+         "r": "9",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "6",
+         "s": "c"
+        },
+        {
+         "r": "5",
+         "s": "d"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "Q",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "K",
+         "s": "d"
+        },
+        {
+         "r": "8",
+         "s": "s"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        },
+        {
+         "r": "2",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "3",
+         "s": "s"
+        },
+        {
+         "r": "4",
+         "s": "h"
+        },
+        {
+         "r": "10",
+         "s": "d"
+        },
+        {
+         "r": "J",
+         "s": "c"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [
+      {
+       "r": "A",
+       "s": "c"
+      },
+      {
+       "r": "2",
+       "s": "d"
+      },
+      {
+       "r": "7",
+       "s": "s"
+      },
+      {
+       "r": "K",
+       "s": "h"
+      },
+      {
+       "r": "K",
+       "s": "c"
+      }
+     ],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": -1,
+     "b4_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "THE LOWEST HAND WINS HALF",
+     "y": 440,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #21",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": 1,
+     "text": "HI-LO",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "OMAHA, 8 OR BETTER",
+     "y": 520,
+     "at": 1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "HALF TO HIGH",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "HALF TO LOW",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "8 OR LOWER",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 9,
+      "d": 0.0
+     },
+     "text": "ACE = 1",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE LOW HAND",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 5,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "A",
+         "s": "d"
+        },
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "9",
+         "s": "s"
+        },
+        {
+         "r": "9",
+         "s": "d"
+        }
+       ],
+       "tag": "ACES FULL",
+       "tag_bg": "rust",
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "6",
+         "s": "c"
+        },
+        {
+         "r": "5",
+         "s": "d"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "Q",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "K",
+         "s": "d"
+        },
+        {
+         "r": "8",
+         "s": "s"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        },
+        {
+         "r": "2",
+         "s": "c"
+        }
+       ],
+       "tag": "KINGS FULL",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "shock",
+         "text": "NOTHING?!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "3",
+         "s": "s"
+        },
+        {
+         "r": "4",
+         "s": "h"
+        },
+        {
+         "r": "10",
+         "s": "d"
+        },
+        {
+         "r": "J",
+         "s": "c"
+        }
+       ],
+       "tag": "BEST LOW",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "HALF!",
+         "hold": 2.0
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "A",
+       "s": "c"
+      },
+      {
+       "r": "2",
+       "s": "d"
+      },
+      {
+       "r": "7",
+       "s": "s"
+      },
+      {
+       "r": "K",
+       "s": "h"
+      },
+      {
+       "r": "K",
+       "s": "c"
+      }
+     ],
+     "d0_at": -1,
+     "w0_at": {
+      "b": 8,
+      "w": 1
+     },
+     "g0_at": {
+      "b": 6,
+      "w": 7
+     },
+     "d1_at": -1,
+     "r2_0_at": {
+      "b": 9,
+      "w": 0
+     },
+     "d2_at": -1,
+     "g2_at": {
+      "b": 10,
+      "w": 3
+     },
+     "r3_0_at": {
+      "b": 11,
+      "w": 0
+     },
+     "d3_at": -1,
+     "w3_at": {
+      "b": 8,
+      "w": 7
+     },
+     "g3_at": {
+      "b": 7,
+      "w": 11
+     },
+     "b0_at": {
+      "b": 5,
+      "w": 8
+     },
+     "b1_at": {
+      "b": 5,
+      "w": 9
+     },
+     "b2_at": {
+      "b": 5,
+      "w": 10
+     },
+     "b3_at": {
+      "b": 5,
+      "w": 11
+     },
+     "b4_at": {
+      "b": 5,
+      "w": 12
+     },
+     "dealer_reacts": [
+      {
+       "text": "SPLIT IT!",
+       "hold": 1.8
+      },
+      {
+       "text": "THANK YOU!",
+       "hold": 2.2
+      }
+     ],
+     "dr0_at": {
+      "b": 8,
+      "w": 0
+     },
+     "dr1_at": {
+      "b": 13,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 12,
+      "w": 9
+     }
+    },
+    {
+     "type": "label",
+     "text": "NEW JERSEY: RAKE UP TO 10%",
+     "y": 440,
+     "at": {
+      "b": 12,
+      "w": 12
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ONE REAL HAND",
+     "y": 150,
+     "at": 5,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 14,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 14,
+     "text": "HALF",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 14,
+      "w": 6
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 14,
+      "w": 8
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 14,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #21",
+  "big": "HI-LO",
+  "sub": "OMAHA: THE LOW HAND WINS HALF"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Omaha Poker: each player receives four private cards and there are five community cards; exactly two private cards together with three community cards must be used; first introduced in the 1980s; also Omaha High-Low 8 or Better and Binglao",
+   "url": "https://pagat.com/poker/variants/omaha.html",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "Pagat, Rules of Poker: when poker is played in a casino, the house makes a charge, either a time collection or a rake, a percentage of each pot retained by the house",
+   "url": "https://www.pagat.com/poker/rules/",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-16"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-17T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 21: Omaha High Low, where the lowest hand at the table wins half the pot.\n\nHalf the pot goes to the best high hand and half to the best low: five different cards, 8 or lower, aces count low. You had a full house and a low and won nothing, while Ray's little three and four took half. In a casino card room, the house plays no hand and takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you play for the high or the low?\n\n#theriggedgame #poker #omaha #cardgames #pokervariants",
+  "youtube_title": "Omaha Hi-Lo: The Lowest Hand Wins Half The Pot",
+  "youtube_description": "Weird Poker, part 21: Omaha High Low, 8 or better. The pot is split between the best high hand and the best low hand, five different cards 8 or lower with aces low. Max's aces full take the high half, Ray's seven low takes the low half, and your kings full and eight low win nothing. The house plays no hand and takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Omaha Poker: Omaha High-Low 8 or Better\"\n• Pagat, \"Rules of Poker\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #OmahaHiLo #Shorts"
+ },
+ "math": [
+  {
+   "expr": "1/2",
+   "expect": 0.5,
+   "note": "pot split equally between highest and lowest hand (Pagat, Omaha High-Low 8 or Better)"
+  },
+  {
+   "expr": "8",
+   "expect": 8,
+   "note": "a low hand has no card higher than 8, five different ranks, aces low, straights and flushes do not count (Pagat)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "five different cards for a low (Pagat)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "ace counts as low, 1 (Pagat)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "exactly two hole cards (Pagat)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "21",
+   "expect": 21,
+   "note": "Weird Poker part 21; board Ac 2d 7s Kh Kc; Omaha 2+3 (Python evaluator): high Max AdAh aces full of kings > You Kd2c kings full of twos > Leo two pair > Ray pair; low Ray 3s4h 7-4-3-2-A > Leo 6c5d 7-6-5-2-A > You 8s3d 8-7-3-2-A; Max no low. Max wins high half, Ray wins low half"
+  }
+ ]
+}
