@@ -1,0 +1,252 @@
+{
+ "id": "051_ivey_edge_sorting_story",
+ "episode": "52",
+ "series": "Casino Stories",
+ "keywords": [
+  "Ivey",
+  "million",
+  "refused",
+  "edge",
+  "sorting",
+  "tiny",
+  "turn",
+  "cheating",
+  "court",
+  "house",
+  "superstition",
+  "machine"
+ ],
+ "beats": [
+  {
+   "say": "In twenty twelve, a poker star won seven point seven million pounds, and the casino refused to pay.",
+   "cap": "In 2012, a poker star won|£7.7 million,|and the casino refused to pay.",
+   "show": {
+    "kind": "title",
+    "big": "£7.7M",
+    "tag": "AUGUST 2012"
+   }
+  },
+  {
+   "say": "Phil Ivey played punto banco, a kind of baccarat, at a British casino for two days.",
+   "cap": "Phil Ivey played punto banco,|a kind of baccarat,|at a British casino|for 2 days.",
+   "show": {
+    "kind": "counter",
+    "chips": false,
+    "value": 7.7,
+    "prefix": "£",
+    "decimals": 1,
+    "unit": "MILLION",
+    "count_at": {
+     "beat": 0,
+     "word": 2
+    },
+    "dur": 2.5,
+    "after": "NOT PAID",
+    "after_at": {
+     "beat": 1,
+     "word": 8
+    }
+   }
+  },
+  {
+   "say": "Nine days later, the casino said it would not pay him.",
+   "cap": "Nine days later,|the casino said|it would not pay him."
+  },
+  {
+   "say": "The reason was edge sorting. Some cards had tiny differences along their edges.",
+   "cap": "The reason was edge sorting.|Some cards had tiny differences|along their edges.",
+   "show": {
+    "kind": "teach_card",
+    "header": "EDGE SORTING",
+    "pose": "present",
+    "items": [
+     {
+      "text": "TINY EDGES",
+      "beat": 0,
+      "word": 8
+     },
+     {
+      "text": "TURN IT!",
+      "beat": 1,
+      "word": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "His partner asked the dealer to turn certain cards around, calling it superstition.",
+   "cap": "His partner asked the dealer|to turn certain cards around,|calling it superstition."
+  },
+  {
+   "say": "He asked for the same cards again, shuffled by a machine that never turned them.",
+   "cap": "He asked for|the same cards again,|shuffled by a machine|that never turned them.",
+   "show": {
+    "kind": "cards",
+    "items": [
+     {
+      "text": "SAME CARDS",
+      "icon": "chip",
+      "beat": 0,
+      "word": 4
+     },
+     {
+      "text": "SHUFFLER",
+      "icon": "dice",
+      "beat": 0,
+      "word": 10
+     },
+     {
+      "text": "NO TURNING",
+      "icon": "wheel",
+      "beat": 0,
+      "word": 12
+     }
+    ]
+   }
+  },
+  {
+   "say": "Played perfectly, that gives the player an edge of about six point five percent.",
+   "cap": "Played perfectly,|that gives the player an edge|of about 6.5%.",
+   "show": {
+    "kind": "counter",
+    "chips": false,
+    "value": 6.5,
+    "suffix": "%",
+    "decimals": 1,
+    "unit": "PLAYER EDGE",
+    "count_at": {
+     "beat": 0,
+     "word": 7
+    },
+    "dur": 2.2,
+    "after": "HOUSE EDGE: ABOUT 1%",
+    "after_at": {
+     "beat": 1,
+     "word": 5
+    }
+   }
+  },
+  {
+   "say": "In normal punto banco, the house keeps an edge of only about one percent.",
+   "cap": "In normal punto banco,|the house keeps an edge|of only about 1%."
+  },
+  {
+   "say": "Ivey sued. In twenty seventeen, the UK Supreme Court ruled against him, five judges to none.",
+   "cap": "Ivey sued. In 2017,|the UK Supreme Court|ruled against him,|5 judges to none.",
+   "show": {
+    "kind": "teach_card",
+    "header": "UK SUPREME COURT",
+    "pose": "point",
+    "items": [
+     {
+      "text": "2017",
+      "beat": 0,
+      "word": 4
+     },
+     {
+      "text": "5 TO 0",
+      "beat": 0,
+      "word": 12
+     }
+    ],
+    "stamp": "CHEATING",
+    "stamp_at": {
+     "beat": 1,
+     "word": 16
+    }
+   }
+  },
+  {
+   "say": "The judges said turning the cards was a step to fix the deck, so it was cheating.",
+   "cap": "The judges said|turning the cards was a step|to fix the deck,|so it was cheating."
+  },
+  {
+   "say": "The house keeps its one percent every hand. Ivey's six and a half was called cheating.",
+   "cap": "The house keeps its 1%|every hand. Ivey's 6.5%|was called cheating.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCK",
+    "right": "EDGE",
+    "strike_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 15
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "CASINO STORIES",
+  "big": "£7.7M",
+  "sub": "WHY THE CASINO WOULD NOT PAY"
+ },
+ "sources": [
+  {
+   "name": "UK Supreme Court, Press summary: Ivey v Genting Casinos (UK) Ltd t/a Crockfords [2017] UKSC 67 (20 and 21 August 2012, Punto Banco, winnings of £7.7m, edge sorting, croupier asked to turn cards, same shoe re-used, machine shuffler, about 6.5% player edge, house edge 1.24% and 1.06%, refused to pay nine days after play, appeal unanimously dismissed, cheating)",
+   "url": "https://mta-sts.supremecourt.uk/cases/docs/uksc-2016-0213-press-summary.pdf",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "UK Supreme Court, case UKSC 2016/0213, Ivey v Genting Casinos (UK) Ltd t/a Crockfords (judgment 25 October 2017; five justices)",
+   "url": "https://www.supremecourt.uk/cases/uksc-2016-0213.html",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "Pinsent Masons Out-Law, Casino wins right to withhold £7.7 million of winnings from card game cheat",
+   "url": "https://www.pinsentmasons.com/out-law/news/casino-wins-right-to-withhold-77-million-of-winnings-from-card-game-cheat",
+   "fetched": "2026-12-16"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2012",
+   "expect": 2012,
+   "note": "played 20 and 21 August 2012 (UKSC press summary)"
+  },
+  {
+   "expr": "7.7",
+   "expect": 7.7,
+   "note": "total winnings £7.7m (UKSC press summary)"
+  },
+  {
+   "expr": "21 - 20 + 1",
+   "expect": 2,
+   "note": "two days of play, 20 and 21 August"
+  },
+  {
+   "expr": "9",
+   "expect": 9,
+   "note": "nine days after play the casino refused to pay (UKSC press summary)"
+  },
+  {
+   "expr": "6.5",
+   "expect": 6.5,
+   "note": "long-term player edge about 6.5% if played perfectly (UKSC press summary)"
+  },
+  {
+   "expr": "round((1.24 + 1.06) / 2)",
+   "expect": 1,
+   "note": "house edge 1.24% (player wins) and 1.06% (banker wins): about 1%"
+  },
+  {
+   "expr": "2017",
+   "expect": 2017,
+   "note": "judgment 25 October 2017 (UKSC case page)"
+  },
+  {
+   "expr": "5 - 0",
+   "expect": 5,
+   "note": "five justices (Neuberger, Hale, Kerr, Hughes, Thomas), unanimous: 5 to 0"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-16T18:30:00+05:30",
+  "instagram_caption": "In August 2012, a poker star won £7.7 million at a British casino, and the casino refused to pay.\n\nPhil Ivey used edge sorting: tiny differences on the edges of cards, cards turned around on request, the same cards re-used. In 2017 the UK Supreme Court ruled 5 to 0 that it was cheating. The house keeps its edge of about 1% every hand; a player's edge of 6.5% was called cheating.\n\nEducation only. Not gambling advice. 18+\n\nSkill or cheating: which side would you have taken?\n\n#theriggedgame #casino #baccarat #houseedge #casinostories",
+  "youtube_title": "He Won 7.7 Million Pounds And The Casino Refused To Pay",
+  "youtube_description": "In August 2012, Phil Ivey won £7.7 million playing punto banco, a kind of baccarat, and the casino refused to pay. He used edge sorting, and in 2017 the UK Supreme Court unanimously ruled it was cheating. The house keeps an edge of about 1% on every hand.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• UK Supreme Court, \"Press summary: Ivey v Genting Casinos (UK) Ltd t/a Crockfords [2017] UKSC 67\"\n• UK Supreme Court, case UKSC 2016/0213\n• Pinsent Masons Out-Law, \"Casino wins right to withhold £7.7 million of winnings from card game cheat\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Baccarat #Shorts"
+ }
+}

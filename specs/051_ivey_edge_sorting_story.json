@@ -1,0 +1,516 @@
+{
+ "id": "051_ivey_edge_sorting_story",
+ "episode": "52",
+ "series": "Casino Stories",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "Ivey",
+  "million",
+  "refused",
+  "edge",
+  "sorting",
+  "tiny",
+  "turn",
+  "cheating",
+  "court",
+  "house",
+  "superstition",
+  "machine"
+ ],
+ "phrases": [
+  {
+   "say": "In twenty twelve, a poker star won seven point seven million pounds, and the casino refused to pay.",
+   "cap": "In 2012, a poker star won|£7.7 million,|and the casino refused to pay.",
+   "pause": 0.45
+  },
+  {
+   "say": "Phil Ivey played punto banco, a kind of baccarat, at a British casino for two days.",
+   "cap": "Phil Ivey played punto banco,|a kind of baccarat,|at a British casino|for 2 days.",
+   "pause": 0.45
+  },
+  {
+   "say": "Nine days later, the casino said it would not pay him.",
+   "cap": "Nine days later,|the casino said|it would not pay him.",
+   "pause": 0.45
+  },
+  {
+   "say": "The reason was edge sorting. Some cards had tiny differences along their edges.",
+   "cap": "The reason was edge sorting.|Some cards had tiny differences|along their edges.",
+   "pause": 0.45
+  },
+  {
+   "say": "His partner asked the dealer to turn certain cards around, calling it superstition.",
+   "cap": "His partner asked the dealer|to turn certain cards around,|calling it superstition.",
+   "pause": 0.45
+  },
+  {
+   "say": "He asked for the same cards again, shuffled by a machine that never turned them.",
+   "cap": "He asked for|the same cards again,|shuffled by a machine|that never turned them.",
+   "pause": 0.45
+  },
+  {
+   "say": "Played perfectly, that gives the player an edge of about six point five percent.",
+   "cap": "Played perfectly,|that gives the player an edge|of about 6.5%.",
+   "pause": 0.45
+  },
+  {
+   "say": "In normal punto banco, the house keeps an edge of only about one percent.",
+   "cap": "In normal punto banco,|the house keeps an edge|of only about 1%.",
+   "pause": 0.45
+  },
+  {
+   "say": "Ivey sued. In twenty seventeen, the UK Supreme Court ruled against him, five judges to none.",
+   "cap": "Ivey sued. In 2017,|the UK Supreme Court|ruled against him,|5 judges to none.",
+   "pause": 0.45
+  },
+  {
+   "say": "The judges said turning the cards was a step to fix the deck, so it was cheating.",
+   "cap": "The judges said|turning the cards was a step|to fix the deck,|so it was cheating.",
+   "pause": 0.45
+  },
+  {
+   "say": "The house keeps its one percent every hand. Ivey's six and a half was called cheating.",
+   "cap": "The house keeps its 1%|every hand. Ivey's 6.5%|was called cheating.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "£7.7M",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "AUGUST 2012",
+     "y": 520,
+     "at": -1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 1,
+     "value": 7.7,
+     "prefix": "£",
+     "suffix": "",
+     "decimals": 1,
+     "count_at": {
+      "b": 1,
+      "w": 2
+     },
+     "dur": 2.5,
+     "chips": false,
+     "unit": "MILLION",
+     "after": "NOT PAID",
+     "after_at": {
+      "b": 2,
+      "w": 8
+     }
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 8,
+      "d": 0.2
+     },
+     "text": "TINY EDGES",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 6,
+      "d": 0.0
+     },
+     "text": "TURN IT!",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "EDGE SORTING",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "study"
+    },
+    {
+     "type": "cards",
+     "at": 5,
+     "items": [
+      {
+       "text": "SAME CARDS",
+       "icon": "chip",
+       "at": {
+        "b": 5,
+        "w": 4,
+        "d": 0.0
+       }
+      },
+      {
+       "text": "SHUFFLER",
+       "icon": "dice",
+       "at": {
+        "b": 5,
+        "w": 10,
+        "d": 0.0
+       }
+      },
+      {
+       "text": "NO TURNING",
+       "icon": "wheel",
+       "at": {
+        "b": 5,
+        "w": 12,
+        "d": 0.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 6,
+     "value": 6.5,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 1,
+     "count_at": {
+      "b": 6,
+      "w": 7
+     },
+     "dur": 2.2,
+     "chips": false,
+     "unit": "PLAYER EDGE",
+     "after": "HOUSE EDGE: ABOUT 1%",
+     "after_at": {
+      "b": 7,
+      "w": 5
+     }
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "2017",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "5 TO 0",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "CHEATING",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 9,
+      "w": 16
+     }
+    },
+    {
+     "type": "label",
+     "text": "UK SUPREME COURT",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 10,
+     "text": "LUCK",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 10,
+      "w": 5
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 15
+     },
+     "text": "EDGE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 10,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "CASINO STORIES",
+  "big": "£7.7M",
+  "sub": "WHY THE CASINO WOULD NOT PAY"
+ },
+ "sources": [
+  {
+   "name": "UK Supreme Court, Press summary: Ivey v Genting Casinos (UK) Ltd t/a Crockfords [2017] UKSC 67 (20 and 21 August 2012, Punto Banco, winnings of £7.7m, edge sorting, croupier asked to turn cards, same shoe re-used, machine shuffler, about 6.5% player edge, house edge 1.24% and 1.06%, refused to pay nine days after play, appeal unanimously dismissed, cheating)",
+   "url": "https://mta-sts.supremecourt.uk/cases/docs/uksc-2016-0213-press-summary.pdf",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "UK Supreme Court, case UKSC 2016/0213, Ivey v Genting Casinos (UK) Ltd t/a Crockfords (judgment 25 October 2017; five justices)",
+   "url": "https://www.supremecourt.uk/cases/uksc-2016-0213.html",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "Pinsent Masons Out-Law, Casino wins right to withhold £7.7 million of winnings from card game cheat",
+   "url": "https://www.pinsentmasons.com/out-law/news/casino-wins-right-to-withhold-77-million-of-winnings-from-card-game-cheat",
+   "fetched": "2026-12-16"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-16T18:30:00+05:30",
+  "instagram_caption": "In August 2012, a poker star won £7.7 million at a British casino, and the casino refused to pay.\n\nPhil Ivey used edge sorting: tiny differences on the edges of cards, cards turned around on request, the same cards re-used. In 2017 the UK Supreme Court ruled 5 to 0 that it was cheating. The house keeps its edge of about 1% every hand; a player's edge of 6.5% was called cheating.\n\nEducation only. Not gambling advice. 18+\n\nSkill or cheating: which side would you have taken?\n\n#theriggedgame #casino #baccarat #houseedge #casinostories",
+  "youtube_title": "He Won 7.7 Million Pounds And The Casino Refused To Pay",
+  "youtube_description": "In August 2012, Phil Ivey won £7.7 million playing punto banco, a kind of baccarat, and the casino refused to pay. He used edge sorting, and in 2017 the UK Supreme Court unanimously ruled it was cheating. The house keeps an edge of about 1% on every hand.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• UK Supreme Court, \"Press summary: Ivey v Genting Casinos (UK) Ltd t/a Crockfords [2017] UKSC 67\"\n• UK Supreme Court, case UKSC 2016/0213\n• Pinsent Masons Out-Law, \"Casino wins right to withhold £7.7 million of winnings from card game cheat\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Baccarat #Shorts"
+ },
+ "math": [
+  {
+   "expr": "2012",
+   "expect": 2012,
+   "note": "played 20 and 21 August 2012 (UKSC press summary)"
+  },
+  {
+   "expr": "7.7",
+   "expect": 7.7,
+   "note": "total winnings £7.7m (UKSC press summary)"
+  },
+  {
+   "expr": "21 - 20 + 1",
+   "expect": 2,
+   "note": "two days of play, 20 and 21 August"
+  },
+  {
+   "expr": "9",
+   "expect": 9,
+   "note": "nine days after play the casino refused to pay (UKSC press summary)"
+  },
+  {
+   "expr": "6.5",
+   "expect": 6.5,
+   "note": "long-term player edge about 6.5% if played perfectly (UKSC press summary)"
+  },
+  {
+   "expr": "round((1.24 + 1.06) / 2)",
+   "expect": 1,
+   "note": "house edge 1.24% (player wins) and 1.06% (banker wins): about 1%"
+  },
+  {
+   "expr": "2017",
+   "expect": 2017,
+   "note": "judgment 25 October 2017 (UKSC case page)"
+  },
+  {
+   "expr": "5 - 0",
+   "expect": 5,
+   "note": "five justices (Neuberger, Hale, Kerr, Hughes, Thomas), unanimous: 5 to 0"
+  }
+ ]
+}

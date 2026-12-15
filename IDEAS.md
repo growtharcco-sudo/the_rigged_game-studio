@@ -22,6 +22,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 045_casino_comps_secret] Why casinos give "free" hotel rooms, meals and shows (comps).
 - [used 033_first_casino_ridotto] The Ridotto: Venice, 1638, the first government-owned casino (masks required, biribi paid 64x on 1 in 70).
 - [used 014_casino_carpet_myth] The carpet trick: why casino carpets are so loud.
+- [used 051_ivey_edge_sorting_story] Phil Ivey and edge sorting: £7.7m won at punto banco (2012), casino refused to pay, UK Supreme Court 2017 ruled it cheating.
 
 ## How To Play series (Ace teaches the rules simply, then the catch that gives the casino its edge. Never tips to win.)
 - [used 003_how_to_play_blackjack] How to play blackjack: values, hit, stand, bust, dealer draws to 17. Catch: you go first.
