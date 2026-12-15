@@ -1,0 +1,801 @@
+{
+ "id": "048_weird_poker_irish",
+ "episode": "49",
+ "series": "Weird Poker",
+ "keywords": [
+  "Irish",
+  "four",
+  "two",
+  "throw",
+  "turn",
+  "full",
+  "house",
+  "flush",
+  "rake"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, you get four cards, and then you must throw two away.",
+   "cap": "In this poker game,|you get four cards,|and then you must|throw two away.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #19",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "9",
+        "s": "s"
+       },
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "5",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "d"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "4",
+        "s": "h"
+       },
+       {
+        "r": "4",
+        "s": "s"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "10",
+        "s": "d"
+       },
+       {
+        "r": "4",
+        "s": "c"
+       },
+       {
+        "r": "K",
+        "s": "c"
+       },
+       {
+        "r": "Q",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "3",
+        "s": "s"
+       }
+      ],
+      "up": true
+     }
+    ],
+    "board": [
+     {
+      "r": "10",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "10",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "4",
+      "s": "d",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "4 CARDS, THROW 2 AWAY",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Irish poker, and it plays like Texas Holdem, with one big twist.",
+   "cap": "It is called Irish poker,|and it plays like Texas Hold'em,|with one big twist.",
+   "show": {
+    "kind": "title",
+    "big": "IRISH",
+    "tag": "4 CARDS, KEEP 2"
+   }
+  },
+  {
+   "say": "Everyone is dealt four cards, and you keep all four through the flop.",
+   "cap": "Everyone is dealt 4 cards,|and you keep all four|through the flop.",
+   "show": {
+    "kind": "table",
+    "header": "IRISH POKER",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "9",
+        "s": "s"
+       },
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "5",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "d"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 3,
+       "delay": 0.0
+      }
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "4",
+        "s": "h"
+       },
+       {
+        "r": "4",
+        "s": "s"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 3,
+       "delay": 0.15
+      }
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "10",
+        "s": "d"
+       },
+       {
+        "r": "4",
+        "s": "c"
+       },
+       {
+        "r": "K",
+        "s": "c"
+       },
+       {
+        "r": "Q",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "deal_at": {
+       "beat": 0,
+       "word": 3,
+       "delay": 0.3
+      },
+      "up": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "3",
+        "s": "s"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 3,
+       "delay": 0.44999999999999996
+      }
+     }
+    ],
+    "board": [
+     {
+      "r": "10",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 12
+      }
+     },
+     {
+      "r": "10",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 12,
+       "delay": 0.15
+      }
+     },
+     {
+      "r": "4",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 12,
+       "delay": 0.3
+      }
+     }
+    ],
+    "pot_at": {
+     "beat": 0,
+     "word": 12
+    },
+    "note": "KEEP ALL 4 TO THE FLOP",
+    "note_at": {
+     "beat": 0,
+     "word": 7
+    },
+    "note_y": 440
+   }
+  },
+  {
+   "say": "Then, before the turn card, every player must throw away two cards.",
+   "cap": "Then, before the turn card,|every player|must throw away two cards.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "BEFORE THE TURN",
+      "size": 62,
+      "word": 1
+     },
+     {
+      "text": "THROW 2 AWAY",
+      "size": 78,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is one real hand. The flop is ten, ten, four.",
+   "cap": "Here is one real hand.|The flop is ten, ten, four.",
+   "show": {
+    "kind": "table",
+    "header": "ONE REAL HAND",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "9",
+        "s": "s"
+       },
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "5",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "d"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "4",
+        "s": "h"
+       },
+       {
+        "r": "4",
+        "s": "s"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "10",
+        "s": "d"
+       },
+       {
+        "r": "4",
+        "s": "c"
+       },
+       {
+        "r": "K",
+        "s": "c"
+       },
+       {
+        "r": "Q",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true,
+      "tag": "FULL HOUSE",
+      "tag_at": {
+       "beat": 1,
+       "word": 11
+      },
+      "tag_bg": "rust",
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "FLUSH TIME!",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "3",
+        "s": "s"
+       }
+      ],
+      "up": true
+     }
+    ],
+    "board": [
+     {
+      "r": "10",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 8
+      }
+     },
+     {
+      "r": "10",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 9
+      }
+     },
+     {
+      "r": "4",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 10
+      }
+     }
+    ],
+    "pot_at": "start",
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 1,
+       "word": 8
+      },
+      "text": "NICE HAND!",
+      "hold": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "say": "You already hold the ten and the four. That is a full house!",
+   "cap": "You already hold|the ten and the four.|That is a full house!"
+  },
+  {
+   "who": "you",
+   "say": "I keep my clubs. A flush would be even prettier.",
+   "cap": "I keep my clubs.|A flush would be even prettier."
+  },
+  {
+   "say": "So you throw away your ten and four, and keep the king and queen of clubs.",
+   "cap": "So you throw away|your ten and four,|and keep the king|and queen of clubs.",
+   "show": {
+    "kind": "table",
+    "header": "2 CARDS LEFT",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "9",
+        "s": "s"
+       },
+       {
+        "r": "8",
+        "s": "s"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "4",
+        "s": "h"
+       },
+       {
+        "r": "4",
+        "s": "s"
+       }
+      ],
+      "up": true,
+      "tag": "FULL HOUSE",
+      "tag_at": {
+       "beat": 2,
+       "word": 12
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 2,
+       "word": 13
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 3,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "THANKS!",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "K",
+        "s": "c"
+       },
+       {
+        "r": "Q",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true,
+      "tag": "PAIR OF 10s",
+      "tag_at": {
+       "beat": 1,
+       "word": 15
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 14
+        },
+        "kind": "shock",
+        "text": "NO FLUSH?!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 4,
+         "word": 8
+        },
+        "kind": "shock",
+        "text": "MY TENS!",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       }
+      ],
+      "up": true,
+      "tag": "TWO PAIR",
+      "tag_at": {
+       "beat": 2,
+       "word": 0
+      },
+      "tag_bg": "ink"
+     }
+    ],
+    "board": [
+     {
+      "r": "10",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "10",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "4",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "J",
+      "s": "c",
+      "at": {
+       "beat": 1,
+       "word": 4
+      }
+     },
+     {
+      "r": "2",
+      "s": "h",
+      "at": {
+       "beat": 1,
+       "word": 11
+      }
+     }
+    ],
+    "pot_at": "start",
+    "rake_at": {
+     "beat": 5,
+     "word": 8
+    },
+    "note": "YOU THREW AWAY TENS FULL",
+    "note_y": 440,
+    "note_at": {
+     "beat": 0,
+     "word": 7
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 0,
+       "word": 3
+      },
+      "text": "REALLY?!",
+      "hold": 1.8
+     },
+     {
+      "at": {
+       "beat": 6,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.2
+     }
+    ],
+    "sfx": [
+     {
+      "beat": 1,
+      "word": 14,
+      "kind": "scratch"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The turn is the jack of clubs, the river is the two of hearts. No flush.",
+   "cap": "The turn is the jack of clubs,|the river is the two of hearts.|No flush."
+  },
+  {
+   "say": "Leo kept his two fours, and with the board, that is a full house.",
+   "cap": "Leo kept his two fours,|and with the board,|that is a full house."
+  },
+  {
+   "who": "leo",
+   "say": "Thank you for throwing away those tens, friend.",
+   "cap": "Thank you for throwing away|those tens, friend."
+  },
+  {
+   "say": "Your tens full would have beaten his fours full. You threw the winner away.",
+   "cap": "Your tens full|would have beaten|his fours full.|You threw the winner away."
+  },
+  {
+   "say": "The house plays no hand. It takes the rake, up to ten percent in New Jersey.",
+   "cap": "The house plays no hand.|It takes the rake,|up to 10% in New Jersey."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35
+  },
+  {
+   "say": "You threw away the winning cards. The house never throws away its rake.",
+   "cap": "You threw away|the winning cards.|The house never throws away|its rake.",
+   "show": {
+    "kind": "ending",
+    "wrong": "TENS",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 3
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 12
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #19",
+  "big": "KEEP 2",
+  "sub": "IRISH POKER: THROW 2 AWAY"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Texas Hold'em, Irish: each player is initially dealt four hole cards, kept until the end of the second round of betting; before the turn each active player must discard two, keeping just two for the turn and river",
+   "url": "https://pagat.com/poker/variants/texasholdem.html",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "Pagat, Rules of Poker: when poker is played in a casino, the house makes a charge, either a time collection or a rake, a percentage of each pot retained by the house",
+   "url": "https://www.pagat.com/poker/rules/",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-16"
+  }
+ ],
+ "math": [
+  {
+   "expr": "4 - 2",
+   "expect": 2,
+   "note": "four hole cards, discard two before the turn (Pagat, Irish)"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four cards dealt (Pagat)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "19",
+   "expect": 19,
+   "note": "Weird Poker part 19; flop 10s 10h 4d, turn Jc, river 2h; You 10d4c on the flop = full house tens full of fours; after discards (hold'em rules): Leo 4h4s full house fours full of tens wins > Ray AsAd two pair aces and tens > You KcQc pair of tens > Max 9s8s pair of tens; had You kept 10d4c: tens full of fours beats Leo (Python evaluator)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-16T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 19: Irish poker, where you get four cards and then must throw two away.\n\nYou keep all four cards through the flop, then everyone throws two away before the turn. You flopped a full house, threw it away chasing a flush, and Leo won with the fours you left him. In a casino card room, the house plays no hand and takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWhich two would you have kept?\n\n#theriggedgame #poker #irishpoker #cardgames #pokervariants",
+  "youtube_title": "Irish Poker: Four Cards, Then Throw Two Away",
+  "youtube_description": "Weird Poker, part 19: Irish poker plays like Texas Hold'em, but everyone gets four cards and must throw two away before the turn. You flop a full house, throw it away for a flush that never comes, and Leo wins with two fours. The house plays no hand and takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Texas Hold'em: Irish\"\n• Pagat, \"Rules of Poker\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #IrishPoker #Shorts"
+ }
+}

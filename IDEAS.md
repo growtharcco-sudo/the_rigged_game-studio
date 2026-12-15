@@ -49,13 +49,13 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - Big O: five card Omaha.
 - [used 026_weird_poker_mississippi_stud] Mississippi Stud: a house-banked poker game (show the house edge).
 - [used 034_weird_poker_lazy_pineapple] Lazy Pineapple (Tahoe): keep all three cards until after the river.
-- Omaha: four hole cards, but you must use exactly two of them.
+- [used 047_weird_poker_omaha] Omaha: four hole cards, but you must use exactly two of them.
 - Seven Card Stud: no shared cards, some of yours face up.
 - Five Card Draw: the classic Western saloon game.
 - 2-7 Triple Draw: the worst hand wins and aces count high.
 - Badeucy: half the pot to the best badugi, half to the best 2-7 low.
 - Courchevel: Omaha with five cards and one flop card shown before betting.
-- Irish Poker: four cards, then throw two away after the flop.
+- [used 048_weird_poker_irish] Irish Poker: four cards, then throw two away after the flop.
 - Baseball: 3s and 9s are wild, a 4 face up buys an extra card.
 - [used 032_weird_poker_guts] Guts: everyone decides at once whether they are in.
 - Open-Face Chinese Poker: build three hands face up, card by card.
@@ -74,3 +74,6 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 043_weird_poker_greek_holdem] Greek Hold'em: two hole cards, must use both plus exactly three board cards (1960s Memphis).
 - [used 044_weird_poker_texas_holdem_bonus] Texas Hold'em Bonus: the ante pays only on a straight or better, even when you beat the dealer (house-banked).
 - Royal Hold'em: a 20 card deck, tens to aces only (find a solid source first).
+- [used 049_weird_poker_binglao] Binglao: a die roll before each deal sets 4, 5 or 6 cards and high or high-low (Pagat, Omaha page).
+- [used 050_weird_poker_omaha_hi_lo] Omaha High-Low 8 or Better: the pot is split between the best high and the best low hand.
+- Note: the table scene fits up to 4 cards per seat; 5 or more (Courchevel, Big O, Five Card Draw) overlap, so skip those.

@@ -1,0 +1,696 @@
+{
+ "id": "047_weird_poker_omaha",
+ "episode": "48",
+ "series": "Weird Poker",
+ "keywords": [
+  "Omaha",
+  "aces",
+  "pair",
+  "exactly",
+  "two",
+  "three",
+  "flush",
+  "hearts",
+  "rake"
+ ],
+ "beats": [
+  {
+   "say": "You are holding all four aces, and in this poker game they make just one pair.",
+   "cap": "You are holding all four aces,|and in this poker game|they make just one pair.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #18",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "J",
+        "s": "h"
+       },
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "8",
+        "s": "d"
+       },
+       {
+        "r": "3",
+        "s": "c"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       },
+       {
+        "r": "9",
+        "s": "c"
+       },
+       {
+        "r": "6",
+        "s": "d"
+       },
+       {
+        "r": "3",
+        "s": "s"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "A",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "h"
+       },
+       {
+        "r": "5",
+        "s": "h"
+       },
+       {
+        "r": "J",
+        "s": "c"
+       },
+       {
+        "r": "10",
+        "s": "s"
+       }
+      ],
+      "up": true
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "9",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "7",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "4",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "2",
+      "s": "c",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "4 ACES, JUST 1 PAIR",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "This is Omaha. It seems to date from the nineteen eighties, and it caught on fast.",
+   "cap": "This is Omaha.|It seems to date from the 1980s,|and it caught on fast.",
+   "show": {
+    "kind": "title",
+    "big": "1980s",
+    "tag": "OMAHA: 4 CARDS EACH"
+   }
+  },
+  {
+   "say": "Everyone gets four cards instead of two, then five shared cards land on the board.",
+   "cap": "Everyone gets 4 cards|instead of 2,|then 5 shared cards|land on the board.",
+   "show": {
+    "kind": "table",
+    "header": "OMAHA",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "J",
+        "s": "h"
+       },
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "8",
+        "s": "d"
+       },
+       {
+        "r": "3",
+        "s": "c"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 2,
+       "delay": 0.0
+      }
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       },
+       {
+        "r": "9",
+        "s": "c"
+       },
+       {
+        "r": "6",
+        "s": "d"
+       },
+       {
+        "r": "3",
+        "s": "s"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 2,
+       "delay": 0.15
+      }
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "A",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "deal_at": {
+       "beat": 0,
+       "word": 2,
+       "delay": 0.3
+      },
+      "up": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "h"
+       },
+       {
+        "r": "5",
+        "s": "h"
+       },
+       {
+        "r": "J",
+        "s": "c"
+       },
+       {
+        "r": "10",
+        "s": "s"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 2,
+       "delay": 0.44999999999999996
+      }
+     }
+    ],
+    "pot_at": {
+     "beat": 0,
+     "word": 8
+    },
+    "note": "4 CARDS + 5 ON THE BOARD",
+    "note_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  },
+  {
+   "say": "The weird rule is that you must use exactly two of your cards, and exactly three from the board.",
+   "cap": "The weird rule is that|you must use exactly two|of your cards,|and exactly three|from the board.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "EXACTLY 2 OF YOURS",
+      "size": 56,
+      "word": 9
+     },
+     {
+      "text": "+ EXACTLY 3",
+      "size": 100,
+      "word": 15,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is one real hand. The board shows four hearts, then the two of clubs.",
+   "cap": "Here is one real hand.|The board shows four hearts,|then the two of clubs.",
+   "show": {
+    "kind": "table",
+    "header": "ONE REAL HAND",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "J",
+        "s": "h"
+       },
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "8",
+        "s": "d"
+       },
+       {
+        "r": "3",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "tag": "NO FLUSH",
+      "tag_at": {
+       "beat": 2,
+       "word": 6
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 7
+        },
+        "kind": "cheer",
+        "text": "MY FLUSH!",
+        "hold": 1.6
+       },
+       {
+        "at": {
+         "beat": 2,
+         "word": 8
+        },
+        "kind": "shock",
+        "text": "ONE HEART?!",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       },
+       {
+        "r": "9",
+        "s": "c"
+       },
+       {
+        "r": "6",
+        "s": "d"
+       },
+       {
+        "r": "3",
+        "s": "s"
+       }
+      ],
+      "up": true,
+      "tag": "TWO PAIR",
+      "tag_at": {
+       "beat": 5,
+       "word": 3
+      },
+      "tag_bg": "ink"
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "A",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true,
+      "tag": "PAIR OF As",
+      "tag_at": {
+       "beat": 3,
+       "word": 14
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 4,
+         "word": 0
+        },
+        "kind": "shock",
+        "text": "FOUR ACES?!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "h"
+       },
+       {
+        "r": "5",
+        "s": "h"
+       },
+       {
+        "r": "J",
+        "s": "c"
+       },
+       {
+        "r": "10",
+        "s": "s"
+       }
+      ],
+      "up": true,
+      "tag": "FLUSH",
+      "tag_at": {
+       "beat": 5,
+       "word": 15
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 5,
+       "word": 16
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 5,
+         "word": 16
+        },
+        "kind": "cheer",
+        "text": "FLUSH!",
+        "hold": 2.0
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 7
+      }
+     },
+     {
+      "r": "9",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 8
+      }
+     },
+     {
+      "r": "7",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 9
+      }
+     },
+     {
+      "r": "4",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 9,
+       "delay": 0.3
+      }
+     },
+     {
+      "r": "2",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 12
+      }
+     }
+    ],
+    "pot_at": "start",
+    "rake_at": {
+     "beat": 7,
+     "word": 8
+    },
+    "note": "NEW JERSEY: RAKE UP TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 7,
+     "word": 11
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 2,
+       "word": 0
+      },
+      "text": "TWO CARDS, MAX!",
+      "hold": 2.2
+     },
+     {
+      "at": {
+       "beat": 8,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.2
+     }
+    ],
+    "sfx": [
+     {
+      "beat": 2,
+      "word": 6,
+      "kind": "scratch"
+     }
+    ]
+   }
+  },
+  {
+   "who": "max",
+   "say": "I have the jack of hearts. That makes a flush!",
+   "cap": "I have the jack of hearts.|That makes a flush!"
+  },
+  {
+   "say": "Not in Omaha, Max. One heart in your hand is never enough, you need two.",
+   "cap": "Not in Omaha, Max.|One heart in your hand|is never enough, you need two."
+  },
+  {
+   "say": "And your four aces? You can use only two of them, so just one pair.",
+   "cap": "And your four aces?|You can use only two of them,|so just one pair."
+  },
+  {
+   "who": "you",
+   "say": "Four aces in my hand, and all I have is a pair?",
+   "cap": "Four aces in my hand,|and all I have is a pair?"
+  },
+  {
+   "say": "Leo makes two pair. Ray holds two hearts, the queen and the five, and his flush wins the pot.",
+   "cap": "Leo makes two pair.|Ray holds two hearts,|the queen and the five,|and his flush wins the pot."
+  },
+  {
+   "who": "ray",
+   "say": "Two little hearts were all I needed tonight.",
+   "cap": "Two little hearts|were all I needed tonight."
+  },
+  {
+   "say": "The house plays no hand. It takes the rake, up to ten percent in New Jersey.",
+   "cap": "The house plays no hand.|It takes the rake,|up to 10% in New Jersey."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35
+  },
+  {
+   "say": "Four aces made one pair. The rake still made the house money.",
+   "cap": "Four aces made one pair.|The rake still made|the house money.",
+   "show": {
+    "kind": "ending",
+    "wrong": "ACES",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 3
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 6
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #18",
+  "big": "AAAA",
+  "sub": "OMAHA: 4 ACES, 1 PAIR"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Omaha Poker: each player receives four private cards and there are five community cards; exactly two private cards together with three community cards must be used; first introduced in the 1980s; also Omaha High-Low 8 or Better and Binglao",
+   "url": "https://pagat.com/poker/variants/omaha.html",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "California Bureau of Gambling Control, Omaha game rules: four hole cards; players must use two of the four hole cards and three of the five community cards to make the highest ranking five-card poker hand",
+   "url": "https://www.oag.ca.gov/sites/all/files/agweb/pdfs/gambling/BGC_omaha.pdf",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "Pagat, Rules of Poker: when poker is played in a casino, the house makes a charge, either a time collection or a rake, a percentage of each pot retained by the house",
+   "url": "https://www.pagat.com/poker/rules/",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-16"
+  }
+ ],
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four private cards each (Pagat; California BGC)"
+  },
+  {
+   "expr": "2 + 3",
+   "expect": 5,
+   "note": "exactly two hole cards plus exactly three board cards (Pagat)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "five community cards (Pagat)"
+  },
+  {
+   "expr": "1980",
+   "expect": 1980,
+   "note": "Omaha seems first introduced in the 1980s (Pagat)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "18",
+   "expect": 18,
+   "note": "Weird Poker part 18; board Kh 9h 7h 4h 2c; Omaha 2+3 rule (Python evaluator): Ray Qh5h flush K-Q-9-7-5 wins > Leo Ks9c two pair kings and nines > You four aces = pair of aces > Max Jh8s8d3c pair of eights (one heart, no flush; would be a flush in Texas hold'em)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-16T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 18: Omaha, where four aces in your hand make just one pair.\n\nEveryone gets four cards, but you must use exactly two of them plus exactly three from the board. One heart in your hand never makes a flush, and four aces can only play as two. In a casino card room, the house plays no hand and takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you have counted Max's flush?\n\n#theriggedgame #poker #omaha #cardgames #pokervariants",
+  "youtube_title": "Omaha: Four Aces In Your Hand, Just One Pair",
+  "youtube_description": "Weird Poker, part 18: Omaha, which seems to date from the 1980s. Everyone gets four cards and must use exactly two of them, plus exactly three from the board. Max's single heart makes no flush, your four aces play as one pair, and Ray's two hearts win the pot. The house plays no hand and takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Omaha Poker\"\n• California Bureau of Gambling Control, \"Omaha\"\n• Pagat, \"Rules of Poker\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #Omaha #Shorts"
+ }
+}
