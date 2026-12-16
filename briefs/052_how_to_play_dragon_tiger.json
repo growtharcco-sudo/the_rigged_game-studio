@@ -1,0 +1,382 @@
+{
+ "id": "052_how_to_play_dragon_tiger",
+ "episode": "53",
+ "series": "How To Play",
+ "keywords": [
+  "dragon",
+  "tiger",
+  "tie",
+  "half",
+  "catch",
+  "edge",
+  "house",
+  "fair",
+  "underpaid",
+  "rigged",
+  "wins",
+  "higher",
+  "lowest",
+  "highest"
+ ],
+ "beats": [
+  {
+   "say": "One card for the Dragon, one for the Tiger. That is the whole game.",
+   "cap": "One card for the Dragon,|one for the Tiger.|That is the whole game.",
+   "show": {
+    "kind": "teach_card",
+    "header": "HOW TO PLAY: DRAGON TIGER",
+    "pose": "point",
+    "items": [
+     {
+      "text": "DRAGON",
+      "size": 120,
+      "delay": 0.0
+     },
+     {
+      "text": "VS TIGER",
+      "size": 110,
+      "word": 8,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You bet on Dragon or Tiger before any card is turned.",
+   "cap": "You bet on Dragon or Tiger|before any card is turned.",
+   "show": {
+    "kind": "teach_card",
+    "header": "BET FIRST",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "DRAGON?",
+      "size": 110,
+      "word": 3
+     },
+     {
+      "text": "OR TIGER?",
+      "size": 100,
+      "word": 5,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Kings are the highest card, and aces count as the lowest.",
+   "cap": "Kings are the highest card,|and aces count|as the lowest.",
+   "show": {
+    "kind": "teach_card",
+    "header": "CARD RANKS",
+    "pose": "present",
+    "items": [
+     {
+      "text": "KING: HIGH",
+      "size": 100,
+      "word": 0
+     },
+     {
+      "text": "ACE: LOW",
+      "size": 100,
+      "word": 6,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The dealer turns a nine for Dragon and a six for Tiger.",
+   "cap": "The dealer turns a 9 for Dragon|and a 6 for Tiger.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "ONE CARD EACH",
+    "pose": "point",
+    "rows": [
+     {
+      "label": "DRAGON",
+      "cards": [
+       {
+        "r": "9",
+        "s": "s",
+        "word": 4
+       }
+      ],
+      "total": "WINS",
+      "total_at": {
+       "beat": 1,
+       "word": 2
+      }
+     },
+     {
+      "label": "TIGER",
+      "cards": [
+       {
+        "r": "6",
+        "s": "h",
+        "word": 9
+       }
+      ]
+     }
+    ],
+    "note": "PAYS 1 TO 1",
+    "note_at": {
+     "beat": 1,
+     "word": 8
+    }
+   }
+  },
+  {
+   "say": "The higher card wins, so a Dragon bet pays even money.",
+   "cap": "The higher card wins,|so a Dragon bet|pays even money."
+  },
+  {
+   "say": "Now the catch. What if both cards are the same rank?",
+   "cap": "Now the catch.|What if both cards|are the same rank?",
+   "show": {
+    "kind": "teach_cards",
+    "header": "THE CATCH",
+    "pose": "point",
+    "rows": [
+     {
+      "label": "DRAGON",
+      "cards": [
+       {
+        "r": "7",
+        "s": "d",
+        "word": 5
+       }
+      ]
+     },
+     {
+      "label": "TIGER",
+      "cards": [
+       {
+        "r": "7",
+        "s": "c",
+        "word": 6
+       }
+      ],
+      "total": "TIE",
+      "total_at": {
+       "beat": 0,
+       "word": 9
+      }
+     }
+    ],
+    "note": "TIE: HALF GONE",
+    "note_at": {
+     "beat": 1,
+     "word": 6
+    }
+   }
+  },
+  {
+   "say": "On many tables, a tie takes half of your Dragon or Tiger bet.",
+   "cap": "On many tables,|a tie takes half|of your Dragon or Tiger bet."
+  },
+  {
+   "say": "With eight decks, a tie comes about once in every thirteen hands.",
+   "cap": "With 8 decks,|a tie comes about once|in every 13 hands.",
+   "show": {
+    "kind": "teach_card",
+    "header": "HOW OFTEN?",
+    "pose": "present",
+    "items": [
+     {
+      "text": "8 DECKS",
+      "size": 110,
+      "word": 1
+     },
+     {
+      "text": "TIE: 1 IN 13",
+      "size": 96,
+      "word": 7,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "That half loss hands the house about three point seven percent.",
+   "cap": "That half loss|hands the house|about 3.7%.",
+   "show": {
+    "kind": "counter",
+    "value": 3.7,
+    "decimals": 1,
+    "suffix": "%",
+    "unit": "HOUSE EDGE",
+    "count_at": {
+     "beat": 0,
+     "word": 6
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "So you could bet on the Tie itself, which often pays eight to one.",
+   "cap": "So you could bet|on the Tie itself,|which often pays 8 to 1.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE TIE BET",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "TIE BET",
+      "size": 120,
+      "word": 6
+     },
+     {
+      "text": "PAYS 8 TO 1",
+      "size": 96,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A fair price for a one in thirteen shot is over twelve to one.",
+   "cap": "A fair price for|a 1 in 13 shot|is over 12 to 1.",
+   "show": {
+    "kind": "teach_card",
+    "header": "FAIR PRICE",
+    "pose": "present",
+    "items": [
+     {
+      "text": "1 IN 13 SHOT",
+      "size": 92,
+      "word": 5
+     },
+     {
+      "text": "FAIR: 12+ TO 1",
+      "size": 88,
+      "word": 10,
+      "card": "gold"
+     }
+    ],
+    "stamp": "UNDERPAID",
+    "stamp_at": {
+     "beat": 0,
+     "word": 13
+    }
+   }
+  },
+  {
+   "say": "At eight to one, the house keeps almost a third of every Tie bet.",
+   "cap": "At 8 to 1,|the house keeps almost a third|of every Tie bet.",
+   "show": {
+    "kind": "counter",
+    "value": 32.8,
+    "decimals": 1,
+    "suffix": "%",
+    "unit": "TIE BET EDGE",
+    "count_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "dur": 1.6,
+    "chips": false
+   }
+  },
+  {
+   "say": "Dragon Tiger looks like pure luck, but the tie is the rigged part.",
+   "cap": "Dragon Tiger looks|like pure luck,|but the tie|is the rigged part.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCK",
+    "right": "TIE",
+    "strike_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 9
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "TIE?",
+  "sub": "DRAGON TIGER: ONE CARD EACH"
+ },
+ "sources": [
+  {
+   "name": "Gambling Regulatory Authority of Singapore, Dragon Tiger game rules (Version 1, 15 Nov 2021): first card is the Dragon Hand, second card is the Tiger Hand (3.11); ranking King highest down to Ace lowest (3.2.1); higher hand wins (3.12, 3.13); Dragon and Tiger win 1 to 1 on most points (4.1.1); four to ten decks (2.2.1). Under these rules a same rank tie returns the bet and suits break ties, so tie rules vary by casino.",
+   "url": "https://www.gra.gov.sg/api/media/c6cc3b21-b83a-4b2f-ac20-38025335dc21/rws-game-rules---dragon-tiger.pdf",
+   "fetched": "2026-12-17"
+  },
+  {
+   "name": "Wizard of Odds (Michael Shackleford), \"Dragon Tiger\": one card each, ace lowest to king highest, higher card wins even money; under the common rules ties lose half of a Dragon or Tiger bet; 8 decks: tie probability 0.074699, Dragon/Tiger house edge 3.73%, Tie at 8 to 1 house edge 32.77% (11 to 1: 10.36%)",
+   "url": "https://wizardofodds.com/games/dragon-tiger/",
+   "fetched": "2026-12-17"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1+1",
+   "expect": 2,
+   "note": "one card to Dragon, one to Tiger (GRA rule 3.11; Wizard of Odds)"
+  },
+  {
+   "expr": "['A','2','3','4','5','6','7','8','9','10','J','Q','K'].index('9') > ['A','2','3','4','5','6','7','8','9','10','J','Q','K'].index('6')",
+   "expect": true,
+   "note": "rank check, ace low king high (GRA 3.2.1): the 9 beats the 6, so Dragon wins"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "Dragon or Tiger win pays 1 to 1, even money (GRA 4.1.1; Wizard of Odds)"
+  },
+  {
+   "expr": "0.5",
+   "expect": 0.5,
+   "note": "common rule: a tie loses half of a Dragon or Tiger bet (Wizard of Odds; GRA Singapore rules return it instead, hence 'many tables')"
+  },
+  {
+   "expr": "8",
+   "expect": 8,
+   "note": "8 decks, the deck count in Wizard of Odds' analysis"
+  },
+  {
+   "expr": "round(1/((4*8-1)/(8*52-1)))",
+   "expect": 13,
+   "note": "P(tie) with 8 decks = 31/415 = 0.0747 = 1 in 13.4; Wizard of Odds 0.074699"
+  },
+  {
+   "expr": "round(100*((4*8-1)/(8*52-1))/2,1)",
+   "expect": 3.7,
+   "note": "Dragon/Tiger house edge = P(tie) x half bet = 3.735%; Wizard of Odds 3.73%"
+  },
+  {
+   "expr": "8",
+   "expect": 8,
+   "note": "Tie bet paying 8 to 1, the base case in Wizard of Odds (some tables pay 10 or 11 to 1)"
+  },
+  {
+   "expr": "(1-(4*8-1)/(8*52-1))/((4*8-1)/(8*52-1)) > 12",
+   "expect": true,
+   "note": "fair odds for the tie = 384/31 = 12.39 to 1, over 12 to 1"
+  },
+  {
+   "expr": "round(100*(1-9*(4*8-1)/(8*52-1)),1)",
+   "expect": 32.8,
+   "note": "Tie bet house edge at 8 to 1 = 1 - 9 x 31/415 = 32.77%; Wizard of Odds 32.77%, almost a third"
+  },
+  {
+   "expr": "(1-9*(4*8-1)/(8*52-1)) < 1/3",
+   "expect": true,
+   "note": "32.8% is almost a third"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-17T18:30:00+05:30",
+  "instagram_caption": "One card for the Dragon, one for the Tiger. That is the whole game.\n\nYou bet on which card is higher, and a win pays even money. The catch: on many tables a tie takes half your bet, which gives the house about 3.7% with eight decks, and the Tie bet at 8 to 1 keeps almost a third of every bet. Rules vary by casino.\n\nEducation only. Not gambling advice. 18+\n\nWould you have guessed a fair price for the tie is over 12 to 1?\n\n#theriggedgame #dragontiger #cardgames #howtoplay #houseedge",
+  "youtube_title": "How To Play Dragon Tiger (And Why The Tie Costs You)",
+  "youtube_description": "Dragon Tiger explained in under a minute: one card for the Dragon, one for the Tiger, kings high and aces low, and the higher card wins even money. On many tables a tie takes half of your Dragon or Tiger bet, worth about 3.7% to the house with eight decks, and a Tie bet at 8 to 1 has a house edge of about 32.8%. Rules vary by casino.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Gambling Regulatory Authority of Singapore, Dragon Tiger game rules\n• Wizard of Odds (Michael Shackleford), \"Dragon Tiger\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #DragonTiger #Shorts"
+ }
+}

@@ -36,6 +36,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 019_how_to_play_big_six] How to play the Big Six wheel: bet a symbol, the clapper picks. Catch: every payout is below true odds (best bet 11.1% edge).
 - [used 021_how_to_play_casino_war] How to play Casino War: high card wins. Catch: the tie (war pays only your original bet).
 - [used 046_how_to_play_red_dog] How to play Red Dog (in between): two cards up, the third must land between them. Catch: small spreads are underpaid (house edge 2.8% with six decks).
+- [used 052_how_to_play_dragon_tiger] How to play Dragon Tiger: one card each, higher wins even money. Catch: a tie takes half your bet on many tables (3.73% with 8 decks), Tie bet at 8 to 1 has a 32.77% edge.
 
 ## Weird Poker series (one variant per Reel: weird name as the hook, rules made simple, end on the rake or house edge. Never tips to win.)
 - [used 023_weird_poker_badugi] Badugi: four cards, four suits, lowest wins.
