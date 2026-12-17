@@ -1,0 +1,526 @@
+{
+ "id": "056_weird_poker_round_the_world",
+ "episode": "57",
+ "series": "Weird Poker",
+ "keywords": [
+  "aces",
+  "lose",
+  "World",
+  "spades",
+  "flush",
+  "straight",
+  "nine",
+  "rake"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, you can hold four aces and still lose.",
+   "cap": "In this poker game,|you can hold four aces|and still lose.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #25",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "A",
+        "s": "c"
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "9",
+        "s": "d"
+       },
+       {
+        "r": "4",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "c"
+       },
+       {
+        "r": "J",
+        "s": "h"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "9",
+        "s": "s"
+       },
+       {
+        "r": "2",
+        "s": "h"
+       },
+       {
+        "r": "3",
+        "s": "d"
+       },
+       {
+        "r": "K",
+        "s": "d"
+       }
+      ],
+      "you": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "3",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "5",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "6",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "7",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "8",
+      "s": "s",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "FOUR ACES CAN LOSE",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Round the World, and it uses four table cards.",
+   "cap": "It is called Round the World,|and it uses four table cards.",
+   "show": {
+    "kind": "title",
+    "big": "WORLD",
+    "tag": "ROUND THE WORLD"
+   }
+  },
+  {
+   "say": "Everyone gets four cards, and four table cards are turned up one at a time.",
+   "cap": "Everyone gets four cards,|and four table cards|are turned up one at a time.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RULES",
+    "pose": "present",
+    "items": [
+     {
+      "text": "4 CARDS EACH",
+      "size": 90,
+      "word": 3
+     },
+     {
+      "text": "4 ON THE TABLE",
+      "size": 86,
+      "word": 6,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Make your best five cards from any mix of your cards and the table.",
+   "cap": "Make your best five cards|from any mix of your cards|and the table.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "BEST 5",
+      "size": 100,
+      "word": 3
+     },
+     {
+      "text": "ANY MIX",
+      "size": 100,
+      "word": 8,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is one real hand. Five, six, seven, eight, all in spades.",
+   "cap": "Here is one real hand.|Five, six, seven, eight,|all in spades.",
+   "show": {
+    "kind": "table",
+    "header": "ONE REAL HAND",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "A",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "tag": "FOUR ACES",
+      "tag_at": {
+       "beat": 1,
+       "word": 2
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "FOUR ACES!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 5,
+         "word": 3
+        },
+        "kind": "shock",
+        "text": "WHAT?!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "9",
+        "s": "d"
+       },
+       {
+        "r": "4",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "c"
+       },
+       {
+        "r": "J",
+        "s": "h"
+       }
+      ],
+      "up": true,
+      "tag": "STRAIGHT",
+      "tag_at": {
+       "beat": 3,
+       "word": 6
+      },
+      "tag_bg": "ink"
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "9",
+        "s": "s"
+       },
+       {
+        "r": "2",
+        "s": "h"
+       },
+       {
+        "r": "3",
+        "s": "d"
+       },
+       {
+        "r": "K",
+        "s": "d"
+       }
+      ],
+      "you": true,
+      "up": true,
+      "tag": "STRAIGHT FLUSH",
+      "tag_at": {
+       "beat": 4,
+       "word": 11
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 5,
+       "word": 6
+      }
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "3",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "tag": "FLUSH",
+      "tag_at": {
+       "beat": 2,
+       "word": 11
+      },
+      "tag_bg": "ink"
+     }
+    ],
+    "board": [
+     {
+      "r": "5",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 5
+      }
+     },
+     {
+      "r": "6",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 6
+      }
+     },
+     {
+      "r": "7",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 7
+      }
+     },
+     {
+      "r": "8",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 8
+      }
+     }
+    ],
+    "pot_at": "start",
+    "rake_at": {
+     "beat": 7,
+     "word": 7
+    },
+    "note": "NEW JERSEY: RAKE UP TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 7,
+     "word": 10
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 5,
+       "word": 0
+      },
+      "text": "STRAIGHT FLUSH!",
+      "hold": 1.8
+     },
+     {
+      "at": {
+       "beat": 8,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.2
+     }
+    ]
+   }
+  },
+  {
+   "who": "max",
+   "say": "Four aces in my hand. Nobody beats this!",
+   "cap": "Four aces in my hand.|Nobody beats this!"
+  },
+  {
+   "say": "Ray has the king of spades, so five spades make a flush.",
+   "cap": "Ray has the king of spades,|so five spades|make a flush."
+  },
+  {
+   "say": "Leo has a nine for a straight. Four aces still beat both.",
+   "cap": "Leo has a nine for a straight.|Four aces still beat both."
+  },
+  {
+   "say": "But you hold the nine of spades. Five, six, seven, eight, nine.",
+   "cap": "But you hold the nine of spades.|Five, six, seven,|eight, nine."
+  },
+  {
+   "say": "That is a straight flush, and a straight flush beats four aces.",
+   "cap": "That is a straight flush,|and a straight flush|beats four aces."
+  },
+  {
+   "who": "max",
+   "say": "Four aces, and I still lose?",
+   "cap": "Four aces,|and I still lose?"
+  },
+  {
+   "say": "In a casino, the house takes a rake, up to ten percent in New Jersey.",
+   "cap": "In a casino,|the house takes a rake,|up to 10% in New Jersey."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35
+  },
+  {
+   "say": "Four aces lost the pot. The house still took its rake.",
+   "cap": "Four aces lost the pot.|The house still took its rake.",
+   "show": {
+    "kind": "ending",
+    "wrong": "ACES",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 2
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 10
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #25",
+  "big": "WORLD",
+  "sub": "FOUR ACES CAN STILL LOSE"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Cincinnati and other shared card games: Round the World, each player is dealt four cards and four table cards are turned face up one at a time, with a betting round after each; players can use any combination of table cards with their hole cards to make a five card hand; highest hand wins",
+   "url": "https://pagat.com/poker/variants/cincinnati.html",
+   "fetched": "2026-12-18"
+  },
+  {
+   "name": "Pagat, Rules of Poker: when poker is played in a casino, the house makes a charge for providing the table, cards and dealer, either a time collection or a rake, a percentage of each pot retained by the house",
+   "url": "https://pagat.com/poker/rules",
+   "fetched": "2026-12-18"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-18"
+  }
+ ],
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four cards to each player and four table cards (Pagat, Round the World)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "best five card hand from any combination of hole and table cards (Pagat)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "9 - 5 + 1",
+   "expect": 5,
+   "note": "You: 9s plus 5s 6s 7s 8s = five to nine in spades, a straight flush"
+  },
+  {
+   "expr": "25",
+   "expect": 25,
+   "note": "Weird Poker part 25; table 5s 6s 7s 8s (Python evaluator, best 5 of 8): You 9s2h3dKd straight flush 9 high > Max AsAhAdAc four aces > Ray KsQd3h2c flush king high > Leo 9d4dJcJh straight 9 high. You win"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-19T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 25: Round the World, the poker game where you can hold four aces and still lose.\n\nEveryone gets four cards and four table cards are turned up one at a time. You make your best five from any mix of your cards and the table. Max held four aces, but the table was five, six, seven, eight of spades, and your nine of spades made a straight flush. In a casino card room, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nHave you ever seen four aces lose?\n\n#theriggedgame #poker #roundtheworld #cardgames #pokervariants",
+  "youtube_title": "Round The World Poker: When Four Aces Still Lose",
+  "youtube_description": "Weird Poker, part 25: Round the World. Everyone gets four cards, four table cards are turned up one at a time, and you make your best five from any mix of your cards and the table. Max holds four aces, but the table is five to eight of spades and your nine of spades makes a straight flush. In a casino, the house takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Cincinnati: Round the World\"\n• Pagat, \"Rules of Poker\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #RoundTheWorld #Shorts"
+ }
+}

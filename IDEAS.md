@@ -81,5 +81,5 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 053_weird_poker_spit_in_the_ocean] Spit in the Ocean: four cards each, one face up card in the middle is wild with all its rank (Pagat, 1926 rule book).
 - [used 054_weird_poker_lame_brain_pete] Lame Brain Pete: three hole cards, four table cards, the lowest table card and its rank are wild (Pagat, Cincinnati page).
 - [used 055_weird_poker_double_board_holdem] Double Board Hold'em: two boards, half the pot to the best hand on each board.
-- Round the World: four hole cards, four table cards, use any combination (Pagat, Cincinnati page).
+- [used 056_weird_poker_round_the_world] Round the World: four hole cards, four table cards, use any combination (Pagat, Cincinnati page).
 - Note: the table scene fits up to 4 cards per seat; 5 or more (Courchevel, Big O, Five Card Draw) overlap, so skip those.
