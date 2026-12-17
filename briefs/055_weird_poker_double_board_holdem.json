@@ -1,0 +1,638 @@
+{
+ "id": "055_weird_poker_double_board_holdem",
+ "episode": "56",
+ "series": "Weird Poker",
+ "keywords": [
+  "two",
+  "boards",
+  "half",
+  "Double",
+  "Board",
+  "sevens",
+  "flush",
+  "rake"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, there are two boards, and the pot gets cut in two.",
+   "cap": "In this poker game,|there are two boards,|and the pot gets cut in two.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #24",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "K",
+        "s": "s"
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "d"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       }
+      ],
+      "you": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "9",
+        "s": "c"
+       },
+       {
+        "r": "8",
+        "s": "c"
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "A",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "K",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "7",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "3",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "2",
+      "s": "c",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "TWO BOARDS, TWO WINNERS",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Double Board Hold'em, and the same two cards play twice.",
+   "cap": "It is called|Double Board Hold'em,|and the same two cards play twice.",
+   "show": {
+    "kind": "title",
+    "big": "DOUBLE",
+    "tag": "DOUBLE BOARD HOLD'EM"
+   }
+  },
+  {
+   "say": "Everyone gets two cards, and the dealer deals two boards of five cards.",
+   "cap": "Everyone gets two cards,|and the dealer deals|two boards of five cards.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RULES",
+    "pose": "present",
+    "items": [
+     {
+      "text": "2 CARDS EACH",
+      "size": 90,
+      "word": 3
+     },
+     {
+      "text": "2 BOARDS",
+      "size": 96,
+      "word": 9,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Half the pot goes to the best hand on the top board, half to the bottom.",
+   "cap": "Half the pot goes to the best hand|on the top board,|half to the bottom.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "HALF: TOP",
+      "size": 96,
+      "word": 10
+     },
+     {
+      "text": "HALF: BOTTOM",
+      "size": 90,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is one real hand. First, the top board.",
+   "cap": "Here is one real hand.|First, the top board.",
+   "show": {
+    "kind": "table",
+    "header": "TOP BOARD",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "K",
+        "s": "s"
+       }
+      ],
+      "up": true,
+      "tag": "TWO PAIR",
+      "tag_at": {
+       "beat": 2,
+       "word": 2
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 0
+        },
+        "kind": "shock",
+        "text": "TWO PAIR!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "d"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true,
+      "tag": "THREE SEVENS",
+      "tag_at": {
+       "beat": 1,
+       "word": 12
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 3,
+       "word": 3
+      }
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "9",
+        "s": "c"
+       },
+       {
+        "r": "8",
+        "s": "c"
+       }
+      ],
+      "up": true
+     }
+    ],
+    "board": [
+     {
+      "r": "A",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 7,
+       "delay": 0.1
+      }
+     },
+     {
+      "r": "K",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 7,
+       "delay": 0.3
+      }
+     },
+     {
+      "r": "7",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 7,
+       "delay": 0.5
+      }
+     },
+     {
+      "r": "3",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 8
+      }
+     },
+     {
+      "r": "2",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 8,
+       "delay": 0.3
+      }
+     }
+    ],
+    "pot_at": "start",
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 3,
+       "word": 0
+      },
+      "text": "TOP HALF!",
+      "hold": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "say": "You hold two sevens, and the seven on the board gives you three sevens.",
+   "cap": "You hold two sevens,|and the seven on the board|gives you three sevens."
+  },
+  {
+   "who": "max",
+   "say": "Two pair, aces and kings, and I lose?",
+   "cap": "Two pair, aces and kings,|and I lose?"
+  },
+  {
+   "say": "Your three sevens win the top half of the pot.",
+   "cap": "Your three sevens|win the top half of the pot."
+  },
+  {
+   "say": "Now the bottom board, with the same two cards in every hand.",
+   "cap": "Now the bottom board,|with the same two cards|in every hand.",
+   "show": {
+    "kind": "table",
+    "header": "BOTTOM BOARD",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "K",
+        "s": "s"
+       }
+      ],
+      "up": true,
+      "tag": "ACE HIGH",
+      "tag_at": {
+       "beat": 2,
+       "word": 12
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 13
+        },
+        "kind": "shock",
+        "text": "NOTHING?!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "d"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "9",
+        "s": "c"
+       },
+       {
+        "r": "8",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "tag": "FLUSH",
+      "tag_at": {
+       "beat": 1,
+       "word": 13
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 2,
+       "word": 3
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 3,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "HALF!",
+        "hold": 2.0
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "10",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 2,
+       "delay": 0.1
+      }
+     },
+     {
+      "r": "6",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 2,
+       "delay": 0.3
+      }
+     },
+     {
+      "r": "5",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 2,
+       "delay": 0.5
+      }
+     },
+     {
+      "r": "Q",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 3
+      }
+     },
+     {
+      "r": "2",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 3,
+       "delay": 0.3
+      }
+     }
+    ],
+    "pot_at": "start",
+    "rake_at": {
+     "beat": 4,
+     "word": 7
+    },
+    "note": "NEW JERSEY: RAKE UP TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 4,
+     "word": 10
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 2,
+       "word": 3
+      },
+      "text": "BOTTOM HALF!",
+      "hold": 1.8
+     },
+     {
+      "at": {
+       "beat": 5,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.2
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ray has the nine and eight of clubs. Three more clubs make a flush.",
+   "cap": "Ray has the nine|and eight of clubs.|Three more clubs make a flush."
+  },
+  {
+   "say": "Ray wins the bottom half. Max had two pair on top, and wins nothing.",
+   "cap": "Ray wins the bottom half.|Max had two pair on top,|and wins nothing."
+  },
+  {
+   "who": "ray",
+   "say": "My little clubs just won half.",
+   "cap": "My little clubs|just won half."
+  },
+  {
+   "say": "In a casino, the house takes a rake, up to ten percent in New Jersey.",
+   "cap": "In a casino,|the house takes a rake,|up to 10% in New Jersey."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35
+  },
+  {
+   "say": "Two boards, two winners, and one rake for the house.",
+   "cap": "Two boards, two winners,|and one rake for the house.",
+   "show": {
+    "kind": "ending",
+    "wrong": "HALF",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 3
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 6
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #24",
+  "big": "DOUBLE",
+  "sub": "TWO BOARDS, TWO WINNERS"
+ },
+ "sources": [
+  {
+   "name": "Asian Poker Tour, Poker Handbook: Double Board Hold'em, a Texas Hold'em variant; each player is dealt two hole cards; the flop, turn and river are dealt on two boards; players make their best five card hand on the top board and on the bottom board; in the double winner format half the pot goes to the best hand on each board, and a player who wins both boards scoops",
+   "url": "https://www.theasianpokertour.com/info/pokerhandbook/holdemdoubleboard",
+   "fetched": "2026-12-18"
+  },
+  {
+   "name": "Pagat, Rules of Poker: when poker is played in a casino, the house makes a charge for providing the table, cards and dealer, either a time collection or a rake, a percentage of each pot retained by the house",
+   "url": "https://pagat.com/poker/rules",
+   "fetched": "2026-12-18"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-18"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two hole cards each, two boards (Asian Poker Tour handbook)"
+  },
+  {
+   "expr": "3 + 1 + 1",
+   "expect": 5,
+   "note": "each board gets a flop of three, a turn and a river: five cards (APT)"
+  },
+  {
+   "expr": "1/2",
+   "expect": 0.5,
+   "note": "double winner format: half the pot to the best hand on each board (APT)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "2 + 1",
+   "expect": 3,
+   "note": "You: two sevens in hand plus the 7d on the top board = three sevens"
+  },
+  {
+   "expr": "2 + 3",
+   "expect": 5,
+   "note": "Ray: 9c 8c plus 10c 6c 2c on the bottom board = five clubs, a flush"
+  },
+  {
+   "expr": "24",
+   "expect": 24,
+   "note": "Weird Poker part 24 (Python evaluator, best 5 of 7): top board Ah Kd 7d 3s 2c: You 7h7c three sevens > Max AsKs two pair > Leo, Ray high card; bottom board 10c 6c 5d Qh 2c: Ray 9c8c flush > Leo QdJd pair of queens > You pair of sevens > Max ace high. You win top half, Ray wins bottom half, Max wins nothing"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-19T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 24: Double Board Hold'em, the poker game with two boards and two winners.\n\nEveryone gets two cards and the dealer deals two boards of five. Half the pot goes to the best hand on the top board, half to the best hand on the bottom. Your three sevens took the top, Ray's clubs took the bottom, and Max's two pair won nothing. In a casino card room, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you rather win one board or chase both?\n\n#theriggedgame #poker #doubleboard #cardgames #pokervariants",
+  "youtube_title": "Double Board Hold'em: One Pot, Two Boards, Two Winners",
+  "youtube_description": "Weird Poker, part 24: Double Board Hold'em. Everyone gets two cards, the dealer deals two boards, and half the pot goes to the best hand on each board. Your three sevens win the top board, Ray's flush wins the bottom board, and Max's two pair wins nothing. In a casino, the house takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Asian Poker Tour, \"Poker Handbook: Double Board Hold'em\"\n• Pagat, \"Rules of Poker\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #DoubleBoard #Shorts"
+ }
+}

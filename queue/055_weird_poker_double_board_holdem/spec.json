@@ -1,0 +1,941 @@
+{
+ "id": "055_weird_poker_double_board_holdem",
+ "episode": "56",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "two",
+  "boards",
+  "half",
+  "Double",
+  "Board",
+  "sevens",
+  "flush",
+  "rake"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, there are two boards, and the pot gets cut in two.",
+   "cap": "In this poker game,|there are two boards,|and the pot gets cut in two.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Double Board Hold'em, and the same two cards play twice.",
+   "cap": "It is called|Double Board Hold'em,|and the same two cards play twice.",
+   "pause": 0.45
+  },
+  {
+   "say": "Everyone gets two cards, and the dealer deals two boards of five cards.",
+   "cap": "Everyone gets two cards,|and the dealer deals|two boards of five cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "Half the pot goes to the best hand on the top board, half to the bottom.",
+   "cap": "Half the pot goes to the best hand|on the top board,|half to the bottom.",
+   "pause": 0.45
+  },
+  {
+   "say": "Here is one real hand. First, the top board.",
+   "cap": "Here is one real hand.|First, the top board.",
+   "pause": 0.45
+  },
+  {
+   "say": "You hold two sevens, and the seven on the board gives you three sevens.",
+   "cap": "You hold two sevens,|and the seven on the board|gives you three sevens.",
+   "pause": 0.45
+  },
+  {
+   "say": "Two pair, aces and kings, and I lose?",
+   "cap": "Two pair, aces and kings,|and I lose?",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "Your three sevens win the top half of the pot.",
+   "cap": "Your three sevens|win the top half of the pot.",
+   "pause": 0.45
+  },
+  {
+   "say": "Now the bottom board, with the same two cards in every hand.",
+   "cap": "Now the bottom board,|with the same two cards|in every hand.",
+   "pause": 0.45
+  },
+  {
+   "say": "Ray has the nine and eight of clubs. Three more clubs make a flush.",
+   "cap": "Ray has the nine|and eight of clubs.|Three more clubs make a flush.",
+   "pause": 0.45
+  },
+  {
+   "say": "Ray wins the bottom half. Max had two pair on top, and wins nothing.",
+   "cap": "Ray wins the bottom half.|Max had two pair on top,|and wins nothing.",
+   "pause": 0.45
+  },
+  {
+   "say": "My little clubs just won half.",
+   "cap": "My little clubs|just won half.",
+   "pause": 0.45,
+   "voice": "bm_lewis",
+   "who": "ray"
+  },
+  {
+   "say": "In a casino, the house takes a rake, up to ten percent in New Jersey.",
+   "cap": "In a casino,|the house takes a rake,|up to 10% in New Jersey.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "Two boards, two winners, and one rake for the house.",
+   "cap": "Two boards, two winners,|and one rake for the house.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "s"
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "J",
+         "s": "d"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "7",
+         "s": "h"
+        },
+        {
+         "r": "7",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "9",
+         "s": "c"
+        },
+        {
+         "r": "8",
+         "s": "c"
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "A",
+       "s": "h"
+      },
+      {
+       "r": "K",
+       "s": "d"
+      },
+      {
+       "r": "7",
+       "s": "d"
+      },
+      {
+       "r": "3",
+       "s": "s"
+      },
+      {
+       "r": "2",
+       "s": "c"
+      }
+     ],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": -1,
+     "b4_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "TWO BOARDS, TWO WINNERS",
+     "y": 440,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #24",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": 1,
+     "text": "DOUBLE",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "DOUBLE BOARD HOLD'EM",
+     "y": 520,
+     "at": 1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "2 CARDS EACH",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 9,
+      "d": 0.0
+     },
+     "text": "2 BOARDS",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE RULES",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 10,
+      "d": 0.2
+     },
+     "text": "HALF: TOP",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "HALF: BOTTOM",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "s"
+        }
+       ],
+       "tag": "TWO PAIR",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "shock",
+         "text": "TWO PAIR!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "J",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "7",
+         "s": "h"
+        },
+        {
+         "r": "7",
+         "s": "c"
+        }
+       ],
+       "tag": "THREE SEVENS",
+       "tag_bg": "rust",
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "9",
+         "s": "c"
+        },
+        {
+         "r": "8",
+         "s": "c"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [
+      {
+       "r": "A",
+       "s": "h"
+      },
+      {
+       "r": "K",
+       "s": "d"
+      },
+      {
+       "r": "7",
+       "s": "d"
+      },
+      {
+       "r": "3",
+       "s": "s"
+      },
+      {
+       "r": "2",
+       "s": "c"
+      }
+     ],
+     "r0_0_at": {
+      "b": 6,
+      "w": 0
+     },
+     "d0_at": -1,
+     "g0_at": {
+      "b": 6,
+      "w": 2
+     },
+     "d1_at": -1,
+     "d2_at": -1,
+     "w2_at": {
+      "b": 7,
+      "w": 3
+     },
+     "g2_at": {
+      "b": 5,
+      "w": 12
+     },
+     "d3_at": -1,
+     "b0_at": {
+      "b": 4,
+      "w": 7,
+      "d": 0.1
+     },
+     "b1_at": {
+      "b": 4,
+      "w": 7,
+      "d": 0.3
+     },
+     "b2_at": {
+      "b": 4,
+      "w": 7,
+      "d": 0.5
+     },
+     "b3_at": {
+      "b": 4,
+      "w": 8
+     },
+     "b4_at": {
+      "b": 4,
+      "w": 8,
+      "d": 0.3
+     },
+     "dealer_reacts": [
+      {
+       "text": "TOP HALF!",
+       "hold": 1.8
+      }
+     ],
+     "dr0_at": {
+      "b": 7,
+      "w": 0
+     },
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "TOP BOARD",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 8,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "s"
+        }
+       ],
+       "tag": "ACE HIGH",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "shock",
+         "text": "NOTHING?!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "J",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "7",
+         "s": "h"
+        },
+        {
+         "r": "7",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "9",
+         "s": "c"
+        },
+        {
+         "r": "8",
+         "s": "c"
+        }
+       ],
+       "tag": "FLUSH",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "HALF!",
+         "hold": 2.0
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "10",
+       "s": "c"
+      },
+      {
+       "r": "6",
+       "s": "c"
+      },
+      {
+       "r": "5",
+       "s": "d"
+      },
+      {
+       "r": "Q",
+       "s": "h"
+      },
+      {
+       "r": "2",
+       "s": "c"
+      }
+     ],
+     "r0_0_at": {
+      "b": 10,
+      "w": 13
+     },
+     "d0_at": -1,
+     "g0_at": {
+      "b": 10,
+      "w": 12
+     },
+     "d1_at": -1,
+     "d2_at": -1,
+     "r3_0_at": {
+      "b": 11,
+      "w": 0
+     },
+     "d3_at": -1,
+     "w3_at": {
+      "b": 10,
+      "w": 3
+     },
+     "g3_at": {
+      "b": 9,
+      "w": 13
+     },
+     "b0_at": {
+      "b": 8,
+      "w": 2,
+      "d": 0.1
+     },
+     "b1_at": {
+      "b": 8,
+      "w": 2,
+      "d": 0.3
+     },
+     "b2_at": {
+      "b": 8,
+      "w": 2,
+      "d": 0.5
+     },
+     "b3_at": {
+      "b": 8,
+      "w": 3
+     },
+     "b4_at": {
+      "b": 8,
+      "w": 3,
+      "d": 0.3
+     },
+     "dealer_reacts": [
+      {
+       "text": "BOTTOM HALF!",
+       "hold": 1.8
+      },
+      {
+       "text": "THANK YOU!",
+       "hold": 2.2
+      }
+     ],
+     "dr0_at": {
+      "b": 10,
+      "w": 3
+     },
+     "dr1_at": {
+      "b": 13,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 12,
+      "w": 7
+     }
+    },
+    {
+     "type": "label",
+     "text": "NEW JERSEY: RAKE UP TO 10%",
+     "y": 440,
+     "at": {
+      "b": 12,
+      "w": 10
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "BOTTOM BOARD",
+     "y": 150,
+     "at": 8,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 14,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 14,
+     "text": "HALF",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 14,
+      "w": 3
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 14,
+      "w": 6
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 14,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #24",
+  "big": "DOUBLE",
+  "sub": "TWO BOARDS, TWO WINNERS"
+ },
+ "sources": [
+  {
+   "name": "Asian Poker Tour, Poker Handbook: Double Board Hold'em, a Texas Hold'em variant; each player is dealt two hole cards; the flop, turn and river are dealt on two boards; players make their best five card hand on the top board and on the bottom board; in the double winner format half the pot goes to the best hand on each board, and a player who wins both boards scoops",
+   "url": "https://www.theasianpokertour.com/info/pokerhandbook/holdemdoubleboard",
+   "fetched": "2026-12-18"
+  },
+  {
+   "name": "Pagat, Rules of Poker: when poker is played in a casino, the house makes a charge for providing the table, cards and dealer, either a time collection or a rake, a percentage of each pot retained by the house",
+   "url": "https://pagat.com/poker/rules",
+   "fetched": "2026-12-18"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-18"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-19T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 24: Double Board Hold'em, the poker game with two boards and two winners.\n\nEveryone gets two cards and the dealer deals two boards of five. Half the pot goes to the best hand on the top board, half to the best hand on the bottom. Your three sevens took the top, Ray's clubs took the bottom, and Max's two pair won nothing. In a casino card room, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you rather win one board or chase both?\n\n#theriggedgame #poker #doubleboard #cardgames #pokervariants",
+  "youtube_title": "Double Board Hold'em: One Pot, Two Boards, Two Winners",
+  "youtube_description": "Weird Poker, part 24: Double Board Hold'em. Everyone gets two cards, the dealer deals two boards, and half the pot goes to the best hand on each board. Your three sevens win the top board, Ray's flush wins the bottom board, and Max's two pair wins nothing. In a casino, the house takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Asian Poker Tour, \"Poker Handbook: Double Board Hold'em\"\n• Pagat, \"Rules of Poker\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #DoubleBoard #Shorts"
+ },
+ "math": [
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two hole cards each, two boards (Asian Poker Tour handbook)"
+  },
+  {
+   "expr": "3 + 1 + 1",
+   "expect": 5,
+   "note": "each board gets a flop of three, a turn and a river: five cards (APT)"
+  },
+  {
+   "expr": "1/2",
+   "expect": 0.5,
+   "note": "double winner format: half the pot to the best hand on each board (APT)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "2 + 1",
+   "expect": 3,
+   "note": "You: two sevens in hand plus the 7d on the top board = three sevens"
+  },
+  {
+   "expr": "2 + 3",
+   "expect": 5,
+   "note": "Ray: 9c 8c plus 10c 6c 2c on the bottom board = five clubs, a flush"
+  },
+  {
+   "expr": "24",
+   "expect": 24,
+   "note": "Weird Poker part 24 (Python evaluator, best 5 of 7): top board Ah Kd 7d 3s 2c: You 7h7c three sevens > Max AsKs two pair > Leo, Ray high card; bottom board 10c 6c 5d Qh 2c: Ray 9c8c flush > Leo QdJd pair of queens > You pair of sevens > Max ace high. You win top half, Ray wins bottom half, Max wins nothing"
+  }
+ ]
+}
