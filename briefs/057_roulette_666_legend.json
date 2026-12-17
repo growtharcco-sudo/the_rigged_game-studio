@@ -1,0 +1,277 @@
+{
+ "id": "057_roulette_666_legend",
+ "episode": "58",
+ "series": "Casino Myths",
+ "keywords": [
+  "666",
+  "beast",
+  "devil",
+  "legend",
+  "zero",
+  "green",
+  "house",
+  "edge",
+  "secret",
+  "magician"
+ ],
+ "beats": [
+  {
+   "say": "Add up every number on a roulette wheel. Do you know the total?",
+   "cap": "Add up every number|on a roulette wheel.|Do you know the total?",
+   "show": {
+    "kind": "cards",
+    "items": [
+     {
+      "text": "0 + 1 + 2",
+      "icon": "wheel",
+      "delay": -1.0
+     },
+     {
+      "text": "... + 36",
+      "icon": "chip",
+      "delay": -1.0
+     },
+     {
+      "text": "= ?",
+      "icon": "cash",
+      "delay": -1.0
+     }
+    ]
+   }
+  },
+  {
+   "say": "Zero plus one plus two, and so on, all the way up to thirty six.",
+   "cap": "Zero plus one plus two,|and so on,|all the way up to 36."
+  },
+  {
+   "say": "The total is six hundred and sixty six, the number of the beast.",
+   "cap": "The total is 666,|the number of the beast.",
+   "show": {
+    "kind": "counter",
+    "value": 666,
+    "decimals": 0,
+    "unit": "0 + 1 + ... + 36",
+    "count_at": {
+     "beat": 0,
+     "word": 2
+    },
+    "dur": 1.8,
+    "chips": false
+   }
+  },
+  {
+   "say": "And there is a legend about a casino boss named Francois Blanc.",
+   "cap": "And there is a legend|about a casino boss|named Francois Blanc.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE LEGEND",
+    "pose": "present",
+    "items": [
+     {
+      "text": "FRANCOIS",
+      "size": 110,
+      "word": 9
+     },
+     {
+      "text": "BLANC",
+      "size": 130,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "He ran the casino in Monte Carlo, and people called him the magician of Monte Carlo.",
+   "cap": "He ran the casino in Monte Carlo,|and people called him|the magician of Monte Carlo.",
+   "show": {
+    "kind": "teach_card",
+    "header": "MONTE CARLO",
+    "pose": "point",
+    "items": [
+     {
+      "text": "HIS CASINO",
+      "size": 100,
+      "word": 3
+     },
+     {
+      "text": "MAGICIAN",
+      "size": 96,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Local legend says he bargained with the devil for the secrets of roulette.",
+   "cap": "Local legend says|he bargained with the devil|for the secrets of roulette.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE DEAL?",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "THE DEVIL",
+      "size": 110,
+      "word": 7
+     },
+     {
+      "text": "FOR SECRETS",
+      "size": 96,
+      "word": 10,
+      "card": "gold"
+     }
+    ],
+    "stamp": "LEGEND",
+    "stamp_at": {
+     "beat": 0,
+     "word": 12
+    }
+   }
+  },
+  {
+   "say": "But the real secret of roulette is printed right there on the wheel.",
+   "cap": "But the real secret|of roulette is printed|right there on the wheel.",
+   "show": {
+    "kind": "teach_wheel",
+    "header": "THE REAL SECRET",
+    "pose": "point",
+    "zero_at": {
+     "beat": 1,
+     "word": 2
+    }
+   }
+  },
+  {
+   "say": "It is the green zero, the one pocket that is neither red nor black.",
+   "cap": "It is the green zero,|the one pocket that is|neither red nor black.",
+   "show": {
+    "kind": "teach_wheel",
+    "header": "THE GREEN ZERO",
+    "pose": "present",
+    "ball_at": {
+     "beat": 0,
+     "word": 4
+    },
+    "note": "NOT RED, NOT BLACK",
+    "note_at": {
+     "beat": 0,
+     "word": 9
+    }
+   }
+  },
+  {
+   "say": "There are thirty seven pockets, but a single number only pays thirty five to one.",
+   "cap": "There are 37 pockets,|but a single number|only pays 35 to 1.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE GAP",
+    "pose": "point",
+    "items": [
+     {
+      "text": "37 POCKETS",
+      "size": 110,
+      "word": 3
+     },
+     {
+      "text": "PAYS 35 TO 1",
+      "size": 96,
+      "word": 11,
+      "card": "gold"
+     }
+    ],
+    "stamp": "UNDERPAID",
+    "stamp_at": {
+     "beat": 0,
+     "word": 14
+    }
+   }
+  },
+  {
+   "say": "That small gap keeps about two point seven percent of every bet for the house.",
+   "cap": "That small gap keeps|about 2.7% of every bet|for the house.",
+   "show": {
+    "kind": "counter",
+    "value": 2.7,
+    "decimals": 1,
+    "suffix": "%",
+    "unit": "HOUSE EDGE",
+    "count_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "No devil needed. The casino's real magic is one little green pocket.",
+   "cap": "No devil needed.|The casino's real magic|is one little green pocket.",
+   "show": {
+    "kind": "ending",
+    "wrong": "DEVIL",
+    "right": "ZERO",
+    "strike_at": {
+     "beat": 0,
+     "word": 2
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 9
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "ROULETTE MYTH",
+  "big": "666",
+  "sub": "THE WHEEL ADDS UP TO IT"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"François Blanc\": the sum of all the numbers on the roulette wheel (0 to 36) is 666, the \"Number of the Beast\"; local legend says Blanc bargained with the devil to obtain the secrets of roulette; the Blanc family moved to the casino at Monte Carlo (Wikipedia, Roulette); nicknamed \"The Magician of Monte Carlo\"",
+   "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Blanc",
+   "fetched": "2026-12-18"
+  },
+  {
+   "name": "Wikipedia, \"Roulette\": pockets numbered 0 to 36 with a green 0; European single number wins 1/37 and pays 35, house edge 2.70%",
+   "url": "https://en.wikipedia.org/wiki/Roulette",
+   "fetched": "2026-12-18"
+  }
+ ],
+ "math": [
+  {
+   "expr": "36*37//2",
+   "expect": 666,
+   "note": "0 + 1 + ... + 36 = 36 x 37 / 2 = 666 (also checked as sum(range(37)) in Python; Wikipedia, François Blanc)"
+  },
+  {
+   "expr": "36",
+   "expect": 36,
+   "note": "highest number on the wheel, pockets 0 to 36 (Wikipedia, Roulette)"
+  },
+  {
+   "expr": "36+1",
+   "expect": 37,
+   "note": "37 pockets on a single zero wheel: 0 plus 1 to 36 (Wikipedia, Roulette)"
+  },
+  {
+   "expr": "35",
+   "expect": 35,
+   "note": "a single number pays 35 to 1 (Wikipedia, Roulette: -1 x 36/37 + 35 x 1/37)"
+  },
+  {
+   "expr": "round(-100*(-1*36/37 + 35*1/37), 1)",
+   "expect": 2.7,
+   "note": "house edge 1/37 = 2.70% (Wikipedia, Roulette)"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-18T18:30:00+05:30",
+  "instagram_caption": "Add up every number on a roulette wheel and you get 666.\n\nZero to 36 really does total 666, and local legend says casino boss Francois Blanc bargained with the devil for the secrets of roulette. The real secret is simpler: 37 pockets, a single number pays 35 to 1, and that green zero keeps about 2.7% for the house.\n\nEducation only. Not gambling advice. 18+\n\nDid you already know the wheel adds up to 666?\n\n#theriggedgame #roulette #casinohistory #houseedge #casinomyths",
+  "youtube_title": "Why A Roulette Wheel Adds Up To 666",
+  "youtube_description": "Add up every number on a roulette wheel, 0 to 36, and the total is 666. Local legend says Francois Blanc, the magician of Monte Carlo, bargained with the devil for the secrets of roulette. The real secret is the green zero: 37 pockets, a 35 to 1 payout, and about a 2.7% house edge.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"François Blanc\"\n• Wikipedia, \"Roulette\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Roulette #Shorts"
+ }
+}

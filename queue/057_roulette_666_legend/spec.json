@@ -1,0 +1,701 @@
+{
+ "id": "057_roulette_666_legend",
+ "episode": "58",
+ "series": "Casino Myths",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "666",
+  "beast",
+  "devil",
+  "legend",
+  "zero",
+  "green",
+  "house",
+  "edge",
+  "secret",
+  "magician"
+ ],
+ "phrases": [
+  {
+   "say": "Add up every number on a roulette wheel. Do you know the total?",
+   "cap": "Add up every number|on a roulette wheel.|Do you know the total?",
+   "pause": 0.45
+  },
+  {
+   "say": "Zero plus one plus two, and so on, all the way up to thirty six.",
+   "cap": "Zero plus one plus two,|and so on,|all the way up to 36.",
+   "pause": 0.45
+  },
+  {
+   "say": "The total is six hundred and sixty six, the number of the beast.",
+   "cap": "The total is 666,|the number of the beast.",
+   "pause": 0.45
+  },
+  {
+   "say": "And there is a legend about a casino boss named Francois Blanc.",
+   "cap": "And there is a legend|about a casino boss|named Francois Blanc.",
+   "pause": 0.45
+  },
+  {
+   "say": "He ran the casino in Monte Carlo, and people called him the magician of Monte Carlo.",
+   "cap": "He ran the casino in Monte Carlo,|and people called him|the magician of Monte Carlo.",
+   "pause": 0.45
+  },
+  {
+   "say": "Local legend says he bargained with the devil for the secrets of roulette.",
+   "cap": "Local legend says|he bargained with the devil|for the secrets of roulette.",
+   "pause": 0.45
+  },
+  {
+   "say": "But the real secret of roulette is printed right there on the wheel.",
+   "cap": "But the real secret|of roulette is printed|right there on the wheel.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is the green zero, the one pocket that is neither red nor black.",
+   "cap": "It is the green zero,|the one pocket that is|neither red nor black.",
+   "pause": 0.45
+  },
+  {
+   "say": "There are thirty seven pockets, but a single number only pays thirty five to one.",
+   "cap": "There are 37 pockets,|but a single number|only pays 35 to 1.",
+   "pause": 0.45
+  },
+  {
+   "say": "That small gap keeps about two point seven percent of every bet for the house.",
+   "cap": "That small gap keeps|about 2.7% of every bet|for the house.",
+   "pause": 0.45
+  },
+  {
+   "say": "No devil needed. The casino's real magic is one little green pocket.",
+   "cap": "No devil needed.|The casino's real magic|is one little green pocket.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "study"
+    },
+    {
+     "type": "cards",
+     "at": -1,
+     "items": [
+      {
+       "text": "0 + 1 + 2",
+       "icon": "wheel",
+       "at": {
+        "b": 0,
+        "d": -1.0
+       }
+      },
+      {
+       "text": "... + 36",
+       "icon": "chip",
+       "at": {
+        "b": 0,
+        "d": -1.0
+       }
+      },
+      {
+       "text": "= ?",
+       "icon": "cash",
+       "at": {
+        "b": 0,
+        "d": -1.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 2,
+     "value": 666,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0,
+     "count_at": {
+      "b": 2,
+      "w": 2
+     },
+     "dur": 1.8,
+     "chips": false,
+     "unit": "0 + 1 + ... + 36"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 9,
+      "d": 0.2
+     },
+     "text": "FRANCOIS",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "BLANC",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE LEGEND",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "HIS CASINO",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "MAGICIAN",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "MONTE CARLO",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "THE DEVIL",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "FOR SECRETS",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "LEGEND",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 5,
+      "w": 12
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE DEAL?",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_wheel",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "wheel_show",
+     "at": 6,
+     "x": 655,
+     "y": 690,
+     "r": 245,
+     "american": false,
+     "zero_at": {
+      "b": 6,
+      "w": 2
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "THE REAL SECRET",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "teach_wheel",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "wheel_show",
+     "at": 7,
+     "x": 655,
+     "y": 690,
+     "r": 245,
+     "american": false,
+     "ball_at": {
+      "b": 7,
+      "w": 4
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 7,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "NOT RED, NOT BLACK",
+     "y": 1135,
+     "at": {
+      "b": 7,
+      "w": 9
+     },
+     "size": 44,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.3,
+     "x": 660
+    },
+    {
+     "type": "label",
+     "text": "THE GREEN ZERO",
+     "y": 300,
+     "at": 7,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "37 POCKETS",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "PAYS 35 TO 1",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "UNDERPAID",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 8,
+      "w": 14
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE GAP",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 9,
+     "value": 2.7,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 1,
+     "count_at": {
+      "b": 9,
+      "w": 5
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "HOUSE EDGE"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 10,
+     "text": "DEVIL",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 10,
+      "w": 2
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 9
+     },
+     "text": "ZERO",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 10,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "ROULETTE MYTH",
+  "big": "666",
+  "sub": "THE WHEEL ADDS UP TO IT"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"François Blanc\": the sum of all the numbers on the roulette wheel (0 to 36) is 666, the \"Number of the Beast\"; local legend says Blanc bargained with the devil to obtain the secrets of roulette; the Blanc family moved to the casino at Monte Carlo (Wikipedia, Roulette); nicknamed \"The Magician of Monte Carlo\"",
+   "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Blanc",
+   "fetched": "2026-12-18"
+  },
+  {
+   "name": "Wikipedia, \"Roulette\": pockets numbered 0 to 36 with a green 0; European single number wins 1/37 and pays 35, house edge 2.70%",
+   "url": "https://en.wikipedia.org/wiki/Roulette",
+   "fetched": "2026-12-18"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-18T18:30:00+05:30",
+  "instagram_caption": "Add up every number on a roulette wheel and you get 666.\n\nZero to 36 really does total 666, and local legend says casino boss Francois Blanc bargained with the devil for the secrets of roulette. The real secret is simpler: 37 pockets, a single number pays 35 to 1, and that green zero keeps about 2.7% for the house.\n\nEducation only. Not gambling advice. 18+\n\nDid you already know the wheel adds up to 666?\n\n#theriggedgame #roulette #casinohistory #houseedge #casinomyths",
+  "youtube_title": "Why A Roulette Wheel Adds Up To 666",
+  "youtube_description": "Add up every number on a roulette wheel, 0 to 36, and the total is 666. Local legend says Francois Blanc, the magician of Monte Carlo, bargained with the devil for the secrets of roulette. The real secret is the green zero: 37 pockets, a 35 to 1 payout, and about a 2.7% house edge.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"François Blanc\"\n• Wikipedia, \"Roulette\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Roulette #Shorts"
+ },
+ "math": [
+  {
+   "expr": "36*37//2",
+   "expect": 666,
+   "note": "0 + 1 + ... + 36 = 36 x 37 / 2 = 666 (also checked as sum(range(37)) in Python; Wikipedia, François Blanc)"
+  },
+  {
+   "expr": "36",
+   "expect": 36,
+   "note": "highest number on the wheel, pockets 0 to 36 (Wikipedia, Roulette)"
+  },
+  {
+   "expr": "36+1",
+   "expect": 37,
+   "note": "37 pockets on a single zero wheel: 0 plus 1 to 36 (Wikipedia, Roulette)"
+  },
+  {
+   "expr": "35",
+   "expect": 35,
+   "note": "a single number pays 35 to 1 (Wikipedia, Roulette: -1 x 36/37 + 35 x 1/37)"
+  },
+  {
+   "expr": "round(-100*(-1*36/37 + 35*1/37), 1)",
+   "expect": 2.7,
+   "note": "house edge 1/37 = 2.70% (Wikipedia, Roulette)"
+  }
+ ]
+}
