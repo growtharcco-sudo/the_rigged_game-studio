@@ -1,0 +1,780 @@
+{
+ "id": "054_weird_poker_lame_brain_pete",
+ "episode": "55",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "wild",
+  "lowest",
+  "Pete",
+  "three",
+  "threes",
+  "queens",
+  "eights",
+  "kings",
+  "rake"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, the lowest card on the table decides what is wild.",
+   "cap": "In this poker game,|the lowest card on the table|decides what is wild.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Lame Brain Pete, and the last card can change everything.",
+   "cap": "It is called Lame Brain Pete,|and the last card|can change everything.",
+   "pause": 0.45
+  },
+  {
+   "say": "Everyone gets three cards, and four table cards are turned up one at a time.",
+   "cap": "Everyone gets three cards,|and four table cards|are turned up one at a time.",
+   "pause": 0.45
+  },
+  {
+   "say": "The lowest table card is wild, and so is every card of the same rank.",
+   "cap": "The lowest table card is wild,|and so is every card|of the same rank.",
+   "pause": 0.45
+  },
+  {
+   "say": "Here is one real hand. Leo and Ray fold, and three cards go up.",
+   "cap": "Here is one real hand.|Leo and Ray fold,|and three cards go up.",
+   "pause": 0.45
+  },
+  {
+   "say": "Queen, jack, eight. For now the eight is lowest, so eights look wild.",
+   "cap": "Queen, jack, eight.|For now the eight is lowest,|so eights look wild.",
+   "pause": 0.45
+  },
+  {
+   "say": "Three wild eights and my king. Four kings!",
+   "cap": "Three wild eights and my king.|Four kings!",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "Then the last table card turns over. It is the three of spades.",
+   "cap": "Then the last table card|turns over.|It is the three of spades.",
+   "pause": 0.45
+  },
+  {
+   "say": "Now the three is lowest. Threes are wild, and eights are just eights.",
+   "cap": "Now the three is lowest.|Threes are wild,|and eights are just eights.",
+   "pause": 0.45
+  },
+  {
+   "say": "Your three wild threes and the queen make four queens. Max has four eights.",
+   "cap": "Your three wild threes|and the queen|make four queens.|Max has four eights.",
+   "pause": 0.45
+  },
+  {
+   "say": "My four kings just turned into eights?",
+   "cap": "My four kings|just turned into eights?",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "In a casino, the house takes a rake, up to ten percent in New Jersey.",
+   "cap": "In a casino,|the house takes a rake,|up to 10% in New Jersey.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "The last card flipped the winner. The rake came out anyway.",
+   "cap": "The last card|flipped the winner.|The rake came out anyway.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "8",
+         "s": "s"
+        },
+        {
+         "r": "8",
+         "s": "h"
+        },
+        {
+         "r": "K",
+         "s": "d"
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "c"
+        },
+        {
+         "r": "5",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "3",
+         "s": "h"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        },
+        {
+         "r": "10",
+         "s": "s"
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "6",
+         "s": "c"
+        },
+        {
+         "r": "7",
+         "s": "s"
+        },
+        {
+         "r": "2",
+         "s": "h"
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "Q",
+       "s": "c"
+      },
+      {
+       "r": "J",
+       "s": "h"
+      },
+      {
+       "r": "8",
+       "s": "d"
+      },
+      {
+       "r": "3",
+       "s": "s",
+       "hl": true
+      }
+     ],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "THE LOWEST CARD IS WILD",
+     "y": 440,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #23",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": 1,
+     "text": "PETE",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "LAME BRAIN PETE",
+     "y": 520,
+     "at": 1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "3 CARDS EACH",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 6,
+      "d": 0.0
+     },
+     "text": "4 ON THE TABLE",
+     "font": "Inter-Black",
+     "size": 86,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE RULES",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "LOWEST = WILD",
+     "font": "Inter-Black",
+     "size": 82,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "SAME RANK",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "8",
+         "s": "s"
+        },
+        {
+         "r": "8",
+         "s": "h"
+        },
+        {
+         "r": "K",
+         "s": "d"
+        }
+       ],
+       "tag": "FOUR EIGHTS",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "FOUR KINGS!",
+         "hold": 2.2
+        },
+        {
+         "kind": "shock",
+         "text": "WHAT?!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "c"
+        },
+        {
+         "r": "5",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "3",
+         "s": "h"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        },
+        {
+         "r": "10",
+         "s": "s"
+        }
+       ],
+       "tag": "FOUR QUEENS",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "WILD!",
+         "hold": 2.0
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "6",
+         "s": "c"
+        },
+        {
+         "r": "7",
+         "s": "s"
+        },
+        {
+         "r": "2",
+         "s": "h"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [
+      {
+       "r": "Q",
+       "s": "c"
+      },
+      {
+       "r": "J",
+       "s": "h"
+      },
+      {
+       "r": "8",
+       "s": "d"
+      },
+      {
+       "r": "3",
+       "s": "s",
+       "hl": true
+      }
+     ],
+     "r0_0_at": {
+      "b": 6,
+      "w": 0
+     },
+     "r0_1_at": {
+      "b": 8,
+      "w": 0
+     },
+     "d0_at": -1,
+     "g0_at": {
+      "b": 9,
+      "w": 12
+     },
+     "d1_at": -1,
+     "o1_at": {
+      "b": 4,
+      "w": 8
+     },
+     "r2_0_at": {
+      "b": 9,
+      "w": 9
+     },
+     "d2_at": -1,
+     "w2_at": {
+      "b": 10,
+      "w": 0
+     },
+     "g2_at": {
+      "b": 9,
+      "w": 8
+     },
+     "d3_at": -1,
+     "o3_at": {
+      "b": 4,
+      "w": 10
+     },
+     "b0_at": {
+      "b": 4,
+      "w": 11
+     },
+     "b1_at": {
+      "b": 4,
+      "w": 12
+     },
+     "b2_at": {
+      "b": 4,
+      "w": 13
+     },
+     "b3_at": {
+      "b": 7,
+      "w": 10
+     },
+     "dealer_reacts": [
+      {
+       "text": "THE LAST CARD!",
+       "hold": 1.8
+      },
+      {
+       "text": "THANK YOU!",
+       "hold": 2.2
+      }
+     ],
+     "dr0_at": {
+      "b": 7,
+      "w": 10
+     },
+     "dr1_at": {
+      "b": 12,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 11,
+      "w": 7
+     },
+     "hl_at": {
+      "b": 8,
+      "w": 1
+     }
+    },
+    {
+     "type": "label",
+     "text": "NEW JERSEY: RAKE UP TO 10%",
+     "y": 440,
+     "at": {
+      "b": 11,
+      "w": 10
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ONE REAL HAND",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 13,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 13,
+     "text": "WILD",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 13,
+      "w": 4
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 13,
+      "w": 7
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 13,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #23",
+  "big": "PETE",
+  "sub": "THE LOWEST CARD IS WILD"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Cincinnati and other shared card games: Lame Brain Pete, each player gets three cards and four table cards are turned face up one at a time, with a betting round after each; the lowest of the four table cards is wild, along with any other cards of the same rank; players use any combination of table cards and hole cards to make a five card hand; highest hand wins",
+   "url": "https://pagat.com/poker/variants/cincinnati.html",
+   "fetched": "2026-12-18"
+  },
+  {
+   "name": "Pagat, Rules of Poker: when poker is played in a casino, the house makes a charge for providing the table, cards and dealer, either a time collection or a rake, a percentage of each pot retained by the house",
+   "url": "https://pagat.com/poker/rules",
+   "fetched": "2026-12-18"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-18"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-18T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 23: Lame Brain Pete, the poker game where the lowest card on the table decides what is wild.\n\nEveryone gets three cards and four table cards are turned up one at a time. The lowest table card is wild, and so is every card of the same rank. Max had four kings until the last card made threes wild, and your two little threes became four queens. When poker is played in a casino, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nShould one card be allowed to change every wild card?\n\n#theriggedgame #poker #lamebrainpete #cardgames #pokervariants",
+  "youtube_title": "Lame Brain Pete: The Poker Game Where The Lowest Card Is Wild",
+  "youtube_description": "Weird Poker, part 23: Lame Brain Pete. Everyone gets three cards, four table cards are turned up one at a time, and the lowest table card is wild with every card of its rank. Max thinks eights are wild and has four kings, then the last card is a three, threes become wild, and your two little threes make four queens. When poker is played in a casino, the house takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Cincinnati: Lame Brain Pete\"\n• Pagat, \"Rules of Poker\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #LameBrainPete #Shorts"
+ },
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three cards to each player (Pagat, Lame Brain Pete)"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four table cards turned up one at a time (Pagat)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "23",
+   "expect": 23,
+   "note": "Weird Poker part 23; table Qc Jh 8d then 3s (Python evaluator with wild cards, any 5 of 7): after three table cards, 8s lowest, Max 8s8h+8d wild + Kd = four kings; final 3s lowest, 3s wild: You 3h3d+3s wild + Qc = four queens, Max 8s8h8d + 3s wild = four eights; Leo AsKc5c and Ray 6c7s2h fold. You win"
+  }
+ ]
+}
