@@ -1,0 +1,775 @@
+{
+ "id": "053_weird_poker_spit_in_the_ocean",
+ "episode": "54",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "wild",
+  "Spit",
+  "Ocean",
+  "seven",
+  "kings",
+  "rake",
+  "full"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, one card in the middle is wild for everybody.",
+   "cap": "In this poker game,|one card in the middle|is wild for everybody.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Spit in the Ocean, and it was already in a rule book in nineteen twenty six.",
+   "cap": "It is called Spit in the Ocean,|and it was already|in a rule book in 1926.",
+   "pause": 0.45
+  },
+  {
+   "say": "Everyone gets four cards, and one card is dealt face up in the middle.",
+   "cap": "Everyone gets four cards,|and one card is dealt|face up in the middle.",
+   "pause": 0.45
+  },
+  {
+   "say": "That middle card is wild, and so is every card of the same rank.",
+   "cap": "That middle card is wild,|and so is every card|of the same rank.",
+   "pause": 0.45
+  },
+  {
+   "say": "Here is one real hand. The middle card is the seven of diamonds.",
+   "cap": "Here is one real hand.|The middle card is|the seven of diamonds.",
+   "pause": 0.45
+  },
+  {
+   "say": "Aces and queens plus the wild card. That is a full house.",
+   "cap": "Aces and queens|plus the wild card.|That is a full house.",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "Ray makes three nines, and Leo only has a pair of jacks.",
+   "cap": "Ray makes three nines,|and Leo only has|a pair of jacks.",
+   "pause": 0.45
+  },
+  {
+   "say": "But Max is holding the seven of hearts, and every seven is wild.",
+   "cap": "But Max is holding|the seven of hearts,|and every seven is wild.",
+   "pause": 0.45
+  },
+  {
+   "say": "Two kings and two wild cards make four kings. Max takes the pot.",
+   "cap": "Two kings and two wild cards|make four kings.|Max takes the pot.",
+   "pause": 0.45
+  },
+  {
+   "say": "I love you, little seven of hearts.",
+   "cap": "I love you,|little seven of hearts.",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "My full house just lost to a seven?",
+   "cap": "My full house|just lost to a seven?",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "When poker is played in a casino, the house takes a rake, up to ten percent in New Jersey.",
+   "cap": "When poker is played|in a casino,|the house takes a rake,|up to 10% in New Jersey.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Same table tomorrow.",
+   "cap": "Thank you, gentlemen.|Same table tomorrow.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "The wild card picked the winner. The house still took the rake.",
+   "cap": "The wild card|picked the winner.|The house still took the rake.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "7",
+         "s": "h"
+        },
+        {
+         "r": "6",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "J",
+         "s": "s"
+        },
+        {
+         "r": "10",
+         "s": "d"
+        },
+        {
+         "r": "5",
+         "s": "c"
+        },
+        {
+         "r": "3",
+         "s": "h"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "A",
+         "s": "d"
+        },
+        {
+         "r": "Q",
+         "s": "c"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "9",
+         "s": "c"
+        },
+        {
+         "r": "9",
+         "s": "h"
+        },
+        {
+         "r": "4",
+         "s": "s"
+        },
+        {
+         "r": "2",
+         "s": "d"
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "7",
+       "s": "d",
+       "hl": true
+      }
+     ],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "b0_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "ONE WILD CARD FOR ALL",
+     "y": 440,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #22",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": 1,
+     "text": "SPIT",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "SPIT IN THE OCEAN, 1926",
+     "y": 520,
+     "at": 1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "4 CARDS EACH",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 7,
+      "d": 0.0
+     },
+     "text": "1 IN THE MIDDLE",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE RULES",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "MIDDLE = WILD",
+     "font": "Inter-Black",
+     "size": 92,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "SAME RANK",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "7",
+         "s": "h"
+        },
+        {
+         "r": "6",
+         "s": "c"
+        }
+       ],
+       "tag": "FOUR KINGS",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "A SEVEN!",
+         "hold": 2.0
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "J",
+         "s": "s"
+        },
+        {
+         "r": "10",
+         "s": "d"
+        },
+        {
+         "r": "5",
+         "s": "c"
+        },
+        {
+         "r": "3",
+         "s": "h"
+        }
+       ],
+       "tag": "JACKS",
+       "tag_bg": "ink",
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "A",
+         "s": "d"
+        },
+        {
+         "r": "Q",
+         "s": "c"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        }
+       ],
+       "tag": "FULL HOUSE",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "shock",
+         "text": "NO WAY!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "9",
+         "s": "c"
+        },
+        {
+         "r": "9",
+         "s": "h"
+        },
+        {
+         "r": "4",
+         "s": "s"
+        },
+        {
+         "r": "2",
+         "s": "d"
+        }
+       ],
+       "tag": "THREE NINES",
+       "tag_bg": "ink",
+       "up": true
+      }
+     ],
+     "board": [
+      {
+       "r": "7",
+       "s": "d",
+       "hl": true
+      }
+     ],
+     "r0_0_at": {
+      "b": 7,
+      "w": 3
+     },
+     "d0_at": -1,
+     "w0_at": {
+      "b": 8,
+      "w": 9
+     },
+     "g0_at": {
+      "b": 8,
+      "w": 6
+     },
+     "d1_at": -1,
+     "g1_at": {
+      "b": 6,
+      "w": 8
+     },
+     "r2_0_at": {
+      "b": 8,
+      "w": 9
+     },
+     "d2_at": -1,
+     "g2_at": {
+      "b": 5,
+      "w": 8
+     },
+     "d3_at": -1,
+     "g3_at": {
+      "b": 6,
+      "w": 3
+     },
+     "b0_at": -1,
+     "dealer_reacts": [
+      {
+       "text": "SEVENS WILD!",
+       "hold": 1.8
+      },
+      {
+       "text": "THANK YOU!",
+       "hold": 2.2
+      }
+     ],
+     "dr0_at": {
+      "b": 4,
+      "w": 7
+     },
+     "dr1_at": {
+      "b": 12,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 11,
+      "w": 7
+     },
+     "hl_at": {
+      "b": 4,
+      "w": 7
+     }
+    },
+    {
+     "type": "label",
+     "text": "NEW JERSEY: RAKE UP TO 10%",
+     "y": 440,
+     "at": {
+      "b": 11,
+      "w": 11
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ONE REAL HAND",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 13,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 13,
+     "text": "WILD",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 13,
+      "w": 5
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 13,
+      "w": 10
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 13,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #22",
+  "big": "SPIT",
+  "sub": "ONE WILD CARD FOR EVERYONE"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Cincinnati and other shared card games: Spit in the Ocean, four cards are dealt to each player and a card is dealt face up to the table; the table card and all cards of the same rank are wild; the hands are the four private cards plus the communal wild card; highest hand wins; probably the first shared card game, described in the 1926 Official Rules of Card Games",
+   "url": "https://pagat.com/poker/variants/cincinnati.html",
+   "fetched": "2026-12-18"
+  },
+  {
+   "name": "Pagat, Rules of Poker: when poker is played in a casino, the house makes a charge for providing the table, cards and dealer, either a time collection or a rake, a percentage of each pot retained by the house",
+   "url": "https://pagat.com/poker/rules",
+   "fetched": "2026-12-18"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14: the casino licensee derives its poker revenue by extracting a commission known as the rake; a fee not to exceed 10 percent of all sums bet in the betting round",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-18"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-18T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 22: Spit in the Ocean, the poker game where one card in the middle is wild for everybody.\n\nEach player gets four cards and one card goes face up in the middle. That card and every card of the same rank are wild. Your aces full lost to Max, whose own seven was wild too. When poker is played in a casino, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould a wild card make poker more fun or less fair?\n\n#theriggedgame #poker #spitintheocean #cardgames #pokervariants",
+  "youtube_title": "Spit In The Ocean: The Poker Game With One Wild Card For All",
+  "youtube_description": "Weird Poker, part 22: Spit in the Ocean, a shared card game already in a 1926 rule book. Everyone gets four cards, one card goes face up in the middle, and that card plus every card of the same rank is wild. Your aces full lose to Max's four kings, made with a wild seven in his own hand. When poker is played in a casino, the house takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Cincinnati: Spit in the Ocean\"\n• Pagat, \"Rules of Poker\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #SpitInTheOcean #Shorts"
+ },
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four cards dealt to each player (Pagat, Spit in the Ocean)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "one card dealt face up to the table, wild with all cards of its rank (Pagat)"
+  },
+  {
+   "expr": "1926",
+   "expect": 1926,
+   "note": "described in the 1926 Official Rules of Card Games (Pagat)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "2 + 2",
+   "expect": 4,
+   "note": "Max: two natural kings plus two wild sevens (7h in hand, 7d in the middle) = four kings"
+  },
+  {
+   "expr": "22",
+   "expect": 22,
+   "note": "Weird Poker part 22; middle 7d, sevens wild (Python evaluator with wild cards): Max KsKh7h6c four kings > You AsAdQcQd aces full of queens > Ray 9c9h4s2d three nines > Leo Js10d5c3h pair of jacks. Max wins"
+  }
+ ]
+}

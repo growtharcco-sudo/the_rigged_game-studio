@@ -78,4 +78,8 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - Royal Hold'em: a 20 card deck, tens to aces only (find a solid source first).
 - [used 049_weird_poker_binglao] Binglao: a die roll before each deal sets 4, 5 or 6 cards and high or high-low (Pagat, Omaha page).
 - [used 050_weird_poker_omaha_hi_lo] Omaha High-Low 8 or Better: the pot is split between the best high and the best low hand.
+- [used 053_weird_poker_spit_in_the_ocean] Spit in the Ocean: four cards each, one face up card in the middle is wild with all its rank (Pagat, 1926 rule book).
+- Lame Brain Pete: three hole cards, four table cards, the lowest table card and its rank are wild (Pagat, Cincinnati page).
+- Double Board Hold'em: two boards, half the pot to the best hand on each board.
+- Round the World: four hole cards, four table cards, use any combination (Pagat, Cincinnati page).
 - Note: the table scene fits up to 4 cards per seat; 5 or more (Courchevel, Big O, Five Card Draw) overlap, so skip those.
