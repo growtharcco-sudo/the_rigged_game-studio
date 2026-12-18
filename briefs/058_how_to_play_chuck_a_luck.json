@@ -1,0 +1,367 @@
+{
+ "id": "058_how_to_play_chuck_a_luck",
+ "episode": "59",
+ "series": "How To Play",
+ "keywords": [
+  "dice",
+  "cage",
+  "birdcage",
+  "number",
+  "chip",
+  "catch",
+  "overlap",
+  "fair",
+  "lose",
+  "house",
+  "edge",
+  "half",
+  "underpaid",
+  "triple"
+ ],
+ "beats": [
+  {
+   "say": "Three dice in a spinning birdcage, and you only need your number to show once.",
+   "cap": "Three dice in a|spinning birdcage,|and you only need|your number to show once.",
+   "show": {
+    "kind": "teach_card",
+    "header": "HOW TO PLAY: CHUCK-A-LUCK",
+    "pose": "point",
+    "items": [
+     {
+      "text": "CHUCK-A-LUCK",
+      "size": 80,
+      "delay": 0.0
+     },
+     {
+      "text": "3 DICE, 1 NUMBER",
+      "size": 80,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "This is chuck a luck. Pick any number from one to six and put your chip on it.",
+   "cap": "This is chuck-a-luck.|Pick any number from 1 to 6|and put your chip on it.",
+   "show": {
+    "kind": "teach_card",
+    "header": "PICK A NUMBER",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "PICK 1 TO 6",
+      "size": 110,
+      "word": 11
+     },
+     {
+      "text": "CHIP ON IT",
+      "size": 100,
+      "word": 15,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The dealer flips the cage, and the three dice tumble to the bottom.",
+   "cap": "The dealer flips the cage,|and the three dice|tumble to the bottom.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE CAGE",
+    "pose": "present",
+    "items": [
+     {
+      "text": "FLIP THE CAGE",
+      "size": 96,
+      "word": 2
+     },
+     {
+      "text": "3 DICE LAND",
+      "size": 100,
+      "word": 9,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "If your number shows on one of the dice, you win one to one.",
+   "cap": "If your number shows|on one of the dice,|you win 1 to 1.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE PAYOUTS",
+    "pose": "point",
+    "items": [
+     {
+      "text": "ON 1 DIE",
+      "size": 110,
+      "word": 3
+     },
+     {
+      "text": "PAYS 1 TO 1",
+      "size": 100,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Two dice pay two to one, and all three dice pay three to one.",
+   "cap": "Two dice pay 2 to 1,|and all three dice|pay 3 to 1.",
+   "show": {
+    "kind": "teach_card",
+    "header": "MORE DICE, MORE PAY",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "2 DICE: 2 TO 1",
+      "size": 84,
+      "word": 3
+     },
+     {
+      "text": "3 DICE: 3 TO 1",
+      "size": 84,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Three dice and six numbers. That sounds like a fifty fifty chance, right?",
+   "cap": "Three dice and six numbers.|That sounds like|a 50/50 chance, right?",
+   "show": {
+    "kind": "teach_card",
+    "header": "SOUNDS FAIR?",
+    "pose": "present",
+    "items": [
+     {
+      "text": "3 OUT OF 6",
+      "size": 110,
+      "word": 3
+     },
+     {
+      "text": "= 50%?",
+      "size": 120,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is the catch. Your number can land on two or three dice at once.",
+   "cap": "Here is the catch.|Your number can land|on two or three dice at once.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE CATCH",
+    "pose": "point",
+    "items": [
+     {
+      "text": "DICE OVERLAP",
+      "size": 86,
+      "word": 9
+     }
+    ],
+    "stamp": "NOT 50%",
+    "stamp_at": {
+     "beat": 0,
+     "word": 14
+    }
+   }
+  },
+  {
+   "say": "Three dice can land in two hundred sixteen ways. In one hundred twenty five, your number never shows.",
+   "cap": "Three dice can land|in 216 ways.|In 125, your number|never shows.",
+   "show": {
+    "kind": "teach_card",
+    "header": "COUNT EVERY ROLL",
+    "pose": "present",
+    "items": [
+     {
+      "text": "216 WAYS",
+      "size": 120,
+      "word": 7
+     },
+     {
+      "text": "125: NO MATCH",
+      "size": 88,
+      "word": 13,
+      "card": "gold"
+     }
+    ],
+    "stamp": "YOU LOSE",
+    "stamp_at": {
+     "beat": 0,
+     "word": 17
+    }
+   }
+  },
+  {
+   "say": "So you win something on just ninety one rolls, about forty two percent.",
+   "cap": "So you win something|on just 91 rolls,|about 42%.",
+   "show": {
+    "kind": "counter",
+    "value": 42,
+    "suffix": "%",
+    "unit": "YOUR REAL CHANCE",
+    "count_at": {
+     "beat": 0,
+     "word": 9
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "To make it fair, a triple would have to pay twenty to one, not three.",
+   "cap": "To make it fair,|a triple would have to pay|20 to 1, not 3.",
+   "show": {
+    "kind": "teach_card",
+    "header": "FAIR PRICE",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "FAIR: 20 TO 1",
+      "size": 88,
+      "word": 10
+     },
+     {
+      "text": "REAL: 3 TO 1",
+      "size": 88,
+      "word": 14,
+      "card": "gold"
+     }
+    ],
+    "stamp": "UNDERPAID",
+    "stamp_at": {
+     "beat": 0,
+     "word": 14,
+     "delay": 0.5
+    }
+   }
+  },
+  {
+   "say": "That leaves the house about seven point eight seven percent of every bet.",
+   "cap": "That leaves the house|about 7.87%|of every bet.",
+   "show": {
+    "kind": "counter",
+    "value": 7.87,
+    "decimals": 2,
+    "suffix": "%",
+    "unit": "HOUSE EDGE",
+    "count_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "Three out of six looks like half, but the dice overlap, and the house wins.",
+   "cap": "Three out of six|looks like half,|but the dice overlap,|and the house wins.",
+   "show": {
+    "kind": "ending",
+    "wrong": "HALF",
+    "right": "42%",
+    "strike_at": {
+     "beat": 0,
+     "word": 6
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 10
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "50%?",
+  "sub": "CHUCK-A-LUCK: 3 DICE, 1 NUMBER"
+ },
+ "sources": [
+  {
+   "name": "New Jersey Administrative Code 13:47-20.24, \"Rules of the game of chuck-a-luck\" (Legalized Games of Chance, casino nights): three dice tumbled in a cage, layout numbered 1 through 6; player's number on one die pays 1 to 1, on two dice 2 to 1, on all three dice 3 to 1",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-47/subchapter-20/section-13-47-20-24",
+   "fetched": "2026-12-19"
+  },
+  {
+   "name": "Christopher M. Rump, University at Buffalo, \"Chuck A. Luck Wagers a Buck\" (National Center for Case Study Teaching in Science, 2001): 'It appears that the odds of winning are 1 in 6 for each of the three dice, for a total of 3 out of 6, or 50%'; the game has 'a subtle trick'; you can expect to lose about 8 cents with every $1 bet",
+   "url": "https://static.nsta.org/case_study_docs/case_studies/chuckaluck.pdf",
+   "fetched": "2026-12-19"
+  },
+  {
+   "name": "Wikipedia, \"Chuck-a-luck\" (citing John Scarne, Scarne on Dice, 1974): also called birdcage; three dice in a wire cage the dealer rotates; 1:1, 2:1, 3:1 payouts; probabilities 75/216, 15/216, 1/216 and 125 no-match outcomes; house edge 7.87% with a 3 to 1 triple",
+   "url": "https://en.wikipedia.org/wiki/Chuck-a-luck",
+   "fetched": "2026-12-19"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three dice (NJAC 13:47-20.24; Wikipedia)"
+  },
+  {
+   "expr": "7-1",
+   "expect": 6,
+   "note": "pick a number from 1 to 6 (NJAC layout numbered 1 through 6)"
+  },
+  {
+   "expr": "1+2+3",
+   "expect": 6,
+   "note": "payouts 1 to 1, 2 to 1, 3 to 1 for one, two, three matching dice (NJAC 13:47-20.24 (e)); listed as 1, 2, 3"
+  },
+  {
+   "expr": "3/6",
+   "expect": 0.5,
+   "note": "the misleading 3 out of 6 = 50% intuition (Rump, University at Buffalo case study)"
+  },
+  {
+   "expr": "6**3",
+   "expect": 216,
+   "note": "three dice land in 216 equally likely ways"
+  },
+  {
+   "expr": "5**3",
+   "expect": 125,
+   "note": "rolls where your number never shows (Wikipedia: 125 outcomes)"
+  },
+  {
+   "expr": "6**3-5**3",
+   "expect": 91,
+   "note": "rolls where your number shows at least once"
+  },
+  {
+   "expr": "round(100*(6**3-5**3)/6**3)",
+   "expect": 42,
+   "note": "91/216 = 42.1%, your real chance to win something"
+  },
+  {
+   "expr": "(125-75*1-15*2)//1",
+   "expect": 20,
+   "note": "fair triple payout x solves 75 + 30 + x = 125 (75, 15, 1 ways for one, two, three matches); x = 20"
+  },
+  {
+   "expr": "round(100*(125-75-30-3)/216,2)",
+   "expect": 7.87,
+   "note": "house edge = 17/216 = 7.87% (Wikipedia citing Scarne: 7.87% with 3 to 1 triple)"
+  },
+  {
+   "expr": "round((125-75-30-3)/216*100)",
+   "expect": 8,
+   "note": "about 8 cents per $1 (Rump case study)"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-19T18:30:00+05:30",
+  "instagram_caption": "Three dice in a spinning birdcage, and your number only needs to show once.\n\nIn chuck-a-luck you pick a number from 1 to 6, and one, two or three matching dice pay 1, 2 or 3 to 1. Three dice and six numbers feels like a 50/50 shot, but the dice overlap: in 125 of the 216 possible rolls your number never shows, so you win something only about 42% of the time and the house keeps about 7.87% of every bet.\n\nEducation only. Not gambling advice. 18+\n\nDid you also think three dice out of six numbers meant half?\n\n#theriggedgame #chuckaluck #dicegames #howtoplay #houseedge",
+  "youtube_title": "How To Play Chuck-a-Luck (And Why It Is Not 50/50)",
+  "youtube_description": "Chuck-a-luck explained in under a minute: pick a number from 1 to 6, the dealer flips a birdcage of three dice, and one, two or three matches pay 1, 2 or 3 to 1. It sounds like three chances out of six, but the dice overlap: your number misses in 125 of 216 rolls, you win something about 42% of the time, and the house edge is about 7.87%. A fair triple would have to pay 20 to 1.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• New Jersey Administrative Code 13:47-20.24, \"Rules of the game of chuck-a-luck\"\n• Christopher M. Rump, University at Buffalo, \"Chuck A. Luck Wagers a Buck\" (National Center for Case Study Teaching in Science)\n• Wikipedia, \"Chuck-a-luck\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #ChuckALuck #Shorts"
+ }
+}
