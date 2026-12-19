@@ -1,0 +1,700 @@
+{
+ "id": "060_blackjack_six_to_five",
+ "episode": "61",
+ "series": "Casino Secrets",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "blackjack",
+  "natural",
+  "payout",
+  "house",
+  "edge",
+  "short",
+  "pay",
+  "table",
+  "Strip",
+  "deck"
+ ],
+ "phrases": [
+  {
+   "say": "Your blackjack table says blackjack pays six to five. Do you know what that costs you?",
+   "cap": "Your blackjack|table says|blackjack pays 6 to 5.|Do you know|what that costs you?",
+   "pause": 0.45
+  },
+  {
+   "say": "A blackjack, also called a natural, is twenty one with your first two cards.",
+   "cap": "A blackjack,|also called a natural,|is 21 with|your first two cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "The traditional payout is three to two, so a ten dollar bet wins fifteen dollars.",
+   "cap": "The traditional|payout is 3 to 2,|so a $10 bet|wins $15.",
+   "pause": 0.45
+  },
+  {
+   "say": "At a six to five table, that same ten dollar blackjack wins only twelve dollars.",
+   "cap": "At a 6 to 5 table,|that same $10 blackjack|wins only $12.",
+   "pause": 0.45
+  },
+  {
+   "say": "Three dollars less sounds small, until you see how the house counts it.",
+   "cap": "$3 less sounds small,|until you see|how the house counts it.",
+   "pause": 0.45
+  },
+  {
+   "say": "The Las Vegas Advisor says the short pay adds about one point four percent to the house edge.",
+   "cap": "The Las Vegas|Advisor says|the short pay|adds about 1.4%|to the house edge.",
+   "pause": 0.45
+  },
+  {
+   "say": "On single deck games, that puts the house edge around one point eight percent.",
+   "cap": "On single deck games,|that puts the house edge|around 1.8%.",
+   "pause": 0.45
+  },
+  {
+   "say": "With one deck, you only get a blackjack about once every twenty one hands.",
+   "cap": "With one deck,|you only get a blackjack|about once|every 21 hands.",
+   "pause": 0.45
+  },
+  {
+   "say": "So it feels harmless, but the house takes that cut every single time it happens.",
+   "cap": "So it feels harmless,|but the house|takes that cut|every single|time it happens.",
+   "pause": 0.45
+  },
+  {
+   "say": "The Advisor says six to five has become the rule at most tables, especially on the Las Vegas Strip.",
+   "cap": "The Advisor says 6 to 5|has become the rule|at most tables,|especially on the|Las Vegas Strip.",
+   "pause": 0.45
+  },
+  {
+   "say": "Same cards, same game. The house just quietly changed the payout.",
+   "cap": "Same cards, same game.|The house just quietly|changed the payout.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "pose_now": true
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "BLACKJACK",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "PAYS 6 TO 5",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "COST?",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 0,
+      "w": 14
+     }
+    },
+    {
+     "type": "label",
+     "text": "READ THE TABLE",
+     "y": 300,
+     "at": -1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "card_rows",
+     "at": 1,
+     "rows": [
+      {
+       "y": 800,
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "h"
+        }
+       ],
+       "x0": 500,
+       "label": "YOU",
+       "total": "21"
+      }
+     ],
+     "t0_at": {
+      "b": 1,
+      "w": 7
+     },
+     "c0_0_at": {
+      "b": 1,
+      "w": 5,
+      "d": 0.0
+     },
+     "c0_1_at": {
+      "b": 1,
+      "w": 7,
+      "d": 0.15
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 165,
+     "y": 805,
+     "s": 0.7,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "A NATURAL",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "3 TO 2",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "$10 WINS $15",
+     "font": "Inter-Black",
+     "size": 83,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE OLD PAYOUT",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "6 TO 5",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "$10 WINS $12",
+     "font": "Inter-Black",
+     "size": 83,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "SHORT PAY",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 3,
+      "w": 12
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE NEW PAYOUT",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 4,
+     "value": 3,
+     "prefix": "-$",
+     "suffix": "",
+     "decimals": 0,
+     "count_at": {
+      "b": 4,
+      "w": 0
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "LESS ON EVERY $10 NATURAL"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 5,
+     "value": 1.4,
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1,
+     "count_at": {
+      "b": 5,
+      "w": 10
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "EXTRA HOUSE EDGE"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 6,
+     "value": 1.8,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 1,
+     "count_at": {
+      "b": 6,
+      "w": 10
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "HOUSE EDGE, SINGLE DECK 6 TO 5"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 7,
+     "value": 21,
+     "prefix": "1 IN ",
+     "suffix": "",
+     "decimals": 0,
+     "count_at": {
+      "b": 7,
+      "w": 4
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "HANDS PER BLACKJACK"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "chart",
+   "els": [
+    {
+     "type": "bg",
+     "look": "blueprint",
+     "rot": -1.2
+    },
+    {
+     "type": "chart",
+     "at": 8,
+     "title": "EVERY NATURAL, SHORT PAID",
+     "x_label": "HANDS",
+     "y_label": "YOUR MONEY",
+     "house": "HOUSE"
+    },
+    {
+     "type": "ground",
+     "y": 1262
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 9,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 11,
+      "d": 0.2
+     },
+     "text": "MOST TABLES",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 18,
+      "d": 0.0
+     },
+     "text": "VEGAS STRIP",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "HOW COMMON?",
+     "y": 300,
+     "at": 9,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 10,
+     "text": "3 TO 2",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 10,
+      "w": 3
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 8
+     },
+     "text": "6 TO 5",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 10,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "BLACKJACK SECRET",
+  "big": "6:5",
+  "sub": "THE PAYOUT THAT COSTS YOU"
+ },
+ "sources": [
+  {
+   "name": "Las Vegas Advisor, \"What's So Bad about 6-5 Blackjack?\": the natural (a two-card 21) payoff was cut to 6-5 from the traditional 3-2; the short pay is a -1.4% penalty, putting single-deck 6-5 games around -1.8%; 6-5 has become the rule at most tables, especially single-deck games with low minimums on the Las Vegas Strip",
+   "url": "https://www.lasvegasadvisor.com/faq-gambling-6-5-bj/",
+   "fetched": "2026-12-20"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-20T23:30:00+05:30",
+  "instagram_caption": "Blackjack pays 6 to 5. Do you know what that costs?\n\nThe traditional payout for a natural is 3 to 2, so a $10 blackjack wins $15. At a 6 to 5 table it wins $12. The Las Vegas Advisor puts that short pay at about 1.4% extra house edge, and says 6 to 5 is now the rule at most tables on the Las Vegas Strip.\n\nEducation only. Not gambling advice. 18+\n\nHad you ever noticed the payout printed on a blackjack table?\n\n#theriggedgame #blackjack #houseedge #casinosecrets #lasvegas",
+  "youtube_title": "Blackjack Pays 6 To 5: The Hidden Cost",
+  "youtube_description": "A natural blackjack traditionally pays 3 to 2, so a $10 bet wins $15. At a 6 to 5 table the same hand wins $12. The Las Vegas Advisor says that short pay adds about 1.4% to the house edge, and 6 to 5 has become the rule at most tables, especially on the Las Vegas Strip.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Las Vegas Advisor, \"What's So Bad about 6-5 Blackjack?\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Blackjack #Shorts"
+ },
+ "math": [
+  {
+   "expr": "10*3/2",
+   "expect": 15,
+   "note": "$10 natural at 3 to 2 wins $15"
+  },
+  {
+   "expr": "10*6/5",
+   "expect": 12,
+   "note": "$10 natural at 6 to 5 wins $12"
+  },
+  {
+   "expr": "10*3/2 - 10*6/5",
+   "expect": 3,
+   "note": "$3 less per $10 natural"
+  },
+  {
+   "expr": "1.4",
+   "expect": 1.4,
+   "note": "short pay penalty reported by Las Vegas Advisor"
+  },
+  {
+   "expr": "round(100 * 0.3 * (2*4*16/(52*51)) * (1 - 3*15/(50*49/2)), 1)",
+   "expect": 1.4,
+   "note": "cross check: 6 to 5 pays 0.3 of a bet less on each natural; single deck P(natural) = 2x4x16/(52x51) = 4.83%, times P(dealer has no natural too) = 1 - 45/1225; about 1.4% (Las Vegas Advisor)"
+  },
+  {
+   "expr": "1.8",
+   "expect": 1.8,
+   "note": "single-deck 6-5 house edge, about 1.8% (Las Vegas Advisor)"
+  },
+  {
+   "expr": "round(52*51/(2*4*16))",
+   "expect": 21,
+   "note": "single deck: one natural every 52x51/128 = 20.7 hands, about 21"
+  }
+ ]
+}
