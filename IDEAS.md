@@ -8,6 +8,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 002_roulette_zero] Roulette explained: why the single green zero is the casino's whole profit (house edge 1/37).
 - [used 039_american_vs_european_roulette] American vs European roulette: what one extra green pocket does to your odds.
 - [used 005_monte_carlo_1913] The gambler's fallacy: Monte Carlo, 1913, black came up 26 times in a row.
+- [used 060_blackjack_six_to_five] Blackjack 6 to 5 vs 3 to 2: a $10 natural wins $12, not $15; about 1.4% extra house edge (Las Vegas Advisor).
 - [used 040_slot_payback_minimum] Why every slot machine has a payback percentage, and who sets it (Nevada 75% minimum, NJ 83%).
 - [used 030_slot_par_myth] Myth: you can feel a tight slot machine (UNLV par study: players did not move away from high par games).
 - [used 016_mit_blackjack_team] The MIT blackjack team: card counting, and why casinos can ask counters to leave.
@@ -24,6 +25,9 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 014_casino_carpet_myth] The carpet trick: why casino carpets are so loud.
 - [used 051_ivey_edge_sorting_story] Phil Ivey and edge sorting: £7.7m won at punto banco (2012), casino refused to pay, UK Supreme Court 2017 ruled it cheating.
 - [used 057_roulette_666_legend] Roulette and 666: 0 to 36 adds up to 666, the Blanc devil legend, and the real secret (the green zero, 2.7%).
+- [used 059_gamblers_invented_probability] How gamblers invented probability: Pacioli 1494, Gombaud 1654, the Pascal and Fermat letters (APS News).
+- [used 061_playing_card_secrets] 3 secrets in a deck: the joker (euchre, best bower 1863), the taxed ace of spades (1711, 1765), Richard Harding hanged 1805.
+- [used 062_craps_history_story] How craps got its name (crabs in Hazard) and John H. Winn's don't pass (1907), the barred 12.
 
 ## How To Play series (Ace teaches the rules simply, then the catch that gives the casino its edge. Never tips to win.)
 - [used 003_how_to_play_blackjack] How to play blackjack: values, hit, stand, bust, dealer draws to 17. Catch: you go first.

@@ -1,0 +1,325 @@
+{
+ "id": "059_gamblers_invented_probability",
+ "episode": "60",
+ "series": "Gambling History",
+ "keywords": [
+  "maths",
+  "probability",
+  "puzzle",
+  "pot",
+  "Pascal",
+  "Fermat",
+  "letters",
+  "gambling",
+  "edge",
+  "Pacioli",
+  "Gombaud",
+  "Huygens"
+ ],
+ "beats": [
+  {
+   "say": "Three moments where gambling invented a whole new kind of maths, and number one changed everything.",
+   "cap": "Three moments|where gambling|invented a whole|new kind of maths,|and number one|changed everything.",
+   "show": {
+    "kind": "fan",
+    "title": "GAMBLERS MADE MATHS",
+    "n": 3,
+    "secret": "TRUE STORY",
+    "secret_at": {
+     "beat": 0,
+     "word": 14
+    }
+   }
+  },
+  {
+   "say": "Number three. In fourteen ninety four, a monk named Luca Pacioli wrote down a gambling puzzle.",
+   "cap": "Number three.|In 1494, a monk|named Luca Pacioli|wrote down a|gambling puzzle.",
+   "show": [
+    {
+     "kind": "countdown",
+     "n": 3,
+     "sub": "THE PUZZLE",
+     "label": "NUMBER #3"
+    },
+    {
+     "kind": "teach_card",
+     "header": "THE MONK",
+     "pose": "present",
+     "items": [
+      {
+       "text": "1494",
+       "size": 130,
+       "word": 3
+      },
+      {
+       "text": "LUCA PACIOLI",
+       "size": 83,
+       "word": 9,
+       "card": "gold"
+      }
+     ],
+     "from_word": 2
+    }
+   ]
+  },
+  {
+   "say": "If a game of chance stops early, how should the players fairly split the pot?",
+   "cap": "If a game of|chance stops early,|how should the players|fairly split the pot?",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE PUZZLE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "GAME STOPS",
+      "size": 100,
+      "word": 5
+     },
+     {
+      "text": "SPLIT THE POT?",
+      "size": 71,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Number two. In sixteen fifty four, a French writer who was fond of gambling got stuck on it.",
+   "cap": "Number two.|In 1654, a French writer|who was fond of gambling|got stuck on it.",
+   "show": [
+    {
+     "kind": "countdown",
+     "n": 2,
+     "sub": "THE GAMBLER",
+     "label": "NUMBER #2"
+    },
+    {
+     "kind": "teach_card",
+     "header": "THE GAMBLER",
+     "pose": "chip",
+     "items": [
+      {
+       "text": "1654",
+       "size": 130,
+       "word": 3
+      },
+      {
+       "text": "FOND OF GAMBLING",
+       "size": 62,
+       "word": 11,
+       "card": "gold"
+      }
+     ],
+     "from_word": 2
+    }
+   ]
+  },
+  {
+   "say": "His name was Antoine Gombaud, and he turned to the mathematician Blaise Pascal for help.",
+   "cap": "His name was|Antoine Gombaud,|and he turned to|the mathematician|Blaise Pascal for help.",
+   "show": {
+    "kind": "teach_card",
+    "header": "WHO TO ASK?",
+    "pose": "present",
+    "items": [
+     {
+      "text": "GOMBAUD",
+      "size": 110,
+      "word": 4
+     },
+     {
+      "text": "BLAISE PASCAL",
+      "size": 76,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And number one. Pascal wrote letters about the puzzle to another mathematician, Pierre de Fermat.",
+   "cap": "And number one.|Pascal wrote letters|about the puzzle|to another|mathematician,|Pierre de Fermat.",
+   "show": [
+    {
+     "kind": "countdown",
+     "n": 1,
+     "sub": "THE LETTERS",
+     "label": "NUMBER #1"
+    },
+    {
+     "kind": "teach_card",
+     "header": "THE LETTERS",
+     "pose": "point",
+     "items": [
+      {
+       "text": "PASCAL",
+       "size": 120,
+       "word": 5
+      },
+      {
+       "text": "FERMAT",
+       "size": 120,
+       "word": 14,
+       "card": "gold"
+      }
+     ],
+     "from_word": 3
+    }
+   ]
+  },
+  {
+   "say": "Fermat simply listed every possible way the rest of the game could still play out.",
+   "cap": "Fermat simply listed|every possible|way the rest|of the game could|still play out.",
+   "show": {
+    "kind": "teach_card",
+    "header": "FERMAT'S TRICK",
+    "pose": "present",
+    "items": [
+     {
+      "text": "LIST EVERY",
+      "size": 100,
+      "word": 2
+     },
+     {
+      "text": "ENDING",
+      "size": 120,
+      "word": 7,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Lead two games to one in a best of five, and you should get three quarters of the pot.",
+   "cap": "Lead two games to one|in a best of five,|and you should get|3/4 of the pot.",
+   "show": {
+    "kind": "counter",
+    "value": 75,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "%",
+    "unit": "OF THE POT AT 2 TO 1",
+    "count_at": {
+     "beat": 0,
+     "word": 14
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "Over a few weeks of letters, they laid the foundation for modern probability theory.",
+   "cap": "Over a few weeks|of letters,|they laid the foundation|for modern|probability theory.",
+   "show": {
+    "kind": "teach_card",
+    "header": "1654",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "LETTERS",
+      "size": 110,
+      "word": 5
+     },
+     {
+      "text": "PROBABILITY",
+      "size": 84,
+      "word": 12,
+      "card": "gold"
+     }
+    ],
+    "stamp": "FOUNDED",
+    "stamp_at": {
+     "beat": 0,
+     "word": 13
+    }
+   }
+  },
+  {
+   "say": "Today the house edge on every casino bet is worked out with that same maths.",
+   "cap": "Today the house edge|on every casino bet|is worked out with|that same maths.",
+   "show": {
+    "kind": "teach_wheel",
+    "header": "SAME MATHS TODAY",
+    "pose": "point",
+    "zero_at": {
+     "beat": 0,
+     "word": 3
+    }
+   }
+  },
+  {
+   "say": "Gamblers asked the question. The casinos kept the answer, and the edge.",
+   "cap": "Gamblers asked|the question.|The casinos|kept the answer,|and the edge.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCK",
+    "right": "MATHS",
+    "strike_at": {
+     "beat": 0,
+     "word": 3
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "GAMBLING HISTORY",
+  "big": "1654",
+  "sub": "WHEN GAMBLERS BUILT ODDS"
+ },
+ "sources": [
+  {
+   "name": "APS News, \"July 1654: Pascal's Letters to Fermat on the Problem of Points\": Gombaud, an amateur mathematician fond of gambling, pondered the problem of points in 1654 and turned to Pascal; first proposed in 1494 by monk Luca Paccioli; Fermat used a complete enumeration of possible outcomes (a 2 to 1 lead in a best of five gets three fourths of the pot); over several weeks the letters laid the foundation for modern probability theory",
+   "url": "https://www.aps.org/apsnews/2009/07/pascal-letters-fermat-points",
+   "fetched": "2026-12-20"
+  },
+  {
+   "name": "Wikipedia, \"Problem of points\": around 1654 the Chevalier de Mere, Antoine Gombaud, posed it to Blaise Pascal, who discussed it with Pierre de Fermat; Pacioli's Summa of 1494",
+   "url": "https://en.wikipedia.org/wiki/Problem_of_points",
+   "fetched": "2026-12-20"
+  },
+  {
+   "name": "Wikipedia, \"Antoine Gombaud\": French writer, Chevalier de Mere; Pascal and Fermat took up his challenge",
+   "url": "https://en.wikipedia.org/wiki/Antoine_Gombaud",
+   "fetched": "2026-12-20"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three moments counted down (Pacioli 1494, Gombaud 1654, Pascal and Fermat letters)"
+  },
+  {
+   "expr": "1494",
+   "expect": 1494,
+   "note": "Luca Pacioli wrote down the problem of points (APS News; Wikipedia, Problem of points)"
+  },
+  {
+   "expr": "1654",
+   "expect": 1654,
+   "note": "Gombaud and the Pascal Fermat letters (APS News; Wikipedia)"
+  },
+  {
+   "expr": "1 - (1/2)**2",
+   "expect": 0.75,
+   "note": "best of five, leading 2 to 1: the trailer must win the next 2 games (1/4), so the leader gets 3/4 = 75% (APS News, Fermat enumeration)"
+  },
+  {
+   "expr": "sum(1 for a in (0,1) for b in (0,1) if (a+b) >= 1) / 4",
+   "expect": 0.75,
+   "note": "Fermat style enumeration of the 4 possible endings of 2 more games: the leader wins in 3 of 4"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-20T07:30:00+05:30",
+  "instagram_caption": "The maths every casino runs on was born from a gambling puzzle.\n\nIn 1654 Antoine Gombaud, a French writer fond of gambling, asked Blaise Pascal how to split the pot of a game that stops early. Pascal and Pierre de Fermat worked it out in letters, and those letters laid the foundation of modern probability. Today the same maths sets the house edge on every bet.\n\nEducation only. Not gambling advice. 18+\n\nWould you have split the pot fairly if the game stopped at 2 to 1?\n\n#theriggedgame #gamblinghistory #probability #mathhistory #houseedge",
+  "youtube_title": "How A Gambling Puzzle Invented Probability",
+  "youtube_description": "A puzzle written down in 1494 asked how to split the pot when a game of chance stops early. In 1654 Antoine Gombaud, who was fond of gambling, took it to Blaise Pascal, and Pascal's letters with Pierre de Fermat laid the foundation for modern probability, the same maths casinos use to set the house edge.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• APS News, \"July 1654: Pascal's Letters to Fermat on the Problem of Points\"\n• Wikipedia, \"Problem of points\"\n• Wikipedia, \"Antoine Gombaud\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Probability #Shorts"
+ }
+}
