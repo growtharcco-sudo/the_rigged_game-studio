@@ -1,0 +1,373 @@
+{
+ "id": "063_faro_old_west_story",
+ "episode": "64",
+ "series": "Casino History",
+ "keywords": [
+  "faro",
+  "poker",
+  "house",
+  "edge",
+  "half",
+  "rigged",
+  "box",
+  "fair",
+  "honest",
+  "split",
+  "loses",
+  "wins",
+  "underpaid"
+ ],
+ "beats": [
+  {
+   "say": "In the Wild West, the hottest game in the saloon was not poker. It was faro.",
+   "cap": "In the Wild West,|the hottest game|in the saloon|was not poker.|It was faro.",
+   "show": {
+    "kind": "title",
+    "big": "FARO",
+    "tag": "THE OLD WEST"
+   }
+  },
+  {
+   "say": "From eighteen twenty five to nineteen fifteen, almost every gambling hall in the West dealt it.",
+   "cap": "From 1825 to 1915,|almost every|gambling hall|in the West dealt it.",
+   "show": {
+    "kind": "town",
+    "place": "THE OLD WEST, 1825 TO 1915"
+   }
+  },
+  {
+   "say": "Even Wyatt Earp dealt faro for a short time at the Oriental Saloon in Tombstone.",
+   "cap": "Even Wyatt Earp|dealt faro for a short time|at the Oriental Saloon|in Tombstone.",
+   "show": {
+    "kind": "teach_card",
+    "header": "TOMBSTONE",
+    "pose": "present",
+    "items": [
+     {
+      "text": "WYATT EARP",
+      "size": 100,
+      "word": 1
+     },
+     {
+      "text": "FARO DEALER",
+      "size": 92,
+      "word": 4,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The rules were simple. Each turn, the dealer slides two cards out of a box.",
+   "cap": "The rules were simple.|Each turn, the dealer|slides two cards|out of a box.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "HOW FARO WORKS",
+    "pose": "point",
+    "rows": [
+     {
+      "label": "1ST CARD",
+      "cards": [
+       {
+        "r": "7",
+        "s": "s",
+        "beat": 1,
+        "word": 2
+       }
+      ]
+     },
+     {
+      "label": "2ND CARD",
+      "cards": [
+       {
+        "r": "K",
+        "s": "h",
+        "beat": 1,
+        "word": 9
+       }
+      ]
+     }
+    ],
+    "note": "PAYS 1 TO 1",
+    "note_at": {
+     "beat": 1,
+     "word": 11
+    }
+   }
+  },
+  {
+   "say": "The first card loses for the players, and the second card wins at even money.",
+   "cap": "The first card loses|for the players,|and the second card|wins at even money."
+  },
+  {
+   "say": "But when both cards match, like two sevens, the house takes half of every bet on seven.",
+   "cap": "But when both cards match,|like two sevens,|the house takes half|of every bet on seven.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "THE SPLIT",
+    "pose": "chip",
+    "rows": [
+     {
+      "label": "1ST CARD",
+      "cards": [
+       {
+        "r": "7",
+        "s": "s",
+        "word": 4
+       }
+      ]
+     },
+     {
+      "label": "2ND CARD",
+      "cards": [
+       {
+        "r": "7",
+        "s": "h",
+        "word": 7
+       }
+      ]
+     }
+    ],
+    "stamp": "HALF",
+    "stamp_at": {
+     "beat": 0,
+     "word": 12
+    }
+   }
+  },
+  {
+   "say": "Call the order of the last three cards, and a right guess pays four to one.",
+   "cap": "Call the order|of the last three cards,|and a right guess|pays 4 to 1.",
+   "show": {
+    "kind": "teach_card",
+    "header": "CALLING THE TURN",
+    "pose": "point",
+    "items": [
+     {
+      "text": "LAST 3 CARDS",
+      "size": 86,
+      "word": 6
+     },
+     {
+      "text": "PAYS 4 TO 1",
+      "size": 92,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But three cards can fall in six orders, so a fair price is five to one.",
+   "cap": "But three cards|can fall in six orders,|so a fair price|is 5 to 1.",
+   "show": {
+    "kind": "teach_card",
+    "header": "COUNT THE ORDERS",
+    "pose": "present",
+    "items": [
+     {
+      "text": "6 ORDERS",
+      "size": 120,
+      "word": 6
+     },
+     {
+      "text": "FAIR: 5 TO 1",
+      "size": 92,
+      "word": 12,
+      "card": "gold"
+     }
+    ],
+    "stamp": "UNDERPAID",
+    "stamp_at": {
+     "beat": 0,
+     "word": 14,
+     "delay": 0.3
+    }
+   }
+  },
+  {
+   "say": "Dealt honestly, faro gave the house one of the thinnest edges in the room.",
+   "cap": "Dealt honestly,|faro gave the house|one of the thinnest edges|in the room.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE PROBLEM",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "HONEST FARO",
+      "size": 92,
+      "word": 1
+     },
+     {
+      "text": "THIN EDGE",
+      "size": 110,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So crooked dealers used rigged boxes that let them peek at or hide the next card.",
+   "cap": "So crooked dealers|used rigged boxes|that let them peek at|or hide the next card.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE FIX",
+    "pose": "point",
+    "items": [
+     {
+      "text": "RIGGED BOX",
+      "size": 110,
+      "word": 5
+     },
+     {
+      "text": "PEEK OR HIDE",
+      "size": 92,
+      "word": 10,
+      "card": "gold"
+     }
+    ],
+    "stamp": "GAFFED",
+    "stamp_at": {
+     "beat": 0,
+     "word": 15
+    }
+   }
+  },
+  {
+   "say": "Then poker took over, and Nevada's last faro table closed around nineteen eighty five.",
+   "cap": "Then poker took over,|and Nevada's last|faro table closed|around 1985.",
+   "show": {
+    "kind": "teach_card",
+    "header": "LAST TABLE",
+    "pose": "present",
+    "items": [
+     {
+      "text": "NEVADA",
+      "size": 130,
+      "word": 5
+     },
+     {
+      "text": "1985",
+      "size": 130,
+      "word": 12,
+      "card": "gold"
+     }
+    ],
+    "stamp": "CLOSED",
+    "stamp_at": {
+     "beat": 0,
+     "word": 9
+    }
+   }
+  },
+  {
+   "say": "Honest faro barely paid the house, so the house simply stopped dealing it.",
+   "cap": "Honest faro|barely paid the house,|so the house|simply stopped dealing it.",
+   "show": {
+    "kind": "ending",
+    "wrong": "FAIR",
+    "right": "GONE",
+    "strike_at": {
+     "beat": 0,
+     "word": 3
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 10
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "CASINO HISTORY",
+  "big": "FARO",
+  "sub": "THE OLD WEST'S LOST GAME"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Faro (card game)\" (citing Parlett, Oxford Dictionary of Card Games, 1996; Johnson, The Magician and the Cardsharp, 2005; Breakenridge, Helldorado): played in almost every gambling hall in the Old West from 1825 to 1915; over 150 places in Washington, D.C. during the Civil War; banker's losing card and player's winning card paid even money; a doublet wins the bank half the stakes on that card; calling the turn pays 4 to 1 at odds of 5 to 1; in a fair game the house's edge was low, so gaffed dealing boxes were sold; Wyatt Earp dealt faro for a short time out of the Oriental Saloon in Tombstone; overtaken by poker in the early 20th century; played at a few Las Vegas and Reno casinos through 1985",
+   "url": "https://en.wikipedia.org/wiki/Faro_(card_game)",
+   "fetched": "2026-12-20"
+  },
+  {
+   "name": "Las Vegas Sun with UNLV Libraries Special Collections, \"Once king of gambling halls, faro now a ghost\" (2012): 'The first card dealt was the losing card. The second was the winning card'; correct order of the last cards paid 4 to 1; 'a razor-thin edge'; Jim Edwards, retired Nevada Gaming Control Board: the Ramada in Reno had a faro table until 1985",
+   "url": "https://www.lasvegassun.com/news/2012/nov/19/once-king-gambling-halls-faro-now-ghost/",
+   "fetched": "2026-12-20"
+  },
+  {
+   "name": "Sharlot Hall Museum, Jan MacKell, \"Faro: the most popular card game in the Old West\" (Days Past, 2012): 'Faro was once much more popular than poker'; no saloon in the West without it between 1825 and 1915; easy to cheat, rigged dealing boxes; Wyatt Earp and Doc Holliday dealt faro in Tombstone; Reno was the last holdout until about 1985",
+   "url": "https://archives.sharlothallmuseum.org/articles/days-past-articles/1/faro-the-most-popular-card-game-in-the-old-west",
+   "fetched": "2026-12-20"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1825",
+   "expect": 1825,
+   "note": "start of the Old West faro era (Parlett via Wikipedia; Sharlot Hall Museum)"
+  },
+  {
+   "expr": "1915",
+   "expect": 1915,
+   "note": "end of the Old West faro era (Parlett via Wikipedia; Sharlot Hall Museum)"
+  },
+  {
+   "expr": "1915-1825",
+   "expect": 90,
+   "note": "about 90 years as the West's game"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two cards each turn: losing card, then winning card (Wikipedia; Las Vegas Sun)"
+  },
+  {
+   "expr": "1/1",
+   "expect": 1,
+   "note": "winning card pays even money, 1 to 1 (Wikipedia)"
+  },
+  {
+   "expr": "1/2",
+   "expect": 0.5,
+   "note": "on a doublet the bank wins half the stakes on that card (Wikipedia)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "calling the turn uses the last three cards (Wikipedia)"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "a correct call pays 4 to 1 (Wikipedia; Las Vegas Sun; Sharlot Hall Museum)"
+  },
+  {
+   "expr": "3*2*1",
+   "expect": 6,
+   "note": "three different cards can come out in 6 orders"
+  },
+  {
+   "expr": "3*2*1-1",
+   "expect": 5,
+   "note": "fair price 5 to 1 (Wikipedia: odds of 5 to 1)"
+  },
+  {
+   "expr": "round(100*(4*1/6-5/6),2)",
+   "expect": -16.67,
+   "note": "player's expected result calling the turn at 4 to 1: lose 1/6 of the bet (not shown on screen)"
+  },
+  {
+   "expr": "1985",
+   "expect": 1985,
+   "note": "Reno faro table until 1985 (Las Vegas Sun, Jim Edwards; Wikipedia; Sharlot Hall Museum)"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-20T18:30:00+05:30",
+  "instagram_caption": "In the Wild West, the hottest card game in the saloon was not poker. It was faro.\n\nFrom 1825 to 1915 almost every gambling hall in the West dealt it, and even Wyatt Earp ran a faro game in Tombstone. Each turn the dealer drew two cards: the first lost, the second won at even money, and when both matched the house took half. Dealt honestly the house edge was thin, so crooked dealers used rigged boxes, and Nevada's last table, in Reno, lasted only until about 1985.\n\nEducation only. Not gambling advice. 18+\n\nHad you ever heard of faro before today?\n\n#theriggedgame #faro #oldwest #casinohistory #cardgames",
+  "youtube_title": "Faro: The Old West Card Game That Beat Poker, Then Vanished",
+  "youtube_description": "Faro was the most popular card game of the Old West, dealt in almost every gambling hall from 1825 to 1915, even by Wyatt Earp in Tombstone. Each turn the first card lost and the second won at even money; a pair let the house take half, and calling the last three cards paid 4 to 1 when fair odds are 5 to 1. Honest faro gave the house a thin edge, so crooked dealers used rigged boxes, and Nevada's last table, in Reno, lasted until about 1985.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Faro (card game)\"\n• Las Vegas Sun and UNLV Libraries Special Collections, \"Once king of gambling halls, faro now a ghost\"\n• Sharlot Hall Museum, Jan MacKell, \"Faro: the most popular card game in the Old West\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Faro #Shorts"
+ }
+}

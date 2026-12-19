@@ -1,0 +1,935 @@
+{
+ "id": "063_faro_old_west_story",
+ "episode": "64",
+ "series": "Casino History",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "faro",
+  "poker",
+  "house",
+  "edge",
+  "half",
+  "rigged",
+  "box",
+  "fair",
+  "honest",
+  "split",
+  "loses",
+  "wins",
+  "underpaid"
+ ],
+ "phrases": [
+  {
+   "say": "In the Wild West, the hottest game in the saloon was not poker. It was faro.",
+   "cap": "In the Wild West,|the hottest game|in the saloon|was not poker.|It was faro.",
+   "pause": 0.45
+  },
+  {
+   "say": "From eighteen twenty five to nineteen fifteen, almost every gambling hall in the West dealt it.",
+   "cap": "From 1825 to 1915,|almost every|gambling hall|in the West dealt it.",
+   "pause": 0.45
+  },
+  {
+   "say": "Even Wyatt Earp dealt faro for a short time at the Oriental Saloon in Tombstone.",
+   "cap": "Even Wyatt Earp|dealt faro for a short time|at the Oriental Saloon|in Tombstone.",
+   "pause": 0.45
+  },
+  {
+   "say": "The rules were simple. Each turn, the dealer slides two cards out of a box.",
+   "cap": "The rules were simple.|Each turn, the dealer|slides two cards|out of a box.",
+   "pause": 0.45
+  },
+  {
+   "say": "The first card loses for the players, and the second card wins at even money.",
+   "cap": "The first card loses|for the players,|and the second card|wins at even money.",
+   "pause": 0.45
+  },
+  {
+   "say": "But when both cards match, like two sevens, the house takes half of every bet on seven.",
+   "cap": "But when both cards match,|like two sevens,|the house takes half|of every bet on seven.",
+   "pause": 0.45
+  },
+  {
+   "say": "Call the order of the last three cards, and a right guess pays four to one.",
+   "cap": "Call the order|of the last three cards,|and a right guess|pays 4 to 1.",
+   "pause": 0.45
+  },
+  {
+   "say": "But three cards can fall in six orders, so a fair price is five to one.",
+   "cap": "But three cards|can fall in six orders,|so a fair price|is 5 to 1.",
+   "pause": 0.45
+  },
+  {
+   "say": "Dealt honestly, faro gave the house one of the thinnest edges in the room.",
+   "cap": "Dealt honestly,|faro gave the house|one of the thinnest edges|in the room.",
+   "pause": 0.45
+  },
+  {
+   "say": "So crooked dealers used rigged boxes that let them peek at or hide the next card.",
+   "cap": "So crooked dealers|used rigged boxes|that let them peek at|or hide the next card.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then poker took over, and Nevada's last faro table closed around nineteen eighty five.",
+   "cap": "Then poker took over,|and Nevada's last|faro table closed|around 1985.",
+   "pause": 0.45
+  },
+  {
+   "say": "Honest faro barely paid the house, so the house simply stopped dealing it.",
+   "cap": "Honest faro|barely paid the house,|so the house|simply stopped dealing it.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "FARO",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "THE OLD WEST",
+     "y": 520,
+     "at": -1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "town",
+   "els": [
+    {
+     "type": "bg",
+     "look": "sunset"
+    },
+    {
+     "type": "town",
+     "at": 1
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "label",
+     "text": "THE OLD WEST, 1825 TO 1915",
+     "y": 300,
+     "at": 1,
+     "size": 44,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -2,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 1,
+      "d": 0.2
+     },
+     "text": "WYATT EARP",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 4,
+      "d": 0.0
+     },
+     "text": "FARO DEALER",
+     "font": "Inter-Black",
+     "size": 92,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "TOMBSTONE",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "card_rows",
+     "at": 3,
+     "rows": [
+      {
+       "y": 600,
+       "cards": [
+        {
+         "r": "7",
+         "s": "s"
+        }
+       ],
+       "x0": 500,
+       "label": "1ST CARD"
+      },
+      {
+       "y": 960,
+       "cards": [
+        {
+         "r": "K",
+         "s": "h"
+        }
+       ],
+       "x0": 500,
+       "label": "2ND CARD"
+      }
+     ],
+     "c0_0_at": {
+      "b": 4,
+      "w": 2,
+      "d": 0.0
+     },
+     "c1_0_at": {
+      "b": 4,
+      "w": 9,
+      "d": 0.0
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 165,
+     "y": 805,
+     "s": 0.7,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "PAYS 1 TO 1",
+     "y": 1180,
+     "at": {
+      "b": 4,
+      "w": 11
+     },
+     "size": 42,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 690
+    },
+    {
+     "type": "label",
+     "text": "HOW FARO WORKS",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "card_rows",
+     "at": 5,
+     "rows": [
+      {
+       "y": 600,
+       "cards": [
+        {
+         "r": "7",
+         "s": "s"
+        }
+       ],
+       "x0": 500,
+       "label": "1ST CARD"
+      },
+      {
+       "y": 960,
+       "cards": [
+        {
+         "r": "7",
+         "s": "h"
+        }
+       ],
+       "x0": 500,
+       "label": "2ND CARD"
+      }
+     ],
+     "c0_0_at": {
+      "b": 5,
+      "w": 4,
+      "d": 0.0
+     },
+     "c1_0_at": {
+      "b": 5,
+      "w": 7,
+      "d": 0.0
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 165,
+     "y": 805,
+     "s": 0.7,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "stamp",
+     "text": "HALF",
+     "x": 640,
+     "y": 800,
+     "size": 110,
+     "rot": -10,
+     "at": {
+      "b": 5,
+      "w": 12
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE SPLIT",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "LAST 3 CARDS",
+     "font": "Inter-Black",
+     "size": 86,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "PAYS 4 TO 1",
+     "font": "Inter-Black",
+     "size": 92,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "CALLING THE TURN",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 7,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "6 ORDERS",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "FAIR: 5 TO 1",
+     "font": "Inter-Black",
+     "size": 92,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "UNDERPAID",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 7,
+      "w": 14,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "label",
+     "text": "COUNT THE ORDERS",
+     "y": 300,
+     "at": 7,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 1,
+      "d": 0.2
+     },
+     "text": "HONEST FARO",
+     "font": "Inter-Black",
+     "size": 92,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "THIN EDGE",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE PROBLEM",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 9,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "RIGGED BOX",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "PEEK OR HIDE",
+     "font": "Inter-Black",
+     "size": 92,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "GAFFED",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 9,
+      "w": 15
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE FIX",
+     "y": 300,
+     "at": 9,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 10,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "NEVADA",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "1985",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "CLOSED",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 10,
+      "w": 9
+     }
+    },
+    {
+     "type": "label",
+     "text": "LAST TABLE",
+     "y": 300,
+     "at": 10,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 11,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 11,
+     "text": "FAIR",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 11,
+      "w": 3
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 11,
+      "w": 10
+     },
+     "text": "GONE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 11,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "CASINO HISTORY",
+  "big": "FARO",
+  "sub": "THE OLD WEST'S LOST GAME"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Faro (card game)\" (citing Parlett, Oxford Dictionary of Card Games, 1996; Johnson, The Magician and the Cardsharp, 2005; Breakenridge, Helldorado): played in almost every gambling hall in the Old West from 1825 to 1915; over 150 places in Washington, D.C. during the Civil War; banker's losing card and player's winning card paid even money; a doublet wins the bank half the stakes on that card; calling the turn pays 4 to 1 at odds of 5 to 1; in a fair game the house's edge was low, so gaffed dealing boxes were sold; Wyatt Earp dealt faro for a short time out of the Oriental Saloon in Tombstone; overtaken by poker in the early 20th century; played at a few Las Vegas and Reno casinos through 1985",
+   "url": "https://en.wikipedia.org/wiki/Faro_(card_game)",
+   "fetched": "2026-12-20"
+  },
+  {
+   "name": "Las Vegas Sun with UNLV Libraries Special Collections, \"Once king of gambling halls, faro now a ghost\" (2012): 'The first card dealt was the losing card. The second was the winning card'; correct order of the last cards paid 4 to 1; 'a razor-thin edge'; Jim Edwards, retired Nevada Gaming Control Board: the Ramada in Reno had a faro table until 1985",
+   "url": "https://www.lasvegassun.com/news/2012/nov/19/once-king-gambling-halls-faro-now-ghost/",
+   "fetched": "2026-12-20"
+  },
+  {
+   "name": "Sharlot Hall Museum, Jan MacKell, \"Faro: the most popular card game in the Old West\" (Days Past, 2012): 'Faro was once much more popular than poker'; no saloon in the West without it between 1825 and 1915; easy to cheat, rigged dealing boxes; Wyatt Earp and Doc Holliday dealt faro in Tombstone; Reno was the last holdout until about 1985",
+   "url": "https://archives.sharlothallmuseum.org/articles/days-past-articles/1/faro-the-most-popular-card-game-in-the-old-west",
+   "fetched": "2026-12-20"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-20T18:30:00+05:30",
+  "instagram_caption": "In the Wild West, the hottest card game in the saloon was not poker. It was faro.\n\nFrom 1825 to 1915 almost every gambling hall in the West dealt it, and even Wyatt Earp ran a faro game in Tombstone. Each turn the dealer drew two cards: the first lost, the second won at even money, and when both matched the house took half. Dealt honestly the house edge was thin, so crooked dealers used rigged boxes, and Nevada's last table, in Reno, lasted only until about 1985.\n\nEducation only. Not gambling advice. 18+\n\nHad you ever heard of faro before today?\n\n#theriggedgame #faro #oldwest #casinohistory #cardgames",
+  "youtube_title": "Faro: The Old West Card Game That Beat Poker, Then Vanished",
+  "youtube_description": "Faro was the most popular card game of the Old West, dealt in almost every gambling hall from 1825 to 1915, even by Wyatt Earp in Tombstone. Each turn the first card lost and the second won at even money; a pair let the house take half, and calling the last three cards paid 4 to 1 when fair odds are 5 to 1. Honest faro gave the house a thin edge, so crooked dealers used rigged boxes, and Nevada's last table, in Reno, lasted until about 1985.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Faro (card game)\"\n• Las Vegas Sun and UNLV Libraries Special Collections, \"Once king of gambling halls, faro now a ghost\"\n• Sharlot Hall Museum, Jan MacKell, \"Faro: the most popular card game in the Old West\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Faro #Shorts"
+ },
+ "math": [
+  {
+   "expr": "1825",
+   "expect": 1825,
+   "note": "start of the Old West faro era (Parlett via Wikipedia; Sharlot Hall Museum)"
+  },
+  {
+   "expr": "1915",
+   "expect": 1915,
+   "note": "end of the Old West faro era (Parlett via Wikipedia; Sharlot Hall Museum)"
+  },
+  {
+   "expr": "1915-1825",
+   "expect": 90,
+   "note": "about 90 years as the West's game"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two cards each turn: losing card, then winning card (Wikipedia; Las Vegas Sun)"
+  },
+  {
+   "expr": "1/1",
+   "expect": 1,
+   "note": "winning card pays even money, 1 to 1 (Wikipedia)"
+  },
+  {
+   "expr": "1/2",
+   "expect": 0.5,
+   "note": "on a doublet the bank wins half the stakes on that card (Wikipedia)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "calling the turn uses the last three cards (Wikipedia)"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "a correct call pays 4 to 1 (Wikipedia; Las Vegas Sun; Sharlot Hall Museum)"
+  },
+  {
+   "expr": "3*2*1",
+   "expect": 6,
+   "note": "three different cards can come out in 6 orders"
+  },
+  {
+   "expr": "3*2*1-1",
+   "expect": 5,
+   "note": "fair price 5 to 1 (Wikipedia: odds of 5 to 1)"
+  },
+  {
+   "expr": "round(100*(4*1/6-5/6),2)",
+   "expect": -16.67,
+   "note": "player's expected result calling the turn at 4 to 1: lose 1/6 of the bet (not shown on screen)"
+  },
+  {
+   "expr": "1985",
+   "expect": 1985,
+   "note": "Reno faro table until 1985 (Las Vegas Sun, Jim Edwards; Wikipedia; Sharlot Hall Museum)"
+  }
+ ]
+}

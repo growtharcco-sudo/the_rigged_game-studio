@@ -28,6 +28,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 059_gamblers_invented_probability] How gamblers invented probability: Pacioli 1494, Gombaud 1654, the Pascal and Fermat letters (APS News).
 - [used 061_playing_card_secrets] 3 secrets in a deck: the joker (euchre, best bower 1863), the taxed ace of spades (1711, 1765), Richard Harding hanged 1805.
 - [used 062_craps_history_story] How craps got its name (crabs in Hazard) and John H. Winn's don't pass (1907), the barred 12.
+- [used 063_faro_old_west_story] Faro: the Old West's top game (1825 to 1915, Wyatt Earp dealt it), the split takes half, calling the turn pays 4 to 1 at 5 to 1 odds, thin edge so rigged boxes, last Nevada table in Reno about 1985.
 
 ## How To Play series (Ace teaches the rules simply, then the catch that gives the casino its edge. Never tips to win.)
 - [used 003_how_to_play_blackjack] How to play blackjack: values, hit, stand, bust, dealer draws to 17. Catch: you go first.
