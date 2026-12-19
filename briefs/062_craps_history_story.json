@@ -1,0 +1,313 @@
+{
+ "id": "062_craps_history_story",
+ "episode": "63",
+ "series": "Gambling History",
+ "keywords": [
+  "craps",
+  "crabs",
+  "Hazard",
+  "pass",
+  "shooter",
+  "twelve",
+  "barred",
+  "house",
+  "edge",
+  "Winn",
+  "Marigny"
+ ],
+ "beats": [
+  {
+   "say": "In nineteen oh seven, a dice maker in Philadelphia changed the game of craps for good.",
+   "cap": "In 1907,|a dice maker|in Philadelphia|changed the|game of craps|for good.",
+   "show": {
+    "kind": "title",
+    "big": "1907",
+    "tag": "PHILADELPHIA"
+   }
+  },
+  {
+   "say": "But the story starts with an older European dice game called Hazard.",
+   "cap": "But the story starts|with an older|European dice game|called Hazard.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE OLD GAME",
+    "pose": "present",
+    "items": [
+     {
+      "text": "DICE",
+      "size": 130,
+      "word": 8
+     },
+     {
+      "text": "HAZARD",
+      "size": 120,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In aristocratic London, rolling a two or a three in Hazard was called crabs.",
+   "cap": "In aristocratic London,|rolling a 2 or|a 3 in Hazard|was called crabs.",
+   "show": {
+    "kind": "cards",
+    "items": [
+     {
+      "text": "ROLL 2",
+      "icon": "dice",
+      "word": 5
+     },
+     {
+      "text": "ROLL 3",
+      "icon": "dice",
+      "word": 8
+     },
+     {
+      "text": "= CRABS",
+      "icon": "chip",
+      "word": 13
+     }
+    ]
+   }
+  },
+  {
+   "say": "Over time, crabs turned into creps, and then into the name we know, craps.",
+   "cap": "Over time, crabs|turned into creps,|and then into|the name we know,|craps.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE NAME",
+    "pose": "point",
+    "items": [
+     {
+      "text": "CRABS",
+      "size": 130,
+      "word": 2
+     },
+     {
+      "text": "CRAPS",
+      "size": 130,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Some accounts say Bernard de Marigny brought the game to New Orleans around eighteen oh five.",
+   "cap": "Some accounts say|Bernard de Marigny|brought the game|to New Orleans|around 1805.",
+   "show": {
+    "kind": "town",
+    "place": "NEW ORLEANS, 1805"
+   }
+  },
+  {
+   "say": "Then came that dice maker, John H. Winn, and a new space on the table.",
+   "cap": "Then came that|dice maker,|John H. Winn,|and a new space|on the table.",
+   "show": {
+    "kind": "teach_card",
+    "header": "1907",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "JOHN H. WINN",
+      "size": 83,
+      "word": 5
+     },
+     {
+      "text": "NEW BET",
+      "size": 120,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "He added don't pass, a bet that the shooter would lose instead of win.",
+   "cap": "He added don't pass,|a bet that the|shooter would lose|instead of win.",
+   "show": {
+    "kind": "teach_card",
+    "header": "BET AGAINST",
+    "pose": "point",
+    "items": [
+     {
+      "text": "DON'T PASS",
+      "size": 100,
+      "word": 3
+     },
+     {
+      "text": "SHOOTER LOSES",
+      "size": 76,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Virtually every modern casino still uses his idea, but the house needed an edge.",
+   "cap": "Virtually every|modern casino|still uses his idea,|but the house|needed an edge.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE PROBLEM",
+    "pose": "present",
+    "items": [
+     {
+      "text": "EVERY CASINO",
+      "size": 83,
+      "word": 3
+     },
+     {
+      "text": "NEED AN EDGE",
+      "size": 83,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "On the first roll, a twelve now ties for don't pass, while pass bets still lose.",
+   "cap": "On the first roll,|a 12 now ties|for don't pass,|while pass bets|still lose.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE FIX",
+    "pose": "point",
+    "items": [
+     {
+      "text": "ROLL 12",
+      "size": 120,
+      "word": 5
+     },
+     {
+      "text": "DON'T PASS TIES",
+      "size": 66,
+      "word": 7,
+      "card": "gold"
+     }
+    ],
+    "stamp": "BARRED",
+    "stamp_at": {
+     "beat": 0,
+     "word": 14
+    }
+   }
+  },
+  {
+   "say": "That barred twelve leaves the house about one point three six percent on don't pass.",
+   "cap": "That barred 12|leaves the house|about 1.36%|on don't pass.",
+   "show": {
+    "kind": "counter",
+    "value": 1.36,
+    "decimals": 2,
+    "prefix": "",
+    "suffix": "%",
+    "unit": "HOUSE EDGE, DON'T PASS",
+    "count_at": {
+     "beat": 0,
+     "word": 7
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "Bet with the shooter on pass, and the house keeps about one point four one percent.",
+   "cap": "Bet with the|shooter on pass,|and the house keeps|about 1.41%.",
+   "show": {
+    "kind": "counter",
+    "value": 1.41,
+    "decimals": 2,
+    "prefix": "",
+    "suffix": "%",
+    "unit": "HOUSE EDGE, PASS",
+    "count_at": {
+     "beat": 0,
+     "word": 11
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "Two sides of the table, and the house is quietly sitting on both of them.",
+   "cap": "Two sides of the table,|and the house is|quietly sitting|on both of them.",
+   "show": {
+    "kind": "ending",
+    "wrong": "SIDES",
+    "right": "HOUSE",
+    "strike_at": {
+     "beat": 0,
+     "word": 4
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 12
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "CRAPS HISTORY",
+  "big": "CRABS",
+  "sub": "HOW CRAPS GOT ITS NAME"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Craps\": developed in the United States from a simplification of Hazard; in aristocratic London crabs was the epithet for 2 and 3; crabs corrupted to creps and then craps; some accounts say Bernard de Marigny brought Hazard to New Orleans in approximately 1805; in approximately 1907 dicemaker John H. Winn of Philadelphia introduced Don't Pass, used by virtually all modern casinos; Bar-12 push establishes a house edge for Don't Pass (1.36%); Pass house edge 1.41%",
+   "url": "https://en.wikipedia.org/wiki/Craps",
+   "fetched": "2026-12-20"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1907",
+   "expect": 1907,
+   "note": "John H. Winn introduces Don't Pass, approximately 1907 (Wikipedia, Craps)"
+  },
+  {
+   "expr": "1805",
+   "expect": 1805,
+   "note": "Marigny brings Hazard to New Orleans, approximately 1805 (Wikipedia, Craps)"
+  },
+  {
+   "expr": "1+1",
+   "expect": 2,
+   "note": "crabs = a total of 2 (Wikipedia, Craps)"
+  },
+  {
+   "expr": "1+2",
+   "expect": 3,
+   "note": "or a total of 3 (Wikipedia, Craps)"
+  },
+  {
+   "expr": "12",
+   "expect": 12,
+   "note": "bar 12 on the come out roll (Wikipedia, Craps)"
+  },
+  {
+   "expr": "8/36 + sum(c/36*c/(c+6) for c in (3,4,5,5,4,3))",
+   "expect": 0.49292929292929294,
+   "tol": 1e-05,
+   "note": "pass wins 244/495: 7 or 11 (8/36) on the come out, or the point before a 7"
+  },
+  {
+   "expr": "round(100*(1 - 2*244/495), 2)",
+   "expect": 1.41,
+   "note": "pass line house edge 7/495 = 1.41% (Wikipedia, Craps)"
+  },
+  {
+   "expr": "round(100*(244/495 - (1 - 244/495 - 1/36)), 2)",
+   "expect": 1.36,
+   "note": "don't pass with the 12 barred (1/36 push): loses 244/495, wins the rest; edge 1.36% (Wikipedia, Craps)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-21T23:30:00+05:30",
+  "instagram_caption": "In 1907 a dice maker in Philadelphia changed craps for good.\n\nCraps grew out of Hazard, where a roll of 2 or 3 was called crabs, and the word slowly became craps. John H. Winn added the don't pass bet, so players could bet against the shooter. To keep an edge there too, a 12 on the first roll is barred: it ties for don't pass, leaving the house about 1.36%, versus 1.41% on pass.\n\nEducation only. Not gambling advice. 18+\n\nDid you know craps was named after crabs?\n\n#theriggedgame #craps #gamblinghistory #dicegames #houseedge",
+  "youtube_title": "How Craps Got Its Name, And Its House Edge",
+  "youtube_description": "Craps grew out of the old dice game Hazard, where a 2 or a 3 was called crabs. Around 1907 dicemaker John H. Winn added the don't pass bet, and casinos barred the 12 on the come out roll so the house keeps about 1.36% on don't pass and 1.41% on pass.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Craps\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Craps #Shorts"
+ }
+}

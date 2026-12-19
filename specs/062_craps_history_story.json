@@ -1,0 +1,806 @@
+{
+ "id": "062_craps_history_story",
+ "episode": "63",
+ "series": "Gambling History",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "craps",
+  "crabs",
+  "Hazard",
+  "pass",
+  "shooter",
+  "twelve",
+  "barred",
+  "house",
+  "edge",
+  "Winn",
+  "Marigny"
+ ],
+ "phrases": [
+  {
+   "say": "In nineteen oh seven, a dice maker in Philadelphia changed the game of craps for good.",
+   "cap": "In 1907,|a dice maker|in Philadelphia|changed the|game of craps|for good.",
+   "pause": 0.45
+  },
+  {
+   "say": "But the story starts with an older European dice game called Hazard.",
+   "cap": "But the story starts|with an older|European dice game|called Hazard.",
+   "pause": 0.45
+  },
+  {
+   "say": "In aristocratic London, rolling a two or a three in Hazard was called crabs.",
+   "cap": "In aristocratic London,|rolling a 2 or|a 3 in Hazard|was called crabs.",
+   "pause": 0.45
+  },
+  {
+   "say": "Over time, crabs turned into creps, and then into the name we know, craps.",
+   "cap": "Over time, crabs|turned into creps,|and then into|the name we know,|craps.",
+   "pause": 0.45
+  },
+  {
+   "say": "Some accounts say Bernard de Marigny brought the game to New Orleans around eighteen oh five.",
+   "cap": "Some accounts say|Bernard de Marigny|brought the game|to New Orleans|around 1805.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then came that dice maker, John H. Winn, and a new space on the table.",
+   "cap": "Then came that|dice maker,|John H. Winn,|and a new space|on the table.",
+   "pause": 0.45
+  },
+  {
+   "say": "He added don't pass, a bet that the shooter would lose instead of win.",
+   "cap": "He added don't pass,|a bet that the|shooter would lose|instead of win.",
+   "pause": 0.45
+  },
+  {
+   "say": "Virtually every modern casino still uses his idea, but the house needed an edge.",
+   "cap": "Virtually every|modern casino|still uses his idea,|but the house|needed an edge.",
+   "pause": 0.45
+  },
+  {
+   "say": "On the first roll, a twelve now ties for don't pass, while pass bets still lose.",
+   "cap": "On the first roll,|a 12 now ties|for don't pass,|while pass bets|still lose.",
+   "pause": 0.45
+  },
+  {
+   "say": "That barred twelve leaves the house about one point three six percent on don't pass.",
+   "cap": "That barred 12|leaves the house|about 1.36%|on don't pass.",
+   "pause": 0.45
+  },
+  {
+   "say": "Bet with the shooter on pass, and the house keeps about one point four one percent.",
+   "cap": "Bet with the|shooter on pass,|and the house keeps|about 1.41%.",
+   "pause": 0.45
+  },
+  {
+   "say": "Two sides of the table, and the house is quietly sitting on both of them.",
+   "cap": "Two sides of the table,|and the house is|quietly sitting|on both of them.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "1907",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "PHILADELPHIA",
+     "y": 520,
+     "at": -1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 8,
+      "d": 0.2
+     },
+     "text": "DICE",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "HAZARD",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE OLD GAME",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "study"
+    },
+    {
+     "type": "cards",
+     "at": 2,
+     "items": [
+      {
+       "text": "ROLL 2",
+       "icon": "dice",
+       "at": {
+        "b": 2,
+        "w": 5,
+        "d": 0.0
+       }
+      },
+      {
+       "text": "ROLL 3",
+       "icon": "dice",
+       "at": {
+        "b": 2,
+        "w": 8,
+        "d": 0.0
+       }
+      },
+      {
+       "text": "= CRABS",
+       "icon": "chip",
+       "at": {
+        "b": 2,
+        "w": 13,
+        "d": 0.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "CRABS",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "CRAPS",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE NAME",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "town",
+   "els": [
+    {
+     "type": "bg",
+     "look": "sunset"
+    },
+    {
+     "type": "town",
+     "at": 4
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "label",
+     "text": "NEW ORLEANS, 1805",
+     "y": 300,
+     "at": 4,
+     "size": 44,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -2,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "JOHN H. WINN",
+     "font": "Inter-Black",
+     "size": 83,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "NEW BET",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "1907",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "DON'T PASS",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "SHOOTER LOSES",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "BET AGAINST",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 7,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "EVERY CASINO",
+     "font": "Inter-Black",
+     "size": 83,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "NEED AN EDGE",
+     "font": "Inter-Black",
+     "size": 83,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE PROBLEM",
+     "y": 300,
+     "at": 7,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "ROLL 12",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 7,
+      "d": 0.0
+     },
+     "text": "DON'T PASS TIES",
+     "font": "Inter-Black",
+     "size": 66,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "BARRED",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 8,
+      "w": 14
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE FIX",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 9,
+     "value": 1.36,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 2,
+     "count_at": {
+      "b": 9,
+      "w": 7
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "HOUSE EDGE, DON'T PASS"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 10,
+     "value": 1.41,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 2,
+     "count_at": {
+      "b": 10,
+      "w": 11
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "HOUSE EDGE, PASS"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 11,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 11,
+     "text": "SIDES",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 11,
+      "w": 4
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 11,
+      "w": 12
+     },
+     "text": "HOUSE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 11,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "CRAPS HISTORY",
+  "big": "CRABS",
+  "sub": "HOW CRAPS GOT ITS NAME"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Craps\": developed in the United States from a simplification of Hazard; in aristocratic London crabs was the epithet for 2 and 3; crabs corrupted to creps and then craps; some accounts say Bernard de Marigny brought Hazard to New Orleans in approximately 1805; in approximately 1907 dicemaker John H. Winn of Philadelphia introduced Don't Pass, used by virtually all modern casinos; Bar-12 push establishes a house edge for Don't Pass (1.36%); Pass house edge 1.41%",
+   "url": "https://en.wikipedia.org/wiki/Craps",
+   "fetched": "2026-12-20"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-21T23:30:00+05:30",
+  "instagram_caption": "In 1907 a dice maker in Philadelphia changed craps for good.\n\nCraps grew out of Hazard, where a roll of 2 or 3 was called crabs, and the word slowly became craps. John H. Winn added the don't pass bet, so players could bet against the shooter. To keep an edge there too, a 12 on the first roll is barred: it ties for don't pass, leaving the house about 1.36%, versus 1.41% on pass.\n\nEducation only. Not gambling advice. 18+\n\nDid you know craps was named after crabs?\n\n#theriggedgame #craps #gamblinghistory #dicegames #houseedge",
+  "youtube_title": "How Craps Got Its Name, And Its House Edge",
+  "youtube_description": "Craps grew out of the old dice game Hazard, where a 2 or a 3 was called crabs. Around 1907 dicemaker John H. Winn added the don't pass bet, and casinos barred the 12 on the come out roll so the house keeps about 1.36% on don't pass and 1.41% on pass.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Craps\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Craps #Shorts"
+ },
+ "math": [
+  {
+   "expr": "1907",
+   "expect": 1907,
+   "note": "John H. Winn introduces Don't Pass, approximately 1907 (Wikipedia, Craps)"
+  },
+  {
+   "expr": "1805",
+   "expect": 1805,
+   "note": "Marigny brings Hazard to New Orleans, approximately 1805 (Wikipedia, Craps)"
+  },
+  {
+   "expr": "1+1",
+   "expect": 2,
+   "note": "crabs = a total of 2 (Wikipedia, Craps)"
+  },
+  {
+   "expr": "1+2",
+   "expect": 3,
+   "note": "or a total of 3 (Wikipedia, Craps)"
+  },
+  {
+   "expr": "12",
+   "expect": 12,
+   "note": "bar 12 on the come out roll (Wikipedia, Craps)"
+  },
+  {
+   "expr": "8/36 + sum(c/36*c/(c+6) for c in (3,4,5,5,4,3))",
+   "expect": 0.49292929292929294,
+   "tol": 1e-05,
+   "note": "pass wins 244/495: 7 or 11 (8/36) on the come out, or the point before a 7"
+  },
+  {
+   "expr": "round(100*(1 - 2*244/495), 2)",
+   "expect": 1.41,
+   "note": "pass line house edge 7/495 = 1.41% (Wikipedia, Craps)"
+  },
+  {
+   "expr": "round(100*(244/495 - (1 - 244/495 - 1/36)), 2)",
+   "expect": 1.36,
+   "note": "don't pass with the 12 barred (1/36 push): loses 244/495, wins the rest; edge 1.36% (Wikipedia, Craps)"
+  }
+ ]
+}
