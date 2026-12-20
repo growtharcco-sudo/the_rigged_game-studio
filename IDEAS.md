@@ -44,6 +44,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 046_how_to_play_red_dog] How to play Red Dog (in between): two cards up, the third must land between them. Catch: small spreads are underpaid (house edge 2.8% with six decks).
 - [used 052_how_to_play_dragon_tiger] How to play Dragon Tiger: one card each, higher wins even money. Catch: a tie takes half your bet on many tables (3.73% with 8 decks), Tie bet at 8 to 1 has a 32.77% edge.
 - [used 058_how_to_play_chuck_a_luck] How to play Chuck-a-luck (birdcage): pick 1 to 6, three dice pay 1, 2, 3 to 1. Catch: "3 out of 6" looks like 50% but the dice overlap (91/216 = 42%), house edge 7.87%.
+- [used 064_how_to_play_fan_tan] How to play Fan-Tan: beads under a bowl, counted off in fours, 1 to 4 left wins. Catch: fair 3 to 1, but Macau keeps 5% of wins (house edge 3.75%).
 
 ## Weird Poker series (one variant per Reel: weird name as the hook, rules made simple, end on the rake or house edge. Never tips to win.)
 - [used 023_weird_poker_badugi] Badugi: four cards, four suits, lowest wins.

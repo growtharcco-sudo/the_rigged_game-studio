@@ -1,0 +1,1022 @@
+{
+ "id": "064_how_to_play_fan_tan",
+ "episode": "65",
+ "series": "How To Play",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "beads",
+  "bowl",
+  "fan",
+  "tan",
+  "four",
+  "catch",
+  "cut",
+  "house",
+  "edge",
+  "fair",
+  "win",
+  "Macau",
+  "chip"
+ ],
+ "phrases": [
+  {
+   "say": "A pile of beads under a metal bowl, and you bet on what is left at the end.",
+   "cap": "A pile of beads|under a metal bowl,|and you bet on|what is left at the end.",
+   "pause": 0.45
+  },
+  {
+   "say": "This is fan tan, an old Chinese game, still played|in some Macau casinos.",
+   "cap": "This is fan-tan,|an old Chinese game,|still played|in some Macau casinos.",
+   "pause": 0.45
+  },
+  {
+   "say": "Fan means turning over a cup, and tan means spreading out the counters.",
+   "cap": "Fan means|turning over a cup,|and tan means|spreading out the counters.",
+   "pause": 0.45
+  },
+  {
+   "say": "Cantonese emigrants carried it to America and Canada after eighteen fifty.",
+   "cap": "Cantonese emigrants|carried it|to America and Canada|after 1850.",
+   "pause": 0.45
+  },
+  {
+   "say": "The banker grabs a double handful of beads and hides them under a bowl.",
+   "cap": "The banker grabs|a double handful of beads|and hides them under a bowl.",
+   "pause": 0.45
+  },
+  {
+   "say": "You put your chip on one of four numbers, from one to four.",
+   "cap": "You put your chip|on one of four numbers,|from 1 to 4.",
+   "pause": 0.45
+  },
+  {
+   "say": "The croupier lifts the bowl and pulls the beads away, four at a time.",
+   "cap": "The croupier lifts the bowl|and pulls the beads away,|four at a time.",
+   "pause": 0.45
+  },
+  {
+   "say": "The beads left at the very end, one, two, three or four, are the winning number.",
+   "cap": "The beads left at the very end,|1, 2, 3 or 4,|are the winning number.",
+   "pause": 0.45
+  },
+  {
+   "say": "One chance in four, so a winner pays three to one. That price is perfectly fair.",
+   "cap": "One chance in four,|so a winner pays 3 to 1.|That price is perfectly fair.",
+   "pause": 0.45
+  },
+  {
+   "say": "Here is the catch. In Macau, the house keeps five percent of every win.",
+   "cap": "Here is the catch.|In Macau, the house keeps|5% of every win.",
+   "pause": 0.45
+  },
+  {
+   "say": "So a winning hundred dollar bet pays two hundred eighty five, not three hundred.",
+   "cap": "So a winning $100 bet|pays $285,|not $300.",
+   "pause": 0.45
+  },
+  {
+   "say": "That cut leaves the house three point seven five percent of every bet.",
+   "cap": "That cut leaves the house|3.75%|of every bet.",
+   "pause": 0.45
+  },
+  {
+   "say": "The odds under the bowl are fair. The five percent cut is the real game.",
+   "cap": "The odds under the bowl are fair.|The 5% cut|is the real game.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "pose_now": true
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "FAN-TAN",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 0,
+      "w": 3,
+      "d": 0.0
+     },
+     "text": "BEADS + BOWL",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "HOW TO PLAY: FAN-TAN",
+     "y": 300,
+     "at": -1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "CHINESE GAME",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "STILL IN MACAU",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "FROM CHINA",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 0,
+      "d": 0.2
+     },
+     "text": "FAN: TURN THE CUP",
+     "font": "Inter-Black",
+     "size": 70,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 7,
+      "d": 0.0
+     },
+     "text": "TAN: SPREAD OUT",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE NAME",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "TO AMERICA",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 9,
+      "d": 0.0
+     },
+     "text": "AFTER 1850",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "IT TRAVELLED",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "BEADS",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "UNDER A BOWL",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE SETUP",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "CHIP DOWN",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "PICK 1 TO 4",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "PLACE YOUR BET",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "LIFT THE BOWL",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "4 AT A TIME",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "COUNT BY FOURS",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 7,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "LEFT AT THE END",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 14,
+      "d": 0.0
+     },
+     "text": "= THE WINNER",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WINNER",
+     "y": 300,
+     "at": 7,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "1 IN 4",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 7,
+      "d": 0.0
+     },
+     "text": "PAYS 3 TO 1",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "FAIR",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 8,
+      "w": 15
+     }
+    },
+    {
+     "type": "label",
+     "text": "SOUNDS FAIR?",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 9,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 9,
+      "d": 0.2
+     },
+     "text": "5% OF WINS",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 760,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "THE CUT",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 9,
+      "w": 13
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE CATCH",
+     "y": 300,
+     "at": 9,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 10,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "WINS $285",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "NOT $300",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "A $100 BET",
+     "y": 300,
+     "at": 10,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 11,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 11,
+     "value": 3.75,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 2,
+     "count_at": {
+      "b": 11,
+      "w": 5
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "HOUSE EDGE"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 12,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 12,
+     "text": "FAIR",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 12,
+      "w": 6
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 12,
+      "w": 8
+     },
+     "text": "5% CUT",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 12,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "5% CUT",
+  "sub": "FAN-TAN: THE BEADS UNDER THE BOWL"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Fan-Tan\" (citing Stewart Culin, \"The Gambling Games of the Chinese in America\", University of Pennsylvania, 1891; Encyclopaedia Britannica 1911; Wizard of Macau, \"Fan Tan in Macau\", 2009): a double handful of beads, coins or beans covered with a metal bowl; the croupier removes them four at a time with a bamboo stick; the final batch of 1, 2, 3 or 4 wins; fan bet 3:1 (2.85:1 after 5%); Macau commission uniformly 5% ($300 net adjusted to $285); fan house edge 3.75%; spread overseas after 1850 with Cantonese emigration; still played in some Macau casinos",
+   "url": "https://en.wikipedia.org/wiki/Fan-Tan",
+   "fetched": "2026-12-21"
+  },
+  {
+   "name": "Simon Fraser University Museum of Archaeology, Barkerville (British Columbia) Chinese gaming page: 'Fan' means to turn over a cup and 'Tan' to spread out; counters spread out into groups of four; the number left over wins; side bets paid 3 to 1",
+   "url": "https://sfu.ca/archaeology-old/museum/bville/gaming.htm",
+   "fetched": "2026-12-21"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-21T18:30:00+05:30",
+  "instagram_caption": "A pile of beads under a metal bowl, and you bet on what is left at the end.\n\nIn fan-tan the croupier pulls the beads away four at a time, and the 1, 2, 3 or 4 left over is the winning number. A winner pays 3 to 1, a fair price for a 1 in 4 chance, but in Macau the house keeps 5% of every win, so a winning $100 bet pays $285 and the house edge is 3.75%.\n\nEducation only. Not gambling advice. 18+\n\nHad you ever heard of fan-tan before today?\n\n#theriggedgame #fantan #howtoplay #houseedge #gamblinghistory",
+  "youtube_title": "How To Play Fan-Tan, The Game Of Beads Under A Bowl",
+  "youtube_description": "Fan-tan explained in under a minute: beads go under a bowl, the croupier pulls them away four at a time, and the 1, 2, 3 or 4 left over wins. A winning number pays 3 to 1, which is fair for a 1 in 4 chance, but Macau casinos keep 5% of every win, so a $100 winner gets $285 and the house edge is 3.75%.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Fan-Tan\"\n• Simon Fraser University Museum of Archaeology, \"Gaming\" (Barkerville)\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #FanTan #Shorts"
+ },
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four numbers, 1 to 4 (Wikipedia; SFU)"
+  },
+  {
+   "expr": "1850",
+   "expect": 1850,
+   "note": "fan-tan spread overseas after 1850 with Cantonese emigration (Wikipedia)"
+  },
+  {
+   "expr": "4-1",
+   "expect": 3,
+   "note": "fan bet on one number pays 3 to 1 (Wikipedia; SFU: 3-1 on the side)"
+  },
+  {
+   "expr": "1/4",
+   "expect": 0.25,
+   "note": "one chance in four"
+  },
+  {
+   "expr": "round(0.25*3-0.75,10)",
+   "expect": 0,
+   "note": "3 to 1 on a 1 in 4 bet is a fair price: expected value 0 before commission"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "Macau house commission uniformly 5% (Wikipedia citing Wizard of Macau)"
+  },
+  {
+   "expr": "100",
+   "expect": 100,
+   "note": "example $100 bet"
+  },
+  {
+   "expr": "100*3",
+   "expect": 300,
+   "note": "a winning $100 fan bet wins $300 before commission"
+  },
+  {
+   "expr": "round(100*3*(1-0.05))",
+   "expect": 285,
+   "note": "after 5%: $285 (Wikipedia worked example: $300 net adjusted to $285)"
+  },
+  {
+   "expr": "round(100*(0.75-0.25*3*0.95),2)",
+   "expect": 3.75,
+   "note": "house edge on the fan bet 3.75% (Wikipedia: -0.0375)"
+  }
+ ]
+}

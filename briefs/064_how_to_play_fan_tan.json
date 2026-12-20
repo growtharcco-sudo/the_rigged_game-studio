@@ -1,0 +1,378 @@
+{
+ "id": "064_how_to_play_fan_tan",
+ "episode": "65",
+ "series": "How To Play",
+ "keywords": [
+  "beads",
+  "bowl",
+  "fan",
+  "tan",
+  "four",
+  "catch",
+  "cut",
+  "house",
+  "edge",
+  "fair",
+  "win",
+  "Macau",
+  "chip"
+ ],
+ "beats": [
+  {
+   "say": "A pile of beads under a metal bowl, and you bet on what is left at the end.",
+   "cap": "A pile of beads|under a metal bowl,|and you bet on|what is left at the end.",
+   "show": {
+    "kind": "teach_card",
+    "header": "HOW TO PLAY: FAN-TAN",
+    "pose": "point",
+    "items": [
+     {
+      "text": "FAN-TAN",
+      "size": 110,
+      "delay": 0.0
+     },
+     {
+      "text": "BEADS + BOWL",
+      "size": 84,
+      "word": 3,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "This is fan tan, an old Chinese game, still played|in some Macau casinos.",
+   "cap": "This is fan-tan,|an old Chinese game,|still played|in some Macau casinos.",
+   "show": {
+    "kind": "teach_card",
+    "header": "FROM CHINA",
+    "pose": "present",
+    "items": [
+     {
+      "text": "CHINESE GAME",
+      "size": 84,
+      "word": 5
+     },
+     {
+      "text": "STILL IN MACAU",
+      "size": 80,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fan means turning over a cup, and tan means spreading out the counters.",
+   "cap": "Fan means|turning over a cup,|and tan means|spreading out the counters.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE NAME",
+    "pose": "point",
+    "items": [
+     {
+      "text": "FAN: TURN THE CUP",
+      "size": 70,
+      "word": 0
+     },
+     {
+      "text": "TAN: SPREAD OUT",
+      "size": 76,
+      "word": 7,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Cantonese emigrants carried it to America and Canada after eighteen fifty.",
+   "cap": "Cantonese emigrants|carried it|to America and Canada|after 1850.",
+   "show": {
+    "kind": "teach_card",
+    "header": "IT TRAVELLED",
+    "pose": "present",
+    "items": [
+     {
+      "text": "TO AMERICA",
+      "size": 90,
+      "word": 5
+     },
+     {
+      "text": "AFTER 1850",
+      "size": 100,
+      "word": 9,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The banker grabs a double handful of beads and hides them under a bowl.",
+   "cap": "The banker grabs|a double handful of beads|and hides them under a bowl.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE SETUP",
+    "pose": "present",
+    "items": [
+     {
+      "text": "BEADS",
+      "size": 110,
+      "word": 7
+     },
+     {
+      "text": "UNDER A BOWL",
+      "size": 90,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You put your chip on one of four numbers, from one to four.",
+   "cap": "You put your chip|on one of four numbers,|from 1 to 4.",
+   "show": {
+    "kind": "teach_card",
+    "header": "PLACE YOUR BET",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "CHIP DOWN",
+      "size": 100,
+      "word": 3
+     },
+     {
+      "text": "PICK 1 TO 4",
+      "size": 100,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The croupier lifts the bowl and pulls the beads away, four at a time.",
+   "cap": "The croupier lifts the bowl|and pulls the beads away,|four at a time.",
+   "show": {
+    "kind": "teach_card",
+    "header": "COUNT BY FOURS",
+    "pose": "point",
+    "items": [
+     {
+      "text": "LIFT THE BOWL",
+      "size": 90,
+      "word": 3
+     },
+     {
+      "text": "4 AT A TIME",
+      "size": 100,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The beads left at the very end, one, two, three or four, are the winning number.",
+   "cap": "The beads left at the very end,|1, 2, 3 or 4,|are the winning number.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WINNER",
+    "pose": "present",
+    "items": [
+     {
+      "text": "LEFT AT THE END",
+      "size": 80,
+      "word": 2
+     },
+     {
+      "text": "= THE WINNER",
+      "size": 96,
+      "word": 14,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "One chance in four, so a winner pays three to one. That price is perfectly fair.",
+   "cap": "One chance in four,|so a winner pays 3 to 1.|That price is perfectly fair.",
+   "show": {
+    "kind": "teach_card",
+    "header": "SOUNDS FAIR?",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "1 IN 4",
+      "size": 120,
+      "word": 3
+     },
+     {
+      "text": "PAYS 3 TO 1",
+      "size": 100,
+      "word": 7,
+      "card": "gold"
+     }
+    ],
+    "stamp": "FAIR",
+    "stamp_at": {
+     "beat": 0,
+     "word": 15
+    }
+   }
+  },
+  {
+   "say": "Here is the catch. In Macau, the house keeps five percent of every win.",
+   "cap": "Here is the catch.|In Macau, the house keeps|5% of every win.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE CATCH",
+    "pose": "point",
+    "items": [
+     {
+      "text": "5% OF WINS",
+      "size": 96,
+      "word": 9
+     }
+    ],
+    "stamp": "THE CUT",
+    "stamp_at": {
+     "beat": 0,
+     "word": 13
+    }
+   }
+  },
+  {
+   "say": "So a winning hundred dollar bet pays two hundred eighty five, not three hundred.",
+   "cap": "So a winning $100 bet|pays $285,|not $300.",
+   "show": {
+    "kind": "teach_card",
+    "header": "A $100 BET",
+    "pose": "present",
+    "items": [
+     {
+      "text": "WINS $285",
+      "size": 100,
+      "word": 7
+     },
+     {
+      "text": "NOT $300",
+      "size": 100,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "That cut leaves the house three point seven five percent of every bet.",
+   "cap": "That cut leaves the house|3.75%|of every bet.",
+   "show": {
+    "kind": "counter",
+    "value": 3.75,
+    "decimals": 2,
+    "suffix": "%",
+    "unit": "HOUSE EDGE",
+    "count_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "The odds under the bowl are fair. The five percent cut is the real game.",
+   "cap": "The odds under the bowl are fair.|The 5% cut|is the real game.",
+   "show": {
+    "kind": "ending",
+    "wrong": "FAIR",
+    "right": "5% CUT",
+    "strike_at": {
+     "beat": 0,
+     "word": 6
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "5% CUT",
+  "sub": "FAN-TAN: THE BEADS UNDER THE BOWL"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Fan-Tan\" (citing Stewart Culin, \"The Gambling Games of the Chinese in America\", University of Pennsylvania, 1891; Encyclopaedia Britannica 1911; Wizard of Macau, \"Fan Tan in Macau\", 2009): a double handful of beads, coins or beans covered with a metal bowl; the croupier removes them four at a time with a bamboo stick; the final batch of 1, 2, 3 or 4 wins; fan bet 3:1 (2.85:1 after 5%); Macau commission uniformly 5% ($300 net adjusted to $285); fan house edge 3.75%; spread overseas after 1850 with Cantonese emigration; still played in some Macau casinos",
+   "url": "https://en.wikipedia.org/wiki/Fan-Tan",
+   "fetched": "2026-12-21"
+  },
+  {
+   "name": "Simon Fraser University Museum of Archaeology, Barkerville (British Columbia) Chinese gaming page: 'Fan' means to turn over a cup and 'Tan' to spread out; counters spread out into groups of four; the number left over wins; side bets paid 3 to 1",
+   "url": "https://sfu.ca/archaeology-old/museum/bville/gaming.htm",
+   "fetched": "2026-12-21"
+  }
+ ],
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four numbers, 1 to 4 (Wikipedia; SFU)"
+  },
+  {
+   "expr": "1850",
+   "expect": 1850,
+   "note": "fan-tan spread overseas after 1850 with Cantonese emigration (Wikipedia)"
+  },
+  {
+   "expr": "4-1",
+   "expect": 3,
+   "note": "fan bet on one number pays 3 to 1 (Wikipedia; SFU: 3-1 on the side)"
+  },
+  {
+   "expr": "1/4",
+   "expect": 0.25,
+   "note": "one chance in four"
+  },
+  {
+   "expr": "round(0.25*3-0.75,10)",
+   "expect": 0,
+   "note": "3 to 1 on a 1 in 4 bet is a fair price: expected value 0 before commission"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "Macau house commission uniformly 5% (Wikipedia citing Wizard of Macau)"
+  },
+  {
+   "expr": "100",
+   "expect": 100,
+   "note": "example $100 bet"
+  },
+  {
+   "expr": "100*3",
+   "expect": 300,
+   "note": "a winning $100 fan bet wins $300 before commission"
+  },
+  {
+   "expr": "round(100*3*(1-0.05))",
+   "expect": 285,
+   "note": "after 5%: $285 (Wikipedia worked example: $300 net adjusted to $285)"
+  },
+  {
+   "expr": "round(100*(0.75-0.25*3*0.95),2)",
+   "expect": 3.75,
+   "note": "house edge on the fan bet 3.75% (Wikipedia: -0.0375)"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-21T18:30:00+05:30",
+  "instagram_caption": "A pile of beads under a metal bowl, and you bet on what is left at the end.\n\nIn fan-tan the croupier pulls the beads away four at a time, and the 1, 2, 3 or 4 left over is the winning number. A winner pays 3 to 1, a fair price for a 1 in 4 chance, but in Macau the house keeps 5% of every win, so a winning $100 bet pays $285 and the house edge is 3.75%.\n\nEducation only. Not gambling advice. 18+\n\nHad you ever heard of fan-tan before today?\n\n#theriggedgame #fantan #howtoplay #houseedge #gamblinghistory",
+  "youtube_title": "How To Play Fan-Tan, The Game Of Beads Under A Bowl",
+  "youtube_description": "Fan-tan explained in under a minute: beads go under a bowl, the croupier pulls them away four at a time, and the 1, 2, 3 or 4 left over wins. A winning number pays 3 to 1, which is fair for a 1 in 4 chance, but Macau casinos keep 5% of every win, so a $100 winner gets $285 and the house edge is 3.75%.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Fan-Tan\"\n• Simon Fraser University Museum of Archaeology, \"Gaming\" (Barkerville)\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #FanTan #Shorts"
+ }
+}
