@@ -1,0 +1,271 @@
+{
+ "id": "068_blackjack_name_myth",
+ "episode": "69",
+ "series": "Gambling History",
+ "keywords": [
+  "blackjack",
+  "bonus",
+  "myth",
+  "evidence",
+  "story",
+  "klondike",
+  "twenty",
+  "one",
+  "cervantes",
+  "depaulis",
+  "parlett",
+  "zincblende"
+ ],
+ "beats": [
+  {
+   "say": "Everyone says blackjack is named after a special bonus. Historians cannot find any proof it existed.",
+   "cap": "Everyone says blackjack|is named after|a special bonus.|Historians cannot find|any proof it existed.",
+   "show": {
+    "kind": "title",
+    "big": "MYTH?",
+    "tag": "HOW BLACKJACK GOT ITS NAME"
+   }
+  },
+  {
+   "say": "The game itself is old. Cervantes wrote about players cheating at twenty one around sixteen oh one.",
+   "cap": "The game itself is old.|Cervantes wrote about|players cheating at 21|around 1601.",
+   "show": {
+    "kind": "teach_card",
+    "header": "SPAIN, CERVANTES",
+    "pose": "present",
+    "items": [
+     {
+      "text": "TWENTY-ONE",
+      "size": 84,
+      "word": 11
+     },
+     {
+      "text": "ABOUT 1601",
+      "size": 100,
+      "word": 14,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The famous story says a casino paid ten to one for the ace of spades with a black jack.",
+   "cap": "The famous story says|a casino paid 10 to 1|for the ace of spades|with a black jack.",
+   "show": {
+    "kind": "teach_cards",
+    "header": "THE STORY",
+    "pose": "point",
+    "rows": [
+     {
+      "label": "THE BONUS HAND",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s",
+        "word": 12
+       },
+       {
+        "r": "J",
+        "s": "c",
+        "word": 17
+       }
+      ]
+     }
+    ],
+    "note": "PAYS 10 TO 1?",
+    "note_at": {
+     "beat": 0,
+     "word": 7
+    }
+   }
+  },
+  {
+   "say": "Card historian Thierry Depaulis went looking and found no historical evidence for that bonus at all.",
+   "cap": "Card historian|Thierry Depaulis went looking|and found no|historical evidence|for that bonus at all.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE CHECK",
+    "pose": "present",
+    "items": [
+     {
+      "text": "THE 10 TO 1 BONUS",
+      "size": 70,
+      "word": 13
+     },
+     {
+      "text": "NO EVIDENCE",
+      "size": 100,
+      "word": 10,
+      "card": "gold"
+     }
+    ],
+    "stamp": "MYTH",
+    "stamp_at": {
+     "beat": 0,
+     "word": 15
+    }
+   }
+  },
+  {
+   "say": "Games historian David Parlett agrees. The story is often repeated, but nobody has shown a document.",
+   "cap": "Games historian|David Parlett agrees.|The story is often repeated,|but nobody has|shown a document.",
+   "show": {
+    "kind": "teach_card",
+    "header": "DAVID PARLETT",
+    "pose": "point",
+    "items": [
+     {
+      "text": "OFTEN REPEATED",
+      "size": 76,
+      "word": 9
+     },
+     {
+      "text": "NO DOCUMENTS",
+      "size": 80,
+      "word": 15,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Depaulis points somewhere else: gold prospectors in the Klondike gold rush, from eighteen ninety six to ninety nine.",
+   "cap": "Depaulis points somewhere else:|gold prospectors|in the Klondike gold rush,|from 1896 to 1899.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE OTHER THEORY",
+    "pose": "present",
+    "items": [
+     {
+      "text": "KLONDIKE",
+      "size": 110,
+      "word": 8
+     },
+     {
+      "text": "1896 TO 1899",
+      "size": 90,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They probably named their best hand blackjack after a mineral called zincblende.",
+   "cap": "They probably named|their best hand blackjack|after a mineral|called zincblende.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE MINERAL",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "BEST HAND",
+      "size": 110,
+      "word": 4
+     },
+     {
+      "text": "ZINCBLENDE",
+      "size": 90,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And the name blackjack only turns up around eighteen ninety nine, long after the game began.",
+   "cap": "And the name blackjack|only turns up|around 1899,|long after the game began.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE NAME",
+    "pose": "point",
+    "items": [
+     {
+      "text": "BLACKJACK",
+      "size": 110,
+      "word": 3
+     },
+     {
+      "text": "ABOUT 1899",
+      "size": 100,
+      "word": 8,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "That famous ten to one bonus makes a great story, and a story is all it ever was.",
+   "cap": "That famous 10 to 1 bonus|makes a great story,|and a story|is all it ever was.",
+   "show": {
+    "kind": "ending",
+    "wrong": "BONUS",
+    "right": "STORY",
+    "strike_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 14
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "BLACKJACK'S NAME",
+  "big": "MYTH",
+  "sub": "THE BONUS THAT NEVER WAS"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Blackjack\" (History): first written reference in Cervantes, Rinconete y Cortadillo, written between 1601 and 1602, players cheating at veintiuno; the story of a ten-to-one payout for the ace of spades and a black jack; Thierry Depaulis could not find any historical evidence for it; Klondike Gold Rush prospectors (1896 to 1899) named the top hand blackjack, probably after the mineral zincblende; the name blackjack around 1899",
+   "url": "https://en.wikipedia.org/wiki/Blackjack",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "David Parlett, \"Blackjack\" (Historic Card Games): the bonus story for the spade ace and a black jack sounds plausible and is often repeated, though no one has yet offered any documentary evidence for it; Twenty-One first recorded in the 18th century as Vingt-Un",
+   "url": "https://parlettgames.uk/histocs/blackjack.html",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "math": [
+  {
+   "expr": "21",
+   "expect": 21,
+   "note": "twenty one, the game's old name"
+  },
+  {
+   "expr": "1601",
+   "expect": 1601,
+   "note": "Cervantes story written between 1601 and 1602 (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "the legendary ten to one bonus (Wikipedia)"
+  },
+  {
+   "expr": "1896",
+   "expect": 1896,
+   "note": "Klondike Gold Rush start (Wikipedia)"
+  },
+  {
+   "expr": "1899",
+   "expect": 1899,
+   "note": "Klondike Gold Rush end, and the name blackjack around 1899 (Wikipedia)"
+  },
+  {
+   "expr": "1899 - 1601",
+   "expect": 298,
+   "note": "the name came almost 300 years after the first written reference"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-23T23:30:00+05:30",
+  "instagram_caption": "Everyone says blackjack is named after a 10 to 1 bonus for the ace of spades and a black jack. Historians cannot find any proof.\n\nThe game was played as twenty one by about 1601, when Cervantes wrote about it. Card historian Thierry Depaulis found no evidence of the bonus, and David Parlett says nobody has shown a document. Depaulis points to Klondike gold prospectors instead, and the name only turns up around 1899.\n\nEducation only. Not gambling advice. 18+\n\nWhich casino legend do you want us to fact check next?\n\n#theriggedgame #blackjack #gamblinghistory #casinomyths #history",
+  "youtube_title": "The Blackjack Name Myth: The Bonus That Never Was",
+  "youtube_description": "The famous story says blackjack is named after a 10 to 1 bonus for the ace of spades with a black jack. Card historian Thierry Depaulis found no evidence for it, and David Parlett says no one has offered a document. The game is centuries older, and the name only appears around 1899, possibly from Klondike prospectors.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n\u2022 Wikipedia, \"Blackjack\"\n\u2022 David Parlett, \"Blackjack\", Historic Card Games\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Blackjack #Shorts"
+ }
+}

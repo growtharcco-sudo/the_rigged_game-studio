@@ -1,0 +1,738 @@
+{
+ "id": "068_blackjack_name_myth",
+ "episode": "69",
+ "series": "Gambling History",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "blackjack",
+  "bonus",
+  "myth",
+  "evidence",
+  "story",
+  "klondike",
+  "twenty",
+  "one",
+  "cervantes",
+  "depaulis",
+  "parlett",
+  "zincblende"
+ ],
+ "phrases": [
+  {
+   "say": "Everyone says blackjack is named after a special bonus. Historians cannot find any proof it existed.",
+   "cap": "Everyone says blackjack|is named after|a special bonus.|Historians cannot find|any proof it existed.",
+   "pause": 0.45
+  },
+  {
+   "say": "The game itself is old. Cervantes wrote about players cheating at twenty one around sixteen oh one.",
+   "cap": "The game itself is old.|Cervantes wrote about|players cheating at 21|around 1601.",
+   "pause": 0.45
+  },
+  {
+   "say": "The famous story says a casino paid ten to one for the ace of spades with a black jack.",
+   "cap": "The famous story says|a casino paid 10 to 1|for the ace of spades|with a black jack.",
+   "pause": 0.45
+  },
+  {
+   "say": "Card historian Thierry Depaulis went looking and found no historical evidence for that bonus at all.",
+   "cap": "Card historian|Thierry Depaulis went looking|and found no|historical evidence|for that bonus at all.",
+   "pause": 0.45
+  },
+  {
+   "say": "Games historian David Parlett agrees. The story is often repeated, but nobody has shown a document.",
+   "cap": "Games historian|David Parlett agrees.|The story is often repeated,|but nobody has|shown a document.",
+   "pause": 0.45
+  },
+  {
+   "say": "Depaulis points somewhere else: gold prospectors in the Klondike gold rush, from eighteen ninety six to ninety nine.",
+   "cap": "Depaulis points somewhere else:|gold prospectors|in the Klondike gold rush,|from 1896 to 1899.",
+   "pause": 0.45
+  },
+  {
+   "say": "They probably named their best hand blackjack after a mineral called zincblende.",
+   "cap": "They probably named|their best hand blackjack|after a mineral|called zincblende.",
+   "pause": 0.45
+  },
+  {
+   "say": "And the name blackjack only turns up around eighteen ninety nine, long after the game began.",
+   "cap": "And the name blackjack|only turns up|around 1899,|long after the game began.",
+   "pause": 0.45
+  },
+  {
+   "say": "That famous ten to one bonus makes a great story, and a story is all it ever was.",
+   "cap": "That famous 10 to 1 bonus|makes a great story,|and a story|is all it ever was.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "MYTH?",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "HOW BLACKJACK GOT ITS NAME",
+     "y": 520,
+     "at": -1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 11,
+      "d": 0.2
+     },
+     "text": "TWENTY-ONE",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 14,
+      "d": 0.0
+     },
+     "text": "ABOUT 1601",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "SPAIN, CERVANTES",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "card_rows",
+     "at": 2,
+     "rows": [
+      {
+       "y": 800,
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "J",
+         "s": "c"
+        }
+       ],
+       "x0": 500,
+       "label": "THE BONUS HAND"
+      }
+     ],
+     "c0_0_at": {
+      "b": 2,
+      "w": 12,
+      "d": 0.0
+     },
+     "c0_1_at": {
+      "b": 2,
+      "w": 17,
+      "d": 0.15
+     }
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 165,
+     "y": 805,
+     "s": 0.7,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "label",
+     "text": "PAYS 10 TO 1?",
+     "y": 1180,
+     "at": {
+      "b": 2,
+      "w": 7
+     },
+     "size": 42,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 690
+    },
+    {
+     "type": "label",
+     "text": "THE STORY",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 13,
+      "d": 0.2
+     },
+     "text": "THE 10 TO 1 BONUS",
+     "font": "Inter-Black",
+     "size": 70,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "NO EVIDENCE",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "MYTH",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 3,
+      "w": 15
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE CHECK",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 9,
+      "d": 0.2
+     },
+     "text": "OFTEN REPEATED",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 15,
+      "d": 0.0
+     },
+     "text": "NO DOCUMENTS",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "DAVID PARLETT",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 8,
+      "d": 0.2
+     },
+     "text": "KLONDIKE",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "1896 TO 1899",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE OTHER THEORY",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "BEST HAND",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "ZINCBLENDE",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE MINERAL",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 7,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "BLACKJACK",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 8,
+      "d": 0.0
+     },
+     "text": "ABOUT 1899",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE NAME",
+     "y": 300,
+     "at": 7,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 8,
+     "text": "BONUS",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 8,
+      "w": 5
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 14
+     },
+     "text": "STORY",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 8,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "BLACKJACK'S NAME",
+  "big": "MYTH",
+  "sub": "THE BONUS THAT NEVER WAS"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Blackjack\" (History): first written reference in Cervantes, Rinconete y Cortadillo, written between 1601 and 1602, players cheating at veintiuno; the story of a ten-to-one payout for the ace of spades and a black jack; Thierry Depaulis could not find any historical evidence for it; Klondike Gold Rush prospectors (1896 to 1899) named the top hand blackjack, probably after the mineral zincblende; the name blackjack around 1899",
+   "url": "https://en.wikipedia.org/wiki/Blackjack",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "David Parlett, \"Blackjack\" (Historic Card Games): the bonus story for the spade ace and a black jack sounds plausible and is often repeated, though no one has yet offered any documentary evidence for it; Twenty-One first recorded in the 18th century as Vingt-Un",
+   "url": "https://parlettgames.uk/histocs/blackjack.html",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-23T23:30:00+05:30",
+  "instagram_caption": "Everyone says blackjack is named after a 10 to 1 bonus for the ace of spades and a black jack. Historians cannot find any proof.\n\nThe game was played as twenty one by about 1601, when Cervantes wrote about it. Card historian Thierry Depaulis found no evidence of the bonus, and David Parlett says nobody has shown a document. Depaulis points to Klondike gold prospectors instead, and the name only turns up around 1899.\n\nEducation only. Not gambling advice. 18+\n\nWhich casino legend do you want us to fact check next?\n\n#theriggedgame #blackjack #gamblinghistory #casinomyths #history",
+  "youtube_title": "The Blackjack Name Myth: The Bonus That Never Was",
+  "youtube_description": "The famous story says blackjack is named after a 10 to 1 bonus for the ace of spades with a black jack. Card historian Thierry Depaulis found no evidence for it, and David Parlett says no one has offered a document. The game is centuries older, and the name only appears around 1899, possibly from Klondike prospectors.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Blackjack\"\n• David Parlett, \"Blackjack\", Historic Card Games\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Blackjack #Shorts"
+ },
+ "math": [
+  {
+   "expr": "21",
+   "expect": 21,
+   "note": "twenty one, the game's old name"
+  },
+  {
+   "expr": "1601",
+   "expect": 1601,
+   "note": "Cervantes story written between 1601 and 1602 (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "the legendary ten to one bonus (Wikipedia)"
+  },
+  {
+   "expr": "1896",
+   "expect": 1896,
+   "note": "Klondike Gold Rush start (Wikipedia)"
+  },
+  {
+   "expr": "1899",
+   "expect": 1899,
+   "note": "Klondike Gold Rush end, and the name blackjack around 1899 (Wikipedia)"
+  },
+  {
+   "expr": "1899 - 1601",
+   "expect": 298,
+   "note": "the name came almost 300 years after the first written reference"
+  }
+ ]
+}
