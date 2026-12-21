@@ -32,6 +32,8 @@ Mark a line `[used <id>]` when it becomes a Reel.
 
 - [used 065_four_sucker_bets] 4 sucker bets, worst last: roulette top line 7.89%, any craps 11.1%, baccarat tie 14.4%, any seven 16.67% (vs pass line 1.41%).
 
+- [used 066_broke_the_bank_monte_carlo] Charles Wells broke the bank at Monte Carlo (1891): 100,000 franc table reserve, black cloth, investors' money, lost it back in 1892, jailed 1893, casino's record season.
+
 ## How To Play series (Ace teaches the rules simply, then the catch that gives the casino its edge. Never tips to win.)
 - [used 003_how_to_play_blackjack] How to play blackjack: values, hit, stand, bust, dealer draws to 17. Catch: you go first.
 - [used 027_how_to_play_roulette] How to play roulette: inside vs outside bets and what each pays. Catch: every bet loses to the zero.

@@ -1,0 +1,309 @@
+{
+ "id": "066_broke_the_bank_monte_carlo",
+ "episode": "67",
+ "series": "Casino History",
+ "keywords": [
+  "bank",
+  "broke",
+  "wells",
+  "francs",
+  "cloth",
+  "casino",
+  "fraud",
+  "investors",
+  "borrowed",
+  "advert",
+  "season",
+  "gamblers"
+ ],
+ "beats": [
+  {
+   "say": "In eighteen ninety one, one man broke the bank at Monte Carlo, and the casino was thrilled.",
+   "cap": "In 1891, one man|broke the bank|at Monte Carlo,|and the casino|was thrilled.",
+   "show": {
+    "kind": "title",
+    "big": "1891",
+    "tag": "MONTE CARLO"
+   }
+  },
+  {
+   "say": "Every roulette table there kept a cash reserve of one hundred thousand francs, called the bank.",
+   "cap": "Every roulette table there|kept a cash reserve|of 100,000 francs,|called the bank.",
+   "show": {
+    "kind": "counter",
+    "value": 100000,
+    "decimals": 0,
+    "unit": "FRANCS: THE BANK AT EACH TABLE",
+    "count_at": {
+     "beat": 0,
+     "word": 9
+    },
+    "dur": 1.6,
+    "chips": false
+   }
+  },
+  {
+   "say": "Win more than that, and staff laid a black cloth over the table until more cash arrived.",
+   "cap": "Win more than that,|and staff laid|a black cloth|over the table|until more cash arrived.",
+   "show": {
+    "kind": "teach_card",
+    "header": "BREAKING THE BANK",
+    "pose": "point",
+    "items": [
+     {
+      "text": "MORE THAN 100,000",
+      "size": 58,
+      "word": 0
+     },
+     {
+      "text": "BLACK CLOTH",
+      "size": 96,
+      "word": 8,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In the summer of eighteen ninety one, an Englishman named Charles Wells made that cloth come out.",
+   "cap": "In the summer of 1891,|an Englishman named|Charles Wells|made that cloth|come out.",
+   "show": {
+    "kind": "watch",
+    "eye_at": {
+     "beat": 0,
+     "word": 14
+    }
+   }
+  },
+  {
+   "say": "He arrived with four hundred pounds and went home with about forty thousand.",
+   "cap": "He arrived with|400 pounds|and went home with|about 40,000.",
+   "show": {
+    "kind": "teach_card",
+    "header": "CHARLES WELLS",
+    "pose": "present",
+    "items": [
+     {
+      "text": "400 POUNDS",
+      "size": 100,
+      "word": 3
+     },
+     {
+      "text": "40,000 POUNDS",
+      "size": 72,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But his stake came from investors, who paid him for inventions and never saw a return.",
+   "cap": "But his stake|came from investors,|who paid him for inventions|and never saw a return.",
+   "show": {
+    "kind": "teach_card",
+    "header": "WHOSE MONEY?",
+    "pose": "point",
+    "items": [
+     {
+      "text": "INVESTORS",
+      "size": 110,
+      "word": 5
+     },
+     {
+      "text": "NO RETURN",
+      "size": 100,
+      "word": 15,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The casino's boss shrugged it off: it is borrowed money, and it will come back.",
+   "cap": "The casino's boss|shrugged it off:|it is borrowed money,|and it will come back.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE CASINO BOSS",
+    "pose": "present",
+    "items": [
+     {
+      "text": "BORROWED MONEY",
+      "size": 70,
+      "word": 8
+     },
+     {
+      "text": "IT COMES BACK",
+      "size": 76,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "He was right. Wells came back in eighteen ninety two and lost about one hundred thousand francs.",
+   "cap": "He was right.|Wells came back in 1892|and lost about|100,000 francs.",
+   "show": {
+    "kind": "teach_card",
+    "header": "JANUARY 1892",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "BACK AGAIN",
+      "size": 92,
+      "word": 4
+     },
+     {
+      "text": "LOST 100,000 FR",
+      "size": 76,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In eighteen ninety three, he was convicted of fraud at the Old Bailey and sentenced to eight years.",
+   "cap": "In 1893, he was|convicted of fraud|at the Old Bailey and|sentenced to eight years.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE OLD BAILEY",
+    "pose": "point",
+    "items": [
+     {
+      "text": "FRAUD",
+      "size": 120,
+      "word": 8
+     },
+     {
+      "text": "8 YEARS",
+      "size": 110,
+      "word": 16,
+      "card": "gold"
+     }
+    ],
+    "stamp": "GUILTY",
+    "stamp_at": {
+     "beat": 0,
+     "word": 6
+    }
+   }
+  },
+  {
+   "say": "Meanwhile his fame pulled in new gamblers, and the casino had its most profitable season ever.",
+   "cap": "Meanwhile his fame|pulled in new gamblers,|and the casino had|its most profitable|season ever.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE REAL WINNER",
+    "pose": "present",
+    "items": [
+     {
+      "text": "NEW GAMBLERS",
+      "size": 76,
+      "word": 5
+     },
+     {
+      "text": "RECORD SEASON",
+      "size": 76,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Breaking the bank never hurts the casino. It is the best advert money can buy.",
+   "cap": "Breaking the bank|never hurts the casino.|It is the best advert|money can buy.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LOSS",
+    "right": "ADVERT",
+    "strike_at": {
+     "beat": 0,
+     "word": 4
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 11
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "MONTE CARLO, 1891",
+  "big": "BROKE",
+  "sub": "THE MAN WHO BROKE THE BANK"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Charles Wells (gambler)\": visited the Monte Carlo Casino July to August and November 1891; each gaming table funded with a cash reserve of 100,000 francs known as the bank; a black cloth laid over the table; claimed an infallible system; investors' money for claimed inventions with no evidence of any return; returned January 1892 and lost about 100,000 francs; Old Bailey March 1893, guilty of fraud, eight years",
+   "url": "https://en.wikipedia.org/wiki/Charles_Wells_(gambler)",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "Wikipedia, \"Men who broke the bank at Monte Carlo\": the black cloth ceremony; Wells won large sums in July to August and November 1891",
+   "url": "https://en.wikipedia.org/wiki/Men_who_broke_the_bank_at_Monte_Carlo",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "Sports Illustrated Vault (1974), \"He Really Did Break The Bank At Monte Carlo\": arrived with only 400 pounds, pockets with 40,000 pounds; Camille Blanc: it is borrowed money, it will come back; publicity brought new gamblers and the most profitable season ever; convicted 1893, eight years",
+   "url": "https://vault.si.com/vault/1974/11/11/he-really-did-break-the-bank-at-monte-carlo",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1891",
+   "expect": 1891,
+   "note": "Wells's winning visits, July to August and November 1891 (Wikipedia)"
+  },
+  {
+   "expr": "100000",
+   "expect": 100000,
+   "note": "cash reserve at each table, francs (Wikipedia)"
+  },
+  {
+   "expr": "400",
+   "expect": 400,
+   "note": "pounds Wells arrived with (Sports Illustrated)"
+  },
+  {
+   "expr": "40000",
+   "expect": 40000,
+   "note": "pounds he left with (Sports Illustrated)"
+  },
+  {
+   "expr": "100000",
+   "expect": 100000,
+   "note": "francs lost on the January 1892 return (Wikipedia, about 100,000)"
+  },
+  {
+   "expr": "1893",
+   "expect": 1893,
+   "note": "Old Bailey fraud conviction (Wikipedia)"
+  },
+  {
+   "expr": "8",
+   "expect": 8,
+   "note": "eight year sentence (Wikipedia; SI)"
+  },
+  {
+   "expr": "40000 // 400",
+   "expect": 100,
+   "note": "he left with about 100 times his starting money"
+  },
+  {
+   "expr": "1892",
+   "expect": 1892,
+   "note": "Wells returned January 1892 (Wikipedia)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-22T23:30:00+05:30",
+  "instagram_caption": "In 1891 one man broke the bank at Monte Carlo, and the casino was thrilled.\n\nEvery table kept a 100,000 franc reserve called the bank, and Charles Wells won so much they covered his table with a black cloth. His stake came from investors in his inventions, he lost about 100,000 francs when he went back in 1892, and in 1893 he got eight years for fraud. The casino had its most profitable season ever.\n\nEducation only. Not gambling advice. 18+\n\nWould you have gone back to Monte Carlo after a win like that?\n\n#theriggedgame #montecarlo #gamblinghistory #casinohistory #history",
+  "youtube_title": "The Man Who Broke The Bank At Monte Carlo",
+  "youtube_description": "In 1891 Charles Wells broke the bank at Monte Carlo: he won more than a table's 100,000 franc reserve and staff laid a black cloth over it. His stake came from investors, he lost about 100,000 francs on his return in 1892, and in 1893 he was jailed for fraud. The casino's publicity boom gave it its most profitable season ever.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n\u2022 Wikipedia, \"Charles Wells (gambler)\"\n\u2022 Wikipedia, \"Men who broke the bank at Monte Carlo\"\n\u2022 Sports Illustrated Vault, \"He Really Did Break The Bank At Monte Carlo\" (1974)\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #MonteCarlo #Shorts"
+ }
+}
