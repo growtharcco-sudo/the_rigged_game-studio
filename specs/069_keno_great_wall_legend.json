@@ -1,0 +1,809 @@
+{
+ "id": "069_keno_great_wall_legend",
+ "episode": "70",
+ "series": "Casino Myths",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "keno",
+  "legend",
+  "wall",
+  "documented",
+  "macao",
+  "licence",
+  "characters",
+  "railroad",
+  "racehorse",
+  "nevada",
+  "slot",
+  "cut",
+  "real",
+  "secret"
+ ],
+ "phrases": [
+  {
+   "say": "Did a simple lottery game really help pay for the Great Wall of China?",
+   "cap": "Did a simple lottery game|really help pay for|the Great Wall of China?",
+   "pause": 0.45
+  },
+  {
+   "say": "The legend says Zhang Liang invented keno to raise money to defend his city.",
+   "cap": "The legend says|Zhang Liang invented keno|to raise money|to defend his city.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then the game got so popular that it supposedly helped fund the Great Wall.",
+   "cap": "Then the game|got so popular|that it supposedly|helped fund the Great Wall.",
+   "pause": 0.45
+  },
+  {
+   "say": "But the Chinese lottery is not documented before eighteen forty seven, when Macao licensed lottery operators.",
+   "cap": "But the Chinese lottery|is not documented|before 1847, when Macao|licensed lottery operators.",
+   "pause": 0.45
+  },
+  {
+   "say": "It used Chinese characters, often the first eighty from the Thousand Character Classic.",
+   "cap": "It used Chinese characters,|often the first 80|from the Thousand|Character Classic.",
+   "pause": 0.45
+  },
+  {
+   "say": "Chinese immigrants brought it to the West in the eighteen hundreds, while building the transcontinental railroad.",
+   "cap": "Chinese immigrants|brought it to the West|in the 1800s,|while building the|transcontinental railroad.",
+   "pause": 0.45
+  },
+  {
+   "say": "When Nevada legalized gambling in nineteen thirty one, lotteries stayed illegal, so it became racehorse keno.",
+   "cap": "When Nevada|legalized gambling|in 1931, lotteries|stayed illegal,|so it became racehorse keno.",
+   "pause": 0.45
+  },
+  {
+   "say": "Now the real secret. In twenty twenty five, Nevada casinos kept twenty seven point eight six percent of every keno dollar.",
+   "cap": "Now the real secret.|In 2025, Nevada casinos kept|27.86% of every keno dollar.",
+   "pause": 0.45
+  },
+  {
+   "say": "Slot machines kept about seven percent, so keno took nearly four times as much.",
+   "cap": "Slot machines kept|about 7 percent,|so keno took nearly|4 times as much.",
+   "pause": 0.45
+  },
+  {
+   "say": "The Great Wall story is only a legend, but the casino's cut is very real.",
+   "cap": "The Great Wall story|is only a legend,|but the casino's cut|is very real.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "pose_now": true
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "KENO",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "GREAT WALL?",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "LEGEND?",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 0,
+      "w": 11
+     }
+    },
+    {
+     "type": "label",
+     "text": "TRUE OR FALSE?",
+     "y": 300,
+     "at": -1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "ZHANG LIANG",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "SAVE THE CITY",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE LEGEND",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "SO POPULAR",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "THE WALL?",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE STORY GROWS",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "NO RECORD",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 7,
+      "d": 0.0
+     },
+     "text": "BEFORE 1847",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "LEGEND",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 3,
+      "w": 9
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE CHECK",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "80 CHARACTERS",
+     "font": "Inter-Black",
+     "size": 72,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "A FAMOUS POEM",
+     "font": "Inter-Black",
+     "size": 72,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "NO NUMBERS YET",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 9,
+      "d": 0.2
+     },
+     "text": "1800s",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 15,
+      "d": 0.0
+     },
+     "text": "THE RAILROAD",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "GOING WEST",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "1931",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 15,
+      "d": 0.0
+     },
+     "text": "RACEHORSE KENO",
+     "font": "Inter-Black",
+     "size": 68,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "NEVADA",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 7,
+     "value": 27.86,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 2,
+     "count_at": {
+      "b": 7,
+      "w": 11
+     },
+     "dur": 2.6,
+     "chips": false,
+     "unit": "OF EVERY KENO DOLLAR"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 0,
+      "d": 0.2
+     },
+     "text": "KENO 27.86%",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 4,
+      "d": 0.0
+     },
+     "text": "SLOTS 7.13%",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "NEVADA, 2025",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 9,
+     "text": "LEGEND",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 9,
+      "w": 7
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 14
+     },
+     "text": "REAL",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 9,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "KENO AND THE GREAT WALL",
+  "big": "MYTH",
+  "sub": "NO RECORD BEFORE 1847"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Keno\": legend that Zhang Liang invented the game to raise money to defend an ancient city and that its popularity later helped fund the Great Wall of China; Chinese lottery is not documented before 1847, when the Portuguese government of Macao granted a licence to lottery operators; characters, often the first 80 of the Thousand Character Classic (citing Yap and Leong Man, Colour, Confusion and Concessions, and The New York Times, 1888); Chinese immigrants introduced keno to the West while working on the First Transcontinental Railroad in the 19th century",
+   "url": "https://en.wikipedia.org/wiki/Keno",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "Las Vegas Advisor, \"Keno origin\" (Question of the Day): when gambling was legalized in Nevada in 1931 the law did not apply to lotteries, so the game was renamed racehorse keno",
+   "url": "https://www.lasvegasadvisor.com/question/keno-origin/",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "David G. Schwartz and Autumn Bassett, \"Nevada Gaming Win 2025\", UNLV Center for Gaming Research, from Nevada Gaming Control Board data: statewide keno win 16,429 thousand dollars on handle 58,970, win 27.86%; slot machines 7.13%",
+   "url": "https://gaming.library.unlv.edu/reports/2025NevadaGamingWin.pdf",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-22T18:30:00+05:30",
+  "instagram_caption": "Did a lottery game really help pay for the Great Wall of China? That is the legend of keno.\n\nThe story says Zhang Liang invented it to defend his city, but the Chinese lottery is not documented before 1847, when Macao licensed lottery operators. In 2025, Nevada casinos kept 27.86% of every dollar bet on keno, against 7.13% on slots.\n\nEducation only. Not gambling advice. 18+\n\nWhich casino legend should we fact check next?\n\n#theriggedgame #keno #casinomyths #gamblinghistory #history",
+  "youtube_title": "Did Keno Pay for the Great Wall of China? The Legend Checked",
+  "youtube_description": "Legend says keno was invented by Zhang Liang and helped fund the Great Wall of China. The Chinese lottery is not documented before 1847, when Macao licensed lottery operators. The real secret: in 2025 Nevada casinos kept 27.86% of every keno dollar, against 7.13% on slot machines.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Keno\"\n• Las Vegas Advisor, \"Keno origin\"\n• David G. Schwartz and Autumn Bassett, \"Nevada Gaming Win 2025\", UNLV Center for Gaming Research\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Keno #Shorts"
+ },
+ "math": [
+  {
+   "expr": "1847",
+   "expect": 1847,
+   "note": "Chinese lottery first documented, Macao licence (Wikipedia)"
+  },
+  {
+   "expr": "80",
+   "expect": 80,
+   "note": "first 80 characters of the Thousand Character Classic (Wikipedia)"
+  },
+  {
+   "expr": "1931",
+   "expect": 1931,
+   "note": "Nevada legalized gambling, lotteries excluded (Las Vegas Advisor)"
+  },
+  {
+   "expr": "2025",
+   "expect": 2025,
+   "note": "calendar year of the UNLV Nevada Gaming Win report"
+  },
+  {
+   "expr": "round(16429/58970*100, 2)",
+   "expect": 27.86,
+   "note": "Nevada statewide keno win percent 2025 (UNLV / NGCB): win / handle"
+  },
+  {
+   "expr": "7.13",
+   "expect": 7.13,
+   "note": "Nevada statewide slot machine win percent 2025 (UNLV / NGCB)"
+  },
+  {
+   "expr": "round(7.13)",
+   "expect": 7,
+   "note": "about 7 percent"
+  },
+  {
+   "expr": "round(27.86/7.13, 2)",
+   "expect": 3.91,
+   "note": "keno kept nearly 4 times the slot share"
+  }
+ ]
+}

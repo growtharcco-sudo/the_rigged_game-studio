@@ -37,7 +37,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 067_why_slots_show_fruit] Why slots show fruit: Fey's Liberty Bell had 5 symbols, San Francisco outlawed slots in 1909, gum vending machines got fruit flavours, the bar was a stick of Bell-Fruit Gum.
 
 - [used 068_blackjack_name_myth] Blackjack's name myth: the 10 to 1 bonus for ace of spades plus black jack has no evidence (Depaulis, Parlett); twenty one by 1601 (Cervantes); name around 1899, maybe Klondike prospectors.
-- Keno and the Great Wall of China: a legend (Wikipedia: Chinese lottery not documented before 1847).
+- [used 069_keno_great_wall_legend] Keno and the Great Wall of China: a legend (Wikipedia: Chinese lottery not documented before 1847).
 
 ## How To Play series (Ace teaches the rules simply, then the catch that gives the casino its edge. Never tips to win.)
 - [used 003_how_to_play_blackjack] How to play blackjack: values, hit, stand, bust, dealer draws to 17. Catch: you go first.

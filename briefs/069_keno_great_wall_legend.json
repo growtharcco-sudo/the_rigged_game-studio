@@ -1,0 +1,314 @@
+{
+ "id": "069_keno_great_wall_legend",
+ "episode": "70",
+ "series": "Casino Myths",
+ "keywords": [
+  "keno",
+  "legend",
+  "wall",
+  "documented",
+  "macao",
+  "licence",
+  "characters",
+  "railroad",
+  "racehorse",
+  "nevada",
+  "slot",
+  "cut",
+  "real",
+  "secret"
+ ],
+ "beats": [
+  {
+   "say": "Did a simple lottery game really help pay for the Great Wall of China?",
+   "cap": "Did a simple lottery game|really help pay for|the Great Wall of China?",
+   "show": {
+    "kind": "teach_card",
+    "header": "TRUE OR FALSE?",
+    "pose": "point",
+    "items": [
+     {
+      "text": "KENO",
+      "size": 130,
+      "delay": 0.0
+     },
+     {
+      "text": "GREAT WALL?",
+      "size": 96,
+      "delay": 0.0,
+      "card": "gold"
+     }
+    ],
+    "stamp": "LEGEND?",
+    "stamp_at": {
+     "beat": 0,
+     "word": 11
+    }
+   }
+  },
+  {
+   "say": "The legend says Zhang Liang invented keno to raise money to defend his city.",
+   "cap": "The legend says|Zhang Liang invented keno|to raise money|to defend his city.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE LEGEND",
+    "pose": "present",
+    "items": [
+     {
+      "text": "ZHANG LIANG",
+      "size": 96,
+      "word": 3
+     },
+     {
+      "text": "SAVE THE CITY",
+      "size": 90,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then the game got so popular that it supposedly helped fund the Great Wall.",
+   "cap": "Then the game|got so popular|that it supposedly|helped fund the Great Wall.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE STORY GROWS",
+    "pose": "point",
+    "items": [
+     {
+      "text": "SO POPULAR",
+      "size": 100,
+      "word": 5
+     },
+     {
+      "text": "THE WALL?",
+      "size": 100,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But the Chinese lottery is not documented before eighteen forty seven, when Macao licensed lottery operators.",
+   "cap": "But the Chinese lottery|is not documented|before 1847, when Macao|licensed lottery operators.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE CHECK",
+    "pose": "present",
+    "items": [
+     {
+      "text": "NO RECORD",
+      "size": 110,
+      "word": 6
+     },
+     {
+      "text": "BEFORE 1847",
+      "size": 96,
+      "word": 7,
+      "card": "gold"
+     }
+    ],
+    "stamp": "LEGEND",
+    "stamp_at": {
+     "beat": 0,
+     "word": 9
+    }
+   }
+  },
+  {
+   "say": "It used Chinese characters, often the first eighty from the Thousand Character Classic.",
+   "cap": "It used Chinese characters,|often the first 80|from the Thousand|Character Classic.",
+   "show": {
+    "kind": "teach_card",
+    "header": "NO NUMBERS YET",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "80 CHARACTERS",
+      "size": 72,
+      "word": 7
+     },
+     {
+      "text": "A FAMOUS POEM",
+      "size": 72,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Chinese immigrants brought it to the West in the eighteen hundreds, while building the transcontinental railroad.",
+   "cap": "Chinese immigrants|brought it to the West|in the 1800s,|while building the|transcontinental railroad.",
+   "show": {
+    "kind": "teach_card",
+    "header": "GOING WEST",
+    "pose": "present",
+    "items": [
+     {
+      "text": "1800s",
+      "size": 120,
+      "word": 9
+     },
+     {
+      "text": "THE RAILROAD",
+      "size": 90,
+      "word": 15,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "When Nevada legalized gambling in nineteen thirty one, lotteries stayed illegal, so it became racehorse keno.",
+   "cap": "When Nevada|legalized gambling|in 1931, lotteries|stayed illegal,|so it became racehorse keno.",
+   "show": {
+    "kind": "teach_card",
+    "header": "NEVADA",
+    "pose": "point",
+    "items": [
+     {
+      "text": "1931",
+      "size": 130,
+      "word": 5
+     },
+     {
+      "text": "RACEHORSE KENO",
+      "size": 68,
+      "word": 15,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now the real secret. In twenty twenty five, Nevada casinos kept twenty seven point eight six percent of every keno dollar.",
+   "cap": "Now the real secret.|In 2025, Nevada casinos kept|27.86% of every keno dollar.",
+   "show": {
+    "kind": "counter",
+    "value": 27.86,
+    "decimals": 2,
+    "suffix": "%",
+    "unit": "OF EVERY KENO DOLLAR",
+    "count_at": {
+     "beat": 0,
+     "word": 11
+    },
+    "dur": 2.6,
+    "chips": false
+   }
+  },
+  {
+   "say": "Slot machines kept about seven percent, so keno took nearly four times as much.",
+   "cap": "Slot machines kept|about 7 percent,|so keno took nearly|4 times as much.",
+   "show": {
+    "kind": "teach_card",
+    "header": "NEVADA, 2025",
+    "pose": "present",
+    "items": [
+     {
+      "text": "KENO 27.86%",
+      "size": 96,
+      "word": 0
+     },
+     {
+      "text": "SLOTS 7.13%",
+      "size": 96,
+      "word": 4,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The Great Wall story is only a legend, but the casino's cut is very real.",
+   "cap": "The Great Wall story|is only a legend,|but the casino's cut|is very real.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LEGEND",
+    "right": "REAL",
+    "strike_at": {
+     "beat": 0,
+     "word": 7
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 14
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "KENO AND THE GREAT WALL",
+  "big": "MYTH",
+  "sub": "NO RECORD BEFORE 1847"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Keno\": legend that Zhang Liang invented the game to raise money to defend an ancient city and that its popularity later helped fund the Great Wall of China; Chinese lottery is not documented before 1847, when the Portuguese government of Macao granted a licence to lottery operators; characters, often the first 80 of the Thousand Character Classic (citing Yap and Leong Man, Colour, Confusion and Concessions, and The New York Times, 1888); Chinese immigrants introduced keno to the West while working on the First Transcontinental Railroad in the 19th century",
+   "url": "https://en.wikipedia.org/wiki/Keno",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "Las Vegas Advisor, \"Keno origin\" (Question of the Day): when gambling was legalized in Nevada in 1931 the law did not apply to lotteries, so the game was renamed racehorse keno",
+   "url": "https://www.lasvegasadvisor.com/question/keno-origin/",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "David G. Schwartz and Autumn Bassett, \"Nevada Gaming Win 2025\", UNLV Center for Gaming Research, from Nevada Gaming Control Board data: statewide keno win 16,429 thousand dollars on handle 58,970, win 27.86%; slot machines 7.13%",
+   "url": "https://gaming.library.unlv.edu/reports/2025NevadaGamingWin.pdf",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1847",
+   "expect": 1847,
+   "note": "Chinese lottery first documented, Macao licence (Wikipedia)"
+  },
+  {
+   "expr": "80",
+   "expect": 80,
+   "note": "first 80 characters of the Thousand Character Classic (Wikipedia)"
+  },
+  {
+   "expr": "1931",
+   "expect": 1931,
+   "note": "Nevada legalized gambling, lotteries excluded (Las Vegas Advisor)"
+  },
+  {
+   "expr": "2025",
+   "expect": 2025,
+   "note": "calendar year of the UNLV Nevada Gaming Win report"
+  },
+  {
+   "expr": "round(16429/58970*100, 2)",
+   "expect": 27.86,
+   "note": "Nevada statewide keno win percent 2025 (UNLV / NGCB): win / handle"
+  },
+  {
+   "expr": "7.13",
+   "expect": 7.13,
+   "note": "Nevada statewide slot machine win percent 2025 (UNLV / NGCB)"
+  },
+  {
+   "expr": "round(7.13)",
+   "expect": 7,
+   "note": "about 7 percent"
+  },
+  {
+   "expr": "round(27.86/7.13, 2)",
+   "expect": 3.91,
+   "note": "keno kept nearly 4 times the slot share"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-22T18:30:00+05:30",
+  "instagram_caption": "Did a lottery game really help pay for the Great Wall of China? That is the legend of keno.\n\nThe story says Zhang Liang invented it to defend his city, but the Chinese lottery is not documented before 1847, when Macao licensed lottery operators. In 2025, Nevada casinos kept 27.86% of every dollar bet on keno, against 7.13% on slots.\n\nEducation only. Not gambling advice. 18+\n\nWhich casino legend should we fact check next?\n\n#theriggedgame #keno #casinomyths #gamblinghistory #history",
+  "youtube_title": "Did Keno Pay for the Great Wall of China? The Legend Checked",
+  "youtube_description": "Legend says keno was invented by Zhang Liang and helped fund the Great Wall of China. The Chinese lottery is not documented before 1847, when Macao licensed lottery operators. The real secret: in 2025 Nevada casinos kept 27.86% of every keno dollar, against 7.13% on slot machines.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Keno\"\n• Las Vegas Advisor, \"Keno origin\"\n• David G. Schwartz and Autumn Bassett, \"Nevada Gaming Win 2025\", UNLV Center for Gaming Research\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Keno #Shorts"
+ }
+}
