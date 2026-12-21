@@ -1,0 +1,284 @@
+{
+ "id": "067_why_slots_show_fruit",
+ "episode": "68",
+ "series": "Casino Secrets",
+ "keywords": [
+  "fruit",
+  "cherries",
+  "gum",
+  "slot",
+  "bell",
+  "bar",
+  "law",
+  "disguise",
+  "banned",
+  "outlawed",
+  "vending",
+  "nickels"
+ ],
+ "beats": [
+  {
+   "say": "Ever wondered why slot machines are covered in cherries and lemons? Blame chewing gum.",
+   "cap": "Ever wondered why|slot machines are covered|in cherries and lemons?|Blame chewing gum.",
+   "show": {
+    "kind": "title",
+    "big": "FRUIT?",
+    "tag": "WHY IS IT ON SLOTS?"
+   }
+  },
+  {
+   "say": "Charles Fey of San Francisco built a slot machine with three reels and only five symbols.",
+   "cap": "Charles Fey|of San Francisco|built a slot machine|with three reels|and only five symbols.",
+   "show": {
+    "kind": "teach_card",
+    "header": "CHARLES FEY",
+    "pose": "present",
+    "items": [
+     {
+      "text": "3 REELS",
+      "size": 110,
+      "word": 10
+     },
+     {
+      "text": "5 SYMBOLS",
+      "size": 96,
+      "word": 14,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Horseshoes, diamonds, spades, hearts and a Liberty Bell. Three bells paid ten nickels.",
+   "cap": "Horseshoes, diamonds,|spades, hearts|and a Liberty Bell.|Three bells paid|ten nickels.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE LIBERTY BELL",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "3 BELLS",
+      "size": 120,
+      "word": 8
+     },
+     {
+      "text": "10 NICKELS",
+      "size": 96,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then the law caught up. In early nineteen oh nine, San Francisco outlawed slot machines.",
+   "cap": "Then the law caught up.|In early 1909,|San Francisco|outlawed slot machines.",
+   "show": {
+    "kind": "teach_card",
+    "header": "SAN FRANCISCO",
+    "pose": "point",
+    "items": [
+     {
+      "text": "1909",
+      "size": 130,
+      "word": 7
+     },
+     {
+      "text": "OUTLAWED",
+      "size": 100,
+      "word": 12,
+      "card": "gold"
+     }
+    ],
+    "stamp": "BANNED",
+    "stamp_at": {
+     "beat": 0,
+     "word": 14
+    }
+   }
+  },
+  {
+   "say": "So makers disguised their machines as vending machines that handed out chewing gum.",
+   "cap": "So makers disguised|their machines as|vending machines|that handed out|chewing gum.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE DISGUISE",
+    "pose": "present",
+    "items": [
+     {
+      "text": "GUM MACHINE",
+      "size": 80,
+      "word": 6
+     },
+     {
+      "text": "GUM PRIZES",
+      "size": 100,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The gum was fruit flavoured, so fruit went on the reels. Three cherries meant cherry gum.",
+   "cap": "The gum was fruit flavoured,|so fruit went on the reels.|Three cherries|meant cherry gum.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE FLAVOURS",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "3 CHERRIES",
+      "size": 110,
+      "word": 11
+     },
+     {
+      "text": "= CHERRY GUM",
+      "size": 84,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Even the bar symbol started life as a picture of a stick of Bell-Fruit Gum.",
+   "cap": "Even the bar symbol|started life as a picture|of a stick|of Bell-Fruit Gum.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE BAR",
+    "pose": "point",
+    "items": [
+     {
+      "text": "BAR",
+      "size": 140,
+      "word": 2
+     },
+     {
+      "text": "A STICK OF GUM",
+      "size": 76,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "When cities tried to ban the gum machines too, the courts mostly threw those cases out.",
+   "cap": "When cities tried|to ban the gum machines too,|the courts mostly|threw those cases out.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE COURTS",
+    "pose": "present",
+    "items": [
+     {
+      "text": "GUM MACHINES",
+      "size": 86,
+      "word": 6
+     },
+     {
+      "text": "THROWN OUT",
+      "size": 96,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Later, when slots went back to paying cash, the gum vanished, but the fruit stayed.",
+   "cap": "Later, when slots|went back to paying cash,|the gum vanished,|but the fruit stayed.",
+   "show": {
+    "kind": "teach_card",
+    "header": "TODAY",
+    "pose": "chip",
+    "items": [
+     {
+      "text": "NO MORE GUM",
+      "size": 96,
+      "word": 9
+     },
+     {
+      "text": "FRUIT STAYED",
+      "size": 90,
+      "word": 14,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Those cherries were never about luck. They were a cover story to get around the law.",
+   "cap": "Those cherries|were never about luck.|They were a cover story|to get around the law.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCK",
+    "right": "COVER",
+    "strike_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 10
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "SLOT MACHINE SECRET",
+  "big": "GUM",
+  "sub": "WHY SLOTS SHOW FRUIT"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Slot machine\": between 1887 and 1895 Charles Fey of San Francisco devised three spinning reels with a total of five symbols (horseshoes, diamonds, spades, hearts and a Liberty Bell); three bells paid ten nickels (50 cents); food prizes used to avoid gambling laws; the gum offered was fruit flavored, so fruit symbols were placed on the reels; a stick of Bell-Fruit Gum was the origin of the bar symbol",
+   "url": "https://en.wikipedia.org/wiki/Slot_machine",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "Wikipedia, \"Charles Fey\": the Liberty Bell slot machine paid fifty cents for three bells; gambling was illegal in California so he could not patent it",
+   "url": "https://en.wikipedia.org/wiki/Charles_Fey",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "Las Vegas Advisor, Question of the Day, \"Slot bar symbol\" (14 Sep 2019): in early 1909 San Francisco outlawed slots; machines became gum venders with fruit flavor symbols to get around anti-gaming laws; attempts to outlaw the gum dispensers were generally thrown out by the courts; the bar came from Bell-Fruit Gum",
+   "url": "https://www.lasvegasadvisor.com/question/slot-bar-symbol/",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three reels (Wikipedia, Slot machine)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "five symbols (Wikipedia, Slot machine)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "three bells paid ten nickels (Wikipedia)"
+  },
+  {
+   "expr": "10 * 5",
+   "expect": 50,
+   "note": "ten nickels = 50 cents, matches Wikipedia's 50 cents"
+  },
+  {
+   "expr": "1909",
+   "expect": 1909,
+   "note": "San Francisco outlawed slots in early 1909 (Las Vegas Advisor)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-23T07:30:00+05:30",
+  "instagram_caption": "Why are slot machines covered in cherries and lemons? Blame chewing gum.\n\nAfter San Francisco outlawed slots in 1909, makers dressed them up as gum vending machines. The gum was fruit flavoured, so fruit went on the reels, and the bar symbol began as a stick of Bell-Fruit Gum. The cherries were never about luck: they were a cover story to get around the law.\n\nEducation only. Not gambling advice. 18+\n\nWhat other casino symbol do you want us to explain next?\n\n#theriggedgame #slotmachines #gamblinghistory #casinosecrets #history",
+  "youtube_title": "Why Slot Machines Show Fruit (It Was Chewing Gum)",
+  "youtube_description": "Charles Fey's Liberty Bell had three reels and five symbols, and no fruit at all. When San Francisco outlawed slots in 1909, makers turned them into gum vending machines, so fruit flavours went on the reels and a stick of Bell-Fruit Gum became the bar symbol.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n\u2022 Wikipedia, \"Slot machine\"\n\u2022 Wikipedia, \"Charles Fey\"\n\u2022 Las Vegas Advisor, \"Slot bar symbol\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #SlotMachines #Shorts"
+ }
+}

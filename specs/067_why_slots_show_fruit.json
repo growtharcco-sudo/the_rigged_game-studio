@@ -1,0 +1,799 @@
+{
+ "id": "067_why_slots_show_fruit",
+ "episode": "68",
+ "series": "Casino Secrets",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "fruit",
+  "cherries",
+  "gum",
+  "slot",
+  "bell",
+  "bar",
+  "law",
+  "disguise",
+  "banned",
+  "outlawed",
+  "vending",
+  "nickels"
+ ],
+ "phrases": [
+  {
+   "say": "Ever wondered why slot machines are covered in cherries and lemons? Blame chewing gum.",
+   "cap": "Ever wondered why|slot machines are covered|in cherries and lemons?|Blame chewing gum.",
+   "pause": 0.45
+  },
+  {
+   "say": "Charles Fey of San Francisco built a slot machine with three reels and only five symbols.",
+   "cap": "Charles Fey|of San Francisco|built a slot machine|with three reels|and only five symbols.",
+   "pause": 0.45
+  },
+  {
+   "say": "Horseshoes, diamonds, spades, hearts and a Liberty Bell. Three bells paid ten nickels.",
+   "cap": "Horseshoes, diamonds,|spades, hearts|and a Liberty Bell.|Three bells paid|ten nickels.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then the law caught up. In early nineteen oh nine, San Francisco outlawed slot machines.",
+   "cap": "Then the law caught up.|In early 1909,|San Francisco|outlawed slot machines.",
+   "pause": 0.45
+  },
+  {
+   "say": "So makers disguised their machines as vending machines that handed out chewing gum.",
+   "cap": "So makers disguised|their machines as|vending machines|that handed out|chewing gum.",
+   "pause": 0.45
+  },
+  {
+   "say": "The gum was fruit flavoured, so fruit went on the reels. Three cherries meant cherry gum.",
+   "cap": "The gum was fruit flavoured,|so fruit went on the reels.|Three cherries|meant cherry gum.",
+   "pause": 0.45
+  },
+  {
+   "say": "Even the bar symbol started life as a picture of a stick of Bell-Fruit Gum.",
+   "cap": "Even the bar symbol|started life as a picture|of a stick|of Bell-Fruit Gum.",
+   "pause": 0.45
+  },
+  {
+   "say": "When cities tried to ban the gum machines too, the courts mostly threw those cases out.",
+   "cap": "When cities tried|to ban the gum machines too,|the courts mostly|threw those cases out.",
+   "pause": 0.45
+  },
+  {
+   "say": "Later, when slots went back to paying cash, the gum vanished, but the fruit stayed.",
+   "cap": "Later, when slots|went back to paying cash,|the gum vanished,|but the fruit stayed.",
+   "pause": 0.45
+  },
+  {
+   "say": "Those cherries were never about luck. They were a cover story to get around the law.",
+   "cap": "Those cherries|were never about luck.|They were a cover story|to get around the law.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "FRUIT?",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "WHY IS IT ON SLOTS?",
+     "y": 520,
+     "at": -1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 10,
+      "d": 0.2
+     },
+     "text": "3 REELS",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 14,
+      "d": 0.0
+     },
+     "text": "5 SYMBOLS",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "CHARLES FEY",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 8,
+      "d": 0.2
+     },
+     "text": "3 BELLS",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "10 NICKELS",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE LIBERTY BELL",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "1909",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "OUTLAWED",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "BANNED",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 3,
+      "w": 14
+     }
+    },
+    {
+     "type": "label",
+     "text": "SAN FRANCISCO",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "GUM MACHINE",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "GUM PRIZES",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE DISGUISE",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 11,
+      "d": 0.2
+     },
+     "text": "3 CHERRIES",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "= CHERRY GUM",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE FLAVOURS",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "BAR",
+     "font": "Inter-Black",
+     "size": 140,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "A STICK OF GUM",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE BAR",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 7,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "GUM MACHINES",
+     "font": "Inter-Black",
+     "size": 86,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "THROWN OUT",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE COURTS",
+     "y": 300,
+     "at": 7,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 9,
+      "d": 0.2
+     },
+     "text": "NO MORE GUM",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 14,
+      "d": 0.0
+     },
+     "text": "FRUIT STAYED",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "TODAY",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 9,
+     "text": "LUCK",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 9,
+      "w": 5
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 10
+     },
+     "text": "COVER",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 9,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "SLOT MACHINE SECRET",
+  "big": "GUM",
+  "sub": "WHY SLOTS SHOW FRUIT"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Slot machine\": between 1887 and 1895 Charles Fey of San Francisco devised three spinning reels with a total of five symbols (horseshoes, diamonds, spades, hearts and a Liberty Bell); three bells paid ten nickels (50 cents); food prizes used to avoid gambling laws; the gum offered was fruit flavored, so fruit symbols were placed on the reels; a stick of Bell-Fruit Gum was the origin of the bar symbol",
+   "url": "https://en.wikipedia.org/wiki/Slot_machine",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "Wikipedia, \"Charles Fey\": the Liberty Bell slot machine paid fifty cents for three bells; gambling was illegal in California so he could not patent it",
+   "url": "https://en.wikipedia.org/wiki/Charles_Fey",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "Las Vegas Advisor, Question of the Day, \"Slot bar symbol\" (14 Sep 2019): in early 1909 San Francisco outlawed slots; machines became gum venders with fruit flavor symbols to get around anti-gaming laws; attempts to outlaw the gum dispensers were generally thrown out by the courts; the bar came from Bell-Fruit Gum",
+   "url": "https://www.lasvegasadvisor.com/question/slot-bar-symbol/",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-23T07:30:00+05:30",
+  "instagram_caption": "Why are slot machines covered in cherries and lemons? Blame chewing gum.\n\nAfter San Francisco outlawed slots in 1909, makers dressed them up as gum vending machines. The gum was fruit flavoured, so fruit went on the reels, and the bar symbol began as a stick of Bell-Fruit Gum. The cherries were never about luck: they were a cover story to get around the law.\n\nEducation only. Not gambling advice. 18+\n\nWhat other casino symbol do you want us to explain next?\n\n#theriggedgame #slotmachines #gamblinghistory #casinosecrets #history",
+  "youtube_title": "Why Slot Machines Show Fruit (It Was Chewing Gum)",
+  "youtube_description": "Charles Fey's Liberty Bell had three reels and five symbols, and no fruit at all. When San Francisco outlawed slots in 1909, makers turned them into gum vending machines, so fruit flavours went on the reels and a stick of Bell-Fruit Gum became the bar symbol.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Slot machine\"\n• Wikipedia, \"Charles Fey\"\n• Las Vegas Advisor, \"Slot bar symbol\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #SlotMachines #Shorts"
+ },
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three reels (Wikipedia, Slot machine)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "five symbols (Wikipedia, Slot machine)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "three bells paid ten nickels (Wikipedia)"
+  },
+  {
+   "expr": "10 * 5",
+   "expect": 50,
+   "note": "ten nickels = 50 cents, matches Wikipedia's 50 cents"
+  },
+  {
+   "expr": "1909",
+   "expect": 1909,
+   "note": "San Francisco outlawed slots in early 1909 (Las Vegas Advisor)"
+  }
+ ]
+}
