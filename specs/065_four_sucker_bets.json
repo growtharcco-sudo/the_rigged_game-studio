@@ -1,0 +1,1019 @@
+{
+ "id": "065_four_sucker_bets",
+ "episode": "66",
+ "series": "Casino Secrets",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "sucker",
+  "bets",
+  "house",
+  "edge",
+  "craps",
+  "seven",
+  "tie",
+  "top",
+  "line",
+  "loses",
+  "worst",
+  "loudest"
+ ],
+ "phrases": [
+  {
+   "say": "Casinos love four sucker bets, and number one has the worst odds on the whole table.",
+   "cap": "Casinos love|four sucker bets,|and number one|has the worst odds|on the whole table.",
+   "pause": 0.45
+  },
+  {
+   "say": "Number four. The top line bet in American roulette covers zero, double zero, one, two and three.",
+   "cap": "Number four.|The top line bet|in American roulette|covers 0, 00,|1, 2 and 3.",
+   "pause": 0.45
+  },
+  {
+   "say": "It pays six to one, short of a fair price, so the house edge is seven point eight nine percent.",
+   "cap": "It pays 6 to 1,|short of a fair price,|so the house edge|is 7.89%.",
+   "pause": 0.45
+  },
+  {
+   "say": "Number three. Any craps at the dice table wins on a two, a three or a twelve.",
+   "cap": "Number three.|Any craps|at the dice table|wins on a 2,|a 3 or a 12.",
+   "pause": 0.45
+  },
+  {
+   "say": "It pays seven to one for a one in nine chance, and the house keeps eleven point one percent.",
+   "cap": "It pays 7 to 1|for a 1 in 9 chance,|and the house keeps|11.1%.",
+   "pause": 0.45
+  },
+  {
+   "say": "Number two. The tie bet in baccarat pays eight to one and looks like a bargain.",
+   "cap": "Number two.|The tie bet|in baccarat|pays 8 to 1 and|looks like a bargain.",
+   "pause": 0.45
+  },
+  {
+   "say": "With eight decks, the house edge on that tie is fourteen point four percent.",
+   "cap": "With eight decks,|the house edge|on that tie|is 14.4%.",
+   "pause": 0.45
+  },
+  {
+   "say": "And number one. Any seven in craps pays four to one if the next roll is a seven.",
+   "cap": "And number one.|Any seven in craps|pays 4 to 1|if the next roll|is a seven.",
+   "pause": 0.45
+  },
+  {
+   "say": "Only six of the thirty six dice combinations make a seven, so the house edge is sixteen point six seven percent.",
+   "cap": "Only six of the 36|dice combinations|make a seven,|so the house edge|is 16.67%.",
+   "pause": 0.45
+  },
+  {
+   "say": "The plain pass line bet on that same table gives the house just one point four one percent.",
+   "cap": "The plain pass line bet|on that same table|gives the house|just 1.41%.",
+   "pause": 0.45
+  },
+  {
+   "say": "The more exciting a bet looks, the more of your money the casino quietly keeps.",
+   "cap": "The more exciting|a bet looks,|the more of your money|the casino quietly keeps.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "fan",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1250
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 190,
+     "y": 830,
+     "s": 0.78
+    },
+    {
+     "type": "fan",
+     "at": -1,
+     "n": 4
+    },
+    {
+     "type": "label",
+     "text": "4 SUCKER BETS",
+     "y": 300,
+     "at": -1,
+     "size": 66,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -3,
+     "font": "Inter-Black"
+    },
+    {
+     "type": "stamp",
+     "text": "WORST ODDS",
+     "x": 690.0,
+     "y": 520,
+     "size": 84,
+     "rot": -12,
+     "at": {
+      "b": 0,
+      "w": 11
+     }
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "countdown",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark",
+     "rays": true
+    },
+    {
+     "type": "numcard",
+     "at": 1,
+     "n": 4
+    },
+    {
+     "type": "label",
+     "text": "TOP LINE",
+     "y": 1240,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Inter-Black",
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "NUMBER #4",
+     "y": 300,
+     "at": 1,
+     "size": 46,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold",
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "start": {
+    "b": 1,
+    "w": 2
+   },
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "TOP LINE",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 9,
+      "d": 0.0
+     },
+     "text": "0 00 1 2 3",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "AMERICAN ROULETTE",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 1,
+      "d": 0.2
+     },
+     "text": "PAYS 6 TO 1",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 14,
+      "d": 0.0
+     },
+     "text": "7.89% EDGE",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE CATCH",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "countdown",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark",
+     "rays": true
+    },
+    {
+     "type": "numcard",
+     "at": 3,
+     "n": 3
+    },
+    {
+     "type": "label",
+     "text": "ANY CRAPS",
+     "y": 1240,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Inter-Black",
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "NUMBER #3",
+     "y": 300,
+     "at": 3,
+     "size": 46,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold",
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "start": {
+    "b": 3,
+    "w": 2
+   },
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "ANY CRAPS",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "2, 3 OR 12",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "CRAPS",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 1,
+      "d": 0.2
+     },
+     "text": "PAYS 7 TO 1",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 17,
+      "d": 0.0
+     },
+     "text": "11.1% EDGE",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE CATCH",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "countdown",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark",
+     "rays": true
+    },
+    {
+     "type": "numcard",
+     "at": 5,
+     "n": 2
+    },
+    {
+     "type": "label",
+     "text": "THE TIE",
+     "y": 1240,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Inter-Black",
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "NUMBER #2",
+     "y": 300,
+     "at": 5,
+     "size": 46,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold",
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "start": {
+    "b": 5,
+    "w": 2
+   },
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "TIE BET",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 8,
+      "d": 0.0
+     },
+     "text": "PAYS 8 TO 1",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "BACCARAT",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 6,
+     "value": 14.4,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 1,
+     "count_at": {
+      "b": 6,
+      "w": 9
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "HOUSE EDGE ON THE TIE"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "countdown",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark",
+     "rays": true
+    },
+    {
+     "type": "numcard",
+     "at": 7,
+     "n": 1
+    },
+    {
+     "type": "label",
+     "text": "ANY SEVEN",
+     "y": 1240,
+     "at": 7,
+     "size": 54,
+     "bg": "paper",
+     "fg": "rust",
+     "rot": 2,
+     "font": "Inter-Black",
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "NUMBER #1",
+     "y": 300,
+     "at": 7,
+     "size": 46,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold",
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "start": {
+    "b": 7,
+    "w": 3
+   },
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 7,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "ANY SEVEN",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 7,
+      "d": 0.0
+     },
+     "text": "PAYS 4 TO 1",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "ONE ROLL",
+     "y": 300,
+     "at": 7,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 8,
+     "value": 16.67,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 2,
+     "count_at": {
+      "b": 8,
+      "w": 16
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "HOUSE EDGE ON ANY SEVEN"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 9,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "chip",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "PASS LINE",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 16,
+      "d": 0.0
+     },
+     "text": "1.41% EDGE",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "SAME TABLE",
+     "y": 300,
+     "at": 9,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 10,
+     "text": "BARGAIN",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 10,
+      "w": 3
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 12
+     },
+     "text": "SUCKER",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 10,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "progress": [
+  1,
+  3,
+  5,
+  7
+ ],
+ "progress_end": 10,
+ "cover": {
+  "kicker": "4 SUCKER BETS",
+  "big": "16.7%",
+  "sub": "THE WORST BET ON THE TABLE"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, \"Roulette\": top line (US) bet on 0, 00, 1, 2, 3 pays 6 to 1, true odds 6 3/5 to 1, expected value minus $0.079 per $1; double zero wheel house edge 5.26%",
+   "url": "https://en.wikipedia.org/wiki/Roulette",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "Wikipedia, \"Baccarat\": punto banco tie bets paid at 8 to 1; house edge on the tie 14.4% with an 8-deck shoe; banker 1.06%, player 1.24%",
+   "url": "https://en.wikipedia.org/wiki/Baccarat",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "HowStuffWorks (John Grochowski), \"How Craps Works: The Odds: Bets\": any seven pays 4 to 1, house edge 16.67 percent; any craps pays 7 to 1, house edge 11.1 percent",
+   "url": "https://entertainment.howstuffworks.com/craps7.htm",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "HowStuffWorks (John Grochowski), \"How to Play Craps\": pass line house edge 1.41 percent; any craps 11.1 percent; any 7 16.67 percent",
+   "url": "https://entertainment.howstuffworks.com/playing-craps.htm",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-22T07:30:00+05:30",
+  "instagram_caption": "Four sucker bets casinos love, and the worst one is the loudest bet at the dice table.\n\nThe roulette top line pays 6 to 1 with a 7.89% house edge. Any craps keeps 11.1%, the baccarat tie keeps 14.4% with eight decks, and any seven pays 4 to 1 on a 5 to 1 chance, a 16.67% edge. The plain pass line on the same table: 1.41%.\n\nEducation only. Not gambling advice. 18+\n\nWhich of these four would you have guessed was the worst?\n\n#theriggedgame #houseedge #craps #casinosecrets #gamblingmath",
+  "youtube_title": "4 Sucker Bets Casinos Love, Worst One Last",
+  "youtube_description": "Four bets with the biggest house edges on the casino floor: the roulette top line (7.89%), any craps (11.1%), the baccarat tie (14.4% with eight decks) and any seven (16.67%). The plain pass line on the same craps table gives the house just 1.41%.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Roulette\"\n• Wikipedia, \"Baccarat\"\n• HowStuffWorks, John Grochowski, \"How Craps Works: The Odds: Bets\"\n• HowStuffWorks, John Grochowski, \"How to Play Craps\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #HouseEdge #Shorts"
+ },
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four bets counted down"
+  },
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "top line pays 6 to 1 (Wikipedia, Roulette)"
+  },
+  {
+   "expr": "round((33 - 5*6) / 38 * 100, 2)",
+   "expect": 7.89,
+   "note": "top line: 5 winning pockets of 38 paid 6 to 1, house edge 3/38"
+  },
+  {
+   "expr": "7",
+   "expect": 7,
+   "note": "any craps pays 7 to 1 (HowStuffWorks)"
+  },
+  {
+   "expr": "36 // 4",
+   "expect": 9,
+   "note": "any craps: 4 of 36 combinations (1+2+1), a 1 in 9 chance"
+  },
+  {
+   "expr": "round((32 - 4*7) / 36 * 100, 1)",
+   "expect": 11.1,
+   "note": "any craps house edge 4/36 (HowStuffWorks 11.1 percent)"
+  },
+  {
+   "expr": "8",
+   "expect": 8,
+   "note": "baccarat tie pays 8 to 1 with eight decks (Wikipedia, Baccarat)"
+  },
+  {
+   "expr": "14.4",
+   "expect": 14.4,
+   "note": "tie house edge, 8-deck shoe, reported by Wikipedia, Baccarat"
+  },
+  {
+   "expr": "[1+6, 2+5, 3+4, 4+3, 5+2, 6+1].count(7)",
+   "expect": 6,
+   "note": "six of 36 two-dice combinations total seven"
+  },
+  {
+   "expr": "6 * 6",
+   "expect": 36,
+   "note": "36 two-dice combinations"
+  },
+  {
+   "expr": "round((30 - 6*4) / 36 * 100, 2)",
+   "expect": 16.67,
+   "note": "any seven pays 4 to 1, house edge 6/36 (HowStuffWorks 16.67 percent)"
+  },
+  {
+   "expr": "1.41",
+   "expect": 1.41,
+   "note": "pass line house edge reported by HowStuffWorks"
+  },
+  {
+   "expr": "round(6/36*100, 1)",
+   "expect": 16.7,
+   "note": "cover figure, any seven edge rounded"
+  },
+  {
+   "expr": "(36 - 6) // 6",
+   "expect": 5,
+   "note": "any seven is a 5 to 1 chance (caption)"
+  }
+ ]
+}

@@ -30,6 +30,8 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 062_craps_history_story] How craps got its name (crabs in Hazard) and John H. Winn's don't pass (1907), the barred 12.
 - [used 063_faro_old_west_story] Faro: the Old West's top game (1825 to 1915, Wyatt Earp dealt it), the split takes half, calling the turn pays 4 to 1 at 5 to 1 odds, thin edge so rigged boxes, last Nevada table in Reno about 1985.
 
+- [used 065_four_sucker_bets] 4 sucker bets, worst last: roulette top line 7.89%, any craps 11.1%, baccarat tie 14.4%, any seven 16.67% (vs pass line 1.41%).
+
 ## How To Play series (Ace teaches the rules simply, then the catch that gives the casino its edge. Never tips to win.)
 - [used 003_how_to_play_blackjack] How to play blackjack: values, hit, stand, bust, dealer draws to 17. Catch: you go first.
 - [used 027_how_to_play_roulette] How to play roulette: inside vs outside bets and what each pays. Catch: every bet loses to the zero.
