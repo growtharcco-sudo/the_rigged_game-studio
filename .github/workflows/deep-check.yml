@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       skip_youtube: { description: "Skip the YouTube test upload", default: "0" }
+permissions: { contents: write }     # the big-video test makes a temporary release and deletes it
 jobs:
   deep:
     runs-on: ubuntu-latest
@@ -22,6 +23,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           SKIP_YT: ${{ inputs.skip_youtube }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           rc=0; read -r kind vid size < checks/deep.txt || true
           if [ "$kind" = "big" ]; then python tools/big_test.py "$vid" "$size" > out.txt 2>&1 || rc=$?

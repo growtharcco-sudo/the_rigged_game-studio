@@ -45,7 +45,6 @@ def _publish(tmp):
 
 
 PART = 90 * 1024 * 1024      # GitHub refuses files over 100 MB, so bigger videos are stored in pieces and joined again when posting.
-# Instagram's direct upload only takes them made with: ffmpeg ... -c:a aac -b:a 128k -use_editlist 0 -movflags +faststart
 
 
 def _put(video, d):

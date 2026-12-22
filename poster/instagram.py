@@ -62,7 +62,7 @@ def make_container(video_url, caption, cover_url=None, local_path=None, ai_label
     """Create a processed Reel container: by link first, then by direct upload if Meta can't fetch the link
     (errors like 2207077 / 2207052 / 2207003). Returns (container_id, how)."""
     token = token or _env("IG_TOKEN"); user_id = user_id or _env("IG_USER_ID"); BASE = _base(token)
-    if video_url:            # no link for videos over 100 MB: those go straight to direct upload
+    if video_url:
         c = _create(BASE, user_id, token, caption, cover_url, ai_label, video_url=video_url, share=share)
         st = wait_ready(BASE, c["id"], token)
         if st.get("status_code") == "FINISHED": return c["id"], "link"

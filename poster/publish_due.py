@@ -8,7 +8,7 @@ Safe to re-run: what was already posted is recorded in queue/<id>/result.json an
 """
 import urllib.error, urllib.request
 import tempfile
-import datetime as dt, json, os, shutil, sys, time, urllib.request
+import contextlib, datetime as dt, json, os, shutil, subprocess, sys, time, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -30,7 +30,7 @@ def wait_public(url, tries=30):
 
 def fetch_video(base, local):
     """Download the video to `local`. Videos over 100 MB are stored in pieces (parts.json): join them and check the sha256.
-    Returns the public link, or None when it was in pieces (then Instagram gets the file by direct upload)."""
+    Returns the public link, or None when it was in pieces (then use `temp_link`)."""
     import hashlib
     try:
         with urllib.request.urlopen(f"{base}/parts.json", timeout=20) as r: info = json.load(r)
@@ -47,6 +47,17 @@ def fetch_video(base, local):
                 while b := r.read(1 << 20): out.write(b); h.update(b)
     if h.hexdigest() != info["sha256"]: raise RuntimeError("the joined video does not match the original")
     return None
+
+
+@contextlib.contextmanager
+def temp_link(vid, local):
+    """A public link for a video over 100 MB: a temporary GitHub release (up to 2 GB), deleted when Instagram has the file.
+    Instagram's direct upload fails at random, links work. Needs GH_TOKEN with contents: write."""
+    repo, tag = os.environ["GITHUB_REPOSITORY"], f"temp-{vid}-{int(time.time())}"
+    try:
+        subprocess.run(["gh", "release", "create", tag, local, "--repo", repo, "--prerelease", "--title", tag, "--notes", "Temporary file, deleted automatically."], check=True)
+        yield f"https://github.com/{repo}/releases/download/{tag}/{os.path.basename(local)}"
+    finally: subprocess.run(["gh", "release", "delete", tag, "--repo", repo, "--yes", "--cleanup-tag"])
 
 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
@@ -120,7 +131,8 @@ def main():
                 json.dump(res, open(rp, "w"), indent=1); print("  YouTube:", res["yt_url"], res.get("yt_privacy"))
             if "ig_media_id" not in res:
                 import instagram
-                res.update(instagram.publish_reel(video_url, post["instagram_caption"], cover_url, local_path=local))
+                with (contextlib.nullcontext(video_url) if video_url else temp_link(vid, local)) as link:
+                    res.update(instagram.publish_reel(link, post["instagram_caption"], cover_url, local_path=local))
                 json.dump(res, open(rp, "w"), indent=1); print("  Instagram:", res.get("ig_permalink"))
             if os.path.exists(local): os.remove(local)
             res["posted_at"] = now.isoformat(); json.dump(res, open(rp, "w"), indent=1)

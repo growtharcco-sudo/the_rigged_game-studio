@@ -9,6 +9,8 @@ for _ in range(20):      # GitHub Pages needs a few minutes to serve a new file
     if str(size) == want: break
     time.sleep(30)
 print("joined", size, "bytes, expected", want)
-cid, how = instagram.make_container(link, "test", base + "/cover.png", local_path="/tmp/big.mp4", share=False)
+os.replace("/tmp/big.mp4", "/tmp/video.mp4")
+with publish_due.temp_link(vid, "/tmp/video.mp4") as link:
+    cid, how = instagram.make_container(link, "test", base + "/cover.png", share=False)
 print(f"Instagram: processed {vid} via {how} (NOT published, container expires in 24 h)")
 sys.exit(str(size) != want)
