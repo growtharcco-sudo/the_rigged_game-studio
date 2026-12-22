@@ -38,6 +38,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 
 - [used 068_blackjack_name_myth] Blackjack's name myth: the 10 to 1 bonus for ace of spades plus black jack has no evidence (Depaulis, Parlett); twenty one by 1601 (Cervantes); name around 1899, maybe Klondike prospectors.
 - [used 069_keno_great_wall_legend] Keno and the Great Wall of China: a legend (Wikipedia: Chinese lottery not documented before 1847).
+- [used 070_deck_that_never_existed] 52! and the deck order that never existed before (real 3D Reel, made with pipeline3d/).
 
 ## How To Play series (Ace teaches the rules simply, then the catch that gives the casino its edge. Never tips to win.)
 - [used 003_how_to_play_blackjack] How to play blackjack: values, hit, stand, bust, dealer draws to 17. Catch: you go first.

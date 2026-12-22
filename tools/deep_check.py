@@ -11,6 +11,20 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 import instagram, youtube
 from instagram import _env
 
+# "big <id>" in checks/deep.txt: only test that a queued video over 100 MB joins up and that Instagram accepts it
+#  by direct upload. Nothing is published.
+ask = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "checks", "deep.txt")).read().split()
+if ask[:1] == ["big"]:
+    import publish_due
+    base = f"{os.environ['PAGES_BASE'].rstrip('/')}/{ask[1]}"
+    for _ in range(30):                      # GitHub Pages needs a few minutes after a push
+        if requests.head(f"{base}/cover.png", timeout=30).ok: break
+        time.sleep(20)
+    link = publish_due.fetch_video(base, "/tmp/big.mp4"); print("Joined video:", os.path.getsize("/tmp/big.mp4"), "bytes, sha256 matches, link:", link)
+    try: cid, how = instagram.make_container(link, "test", f"{base}/cover.png", local_path="/tmp/big.mp4", share=False)
+    except Exception as e: print("Instagram: FAILED", e); sys.exit(1)
+    print(f"Instagram: processed {ask[1]} via {how} (NOT published, container expires in 24 h)"); sys.exit(0)
+
 PAGES = os.environ["PAGES_BASE"].rstrip("/"); url = f"{PAGES}/_test/video.mp4"; cover = f"{PAGES}/_test/cover.png"; ok = True
 r = requests.head(url, timeout=30); print("Hosting:", "OK" if r.ok else "FAILED", r.status_code, url); ok &= r.ok
 

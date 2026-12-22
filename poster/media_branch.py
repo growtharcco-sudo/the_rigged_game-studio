@@ -44,17 +44,34 @@ def _publish(tmp):
     sh("git", "push", "-q", "-f", url, "media", cwd=tmp)
 
 
+PART = 90 * 1024 * 1024      # GitHub refuses files over 100 MB, so bigger videos are stored in pieces and joined again when posting
+
+
+def _put(video, d):
+    """Copy the video, or split it into video.mp4.p0, p1... with parts.json (size and sha256 of the whole file)."""
+    import hashlib, json
+    if os.path.getsize(video) <= PART: shutil.copy(video, os.path.join(d, "video.mp4")); return
+    if os.path.exists(os.path.join(d, "video.mp4")): os.remove(os.path.join(d, "video.mp4"))
+    h, n = hashlib.sha256(), 0
+    with open(video, "rb") as f:
+        while b := f.read(PART): open(os.path.join(d, f"video.mp4.p{n}"), "wb").write(b); h.update(b); n += 1
+    json.dump({"parts": n, "size": os.path.getsize(video), "sha256": h.hexdigest()}, open(os.path.join(d, "parts.json"), "w"))
+
+
+def _has(tmp, vid): return any(os.path.exists(os.path.join(tmp, vid, f)) for f in ("video.mp4", "parts.json"))
+
+
 def add(vid, video, cover):
     """Add a video, then re-check it is really on the branch (another run may have pushed at the same moment)."""
     import time
     for attempt in range(4):
         tmp = _checkout()
         d = os.path.join(tmp, vid); os.makedirs(d, exist_ok=True)
-        shutil.copy(video, os.path.join(d, "video.mp4")); shutil.copy(cover, os.path.join(d, "cover.png"))
+        _put(video, d); shutil.copy(cover, os.path.join(d, "cover.png"))
         _publish(tmp)
         time.sleep(5)
         chk = _checkout()
-        if os.path.exists(os.path.join(chk, vid, "video.mp4")): print("media branch has", vid); return
+        if _has(chk, vid): print("media branch has", vid); return
         print("video was overwritten by a parallel run, retrying"); time.sleep(10)
     raise SystemExit("could not add video to media branch")
 
@@ -70,5 +87,5 @@ def prune():
 
 if __name__ == "__main__":
     if sys.argv[1] == "add": add(*sys.argv[2:5])
-    elif sys.argv[1] == "check": print("on media branch" if os.path.exists(os.path.join(_checkout(), sys.argv[2], "video.mp4")) else "MISSING")
+    elif sys.argv[1] == "check": print("on media branch" if _has(_checkout(), sys.argv[2]) else "MISSING")
     elif sys.argv[1] == "prune": prune()

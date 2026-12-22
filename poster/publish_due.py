@@ -6,7 +6,7 @@ media branch <id>/video.mp4, <id>/cover.png, served at $PAGES_BASE/<id>/...
 
 Safe to re-run: what was already posted is recorded in queue/<id>/result.json and never posted twice.
 """
-import urllib.request
+import urllib.error, urllib.request
 import tempfile
 import datetime as dt, json, os, shutil, sys, time, urllib.request
 
@@ -26,6 +26,27 @@ def wait_public(url, tries=30):
             pass
         time.sleep(10)
     raise RuntimeError(f"not reachable yet: {url}")
+
+
+def fetch_video(base, local):
+    """Download the video to `local`. Videos over 100 MB are stored in pieces (parts.json): join them and check the sha256.
+    Returns the public link, or None when it was in pieces (then Instagram gets the file by direct upload)."""
+    import hashlib
+    try:
+        with urllib.request.urlopen(f"{base}/parts.json", timeout=20) as r: info = json.load(r)
+    except urllib.error.HTTPError as e:
+        if e.code != 404: raise
+        info = None
+    if info is None:
+        wait_public(f"{base}/video.mp4"); urllib.request.urlretrieve(f"{base}/video.mp4", local); return f"{base}/video.mp4"
+    h = hashlib.sha256()
+    with open(local, "wb") as out:
+        for n in range(info["parts"]):
+            wait_public(f"{base}/video.mp4.p{n}")
+            with urllib.request.urlopen(f"{base}/video.mp4.p{n}", timeout=120) as r:
+                while b := r.read(1 << 20): out.write(b); h.update(b)
+    if h.hexdigest() != info["sha256"]: raise RuntimeError("the joined video does not match the original")
+    return None
 
 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
@@ -82,9 +103,9 @@ def main():
         print(f"{vid}: due, posting. video {video_url}")
         if DRY: continue
         try:
-            wait_public(video_url)
+            wait_public(cover_url)
             local = os.path.join(d, "video.mp4")
-            urllib.request.urlretrieve(video_url, local)          # kept for YouTube and the Instagram direct-upload fallback
+            video_url = fetch_video(f"{PAGES}/{vid}", local)          # kept for YouTube and the Instagram direct-upload fallback
             if "yt_video_id" not in res:
                 import youtube
                 res.update(youtube.upload_short(local, post["youtube_title"], post["youtube_description"],

@@ -11,3 +11,4 @@ pipeline/models/
 .changed
 __pycache__/
 *.pyc
+pipeline3d/librt.so

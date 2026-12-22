@@ -1,0 +1,115 @@
+{
+ "id": "070_deck_that_never_existed",
+ "series": "Mind Bending Odds",
+ "look": "pipeline3d/shots_070.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "You are looking at something no human being has ever seen before.",
+   "cap": "You are looking at something|no human being|has ever seen before.",
+   "pause": 0.5
+  },
+  {
+   "say": "It is a shuffled deck of cards.",
+   "cap": "It is a shuffled|deck of cards.",
+   "pause": 0.55
+  },
+  {
+   "say": "Shuffle a deck properly, and that exact order has almost certainly never existed in all of history.",
+   "cap": "Shuffle a deck properly,|and that exact order|has almost certainly never existed|in all of history.",
+   "pause": 0.6
+  },
+  {
+   "say": "Because this is how many ways there are to arrange fifty two cards. A number sixty eight digits long.",
+   "cap": "Because this is how many ways|there are to arrange 52 cards.|A number 68 digits long.",
+   "pause": 0.9
+  },
+  {
+   "say": "That is far more than all the atoms that make up the Earth.",
+   "cap": "That is far more than|all the atoms|that make up the Earth.",
+   "pause": 0.7
+  },
+  {
+   "say": "Now imagine all eight billion of us, each shuffling a new deck every single second, since the Big Bang.",
+   "cap": "Now imagine all 8 billion of us,|each shuffling a new deck|every single second,|since the Big Bang.",
+   "pause": 0.7
+  },
+  {
+   "say": "After thirteen point eight billion years, we would have seen less than a trillionth, of a trillionth, of a trillionth of them.",
+   "cap": "After 13.8 billion years,|we would have seen|less than a trillionth,|of a trillionth,|of a trillionth of them.",
+   "pause": 0.9
+  },
+  {
+   "say": "So is the casino afraid of all that chaos? Not even a little.",
+   "cap": "So is the casino afraid|of all that chaos?|Not even a little.",
+   "pause": 0.6
+  },
+  {
+   "say": "It never needs to know which card comes next. Its edge is not in the cards. It is in the rules.",
+   "cap": "It never needs to know|which card comes next.|Its edge is not in the cards.|It is in the rules.",
+   "pause": 0.55
+  },
+  {
+   "say": "Every shuffle is a miracle. And the house wins anyway.",
+   "cap": "Every shuffle is a miracle.|And the house wins anyway.",
+   "pause": 2.6
+  }
+ ],
+ "cover": {
+  "kicker": "THIS DECK",
+  "big": "NEVER EXISTED",
+  "sub": "A NUMBER 68 DIGITS LONG"
+ },
+ "sources": [
+  {
+   "name": "McGill OSS: more ways to arrange a deck than atoms on Earth",
+   "url": "https://www.mcgill.ca/oss/node/7151",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "Harvey Mudd Math Fun Facts",
+   "url": "https://math.hmc.edu/funfacts/?p=226",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "IMSA Hadron: about 10^50 atoms on Earth",
+   "url": "https://sites.imsa.edu/hadron/2025/02/26/how-big-is-52/",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "NASA: universe 13.8 billion years",
+   "url": "https://science.nasa.gov/exoplanets/what-is-the-universe/",
+   "fetched": "2026-12-22"
+  },
+  {
+   "name": "UN: 8 billion people",
+   "url": "https://www.un.org/en/global-issues/population",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "math": [
+  {
+   "expr": "int(math.log10(math.factorial(52))) + 1",
+   "expect": 68,
+   "note": "digits of 52!"
+  },
+  {
+   "expr": "math.factorial(52) > 10**50",
+   "expect": true,
+   "note": "more than atoms on Earth"
+  },
+  {
+   "expr": "8*10**9*13.8*10**9*365.25*86400/math.factorial(52) < 10**-36",
+   "expect": true,
+   "note": "less than a trillionth cubed"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-23T18:30:00+05:30",
+  "instagram_caption": "You are looking at something no human being has ever seen before.\n\nThere are 52! ways to arrange a deck of cards. That number has 68 digits, far more than the atoms that make up the Earth. So a properly shuffled deck is almost certainly in an order that never existed before.\n\nThe casino is not worried. Its edge is in the rules, not in the order of the cards.\n\nAnimated in 3D with AI narration.\n\nEducation only. Not gambling advice. 18+\n\nWhat do you think is harder to believe, the 68 digits or the house still winning?\n\n#theriggedgame #math #probability #cards #casino",
+  "youtube_title": "This Deck of Cards Has Never Existed Before",
+  "youtube_description": "Shuffle a deck of cards properly and that exact order has almost certainly never existed in history. There are 52! possible orders, a number 68 digits long. If 8 billion people had each shuffled a new deck every second since the Big Bang, we would still have seen less than a trillionth of a trillionth of a trillionth of them. The house edge does not care: it is in the rules, not in the cards.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• McGill Office for Science and Society, on the number of ways to shuffle a deck\n• Harvey Mudd College, Math Fun Facts, on shuffles\n• IMSA Hadron, \"How big is 52!\"\n• NASA Science, \"What is the Universe?\" (13.8 billion years)\n• United Nations, \"Population\" (8 billion people)\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Math #Casino #Shorts"
+ }
+}
