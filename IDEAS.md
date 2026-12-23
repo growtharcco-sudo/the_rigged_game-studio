@@ -96,6 +96,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 042_weird_poker_ultimate_texas_holdem] Ultimate Texas Hold'em: bet 4x before the flop, the blind pays only on a straight or better (house-banked).
 - [used 043_weird_poker_greek_holdem] Greek Hold'em: two hole cards, must use both plus exactly three board cards (1960s Memphis).
 - [used 044_weird_poker_texas_holdem_bonus] Texas Hold'em Bonus: the ante pays only on a straight or better, even when you beat the dealer (house-banked).
+- [used 083_weird_poker_super_holdem] Super Hold'em: three hole cards, keep all three, use 0, 1, 2 or all 3 (Asian Poker Tour handbook).
 - Royal Hold'em: a 20 card deck, tens to aces only (find a solid source first).
 - [used 049_weird_poker_binglao] Binglao: a die roll before each deal sets 4, 5 or 6 cards and high or high-low (Pagat, Omaha page).
 - [used 050_weird_poker_omaha_hi_lo] Omaha High-Low 8 or Better: the pot is split between the best high and the best low hand.

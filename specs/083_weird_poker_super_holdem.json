@@ -1,0 +1,804 @@
+{
+ "id": "083_weird_poker_super_holdem",
+ "episode": "83",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "three",
+  "Super",
+  "kings",
+  "straight",
+  "fives",
+  "full",
+  "house",
+  "rake"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, you get three cards, and you can use all three.",
+   "cap": "In this poker game,|you get three cards,|and you can use all three.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Super Holdem. It plays like Texas Holdem, with one extra card.",
+   "cap": "It is called Super Hold'em.|It plays like Texas Hold'em,|with one extra card.",
+   "pause": 0.45
+  },
+  {
+   "say": "Everyone gets three cards and keeps all three for the whole hand.",
+   "cap": "Everyone gets three cards|and keeps all three|for the whole hand.",
+   "pause": 0.45
+  },
+  {
+   "say": "Make your best five cards using none, one, two, or all three of yours.",
+   "cap": "Make your best five cards|using none, one, two,|or all three of yours.",
+   "pause": 0.45
+  },
+  {
+   "say": "Here is one real hand. King, king, nine, four, two on the board.",
+   "cap": "Here is one real hand.|King, king, nine, four, two|on the board.",
+   "pause": 0.45
+  },
+  {
+   "say": "I have three kings. This pot is mine!",
+   "cap": "I have three kings.|This pot is mine!",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "Ray holds queen, jack, ten. With all three, that is a straight, king high.",
+   "cap": "Ray holds queen, jack, ten.|With all three, that is|a straight, king high.",
+   "pause": 0.45
+  },
+  {
+   "say": "A straight beats three kings, my friend.",
+   "cap": "A straight beats|three kings, my friend.",
+   "pause": 0.45,
+   "voice": "bm_lewis",
+   "who": "ray"
+  },
+  {
+   "say": "But you hold three fives. All three, plus the two kings, make a full house.",
+   "cap": "But you hold three fives.|All three, plus the two kings,|make a full house.",
+   "pause": 0.45
+  },
+  {
+   "say": "In normal Holdem, my three kings would have won!",
+   "cap": "In normal Hold'em,|my three kings|would have won!",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "In a casino, the house takes a rake, up to ten percent in New Jersey.",
+   "cap": "In a casino, the house|takes a rake, up to|10% in New Jersey.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Three cards, one rake.",
+   "cap": "Thank you, gentlemen.|Three cards, one rake.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "Three cards made the winner. The rake made the house money.",
+   "cap": "Three cards made the winner.|The rake made the house money.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "9",
+         "s": "d"
+        },
+        {
+         "r": "8",
+         "s": "h"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "5",
+         "s": "s"
+        },
+        {
+         "r": "5",
+         "s": "d"
+        },
+        {
+         "r": "5",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "c"
+        },
+        {
+         "r": "J",
+         "s": "c"
+        },
+        {
+         "r": "10",
+         "s": "d"
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "s"
+      },
+      {
+       "r": "K",
+       "s": "d"
+      },
+      {
+       "r": "9",
+       "s": "c"
+      },
+      {
+       "r": "4",
+       "s": "h"
+      },
+      {
+       "r": "2",
+       "s": "s"
+      }
+     ],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": -1,
+     "b4_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "USE ALL 3 CARDS",
+     "y": 440,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #26",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": 1,
+     "text": "SUPER",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "SUPER HOLD'EM",
+     "y": 520,
+     "at": 1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "3 CARDS EACH",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 6,
+      "d": 0.0
+     },
+     "text": "NO DISCARD",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE RULES",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "BEST 5",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "USE ALL 3",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        }
+       ],
+       "tag": "THREE KINGS",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "shock",
+         "text": "?!",
+         "hold": 1.8
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "9",
+         "s": "d"
+        },
+        {
+         "r": "8",
+         "s": "h"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ],
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I'M OUT.",
+         "hold": 1.8
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "5",
+         "s": "s"
+        },
+        {
+         "r": "5",
+         "s": "d"
+        },
+        {
+         "r": "5",
+         "s": "c"
+        }
+       ],
+       "tag": "FULL HOUSE",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "ALL THREE!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "c"
+        },
+        {
+         "r": "J",
+         "s": "c"
+        },
+        {
+         "r": "10",
+         "s": "d"
+        }
+       ],
+       "tag": "STRAIGHT",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "shock",
+         "text": "FIVES?!",
+         "hold": 2.0
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "s"
+      },
+      {
+       "r": "K",
+       "s": "d"
+      },
+      {
+       "r": "9",
+       "s": "c"
+      },
+      {
+       "r": "4",
+       "s": "h"
+      },
+      {
+       "r": "2",
+       "s": "s"
+      }
+     ],
+     "r0_0_at": {
+      "b": 8,
+      "w": 14,
+      "d": 0.15
+     },
+     "d0_at": -1,
+     "g0_at": {
+      "b": 5,
+      "w": 3
+     },
+     "r1_0_at": {
+      "b": 4,
+      "w": 12
+     },
+     "d1_at": -1,
+     "o1_at": {
+      "b": 4,
+      "w": 12
+     },
+     "r2_0_at": {
+      "b": 9,
+      "w": 0
+     },
+     "d2_at": -1,
+     "w2_at": {
+      "b": 9,
+      "w": 0
+     },
+     "g2_at": {
+      "b": 8,
+      "w": 13
+     },
+     "r3_0_at": {
+      "b": 8,
+      "w": 3
+     },
+     "d3_at": -1,
+     "g3_at": {
+      "b": 6,
+      "w": 11
+     },
+     "b0_at": {
+      "b": 4,
+      "w": 5
+     },
+     "b1_at": {
+      "b": 4,
+      "w": 6
+     },
+     "b2_at": {
+      "b": 4,
+      "w": 7
+     },
+     "b3_at": {
+      "b": 4,
+      "w": 8
+     },
+     "b4_at": {
+      "b": 4,
+      "w": 9
+     },
+     "dealer_reacts": [
+      {
+       "text": "FULL HOUSE!",
+       "hold": 1.8
+      },
+      {
+       "text": "THANK YOU!",
+       "hold": 2.2
+      }
+     ],
+     "dr0_at": {
+      "b": 8,
+      "w": 13
+     },
+     "dr1_at": {
+      "b": 11,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 10,
+      "w": 7
+     }
+    },
+    {
+     "type": "label",
+     "text": "NEW JERSEY: RAKE UP TO 10%",
+     "y": 440,
+     "at": {
+      "b": 10,
+      "w": 10
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ONE REAL HAND",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 12,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 12,
+     "text": "KINGS",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 12,
+      "w": 4
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 12,
+      "w": 6
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 12,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #26",
+  "big": "SUPER",
+  "sub": "USE ALL THREE CARDS"
+ },
+ "sources": [
+  {
+   "name": "Asian Poker Tour, Poker Handbook: Super Hold'em; instead of two cards, all players are dealt three cards pre-flop and retain them for the entire hand; they can use 0, 1, 2, or all 3 cards to make the best possible five card poker hand; all other rules remain unchanged from Texas Hold'em",
+   "url": "https://www.theasianpokertour.com/info/pokerhandbook/superholdem",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "Wikipedia, Rake (poker): it is generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14(b)(1)(i): a fee, not to exceed 10 percent of all sums bet in the betting round, shall be extracted from a pot and any side pots",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-24T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 26: Super Hold'em, the poker game where you can use all three of your cards.\n\nEveryone gets three cards and keeps them all hand, then makes the best five using none, one, two or all three. Max had three kings. Ray made a straight with all three cards. You made a full house with three fives. In regular Hold'em, Max would have won. And in a casino card room, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWho did you think was winning after the board came out?\n\n#theriggedgame #poker #superholdem #cardgames #pokervariants",
+  "youtube_title": "Super Hold'em: The Poker Game Where You Use All Three Cards",
+  "youtube_description": "Weird Poker, part 26: Super Hold'em. Everyone gets three cards, keeps all three, and can use any of them, even all three. Max's three kings lose to Ray's straight, and your three fives make a full house. In a casino, the house takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Asian Poker Tour, \"Poker Handbook: Super Hold'em\"\n• Wikipedia, \"Rake (poker)\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #SuperHoldem #Shorts"
+ },
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three hole cards each, kept all hand; can use all three (Asian Poker Tour)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "best five card hand"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "26",
+   "expect": 26,
+   "note": "Weird Poker part 26 (25 posted before)"
+  },
+  {
+   "expr": "3 + 2",
+   "expect": 5,
+   "note": "You 5s5d5c plus KsKd = 555KK full house using all three hole cards. Python evaluator, board Ks Kd 9c 4h 2s, any 0 to 3 hole cards: You full house > Ray QcJc10d straight K high (needs all 3) > Max AsKhQd three kings > Leo 9d8h3c two pair. With only two hole cards allowed, Max's three kings would win (Python)"
+  }
+ ]
+}

@@ -1,0 +1,527 @@
+{
+ "id": "083_weird_poker_super_holdem",
+ "episode": "83",
+ "series": "Weird Poker",
+ "keywords": [
+  "three",
+  "Super",
+  "kings",
+  "straight",
+  "fives",
+  "full",
+  "house",
+  "rake"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, you get three cards, and you can use all three.",
+   "cap": "In this poker game,|you get three cards,|and you can use all three.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #26",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "9",
+        "s": "d"
+       },
+       {
+        "r": "8",
+        "s": "h"
+       },
+       {
+        "r": "3",
+        "s": "c"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "5",
+        "s": "s"
+       },
+       {
+        "r": "5",
+        "s": "d"
+       },
+       {
+        "r": "5",
+        "s": "c"
+       }
+      ],
+      "you": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "c"
+       },
+       {
+        "r": "J",
+        "s": "c"
+       },
+       {
+        "r": "10",
+        "s": "d"
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "K",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "9",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "4",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "2",
+      "s": "s",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "USE ALL 3 CARDS",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Super Holdem. It plays like Texas Holdem, with one extra card.",
+   "cap": "It is called Super Hold'em.|It plays like Texas Hold'em,|with one extra card.",
+   "show": {
+    "kind": "title",
+    "big": "SUPER",
+    "tag": "SUPER HOLD'EM"
+   }
+  },
+  {
+   "say": "Everyone gets three cards and keeps all three for the whole hand.",
+   "cap": "Everyone gets three cards|and keeps all three|for the whole hand.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RULES",
+    "pose": "present",
+    "items": [
+     {
+      "text": "3 CARDS EACH",
+      "size": 90,
+      "word": 3
+     },
+     {
+      "text": "NO DISCARD",
+      "size": 90,
+      "word": 6,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Make your best five cards using none, one, two, or all three of yours.",
+   "cap": "Make your best five cards|using none, one, two,|or all three of yours.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "BEST 5",
+      "size": 100,
+      "word": 3
+     },
+     {
+      "text": "USE ALL 3",
+      "size": 100,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is one real hand. King, king, nine, four, two on the board.",
+   "cap": "Here is one real hand.|King, king, nine, four, two|on the board.",
+   "show": {
+    "kind": "table",
+    "header": "ONE REAL HAND",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       }
+      ],
+      "up": true,
+      "tag": "THREE KINGS",
+      "tag_at": {
+       "beat": 1,
+       "word": 3
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 4,
+         "word": 14,
+         "delay": 0.15
+        },
+        "kind": "shock",
+        "text": "?!",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "9",
+        "s": "d"
+       },
+       {
+        "r": "8",
+        "s": "h"
+       },
+       {
+        "r": "3",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "fold_at": {
+       "beat": 0,
+       "word": 12
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 12
+        },
+        "kind": "say",
+        "text": "I'M OUT.",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "5",
+        "s": "s"
+       },
+       {
+        "r": "5",
+        "s": "d"
+       },
+       {
+        "r": "5",
+        "s": "c"
+       }
+      ],
+      "you": true,
+      "up": true,
+      "tag": "FULL HOUSE",
+      "tag_at": {
+       "beat": 4,
+       "word": 13
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 5,
+       "word": 0
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 5,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "ALL THREE!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "c"
+       },
+       {
+        "r": "J",
+        "s": "c"
+       },
+       {
+        "r": "10",
+        "s": "d"
+       }
+      ],
+      "up": true,
+      "tag": "STRAIGHT",
+      "tag_at": {
+       "beat": 2,
+       "word": 11
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 4,
+         "word": 3
+        },
+        "kind": "shock",
+        "text": "FIVES?!",
+        "hold": 2.0
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 5
+      }
+     },
+     {
+      "r": "K",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 6
+      }
+     },
+     {
+      "r": "9",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 7
+      }
+     },
+     {
+      "r": "4",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 8
+      }
+     },
+     {
+      "r": "2",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 9
+      }
+     }
+    ],
+    "pot_at": "start",
+    "rake_at": {
+     "beat": 6,
+     "word": 7
+    },
+    "note": "NEW JERSEY: RAKE UP TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 6,
+     "word": 10
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 4,
+       "word": 13
+      },
+      "text": "FULL HOUSE!",
+      "hold": 1.8
+     },
+     {
+      "at": {
+       "beat": 7,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.2
+     }
+    ]
+   }
+  },
+  {
+   "who": "max",
+   "say": "I have three kings. This pot is mine!",
+   "cap": "I have three kings.|This pot is mine!"
+  },
+  {
+   "say": "Ray holds queen, jack, ten. With all three, that is a straight, king high.",
+   "cap": "Ray holds queen, jack, ten.|With all three, that is|a straight, king high."
+  },
+  {
+   "who": "ray",
+   "say": "A straight beats three kings, my friend.",
+   "cap": "A straight beats|three kings, my friend."
+  },
+  {
+   "say": "But you hold three fives. All three, plus the two kings, make a full house.",
+   "cap": "But you hold three fives.|All three, plus the two kings,|make a full house."
+  },
+  {
+   "who": "max",
+   "say": "In normal Holdem, my three kings would have won!",
+   "cap": "In normal Hold'em,|my three kings|would have won!"
+  },
+  {
+   "say": "In a casino, the house takes a rake, up to ten percent in New Jersey.",
+   "cap": "In a casino, the house|takes a rake, up to|10% in New Jersey."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Three cards, one rake.",
+   "cap": "Thank you, gentlemen.|Three cards, one rake.",
+   "pause": 0.35
+  },
+  {
+   "say": "Three cards made the winner. The rake made the house money.",
+   "cap": "Three cards made the winner.|The rake made the house money.",
+   "show": {
+    "kind": "ending",
+    "wrong": "KINGS",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 4
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 6
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #26",
+  "big": "SUPER",
+  "sub": "USE ALL THREE CARDS"
+ },
+ "sources": [
+  {
+   "name": "Asian Poker Tour, Poker Handbook: Super Hold'em; instead of two cards, all players are dealt three cards pre-flop and retain them for the entire hand; they can use 0, 1, 2, or all 3 cards to make the best possible five card poker hand; all other rules remain unchanged from Texas Hold'em",
+   "url": "https://www.theasianpokertour.com/info/pokerhandbook/superholdem",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "Wikipedia, Rake (poker): it is generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14(b)(1)(i): a fee, not to exceed 10 percent of all sums bet in the betting round, shall be extracted from a pot and any side pots",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three hole cards each, kept all hand; can use all three (Asian Poker Tour)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "best five card hand"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "26",
+   "expect": 26,
+   "note": "Weird Poker part 26 (25 posted before)"
+  },
+  {
+   "expr": "3 + 2",
+   "expect": 5,
+   "note": "You 5s5d5c plus KsKd = 555KK full house using all three hole cards. Python evaluator, board Ks Kd 9c 4h 2s, any 0 to 3 hole cards: You full house > Ray QcJc10d straight K high (needs all 3) > Max AsKhQd three kings > Leo 9d8h3c two pair. With only two hole cards allowed, Max's three kings would win (Python)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-24T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 26: Super Hold'em, the poker game where you can use all three of your cards.\n\nEveryone gets three cards and keeps them all hand, then makes the best five using none, one, two or all three. Max had three kings. Ray made a straight with all three cards. You made a full house with three fives. In regular Hold'em, Max would have won. And in a casino card room, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWho did you think was winning after the board came out?\n\n#theriggedgame #poker #superholdem #cardgames #pokervariants",
+  "youtube_title": "Super Hold'em: The Poker Game Where You Use All Three Cards",
+  "youtube_description": "Weird Poker, part 26: Super Hold'em. Everyone gets three cards, keeps all three, and can use any of them, even all three. Max's three kings lose to Ray's straight, and your three fives make a full house. In a casino, the house takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Asian Poker Tour, \"Poker Handbook: Super Hold'em\"\n• Wikipedia, \"Rake (poker)\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #SuperHoldem #Shorts"
+ }
+}
