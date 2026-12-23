@@ -140,7 +140,7 @@ def build_at(t0):
         if a<=t0+1e-6<b: return f_
     return shotI
 # ---------------- text on top
-T=_j.load(open(HERE_Q+'/timing.json')); NW={'$2.':2,'$2,048.':6,'37':2,'46,':2,'49,':2,'10':1}; KEY={'infinite','money.','$2.','doubles.','tails','pot.','$2,048.','moon.','moon,','sun.','everyone','earth','combined.','infinite.','half','hypnotizes','house','math.','10','37','46,','49,','heads,'}
+T=(lambda p: _j.load(open(p)) if os.path.exists(p) else dict(phrases=[],words=[]))(HERE_Q+'/timing.json'); NW={'$2.':2,'$2,048.':6,'37':2,'46,':2,'49,':2,'10':1}; KEY={'infinite','money.','$2.','doubles.','tails','pot.','$2,048.','moon.','moon,','sun.','everyone','earth','combined.','infinite.','half','hypnotizes','house','math.','10','37','46,','49,','heads,'}
 def caps():
     out=[]
     for ph,ws in zip(T['phrases'],T['words']):

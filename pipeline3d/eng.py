@@ -8,7 +8,7 @@ if not os.path.exists(so) or os.path.getmtime(so)<os.path.getmtime(HERE+'/rt.c')
 lib=C.CDLL(so); fp=C.POINTER(C.c_float); f=C.c_float; i=C.c_int
 def P(a): return a.ctypes.data_as(fp)
 lib.set_scene.argtypes=[fp,i,fp]; lib.sample.argtypes=[fp,fp,i,fp,i,f,f]; lib.beams.argtypes=[fp,fp,i,i,f,f,i,i]; lib.resolve.argtypes=[fp,fp,i]
-lib.splat.argtypes=[fp,fp,fp,fp,i,f]; lib.dof.argtypes=[fp,fp,fp,f,f,f]; lib.tonemap.argtypes=[fp,fp,f,f,f,C.c_void_p]; lib.set_sdf.argtypes=[i,fp,i,i]
+lib.splat.argtypes=[fp,fp,fp,fp,i,f]; lib.dof.argtypes=[fp,fp,fp,f,f,f]; lib.tonemap.argtypes=[fp,fp,f,f,f,C.c_void_p]; lib.set_sdf.argtypes=[i,fp,i,i]; lib.cloud.argtypes=[fp,fp,i,i,fp,i]
 W,H=1080,1920; NP=40; CW,CH=.64,.895
 def tex(path):
     a=cv2.cvtColor(cv2.imread(path),cv2.COLOR_BGR2RGBA); return lib.add_tex(a.ctypes.data_as(C.c_void_p),a.shape[1],a.shape[0])
@@ -53,10 +53,11 @@ def cam(pos,target,fov=40,roll=0,up=(0,0,1)):
 FLOOR0=np.zeros(12,np.float32)
 def felt(color=(.02,.11,.055),z=0,fade=0): return np.array([1,*color,.9,0,z,1.2,fade,0,0,0],np.float32)
 def gloss(color=(.006,.006,.008),refl=.5,z=0,rough=.12): return np.array([1,*color,rough,refl,z,0,0,0,0,0],np.float32)
-def env(top=(.02,.025,.04),bot=(.01,.008,.006),boxes=(),bg=1):
+def env(top=(.02,.025,.04),bot=(.01,.008,.006),boxes=(),bg=1,sky=0):   # sky > 0: colour changes fast above the horizon, like dawn
     e=np.zeros(32,np.float32); e[:3]=top; e[3:6]=bot
     for k,(d,ang,c,soft) in enumerate(boxes[:3]): d=np.array(d,float)/np.linalg.norm(d); e[6+8*k:14+8*k]=[*d,math.cos(math.radians(ang)),*c,soft]
-    e[30]=bg; return e
+    e[30]=bg; e[31]=sky; return e
+def mushroom(pos,h,age,sun=(-.6,-.3,.7),suncol=(3,2.2,1.5),amb=(.16,.15,.22),fire=1.5,seed=0,dens=26,firecol=(3.2,1.5,.5),skirt=1): return np.array([*pos,h,age,*sun,*suncol,*amb,fire,seed,dens,*firecol,skirt],np.float32)
 class Shot:
     """build(t) -> dict(prims, cam, lights, env, floor, focus, aperture, parts, beam, exposure, bloom)"""
 def render(build,t,spp=6,shutter=.36/30,scale=1,passes=4):
@@ -70,6 +71,10 @@ def render(build,t,spp=6,shutter=.36/30,scale=1,passes=4):
     if d.get('fog'):   # water: colour fades with distance, red first. (density, colour at top, colour at bottom)
         k,ct,cb=d['fog']; zz=np.minimum(z,80); g=np.linspace(0,1,h,dtype=np.float32)[:,None]; g=g*g*(3-2*g)
         for q,m in enumerate((1.25,.95,.88)): T=np.exp(-k*m*zz); img[:,:,q]=img[:,:,q]*T+(ct[q]*(1-g)+cb[q]*g)*(1-T)
+    for q_,znear,*zd in d.get('clouds',()):   # smoke: marched at half size, laid behind everything nearer than znear
+        q_=np.ascontiguousarray(q_,np.float32); cw,ch=w//2,h//2; b=np.empty((ch,cw,4),np.float32); lib.cloud(P(d['cam']),P(b),cw,ch,P(q_),d.get('cloud_steps',72)); b=cv2.resize(cv2.GaussianBlur(b,(0,0),.7),(w,h),interpolation=cv2.INTER_CUBIC); m=cv2.GaussianBlur((z>znear).astype(np.float32),(0,0),.6)[:,:,None]
+        img*=1-m*(1-np.clip(b[:,:,3:],0,1)); img+=np.maximum(b[:,:,:3],0)*m
+        if zd: np.minimum(z,zd[0],out=z,where=(b[:,:,3]<.6)&(m[:,:,0]>.5))   # smoke gets its own depth, for focus
     if d.get('beam'):
         qw,qh=w//4,h//4; b=np.empty((qh,qw,3),np.float32); lib.beams(P(d['cam']),P(b),qw,qh,d['beam'],d.get('beam_far',40),14,int(t*30)%8 if False else 0); b=cv2.GaussianBlur(b,(0,0),2.2); img+=cv2.resize(b,(w,h),interpolation=cv2.INTER_LINEAR)
     if d.get('parts') is not None and len(d['parts']): p=np.ascontiguousarray(d['parts'],np.float32); lib.splat(P(img),P(z),P(d['cam']),P(p),len(p),d.get('minr',1.1)*scale)

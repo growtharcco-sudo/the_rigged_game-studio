@@ -142,7 +142,7 @@ def build_at(t0):
 
 # ---------------- text on top
 import json as _j
-T=_j.load(open(os.path.join(HERE,'..','queue','070_deck_that_never_existed','timing.json'))); KEY={'human','never','68','atoms','earth.','big','bang.','trillionth','trillionth,','rules.','miracle.','house','wins','history.','8','billion','13.8','little.','52','new'}
+T=(lambda p: _j.load(open(p)) if os.path.exists(p) else dict(phrases=[],words=[]))(os.path.join(HERE,'..','queue','070_deck_that_never_existed','timing.json')); KEY={'human','never','68','atoms','earth.','big','bang.','trillionth','trillionth,','rules.','miracle.','house','wins','history.','8','billion','13.8','little.','52','new'}
 def caps():
     out=[]
     for ph,ws in zip(T['phrases'],T['words']):

@@ -62,7 +62,7 @@ static int trace(V o,V d,Hit*h,int any){int hit=0;if(N){V i=v(1.f/(fabsf(d.x)<1e
   while(sp>0&&sn[sp-1]>=h->t)sp--;if(!sp)break;k=st[--sp];}}
  if(FL[0]>0&&d.z<-1e-6f&&o.z>FL[6]){F t=(FL[6]-o.z)/d.z;if(t<h->t&&t>1e-4f){h->t=t;h->id=-2;h->n=v(0,0,1);h->lp=add(o,mul(d,t));h->face=0;hit=1;}}return hit;}
 static const F*LT;static int NL;static F EN[32];
-static V envc(V d,int spec){F k=.5f+.5f*d.z;V c=add(mul(v(EN[0],EN[1],EN[2]),k),mul(v(EN[3],EN[4],EN[5]),1-k));if(spec)for(int i=0;i<3;i++){F*e=EN+6+i*8;if(e[7]<=0)continue;F c0=d.x*e[0]+d.y*e[1]+d.z*e[2];c=add(c,mul(v(e[4],e[5],e[6]),ss(e[3]-e[7],e[3]+e[7],c0)));}return c;}
+static V envc(V d,int spec){F k=EN[31]>0?1-expf(-fmaxf(d.z,0)*EN[31]):.5f+.5f*d.z;V c=add(mul(v(EN[0],EN[1],EN[2]),k),mul(v(EN[3],EN[4],EN[5]),1-k));if(spec)for(int i=0;i<3;i++){F*e=EN+6+i*8;if(e[7]<=0)continue;F c0=d.x*e[0]+d.y*e[1]+d.z*e[2];c=add(c,mul(v(e[4],e[5],e[6]),ss(e[3]-e[7],e[3]+e[7],c0)));}return c;}
 static inline F hsh(uint32_t x){x^=x>>16;x*=0x7feb352dU;x^=x>>15;x*=0x846ca68bU;x^=x>>16;return(x>>8)*(1.f/16777216.f);}
 static F spot(const F*l,V p){if(l[10]<-1)return 1;V d=norm(sub(p,v(l[0],l[1],l[2])));return ss(l[10],l[11],dot(d,v(l[7],l[8],l[9])));}
 typedef struct{V alb,irr,sp;}Sh;
@@ -125,3 +125,23 @@ void dof(const F*in,const F*z,F*out,F focus,F amt,F maxr){static const int M=40;
 void tonemap(const F*in,const F*bloom,F bk,F ex,F vig,uint8_t*out){static uint8_t G[4097];for(int i=0;i<=4096;i++){F c=i/4096.f;G[i]=255.f*(c<=.0031308f?12.92f*c:1.055f*powf(c,1/2.4f)-.055f)+.5f;}
 #pragma omp parallel for
  for(int y=0;y<Hh;y++)for(int x=0;x<W;x++){size_t i=(size_t)y*W+x;F a=(x+.5f)/W-.5f,b=(y+.5f)/Hh-.5f;F k=ex*(1-vig*ss(.12f,.62f,a*a*1.1f+b*b*1.1f+.05f));F c[3];for(int q=0;q<3;q++)c[q]=(in[i*3+q]+bk*bloom[i*3+q])*k;F l=.2f*c[0]+.7f*c[1]+.1f*c[2];for(int q=0;q<3;q++){F t=c[q]*.97f+l*.03f;t=(t*(2.51f*t+.03f))/(t*(2.43f*t+.59f)+.14f);t=cl(t,0,1);F dn=(hsh(x*3u+y*5113u+q)-.5f)/900.f;out[i*4+2-q]=G[(int)(cl(t+dn*sqrtf(t),0,1)*4096)];}out[i*4+3]=255;}}
+
+// ---- a rolling mushroom cloud, marched as real smoke. q: x,y,z of the base, height, age, light dir(3), light rgb(3), ambient rgb(3), fire, seed, density, fire rgb(3), dust skirt
+static F smn(F a,F b,F k){F h=cl(.5f+.5f*(b-a)/k,0,1);return b*(1-h)+a*h-k*h*(1-h);}
+static F mush(V p,const F*q,int oct,F*core){F A=q[4],g=1-expf(-A*1.5f),gz=1-expf(-A*1.15f);F hc=.10f+.66f*gz,R=.05f+.175f*g+.02f*A,r=.055f+.105f*g;F rho=sqrtf(p.x*p.x+p.y*p.y),an=atan2f(p.y,p.x);
+ F dx=rho-R,dz=(p.z-hc)*1.12f;F d1=sqrtf(dx*dx+dz*dz)-r;F e=sqrtf(rho*rho/((R+r*.72f)*(R+r*.72f))+(p.z-hc-.035f)*(p.z-hc-.035f)/((r*1.12f)*(r*1.12f)));F d2=(e-1)*r;F d=smn(d1,d2,.05f);
+ F u=cl(p.z/hc,0,1);F sr=.030f+.018f*g+.075f*powf(u,5)*g+.075f*expf(-p.z*17)*g;F d3=fmaxf(rho-sr,fmaxf(p.z-hc,-p.z));d=smn(d,d3,.045f);
+ F sR=.10f+.24f*g*q[20],dq=rho-sR,zq=(p.z-.028f)*1.5f;F d4=fmaxf(sqrtf(dq*dq*.45f+zq*zq)-.045f*q[20],-1);d=smn(d,d4,.05f);
+ *core=sqrtf(dx*dx*.8f+(dz+.03f)*(dz+.03f))/r;if(d>.085f)return-1;
+ F blend=ss(.50f,.78f,u);F f=0,W2=0;V sd=v(q[15],q[15]*1.7f,q[15]*.6f);   // smoke rolls: two copies of the noise turn a little around the ring and fade over each other
+ for(int j=0;j<3;j++){F w;V k;if(j<2){F ph=A*.62f/(1+A*.12f)+j*.5f;F fl=floorf(ph);ph-=fl;w=blend*(1-fabsf(2*ph-1));F ro=(ph-.5f)*1.5f*ss(0,.75f*R,rho),c=cosf(ro),s=sinf(ro);F qx=dx*c-dz*s,qz=dx*s+dz*c,rr=fmaxf(R+qx,0);k=v(rr*cosf(an)+fl*.37f+j*1.9f,rr*sinf(an)+j*.7f,qz*1.1f-fl*.23f);}else{w=1-blend;k=v(p.x*1.6f,p.y*1.6f,p.z*1.1f-A*.30f);}
+  if(w<.01f)continue;k=add(mul(k,9.5f),sd);F g2=0,a=.56f;for(int i=0;i<oct;i++){F n=n3(k.x,k.y,k.z);n=fabsf(2*n-1);g2+=a*n;a*=.52f;k=v(k.x*2.07f+3.1f,k.y*2.07f+1.7f,k.z*2.07f+5.3f);}f+=w*(g2-.30f);W2+=w*w;}
+ f/=sqrtf(W2+1e-6f);
+ return(.125f*f-d)*q[16];}
+void cloud(const F*cam,F*out,int w,int h,const F*q,int steps){V o=v(cam[0],cam[1],cam[2]),R=v(cam[3],cam[4],cam[5]),U=v(cam[6],cam[7],cam[8]),D=v(cam[9],cam[10],cam[11]);F px=2*cam[12]/h,HH=q[3];V B=v(q[0],q[1],q[2]),Ld=norm(v(q[5],q[6],q[7]));o=mul(sub(o,B),1/HH);
+#pragma omp parallel for schedule(dynamic,4)
+ for(int y=0;y<h;y++)for(int x=0;x<w;x++){F*O=out+((size_t)y*w+x)*4;O[0]=O[1]=O[2]=0;O[3]=1;V d=norm(add(D,add(mul(R,(x+.5f-w*.5f)*px),mul(U,(h*.5f-y-.5f)*px))));F bx=.56f;F lo[3]={-bx,-bx,-.002f},hi[3]={bx,bx,1.12f},oo[3]={o.x,o.y,o.z},dd[3]={d.x,d.y,d.z},t0=0,t1=1e30f;for(int k=0;k<3;k++){F i=1/(fabsf(dd[k])<1e-8f?1e-8f:dd[k]);F a=(lo[k]-oo[k])*i,b=(hi[k]-oo[k])*i;t0=fmaxf(t0,fminf(a,b));t1=fminf(t1,fmaxf(a,b));}if(t0>=t1)continue;
+  F g=52.9829189f*fmodf(.06711056f*x+.00583715f*y,1.f);g-=floorf(g);F st=(t1-t0)/steps,T=1;V c=v(0,0,0);F ph=.75f+.9f*powf(cl(dot(d,Ld),0,1),6);
+  for(int i=0;i<steps&&T>.01f;i++){V p=add(o,mul(d,t0+(i+g)*st));F co;F de=mush(p,q,5,&co);if(de<=0)continue;de=fminf(de,1.f)*60;F sh=0,e=.012f;for(int k=0;k<6;k++){F c2;F m=mush(add(p,mul(Ld,e)),q,2,&c2);if(m>0)sh+=fminf(m,1.f)*60*e*.8f;e*=1.65f;}
+   F li=expf(-sh*.55f)*.8f+expf(-sh*.12f)*.2f;F up=.55f+.45f*cl(p.z*1.2f,0,1);F fr=q[14]*expf(-co*co*2.1f)*(1.3f-fminf(de/60,1));fr+=q[14]*.35f*expf(-(p.x*p.x+p.y*p.y)*420)*expf(-p.z*1.2f);V s=v(q[8]*li*ph+q[11]*up+q[17]*fr,q[9]*li*ph+q[12]*up+q[18]*fr*(.35f+.65f*fminf(fr,1)),q[10]*li*ph+q[13]*up+q[19]*fr*fminf(fr*.6f,1));F a=1-expf(-de*st);c=add(c,mul(s,a*T));T*=1-a;}
+  O[0]=c.x;O[1]=c.y;O[2]=c.z;O[3]=T;}}

@@ -192,7 +192,7 @@ def build_at(t0):
         if a<=t0+1e-6<b: return f_
     return shotL
 # ---------------- text on top
-T=_j.load(open(HERE_Q+'/timing.json')); KEY={'hackers','fish','tank.','thermometer','thermometer.','internet.','private','network.','not','high','roller','list.','biggest','gamblers.','steal.','treasure','people','back.','aquarium'}
+T=(lambda p: _j.load(open(p)) if os.path.exists(p) else dict(phrases=[],words=[]))(HERE_Q+'/timing.json'); KEY={'hackers','fish','tank.','thermometer','thermometer.','internet.','private','network.','not','high','roller','list.','biggest','gamblers.','steal.','treasure','people','back.','aquarium'}
 def caps():
     out=[]
     for ph,ws in zip(T['phrases'],T['words']):

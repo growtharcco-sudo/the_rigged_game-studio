@@ -1,0 +1,110 @@
+{
+ "id": "082_atomic_vegas",
+ "series": "True Stories",
+ "look": "pipeline3d/shots_082.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "In the nineteen fifties, Las Vegas casinos threw parties to watch atomic bombs go off.",
+   "cap": "In the 1950s,|Las Vegas casinos|threw parties|to watch|atomic bombs|go off.",
+   "pause": 0
+  },
+  {
+   "say": "The test site was just sixty five miles away. So the chamber of commerce printed calendars, with the times of the blasts.",
+   "cap": "The test site|was just|65 miles away.|So the chamber|of commerce|printed calendars,|with the times|of the blasts.",
+   "pause": 0.45
+  },
+  {
+   "say": "Guests drank atomic cocktails and sang all night, waiting for the show.",
+   "cap": "Guests drank|atomic cocktails|and sang all night,|waiting for|the show.",
+   "pause": 0.45
+  },
+  {
+   "say": "And then, before sunrise, the whole sky turned white.",
+   "cap": "And then,|before sunrise,|the whole sky|turned white.",
+   "pause": 0.5
+  },
+  {
+   "say": "One hundred nuclear tests went off in the open air, out in that desert.",
+   "cap": "One hundred|nuclear tests|went off|in the open air,|out in|that desert.",
+   "pause": 1.7
+  },
+  {
+   "say": "But the party left something out. The wind carried radioactive dust for hundreds of miles.",
+   "cap": "But the party|left something out.|The wind carried|radioactive dust|for hundreds|of miles.",
+   "pause": 0.7
+  },
+  {
+   "say": "Years later, America awarded over three billion dollars to people who got sick after radiation exposure.",
+   "cap": "Years later,|America awarded|over $3 billion|to people|who got sick|after radiation|exposure.",
+   "pause": 0.7
+  },
+  {
+   "say": "That is how good casinos are at selling a good time. They turned the end of the world into a show.",
+   "cap": "That is how good|casinos are|at selling|a good time.|They turned|the end of the world|into a show.",
+   "pause": 1.0
+  }
+ ],
+ "cover": {
+  "kicker": "LAS VEGAS PARTIED TO",
+  "big": "ATOMIC BOMBS",
+  "sub": ""
+ },
+ "sources": [
+  {
+   "name": "PBS American Experience: atomic tourism in Nevada",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/atomic-tourism-nevada",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "Nevada National Security Sites: 100 atmospheric tests 1951 to 1962",
+   "url": "https://nnss.gov/publication-library/anniversary-publications/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "Los Alamos National Laboratory: clouds and craters",
+   "url": "https://www.lanl.gov/media/publications/national-security-science/clouds-and-craters",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "Huntsman Cancer Institute: fallout carried hundreds of miles",
+   "url": "https://healthcare.utah.edu/huntsmancancerinstitute/news/2020/08/what-downwinder",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "Congressional Research Service: over $3.3 billion awarded under RECA",
+   "url": "https://www.everycrsreport.com/files/2026-08-31_R43956_1ce845e7bcbb10dc198d4cc0e1ed20e0e3f91cd9.pdf",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3.3e9 > 3e9",
+   "expect": true,
+   "note": "RECA awards since 1990, CRS Aug 2026"
+  },
+  {
+   "expr": "928-828",
+   "expect": 100,
+   "note": "all Nevada tests minus underground tests = open air tests"
+  },
+  {
+   "expr": "1951 <= 1951 and 1962-1951",
+   "expect": 11,
+   "note": "first open air test Jan 1951, last July 1962"
+  },
+  {
+   "expr": "round(105/1.609)",
+   "expect": 65,
+   "note": "105 km from Las Vegas in miles"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-26T18:30:00+05:30",
+  "instagram_caption": "In the 1950s, Las Vegas casinos threw parties to watch atomic bombs go off.\n\nThe Nevada Test Site was only 65 miles away. The Chamber of Commerce printed calendars with detonation times and the best viewing spots. Guests drank Atomic Cocktails through the night and waited for the flash.\n\n100 nuclear tests went off in the open air there between 1951 and 1962. The fallout travelled for hundreds of miles. The US government has since awarded more than $3 billion in compensation to people who got sick after radiation exposure, including people who lived downwind, test workers and uranium workers.\n\nA casino can sell almost anything as a show.\n\nAnimated in 3D with AI narration. Scenes are illustrations.\n\nEducation only. Not gambling advice. 18+\n\nWould you have gone to the party?\n\n#theriggedgame #lasvegas #casino #history #truestory",
+  "youtube_title": "Las Vegas Casinos Threw Parties for Atomic Bombs",
+  "youtube_description": "In the 1950s, Las Vegas hotels and casinos sold atomic bomb tests as entertainment. The Nevada Test Site was about 65 miles away, the Chamber of Commerce printed calendars with detonation times, and guests drank Atomic Cocktails until the flash.\n\n100 atmospheric nuclear tests were carried out there from 1951 to 1962. Under the Radiation Exposure Compensation Act, the US government has awarded more than $3 billion to people who became sick after exposure, including downwinders, test participants and uranium workers.\n\nEducation only. Not gambling advice. 18+ AI narration, 3D illustration.\n\nSources:\n• PBS American Experience, \"Atomic Tourism in Nevada\"\n• Nevada National Security Sites, on 100 atmospheric tests, 1951 to 1962\n• Los Alamos National Laboratory, \"Clouds and Craters\"\n• Huntsman Cancer Institute, on downwinders and fallout\n• Congressional Research Service, August 2026, on more than $3.3 billion in compensation awards\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#LasVegas #History #Shorts"
+ }
+}
