@@ -1,0 +1,757 @@
+{
+ "id": "084_weird_poker_double_board_omaha",
+ "episode": "84",
+ "series": "Weird Poker",
+ "keywords": [
+  "two",
+  "boards",
+  "aces",
+  "Omaha",
+  "sevens",
+  "clubs",
+  "flush",
+  "half",
+  "rake"
+ ],
+ "beats": [
+  {
+   "say": "This poker game has two boards, and four aces are almost useless.",
+   "cap": "This poker game has two boards,|and four aces|are almost useless.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #27",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "A",
+        "s": "c"
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "h"
+       },
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "4",
+        "s": "s"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       },
+       {
+        "r": "6",
+        "s": "s"
+       },
+       {
+        "r": "6",
+        "s": "d"
+       }
+      ],
+      "you": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "9",
+        "s": "c"
+       },
+       {
+        "r": "8",
+        "s": "c"
+       },
+       {
+        "r": "J",
+        "s": "s"
+       },
+       {
+        "r": "4",
+        "s": "d"
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "7",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "2",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "Q",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "3",
+      "s": "c",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "4 ACES, ONLY 2 COUNT",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Double Board Omaha, and everyone gets four cards.",
+   "cap": "It is called Double Board Omaha,|and everyone gets four cards.",
+   "show": {
+    "kind": "title",
+    "big": "DOUBLE",
+    "tag": "DOUBLE BOARD OMAHA"
+   }
+  },
+  {
+   "say": "The dealer deals two boards, and half the pot goes to each board.",
+   "cap": "The dealer deals two boards,|and half the pot|goes to each board.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RULES",
+    "pose": "present",
+    "items": [
+     {
+      "text": "2 BOARDS",
+      "size": 100,
+      "word": 4
+     },
+     {
+      "text": "HALF EACH",
+      "size": 100,
+      "word": 6,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You must use exactly two of your cards and three from a board.",
+   "cap": "You must use exactly two|of your cards|and three from a board.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "EXACTLY 2",
+      "size": 100,
+      "word": 3
+     },
+     {
+      "text": "3 FROM A BOARD",
+      "size": 76,
+      "word": 9,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is one real hand. First, the top board.",
+   "cap": "Here is one real hand.|First, the top board.",
+   "show": {
+    "kind": "table",
+    "header": "TOP BOARD",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "A",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "tag": "ONE PAIR",
+      "tag_at": {
+       "beat": 2,
+       "word": 12
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 4
+        },
+        "kind": "shock",
+        "text": "?!",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "h"
+       },
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "4",
+        "s": "s"
+       }
+      ],
+      "up": true,
+      "fold_at": {
+       "beat": 0,
+       "word": 4
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 4
+        },
+        "kind": "say",
+        "text": "NOT FOR ME.",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       },
+       {
+        "r": "6",
+        "s": "s"
+       },
+       {
+        "r": "6",
+        "s": "d"
+       }
+      ],
+      "you": true,
+      "up": true,
+      "tag": "THREE SEVENS",
+      "tag_at": {
+       "beat": 3,
+       "word": 9
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 4,
+       "word": 0
+      }
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "9",
+        "s": "c"
+       },
+       {
+        "r": "8",
+        "s": "c"
+       },
+       {
+        "r": "J",
+        "s": "s"
+       },
+       {
+        "r": "4",
+        "s": "d"
+       }
+      ],
+      "up": true
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 7,
+       "delay": 0.0
+      }
+     },
+     {
+      "r": "7",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 7,
+       "delay": 0.2
+      }
+     },
+     {
+      "r": "2",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 7,
+       "delay": 0.4
+      }
+     },
+     {
+      "r": "Q",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 8,
+       "delay": 0.0
+      }
+     },
+     {
+      "r": "3",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 8,
+       "delay": 0.2
+      }
+     }
+    ],
+    "pot_at": "start",
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 4,
+       "word": 0
+      },
+      "text": "TOP HALF!",
+      "hold": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "max",
+   "say": "Four aces! Nobody can beat four aces!",
+   "cap": "Four aces!|Nobody can beat four aces!"
+  },
+  {
+   "say": "But Max can only use two of them. Two aces are just one pair.",
+   "cap": "But Max can only use|two of them. Two aces|are just one pair."
+  },
+  {
+   "say": "You use two sevens and the board seven for three sevens.",
+   "cap": "You use two sevens|and the board seven|for three sevens."
+  },
+  {
+   "who": "you",
+   "say": "Three sevens take the top half!",
+   "cap": "Three sevens|take the top half!"
+  },
+  {
+   "say": "Now the bottom board, with the same four cards.",
+   "cap": "Now the bottom board,|with the same four cards.",
+   "show": {
+    "kind": "table",
+    "header": "BOTTOM BOARD",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "A",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "tag": "ONE PAIR",
+      "tag_at": {
+       "beat": 3,
+       "word": 0
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 2
+        },
+        "kind": "shock",
+        "text": "?!",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "h"
+       },
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "4",
+        "s": "s"
+       }
+      ],
+      "up": true,
+      "fold_at": {
+       "beat": 0,
+       "word": 0
+      }
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "cards": [
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "c"
+       },
+       {
+        "r": "6",
+        "s": "s"
+       },
+       {
+        "r": "6",
+        "s": "d"
+       }
+      ],
+      "you": true,
+      "up": true,
+      "tag": "THREE SIXES",
+      "tag_at": {
+       "beat": 1,
+       "word": 8
+      },
+      "tag_bg": "ink"
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "9",
+        "s": "c"
+       },
+       {
+        "r": "8",
+        "s": "c"
+       },
+       {
+        "r": "J",
+        "s": "s"
+       },
+       {
+        "r": "4",
+        "s": "d"
+       }
+      ],
+      "up": true,
+      "tag": "FLUSH",
+      "tag_at": {
+       "beat": 1,
+       "word": 15
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 2,
+       "word": 0
+      }
+     }
+    ],
+    "board": [
+     {
+      "r": "10",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 2,
+       "delay": 0.0
+      }
+     },
+     {
+      "r": "6",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 2,
+       "delay": 0.2
+      }
+     },
+     {
+      "r": "5",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 2,
+       "delay": 0.4
+      }
+     },
+     {
+      "r": "Q",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 3,
+       "delay": 0.0
+      }
+     },
+     {
+      "r": "2",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 3,
+       "delay": 0.2
+      }
+     }
+    ],
+    "pot_at": "start",
+    "rake_at": {
+     "beat": 4,
+     "word": 7
+    },
+    "note": "NEW JERSEY: RAKE UP TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 4,
+     "word": 10
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 2,
+       "word": 0
+      },
+      "text": "BOTTOM HALF!",
+      "hold": 1.8
+     },
+     {
+      "at": {
+       "beat": 5,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.2
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ray uses the nine and eight of clubs. Three clubs on the board make a flush.",
+   "cap": "Ray uses the nine and eight|of clubs. Three clubs|on the board make a flush."
+  },
+  {
+   "who": "ray",
+   "say": "Two little clubs, and half the pot!",
+   "cap": "Two little clubs,|and half the pot!"
+  },
+  {
+   "who": "max",
+   "say": "Four aces, and I win nothing?",
+   "cap": "Four aces,|and I win nothing?"
+  },
+  {
+   "say": "In a casino, the house takes a rake, up to ten percent in New Jersey.",
+   "cap": "In a casino, the house|takes a rake, up to|10% in New Jersey."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Two boards, one rake.",
+   "cap": "Thank you, gentlemen.|Two boards, one rake.",
+   "pause": 0.35
+  },
+  {
+   "say": "Four aces won nothing. The house still took its rake.",
+   "cap": "Four aces won nothing.|The house still took its rake.",
+   "show": {
+    "kind": "ending",
+    "wrong": "ACES",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 3
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 9
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #27",
+  "big": "DOUBLE",
+  "sub": "FOUR ACES, ZERO WINS"
+ },
+ "sources": [
+  {
+   "name": "Asian Poker Tour, Poker Handbook: Omaha Double Board; there are two boards of community cards for players to make their best five card hand from; you will still only be able to use exactly two cards from your hand and three from either board; in a double winner game half the pot is awarded to the best hand using the top board and the other half to the best hand using the bottom board",
+   "url": "https://www.theasianpokertour.com/info/pokerhandbook/omahadoubleboard",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "Pagat, Omaha Poker: exactly two private cards together with three community cards must be used",
+   "url": "https://pagat.com/poker/variants/omaha.html",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "Wikipedia, Rake (poker): it is generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "New Jersey Administrative Code 13:69F-14.14(b)(1)(i): a fee, not to exceed 10 percent of all sums bet in the betting round, shall be extracted from a pot and any side pots",
+   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-69f/subchapter-14/section-13-69f-14-14",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four hole cards each (Asian Poker Tour: 4, 5 or 6; this hand uses 4); four aces"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two boards; exactly two hole cards must be used (Asian Poker Tour, Pagat)"
+  },
+  {
+   "expr": "5 - 2",
+   "expect": 3,
+   "note": "three cards from a board"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "New Jersey rake cap, N.J.A.C. 13:69F-14.14"
+  },
+  {
+   "expr": "27",
+   "expect": 27,
+   "note": "Weird Poker part 27"
+  },
+  {
+   "expr": "1/2",
+   "expect": 0.5,
+   "note": "half the pot per board. Python Omaha evaluator (exactly 2 hole + 3 board): TOP Kd 7d 2s Qh 3c: You 7h7c6s6d three sevens > Max AsAhAdAc pair of aces > Leo Jh9h8s4s and Ray 9c8cJs4d high card. BOTTOM 10c 6c 5d Qd 2c: Ray 9c8c flush > You three sixes > Max pair of aces > Leo high card. Max wins neither half"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-24T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 27: Double Board Omaha, where four aces can win nothing at all.\n\nEveryone gets four cards and the dealer deals two boards. Half the pot goes to the best hand on each board, and you must use exactly two of your cards with three from a board. Max held four aces, but two aces are just one pair. Your three sevens took the top, Ray's clubs took the bottom. In a casino card room, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nDid you know only two of your cards count in Omaha?\n\n#theriggedgame #poker #omaha #cardgames #pokervariants",
+  "youtube_title": "Double Board Omaha: Four Aces, Two Boards, Zero Wins",
+  "youtube_description": "Weird Poker, part 27: Double Board Omaha. Everyone gets four cards, there are two boards, and half the pot goes to the best hand on each. You must use exactly two of your cards, so Max's four aces are just one pair. Your three sevens win the top board and Ray's flush wins the bottom. In a casino, the house takes the rake, up to 10% in New Jersey.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Asian Poker Tour, \"Poker Handbook: Omaha Double Board\"\n• Pagat, \"Omaha Poker\"\n• Wikipedia, \"Rake (poker)\"\n• New Jersey Administrative Code 13:69F-14.14, \"Rake\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #Omaha #Shorts"
+ }
+}

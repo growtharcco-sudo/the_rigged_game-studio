@@ -87,7 +87,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 029_weird_poker_let_it_ride] Let It Ride: you can take back two of your three bets (house-banked).
 - Caribbean Stud: you play only against the dealer (house-banked).
 - [used 028_weird_poker_teen_patti] Teen Patti: India's three card game (education only, never real-money apps).
-- Double Board Omaha: two boards, the pot is split.
+- [used 084_weird_poker_double_board_omaha] Double Board Omaha: two boards, the pot is split.
 - Telesina: Italian stud with a shared card.
 - [used 035_weird_poker_three_card_brag] Three Card Brag: Britain's old three card game, three 3s is the best hand and a run beats a flush.
 - [used 037_weird_poker_casino_holdem] Casino Hold'em: you play the house, the dealer must qualify with a pair of 4s (house edge 2.16%).
