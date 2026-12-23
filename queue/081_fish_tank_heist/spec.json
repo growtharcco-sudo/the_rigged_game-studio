@@ -1,0 +1,89 @@
+{
+ "id": "081_fish_tank_heist",
+ "series": "True Stories",
+ "look": "pipeline3d/shots_081.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Hackers once robbed a casino through its fish tank.",
+   "cap": "Hackers once|robbed a casino|through its|fish tank.",
+   "pause": 0
+  },
+  {
+   "say": "Casinos have cameras, guards, and a vault. This one also had an aquarium in the lobby, with a thermometer connected to the internet.",
+   "cap": "Casinos have cameras,|guards, and a vault.|This one also had|an aquarium|in the lobby,|with a thermometer|connected to|the internet.",
+   "pause": 0.5
+  },
+  {
+   "say": "And nobody ever thinks about guarding a thermometer.",
+   "cap": "And nobody|ever thinks about|guarding|a thermometer.",
+   "pause": 0.35
+  },
+  {
+   "say": "So the hackers slipped inside it, and swam straight into the casino's private network.",
+   "cap": "So the hackers|slipped inside it,|and swam straight|into the casino's|private network.",
+   "pause": 0.5
+  },
+  {
+   "say": "But what they took was not the chips, and it was not the cash.",
+   "cap": "But what they took|was not the chips,|and it was not|the cash.",
+   "pause": 0.6
+  },
+  {
+   "say": "It was the high roller list. The private file on the casino's biggest gamblers.",
+   "cap": "It was the|high roller list.|The private file|on the casino's|biggest gamblers.",
+   "pause": 0.6
+  },
+  {
+   "say": "Then they dragged it all back out the same way they came in, through the fish tank.",
+   "cap": "Then they dragged it|all back out|the same way|they came in,|through the|fish tank.",
+   "pause": 0.6
+  },
+  {
+   "say": "The casino's name was never made public. But think about what they chose to steal.",
+   "cap": "The casino's name|was never made public.|But think about|what they chose|to steal.",
+   "pause": 0.6
+  },
+  {
+   "say": "Because a casino's real treasure is not inside the vault. It is the people who keep coming back.",
+   "cap": "Because a casino's|real treasure|is not inside|the vault.|It is the people|who keep|coming back.",
+   "pause": 0.6
+  }
+ ],
+ "cover": {
+  "kicker": "THE CASINO ROBBED",
+  "big": "BY ITS FISH TANK",
+  "sub": ""
+ },
+ "sources": [
+  {
+   "name": "Privacy International: aquarium thermometer enables casino hack",
+   "url": "https://privacyinternational.org/examples/2559/aquarium-thermometer-enables-casino-hack",
+   "fetched": "2026-12-23"
+  },
+  {
+   "name": "Security Affairs: high roller list taken through connected fish tank",
+   "url": "https://securityaffairs.com/71433/hacking/fish-tank-hack.html",
+   "fetched": "2026-12-23"
+  },
+  {
+   "name": "IAPP: attackers found the high roller database, pulled it out the thermostat",
+   "url": "https://iapp.org/news/a/hackers-attack-casinos-smart-thermometer/",
+   "fetched": "2026-12-23"
+  },
+  {
+   "name": "SecurityWeek: Darktrace report 2017, 10GB to Finland",
+   "url": "https://www.securityweek.com/hacked-smart-fish-tank-exfiltrated-data-rare-external-destination/",
+   "fetched": "2026-12-23"
+  }
+ ],
+ "math": [],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-25T18:30:00+05:30",
+  "instagram_caption": "Hackers once robbed a casino through its fish tank.\n\nThe aquarium in the lobby had a smart thermometer connected to the internet. According to the security firm Darktrace, attackers used it to get into the casino's network, found the high roller database, and pulled it out the same way.\n\nNot chips. Not cash. A list of the casino's biggest gamblers.\n\nThe casino was never named. But it tells you what a casino really values: the people who keep coming back.\n\nAnimated in 3D with AI narration. Fish may be exaggerated.\n\nEducation only. Not gambling advice. 18+\n\nWhat is the strangest thing in your home that is connected to the internet?\n\n#theriggedgame #casino #truestory #cybersecurity #hackers",
+  "youtube_title": "Hackers Robbed a Casino Through Its Fish Tank",
+  "youtube_description": "Hackers got into a casino's network through a smart thermometer in the lobby aquarium, found the high roller database, and pulled it back out the same way. The story was told in 2018 by Nicole Eagan, then CEO of the security firm Darktrace. The casino was never named.\n\nA year earlier, Darktrace's 2017 threat report described a similar case: a North American casino, a smart fish tank, and 10 GB of data sent to a device in Finland.\n\nEducation only. Not gambling advice. 18+ AI narration, 3D illustration.\n\nSources:\n• Privacy International, \"Aquarium thermometer enables casino hack\"\n• Security Affairs, April 2018, on the high roller database\n• SecurityWeek and The Washington Post, July 2017, on the smart fish tank\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #TrueStory #Shorts"
+ }
+}

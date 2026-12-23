@@ -1,0 +1,125 @@
+{
+ "id": "080_infinite_coin_game",
+ "series": "Mind Bending Odds",
+ "look": "pipeline3d/shots_080.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This coin game is worth infinite money. And no casino on Earth could ever afford it.",
+   "cap": "This coin game|is worth infinite money.|And no casino on Earth|could ever afford it.",
+   "pause": 0
+  },
+  {
+   "say": "The pot starts at two dollars. Every time the coin lands heads, it doubles.",
+   "cap": "The pot starts at $2.|Every time the coin lands heads,|it doubles.",
+   "pause": 0.45
+  },
+  {
+   "say": "The first tails ends the game, and you take the pot.",
+   "cap": "The first tails|ends the game,|and you take|the pot.",
+   "pause": 0.4
+  },
+  {
+   "say": "Ten heads in a row? That is two thousand and forty eight dollars.",
+   "cap": "10 heads in a row?|That is $2,048.",
+   "pause": 0.6
+  },
+  {
+   "say": "But thirty seven in a row, paid in dollar coins, would stack up past the Moon.",
+   "cap": "But 37 in a row,|paid in dollar coins,|would stack up|past the Moon.",
+   "pause": 0.5
+  },
+  {
+   "say": "Forty six, and the stack goes past the Sun.",
+   "cap": "46, and the stack|goes past the Sun.",
+   "pause": 0.6
+  },
+  {
+   "say": "And at forty nine, you have won more money than everyone on Earth owns, combined.",
+   "cap": "And at 49,|you have won more money|than everyone on|Earth owns,|combined.",
+   "pause": 0.6
+  },
+  {
+   "say": "Add up every possible ending, and the average win really is infinite.",
+   "cap": "Add up every|possible ending,|and the average win|really is infinite.",
+   "pause": 0.6
+  },
+  {
+   "say": "But play it once, and half the time you walk away with two dollars.",
+   "cap": "But play it once,|and half the time|you walk away with $2.",
+   "pause": 0.8
+  },
+  {
+   "say": "That is how a jackpot hypnotizes you. You stare at the Moon, and you forget the two dollars.",
+   "cap": "That is how|a jackpot|hypnotizes you.|You stare at the Moon,|and you forget|the $2.",
+   "pause": 1.0
+  },
+  {
+   "say": "The house never stares at the Moon. The house does the math.",
+   "cap": "The house never|stares at the Moon.|The house does the math.",
+   "pause": 0.6
+  }
+ ],
+ "cover": {
+  "kicker": "THIS COIN IS WORTH",
+  "big": "INFINITE MONEY",
+  "sub": ""
+ },
+ "sources": [
+  {
+   "name": "Stanford Encyclopedia of Philosophy: St. Petersburg paradox",
+   "url": "https://plato.stanford.edu/entries/paradox-stpetersburg/",
+   "fetched": "2026-12-23"
+  },
+  {
+   "name": "US Mint coin specifications: dollar 2.00 mm",
+   "url": "https://www.usmint.gov/learn/coin-and-medal-programs/coin-specifications",
+   "fetched": "2026-12-23"
+  },
+  {
+   "name": "NASA: Moon 384,400 km, Sun 149.6 million km",
+   "url": "https://science.nasa.gov/?p=873362",
+   "fetched": "2026-12-23"
+  },
+  {
+   "name": "UBS Global Wealth Report 2026: wealth bands add to 517.7 tn USD, over 92% of world wealth",
+   "url": "https://www.ubs.com/content/dam/assets/wm/static/noindex/gwr-2026-digital.pdf",
+   "fetched": "2026-12-23"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2**11",
+   "expect": 2048,
+   "note": "pot after 10 heads"
+  },
+  {
+   "expr": "2**38*2e-6 > 405500",
+   "expect": true,
+   "note": "37 heads in 2 mm coins, km, past the farthest Moon"
+  },
+  {
+   "expr": "2**47*2e-6 > 152.1e6",
+   "expect": true,
+   "note": "46 heads, past the farthest Sun"
+  },
+  {
+   "expr": "2**46*2e-6 < 147e6",
+   "expect": true,
+   "note": "45 heads is not enough"
+  },
+  {
+   "expr": "2**50 > 517.7e12/0.92",
+   "expect": true,
+   "note": "49 heads, more than world personal wealth"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-24T18:30:00+05:30",
+  "instagram_caption": "This coin game is worth infinite money. No casino could ever afford it.\n\nThe pot starts at $2 and doubles every time the coin lands heads. The first tails ends it, and you take the pot.\n\n37 heads in a row, paid in dollar coins, stacks past the Moon. 46 goes past the Sun. 49 is more than everyone on Earth owns.\n\nOn paper the average win is infinite. In real life, half of all games pay just $2. Mathematicians have argued about it since 1713. It is called the St. Petersburg paradox.\n\nAnimated in 3D with AI narration.\n\nEducation only. Not gambling advice. 18+\n\nWhich surprised you more, the Moon or the $2?\n\n#theriggedgame #math #probability #paradox #casino",
+  "youtube_title": "This Coin Game Is Worth Infinite Money",
+  "youtube_description": "Flip a coin. The pot starts at $2 and doubles on every heads. The first tails ends the game and you take the pot. The average win is infinite, yet half of all games pay just $2. This is the St. Petersburg paradox, introduced by Nicolaus Bernoulli in 1713.\n\nThe numbers: after 37 heads the pot is $274,877,906,944. In 2 mm thick dollar coins that is a stack about 550,000 km tall, past the Moon. After 46 heads the stack is about 281 million km, past the Sun. After 49 heads the pot is about $1.1 quadrillion, more than all personal wealth on Earth.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Stanford Encyclopedia of Philosophy, \"The St. Petersburg Paradox\"\n• United States Mint, coin specifications (dollar coin: 2.00 mm thick)\n• NASA, average distances of the Moon (384,400 km) and the Sun (about 150 million km)\n• UBS Global Wealth Report 2026\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Math #Casino #Shorts"
+ }
+}

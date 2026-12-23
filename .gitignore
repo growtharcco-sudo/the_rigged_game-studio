@@ -12,3 +12,4 @@ pipeline/models/
 __pycache__/
 *.pyc
 pipeline3d/librt.so
+pipeline3d/librt.so.cpu

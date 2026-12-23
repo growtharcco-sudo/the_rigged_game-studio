@@ -14,7 +14,7 @@ if __name__=='__main__':
         parts+=[(k,x,min(x+STEP,B)) for x in range(A,B,STEP)]
     for k,A,B in parts:
         dst=f'{out}/p{A:05d}.mp4'
-        if k not in want or os.path.exists(dst) or A<int(os.environ.get('START',0)): continue
+        if k not in want or os.path.exists(dst) or A<int(os.environ.get('START',0)) or A>=int(os.environ.get('END',10**9)): continue
         if time.time()-T0+last*1.1>LIMIT: print('time limit, run again to continue'); break
         t0=time.time(); p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgra','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-profile:v','high','-crf','14','-preset','medium','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-vf','scale=out_color_matrix=bt709','-video_track_timescale','15360',f'{out}/tmp.mp4'],stdin=subprocess.PIPE)
         for n in range(A,B): p.stdin.write(frame(m,n/30+1e-6).tobytes())

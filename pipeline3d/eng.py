@@ -2,8 +2,9 @@
 import ctypes as C, numpy as np, math, os, subprocess, cv2, skia
 HERE=os.path.dirname(os.path.abspath(__file__)); FONTS=os.path.join(HERE,'..','pipeline','fonts')
 so=os.path.join(HERE,'librt.so')
-if not os.path.exists(so) or os.path.getmtime(so)<os.path.getmtime(HERE+'/rt.c'):
-    subprocess.check_call(['gcc','-O3','-march=native','-ffast-math','-fopenmp','-shared','-fPIC',HERE+'/rt.c','-o',so,'-lm'])
+_cpu=next((l for l in open('/proc/cpuinfo') if l.startswith('flags')),''); _st=so+'.cpu'   # built for this exact processor: rebuild when the machine changed
+if not os.path.exists(so) or os.path.getmtime(so)<os.path.getmtime(HERE+'/rt.c') or not os.path.exists(_st) or open(_st).read()!=_cpu:
+    open(_st,'w').write(_cpu); subprocess.check_call(['gcc','-O3','-march=native','-ffast-math','-fopenmp','-shared','-fPIC',HERE+'/rt.c','-o',so,'-lm'])
 lib=C.CDLL(so); fp=C.POINTER(C.c_float); f=C.c_float; i=C.c_int
 def P(a): return a.ctypes.data_as(fp)
 lib.set_scene.argtypes=[fp,i,fp]; lib.sample.argtypes=[fp,fp,i,fp,i,f,f]; lib.beams.argtypes=[fp,fp,i,i,f,f,i,i]; lib.resolve.argtypes=[fp,fp,i]
@@ -66,6 +67,9 @@ def render(build,t,spp=6,shutter=.36/30,scale=1,passes=4):
         a=np.ascontiguousarray(d['prims'],np.float32); lt=np.ascontiguousarray(d['lights'],np.float32); fl=d.get('floor',FLOOR0); lib.set_scene(P(a),len(a),P(fl))
         lib.sample(P(d['cam']),P(lt),len(lt),P(d['env']),k,((k*.7548777+.5)%1),((k*.5698403+.5)%1)); keep=(a,lt,fl)
     d=mid; img=np.empty((h,w,3),np.float32); z=np.empty((h,w),np.float32); lib.resolve(P(img),P(z),passes)
+    if d.get('fog'):   # water: colour fades with distance, red first. (density, colour at top, colour at bottom)
+        k,ct,cb=d['fog']; zz=np.minimum(z,80); g=np.linspace(0,1,h,dtype=np.float32)[:,None]; g=g*g*(3-2*g)
+        for q,m in enumerate((1.25,.95,.88)): T=np.exp(-k*m*zz); img[:,:,q]=img[:,:,q]*T+(ct[q]*(1-g)+cb[q]*g)*(1-T)
     if d.get('beam'):
         qw,qh=w//4,h//4; b=np.empty((qh,qw,3),np.float32); lib.beams(P(d['cam']),P(b),qw,qh,d['beam'],d.get('beam_far',40),14,int(t*30)%8 if False else 0); b=cv2.GaussianBlur(b,(0,0),2.2); img+=cv2.resize(b,(w,h),interpolation=cv2.INTER_LINEAR)
     if d.get('parts') is not None and len(d['parts']): p=np.ascontiguousarray(d['parts'],np.float32); lib.splat(P(img),P(z),P(d['cam']),P(p),len(p),d.get('minr',1.1)*scale)
