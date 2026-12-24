@@ -124,7 +124,7 @@ def shotE2(t):
 # ---- F: one hundred of them (20.65 to 25.3)
 CL=[(-9,30,17,20.5,1),(9,38,18,20.95,2),(-1,60,21,21.35,3),(-24,56,20,21.75,4),(22,66,22,22.1,5),(-13,84,24,22.45,6),(11,92,24,22.8,8),(-34,98,25,23.1,9),(37,108,26,23.4,10),(-2,128,27,23.7,12),(-24,140,28,24.0,13),(24,150,28,24.25,14)]
 def shotF(t):
-    s=t-20.65; q=eio((t-22.0)/2.6); cp=lerp(V3(-1.6+.4*s,-9.6+.4*s,1.3),V3(.6,-11.5,5.2),q); tg=lerp(V3(0,6,3.3),V3(0,30,-1.6),q); rise=[float(eo((t-20.72-.10*k)/.55)) for k in range(3)]; zz=[-3.4+5.05*r for r in rise]; D=digits('100',[[-2.05+2.05*k,1.2,zz[k]-.05] for k in range(3)],np.stack([RX]*3),2.35,.18,GOLD,.16,.06); fw=(tg-cp)/np.linalg.norm(tg-cp); c=[]; L=[]
+    s=t-20.65; q=eio((t-22.0)/2.6); cp=lerp(V3(-1.6+.4*s,-9.6+.4*s,1.3),V3(.6,-11.5,5.2),q); tg=lerp(V3(0,6,3.3),V3(0,30,-1.6),q); rise=[float(eo((t-20.72-.10*k)/.55)) for k in range(3)]; zz=[-3.4+4.81*r for r in rise]; D=digits('100',[[-1.86+1.80*k,1.2,zz[k]] for k in range(3)],np.stack([RX]*3),2.07,.18,GOLD,.16,.06); fw=(tg-cp)/np.linalg.norm(tg-cp); c=[]; L=[]
     for x,y,h,t0,sd in CL:
         if t>t0: a=(t-t0)*.72+.05; c.append((boom((x,y,0),h,a,sd,skirt=.7),float(np.dot(V3(x,y,2)-cp,fw)))); L.append((x,y,h,a))
     c.sort(key=lambda z:-z[1]); L=sorted(L,key=lambda z:z[3])[:5]
@@ -192,7 +192,8 @@ def caps():
     return out
 CAP=caps()
 def overlay(c,t):
-    if t<43.27: shade(c,0,320,.42); shade(c,1920,1180,.62); text(c,'THE RIGGED GAME',540,118,fnt('Mono-Bold',28),(235,215,175),.75)
+    fw=1-flash(t) if 18.3<t<20.6 else 1
+    if t<43.27: shade(c,0,320,.42*fw); shade(c,1920,1180,.62*fw); text(c,'THE RIGGED GAME',540,118,fnt('Mono-Bold',28),(235,215,175),.75)
     for n,ch in enumerate(CAP):
         a=ch[0][1]-.06 if n else -1; b=min(CAP[n+1][0][1]-.06 if n+1<len(CAP) else 99,ch[-1][2]+.45)
         if not a<=t<b: continue
@@ -223,3 +224,4 @@ def overlay(c,t):
 def flash(t):
     w=float(smooth(18.62,18.80,t))*(t<19.25)+(math.exp(-(t-19.25)*3.0) if t>=19.25 else 0)
     return min(1,w+sum(k*math.exp(-(t-b)*r) if t>=b else 0 for b,k,r in((5.4,.3,12),(9.3,.3,12),(12.05,.25,10),(20.65,.35,9),(27.25,.25,9),(37.7,.25,9))))
+def flashcol(t): return (246,252,255) if 18<t<20.6 else (205,232,255)   # the blast is truly white

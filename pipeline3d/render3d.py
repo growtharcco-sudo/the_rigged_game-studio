@@ -2,7 +2,7 @@
 import sys,importlib,time; sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__))); from eng import *
 def frame(m,t,spp=6):
     im=render(m.build_at(t),t,spp); f_=m.flash(t)
-    if f_>.004: im[:,:,:3]=cv2.addWeighted(im[:,:,:3],1-f_,np.full_like(im[:,:,:3],(205,232,255)),f_,0)
+    if f_>.004: im[:,:,:3]=cv2.addWeighted(im[:,:,:3],1-f_,np.full_like(im[:,:,:3],getattr(m,'flashcol',lambda t:(205,232,255))(t)),f_,0)
     c=skia.Canvas(skia.Bitmap()) if False else None; s=skia.Surface.MakeRasterDirect(skia.ImageInfo.Make(W,H,skia.kBGRA_8888_ColorType,skia.kPremul_AlphaType),im,W*4); m.overlay(s.getCanvas(),t); s.flushAndSubmit() if False else None; return im
 if __name__=='__main__':
     m=importlib.import_module(sys.argv[1]); out=sys.argv[2]; os.makedirs(out,exist_ok=True); want=[int(x) for x in sys.argv[3].split(',')] if len(sys.argv)>3 else range(len(m.SHOTS))
