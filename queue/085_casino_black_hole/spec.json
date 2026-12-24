@@ -1,0 +1,105 @@
+{
+ "id": "085_casino_black_hole",
+ "series": "The Math",
+ "look": "pipeline3d/shots_085.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "There is a black hole inside every casino, and you are already falling in.",
+   "cap": "There is|a black hole|inside|every casino,|and you are|already|falling in.",
+   "pause": 0
+  },
+  {
+   "say": "Picture a perfectly fair game. Flip a coin. Heads, you win a dollar. Tails, you lose one.",
+   "cap": "Picture|a perfectly|fair game.|Flip a coin.|Heads,|you win a dollar.|Tails,|you lose one.",
+   "pause": 0.5
+  },
+  {
+   "say": "You have one hundred dollars. The casino has a billion.",
+   "cap": "You have|$100.|The casino|has a billion.",
+   "pause": 0.45
+  },
+  {
+   "say": "Your money drifts up, and down, and up again. But if it ever touches zero, there is no way back.",
+   "cap": "Your money|drifts up,|and down,|and up again.|But if it ever|touches zero,|there is|no way back.",
+   "pause": 0.5
+  },
+  {
+   "say": "So if you never stop, you go broke ninety nine point nine nine nine nine nine percent of the time.",
+   "cap": "So if you|never stop,|you go broke|99.99999%|of the time.",
+   "pause": 0.9
+  },
+  {
+   "say": "And that was the fair version. A Vegas roulette wheel adds two green zeros.",
+   "cap": "And that was|the fair version.|A Vegas|roulette wheel|adds two|green zeros.",
+   "pause": 0.7
+  },
+  {
+   "say": "Now your chance of doubling that hundred, a dollar at a time, falls from one in two, to less than one in thirty seven thousand.",
+   "cap": "Now your chance|of doubling|that hundred,|a dollar|at a time,|falls from|1 in 2,|to less than|1 in 37,000.",
+   "pause": 0.5
+  },
+  {
+   "say": "Mathematicians call it gambler's ruin. The casino just calls it Tuesday.",
+   "cap": "Mathematicians|call it|gambler's ruin.|The casino|just calls it|Tuesday.",
+   "pause": 1.1
+  }
+ ],
+ "cover": {
+  "kicker": "INSIDE EVERY CASINO",
+  "big": "BLACK HOLE",
+  "sub": ""
+ },
+ "sources": [
+  {
+   "name": "MIT 6.042J: Gambler's Ruin, fair case and US roulette",
+   "url": "https://classes.csail.mit.edu/6.042/spring18/gamblers-ruin-prob-win.pdf",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "Columbia University: Gambler's Ruin Problem (formula)",
+   "url": "https://www.columbia.edu/%7Eks20/stochastic-I/stochastic-I-GRP.pdf",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "University of Pittsburgh: The Gambler's Ruin (roulette 18/38)",
+   "url": "https://www.pitt.edu/~jdnorton/teaching/paradox/chapters/probability_from_expectation/gambler_ruin.pdf",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "Wikipedia: Gambler's ruin",
+   "url": "https://en.wikipedia.org/wiki/Gambler%27s_ruin",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(100*(1-100/(10**9+100)),5)",
+   "expect": 99.99999,
+   "note": "fair game, 100 dollars against a billion, chance of ruin in percent"
+  },
+  {
+   "expr": "100/200",
+   "expect": 0.5,
+   "note": "fair game: chance of doubling 100 before zero"
+  },
+  {
+   "expr": "round(1+(20/18)**100)",
+   "expect": 37650,
+   "note": "two zero wheel, 1 dollar even money bets: 1 in this many double 100"
+  },
+  {
+   "expr": "185*200",
+   "expect": 37000,
+   "note": "pawns drawn on screen"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-27T18:30:00+05:30",
+  "instagram_caption": "There is a black hole inside every casino. Mathematicians call it gambler's ruin.\n\nPicture a perfectly fair coin game. You have $100 and the casino has $1 billion. Play until one side is broke, and you are the one who goes broke 99.99999% of the time. Not because the coin is rigged. Because they can lose for years and you can only hit zero once.\n\nNow use a roulette wheel with two green zeros. Betting $1 at a time, your chance of doubling $100 before going broke drops from 1 in 2 to about 1 in 37,650.\n\nThe house does not need luck. It needs you to stay.\n\nAnimated in 3D with AI narration.\n\nEducation only. Not gambling advice. 18+\n\nDid you know a fair game could still break you?\n\n#theriggedgame #casino #math #blackhole #roulette",
+  "youtube_title": "There Is a Black Hole Inside Every Casino",
+  "youtube_description": "Gambler's ruin: why even a perfectly fair game breaks you if you never stop. With $100 against a casino's $1 billion, playing $1 a round until one side is broke, you go broke 99.99999% of the time. On a roulette wheel with two green zeros, the chance of doubling $100 with $1 even money bets falls from 1 in 2 to about 1 in 37,650.\n\nThe maths: fair game, chance of ruin = 1 - 100 / (1,000,000,000 + 100). Two zero wheel, chance of doubling = 1 / (1 + (20/18)^100).\n\nEducation only. Not gambling advice. 18+ AI narration, 3D animation.\n\nSources:\n• MIT 6.042J, Mathematics for Computer Science, \"Gambler's Ruin\"\n• Columbia University, Karl Sigman, \"Gambler's Ruin Problem\"\n• University of Pittsburgh, John D. Norton, \"The Gambler's Ruin\"\n• Wikipedia, \"Gambler's ruin\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Math #Shorts"
+ }
+}

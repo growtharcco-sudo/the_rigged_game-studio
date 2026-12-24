@@ -179,7 +179,7 @@ def build_at(t0):
         if a<=t0+1e-6<b: return f_
     return shotI
 # ---------------- text on top
-T=_j.load(open(HERE_Q+'/timing.json')); NW={'1950s,':2,'65':2,'billion':2}; KEY=set('atomic bombs 65 calendars blasts cocktails white hundred nuclear radioactive dust $3 billion sick end world show'.split())
+T=(lambda p: _j.load(open(p)) if os.path.exists(p) else dict(phrases=[],words=[]))(HERE_Q+'/timing.json'); NW={'1950s,':2,'65':2,'billion':2}; KEY=set('atomic bombs 65 calendars blasts cocktails white hundred nuclear radioactive dust $3 billion sick end world show'.split())
 def caps():
     out=[]
     for ph,ws in zip(T['phrases'],T['words']):

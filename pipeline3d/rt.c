@@ -145,3 +145,27 @@ void cloud(const F*cam,F*out,int w,int h,const F*q,int steps){V o=v(cam[0],cam[1
   for(int i=0;i<steps&&T>.01f;i++){V p=add(o,mul(d,t0+(i+g)*st));F co;F de=mush(p,q,5,&co);if(de<=0)continue;de=fminf(de,1.f)*60;F sh=0,e=.012f;for(int k=0;k<6;k++){F c2;F m=mush(add(p,mul(Ld,e)),q,2,&c2);if(m>0)sh+=fminf(m,1.f)*60*e*.8f;e*=1.65f;}
    F li=expf(-sh*.55f)*.8f+expf(-sh*.12f)*.2f;F up=.55f+.45f*cl(p.z*1.2f,0,1);F fr=q[14]*expf(-co*co*2.1f)*(1.3f-fminf(de/60,1));fr+=q[14]*.35f*expf(-(p.x*p.x+p.y*p.y)*420)*expf(-p.z*1.2f);V s=v(q[8]*li*ph+q[11]*up+q[17]*fr,q[9]*li*ph+q[12]*up+q[18]*fr*(.35f+.65f*fminf(fr,1)),q[10]*li*ph+q[13]*up+q[19]*fr*fminf(fr*.6f,1));F a=1-expf(-de*st);c=add(c,mul(s,a*T));T*=1-a;}
   O[0]=c.x;O[1]=c.y;O[2]=c.z;O[3]=T;}}
+
+#define PI_ 3.14159265f
+// ---- a black hole: every ray is bent by gravity, step by step. A glowing disc and a roulette wheel lie flat around it, stars behind.
+// q: centre(3), horizon radius, wheel axis(3), glow disc r0,r1, spin time, glow disc strength, wheel r0,r1, wheel angle, wheel texture, wheel light, ball r, ball angle, sky strength, sky turn, green pulse, doppler, glow rgb(3), seed
+static V skyc(V d,F px,const F*q){F S=q[18];V c=v(0,0,0);F ca=cosf(q[19]),sa=sinf(q[19]);d=v(d.x*ca-d.y*sa,d.x*sa+d.y*ca,d.z);F sd=q[25];
+ F n=fbm(d.x*2.1f+sd,d.y*2.1f+3,d.z*2.1f,5),m=fbm(d.x*3.3f+9,d.y*3.3f+sd,d.z*3.3f+4,5);F band=expf(-powf((d.z*.8f+d.x*.45f+.10f+.35f*(n-.5f))/.30f,2));F a=ss(.38f,.78f,n),b=ss(.42f,.80f,m);
+ c=add(mul(v(.040f,.011f,.062f),a*(.30f+band)),mul(v(.006f,.030f,.062f),b*(.4f+.8f*band)));c=add(c,mul(v(.10f,.045f,.018f),band*a*b*1.6f));c=add(c,v(.0025f,.0025f,.006f));
+ for(int L=0;L<3;L++){F K=(F[]){34,70,130}[L];V p=mul(d,K);int X=floorf(p.x),Y=floorf(p.y),Z=floorf(p.z);
+  for(int i=0;i<8;i++){int x=X+((i&1)?(p.x-X>.5f?1:-1):0),y=Y+((i>>1&1)?(p.y-Y>.5f?1:-1):0),z=Z+((i>>2)?(p.z-Z>.5f?1:-1):0);uint32_t h=x*73856093u^y*19349663u^z*83492791u^(L*977u);F r=hsh(h);if(r>(L==2?.05f+.16f*band:.07f))continue;V s=norm(v(x+hsh(h+1),y+hsh(h+2),z+hsh(h+3)));V e=sub(s,d);F w=px*(.62f+(L==0)*.30f);F g=expf(-dot(e,e)/(w*w));if(g<.002f)continue;F br=powf(hsh(h+4),5)*(L==0?4.f:L==1?2.0f:1.1f)+.05f;F t=hsh(h+5);c=add(c,mul(v(.75f+.5f*t,.9f,1.25f-.55f*t),g*br));}}
+ return mul(c,S);}
+void hole(const F*cam,F*out,int w,int h,const F*q,int steps,F jx,F jy){V o=v(cam[0],cam[1],cam[2]),R=v(cam[3],cam[4],cam[5]),U=v(cam[6],cam[7],cam[8]),D=v(cam[9],cam[10],cam[11]);F px=2*cam[12]/h,rs=q[3];V n=norm(v(q[4],q[5],q[6]));V a1=norm(cross(fabsf(n.x)<.9f?v(1,0,0):v(0,1,0),n));a1=norm(cross(n,a1));a1=norm(sub(v(1,0,0),mul(n,n.x)));V a2=cross(n,a1);
+ V O=mul(sub(o,v(q[0],q[1],q[2])),1/rs);F far=fmaxf(sqrtf(dot(O,O))*1.05f,fmaxf(q[8],q[12])+14);
+#pragma omp parallel for schedule(dynamic,4)
+ for(int y=0;y<h;y++)for(int x=0;x<w;x++){F*Q=out+((size_t)y*w+x)*4;V d=norm(add(D,add(mul(R,(x+.5f+jx-w*.5f)*px),mul(U,(h*.5f-y-.5f-jy)*px))));V p=O,vel=d;V hv=cross(p,vel);F h2=dot(hv,hv),T=1;V c=v(0,0,0);F s0=dot(p,n);int cap_=0;
+  for(int i=0;i<steps;i++){F r2=dot(p,p),r=sqrtf(r2);if(r<1.0f){cap_=1;break;}F rv=dot(p,vel);if(r>far&&rv>0)break;F dt=r<3.2f?.045f*r:.075f*r;F lim=fabsf(s0)*.8f+.12f*r*.5f;if(r<14&&dt>lim)dt=lim;F k=-1.5f*h2/(r2*r2*r);V vm=add(vel,mul(p,k*dt*.5f));V pm=add(p,mul(vel,dt*.5f));F r2m=dot(pm,pm),rm=sqrtf(r2m);F km=-1.5f*h2/(r2m*r2m*rm);V pn=add(p,mul(vm,dt));vel=add(vel,mul(pm,km*dt));F s1=dot(pn,n);
+   if((s0>0)!=(s1>0)&&T>.004f){F f=s0/(s0-s1);V g=add(p,mul(sub(pn,p),f));F gr=sqrtf(dot(g,g));V vv=norm(vel);F ph=atan2f(dot(g,a2),dot(g,a1));V tang=mul(cross(n,g),1/gr);
+    if(q[10]>0&&gr>q[7]&&gr<q[8]){F u=(gr-q[7])/(q[8]-q[7]);F om=q[9]*3.2f/powf(gr,1.5f);F be=sqrtf(.5f/fmaxf(gr-1,.4f))*q[21];F dop=powf(1/(1+be*dot(vv,tang)),3);F tot=0,ww=0;
+      for(int j=0;j<2;j++){F tt=q[9]*.22f+j*.5f;F fl=floorf(tt);tt-=fl;F wj=1-fabsf(2*tt-1);F an=ph-(tt-.5f)/.22f*3.2f/powf(gr,1.5f)-fl*1.7f-j*2.3f;F st=fbm(cosf(an)*2.2f+fl*.7f,sinf(an)*2.2f+j*5,gr*3.4f+fl,5);st=.55f*st+.45f*fbm(cosf(an)*5+9,sinf(an)*5+fl,gr*8.5f,3);tot+=wj*st;ww+=wj;}tot/=ww;
+      F den=ss(0,.10f,u)*ss(1,.45f,u);F st=ss(.28f,.74f,tot);F em=den*(.10f+1.5f*st*st)*powf(1-u*.62f,2.6f)*q[10]*dop*4.2f;F hot=cl(em*.26f,0,1);V col=v(q[22],q[23]*(.62f+.55f*hot),q[24]*(.35f+1.5f*hot*hot));F al=cl(den*(.18f+1.1f*st),0,.96f);c=add(c,mul(col,em*T));T*=1-al;}
+    if(q[15]>0&&gr>q[11]&&gr<q[12]&&T>.004f){F an=ph-q[13];an-=2*PI_*floorf(an/(2*PI_));F u=an/(2*PI_),w_=(q[12]-gr)/(q[12]-q[11]);int id=(int)q[14];F foot=gr*rs*px*TX[id].w/(2*PI_*gr)*1.0f;F dist=sqrtf(dot(sub(g,O),sub(g,O)));F lod=log2f(fmaxf(dist*px*TX[id].w/(2*PI_*gr)/fmaxf(fabsf(dot(vv,n)),.25f),1));V tc=texf(id,u,w_,lod);F gn=cl((tc.y-fmaxf(tc.x,tc.z)*1.25f)*6,0,1);F be=sqrtf(.5f/fmaxf(gr-1,.4f))*q[21];F dop=powf(1/(1+be*dot(vv,tang)),2.2f);F li=q[15]*(.30f+1.9f*powf(q[11]/gr,2.2f))*dop;F fl_=.9f+.1f*sinf(ph*9+q[9]);V col=mul(tc,li*fl_*(1+gn*q[20]*5));F e=ss(q[11],q[11]+.03f,gr)*ss(q[12],q[12]-.03f,gr);
+      if(q[16]>0){F da=ph-q[17];da-=2*PI_*floorf(da/(2*PI_)+.5f);F bx=da*gr,by=gr-q[16];F b2=(bx*bx+by*by)/(.27f*.27f);if(b2<1){F nz=sqrtf(1-b2);col=mul(v(1,.96f,.88f),(.35f+1.5f*nz*nz)*1.5f*dop);}else col=mul(col,1-.6f*expf(-(b2-1)*1.6f));}
+      c=add(c,mul(col,e*T));T*=1-e;}}
+   s0=s1;p=pn;}
+  if(!cap_&&T>.004f&&q[18]>0)c=add(c,mul(skyc(norm(vel),px,q),T));if(cap_||q[18]>0)T=0;Q[0]=c.x;Q[1]=c.y;Q[2]=c.z;Q[3]=T;}}

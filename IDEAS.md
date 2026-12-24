@@ -42,6 +42,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 080_infinite_coin_game] St. Petersburg paradox: the coin game worth infinite money (3D Reel, pipeline3d/).
 - [used 081_fish_tank_heist] The casino hacked through its fish tank thermometer (3D Reel, pipeline3d/).
 - [used 082_atomic_vegas] 1950s casinos threw parties for atomic bomb tests (3D Reel, pipeline3d/).
+- [used 085_casino_black_hole] Gambler's ruin: a fair game still breaks you, and two green zeros make doubling $100 a 1 in 37,650 shot (3D Reel, real bent-light black hole, pipeline3d/).
 
 ## How To Play series (Ace teaches the rules simply, then the catch that gives the casino its edge. Never tips to win.)
 - [used 003_how_to_play_blackjack] How to play blackjack: values, hit, stand, bust, dealer draws to 17. Catch: you go first.

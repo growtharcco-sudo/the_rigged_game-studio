@@ -8,7 +8,7 @@ if not os.path.exists(so) or os.path.getmtime(so)<os.path.getmtime(HERE+'/rt.c')
 lib=C.CDLL(so); fp=C.POINTER(C.c_float); f=C.c_float; i=C.c_int
 def P(a): return a.ctypes.data_as(fp)
 lib.set_scene.argtypes=[fp,i,fp]; lib.sample.argtypes=[fp,fp,i,fp,i,f,f]; lib.beams.argtypes=[fp,fp,i,i,f,f,i,i]; lib.resolve.argtypes=[fp,fp,i]
-lib.splat.argtypes=[fp,fp,fp,fp,i,f]; lib.dof.argtypes=[fp,fp,fp,f,f,f]; lib.tonemap.argtypes=[fp,fp,f,f,f,C.c_void_p]; lib.set_sdf.argtypes=[i,fp,i,i]; lib.cloud.argtypes=[fp,fp,i,i,fp,i]
+lib.splat.argtypes=[fp,fp,fp,fp,i,f]; lib.dof.argtypes=[fp,fp,fp,f,f,f]; lib.tonemap.argtypes=[fp,fp,f,f,f,C.c_void_p]; lib.set_sdf.argtypes=[i,fp,i,i]; lib.cloud.argtypes=[fp,fp,i,i,fp,i]; lib.hole.argtypes=[fp,fp,i,i,fp,i,f,f]
 W,H=1080,1920; NP=40; CW,CH=.64,.895
 def tex(path):
     a=cv2.cvtColor(cv2.imread(path),cv2.COLOR_BGR2RGBA); return lib.add_tex(a.ctypes.data_as(C.c_void_p),a.shape[1],a.shape[0])
@@ -58,6 +58,7 @@ def env(top=(.02,.025,.04),bot=(.01,.008,.006),boxes=(),bg=1,sky=0):   # sky > 0
     for k,(d,ang,c,soft) in enumerate(boxes[:3]): d=np.array(d,float)/np.linalg.norm(d); e[6+8*k:14+8*k]=[*d,math.cos(math.radians(ang)),*c,soft]
     e[30]=bg; e[31]=sky; return e
 def mushroom(pos,h,age,sun=(-.6,-.3,.7),suncol=(3,2.2,1.5),amb=(.16,.15,.22),fire=1.5,seed=0,dens=26,firecol=(3.2,1.5,.5),skirt=1): return np.array([*pos,h,age,*sun,*suncol,*amb,fire,seed,dens,*firecol,skirt],np.float32)
+def bhole(pos,rs,axis=(0,-.25,1),disc=(2.3,6.2),spin=0,glow=1,wheel=(7,11),angle=0,wtex=0,wlight=0,ball=0,balla=0,sky=1,turn=0,green=0,doppler=.55,col=(1.0,.62,.26),seed=0): return np.array([*pos,rs,*axis,*disc,spin,glow,*wheel,angle,wtex,wlight,ball,balla,sky,turn,green,doppler,*col,seed],np.float32)
 class Shot:
     """build(t) -> dict(prims, cam, lights, env, floor, focus, aperture, parts, beam, exposure, bloom)"""
 def render(build,t,spp=6,shutter=.36/30,scale=1,passes=4):
@@ -71,6 +72,12 @@ def render(build,t,spp=6,shutter=.36/30,scale=1,passes=4):
     if d.get('fog'):   # water: colour fades with distance, red first. (density, colour at top, colour at bottom)
         k,ct,cb=d['fog']; zz=np.minimum(z,80); g=np.linspace(0,1,h,dtype=np.float32)[:,None]; g=g*g*(3-2*g)
         for q,m in enumerate((1.25,.95,.88)): T=np.exp(-k*m*zz); img[:,:,q]=img[:,:,q]*T+(ct[q]*(1-g)+cb[q]*g)*(1-T)
+    for q_,znear,sc,ss_,*zd in d.get('holes',()):   # black hole and its sky, laid behind everything nearer than znear. sc: size it is drawn at, ss_: samples
+        q_=np.ascontiguousarray(q_,np.float32); cw,ch=int(w*sc),int(h*sc); b=np.zeros((ch,cw,4),np.float32); b1=np.empty_like(b)
+        for k in range(ss_): lib.hole(P(d['cam']),P(b1),cw,ch,P(q_),260,(k+.5)/ss_-.5,((k*.618034+.5)%1)-.5); b1[:,:,:3]=np.minimum(b1[:,:,:3],14); b+=b1/ss_
+        if sc!=1: b=cv2.resize(b,(w,h),interpolation=cv2.INTER_CUBIC)
+        m=cv2.GaussianBlur((z>znear).astype(np.float32),(0,0),.6)[:,:,None]; img*=1-m*(1-np.clip(b[:,:,3:],0,1)); img+=np.maximum(b[:,:,:3],0)*m
+        if zd: np.minimum(z,zd[0],out=z,where=(b[:,:,3]<.6)&(m[:,:,0]>.5))
     for q_,znear,*zd in d.get('clouds',()):   # smoke: marched at half size, laid behind everything nearer than znear
         q_=np.ascontiguousarray(q_,np.float32); cw,ch=w//2,h//2; b=np.empty((ch,cw,4),np.float32); lib.cloud(P(d['cam']),P(b),cw,ch,P(q_),d.get('cloud_steps',72)); b=cv2.resize(cv2.GaussianBlur(b,(0,0),.7),(w,h),interpolation=cv2.INTER_CUBIC); m=cv2.GaussianBlur((z>znear).astype(np.float32),(0,0),.6)[:,:,None]
         img*=1-m*(1-np.clip(b[:,:,3:],0,1)); img+=np.maximum(b[:,:,:3],0)*m
