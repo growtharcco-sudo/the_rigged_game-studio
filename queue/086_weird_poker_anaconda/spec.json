@@ -1,0 +1,110 @@
+{
+ "id": "086_weird_poker_anaconda",
+ "series": "Weird Poker",
+ "look": "pipeline3d/shots_086.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "There is a poker game where you dump your trash on the player next to you.",
+   "cap": "There is|a poker game|where you|dump your trash|on the player|next to you.",
+   "pause": 0
+  },
+  {
+   "say": "It is called Anaconda, because the cards snake their way around the table.",
+   "cap": "It is called|Anaconda,|because|the cards|snake their way|around the table.",
+   "pause": 0.45
+  },
+  {
+   "say": "Everyone gets seven cards. Pick your three worst, and pass them left.",
+   "cap": "Everyone gets|7 cards.|Pick your|3 worst,|and pass them|left.",
+   "pause": 0.45
+  },
+  {
+   "say": "But three more come sliding in from your right. Somebody else's trash.",
+   "cap": "But 3 more|come sliding in|from your right.|Somebody else's|trash.",
+   "pause": 0.4
+  },
+  {
+   "say": "Here is the twist. Max just threw away the four and five of clubs.",
+   "cap": "Here is|the twist.|Max just|threw away|the 4 and 5|of clubs.",
+   "pause": 0.5
+  },
+  {
+   "say": "And you were holding the six, seven and eight. His trash just made you a straight flush!",
+   "cap": "And you were|holding the|6, 7 and 8.|His trash|just made you|a straight flush!",
+   "pause": 0.45
+  },
+  {
+   "say": "Then you pass two more. Then one. Then you keep your best five, and flip them one at a time.",
+   "cap": "Then you|pass 2 more.|Then 1.|Then you keep|your best 5,|and flip them|one at a time.",
+   "pause": 0.8
+  },
+  {
+   "say": "And after every pass, and after every card, everybody bets again.",
+   "cap": "And after|every pass,|and after|every card,|everybody|bets again.",
+   "pause": 0.45
+  },
+  {
+   "say": "An anaconda does not kill with its bite. It squeezes. And so does this game.",
+   "cap": "An anaconda|does not kill|with its bite.|It squeezes.|And so does|this game.",
+   "pause": 0.8
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER",
+  "big": "ANACONDA",
+  "sub": ""
+ },
+ "sources": [
+  {
+   "name": "Wikipedia: Anaconda (poker)",
+   "url": "https://en.wikipedia.org/wiki/Anaconda_(poker)",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "Pagat: Pass the Trash",
+   "url": "https://pagat.com/poker/variants/passthetrash.html",
+   "fetched": "2026-12-24"
+  },
+  {
+   "name": "Wikibooks: Poker/Anaconda",
+   "url": "https://kwx.liehendr.com/content/wikibooks_en_all_maxi_2021-03/A/Poker/Anaconda",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "7-3+3",
+   "expect": 7,
+   "note": "pass three, receive three: still seven cards"
+  },
+  {
+   "expr": "3+2+1",
+   "expect": 6,
+   "note": "cards passed in total"
+  },
+  {
+   "expr": "7-2",
+   "expect": 5,
+   "note": "two cards thrown away, best five kept"
+  },
+  {
+   "expr": "4+5+6+7+8 == 5*6 and 8-4 == 4",
+   "expect": true,
+   "note": "4 5 6 7 8 of clubs is a straight flush"
+  },
+  {
+   "expr": "27+1",
+   "expect": 28,
+   "note": "Weird Poker part 28 (084 was part 27)"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-27T18:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 28: Anaconda, also called Pass the Trash. The poker game where you hand your worst cards to the player next to you.\n\nHow it works: everyone gets 7 cards. You pass 3 to the left, then 2, then 1. You keep your best 5 and flip them one at a time. There is a round of betting before the passing, after every pass, and as the cards are turned over.\n\nIn our hand, Max threw away the 4 and 5 of clubs. You already had the 6, 7 and 8. His trash made your straight flush.\n\nSo many rounds of betting is how a small pot turns into a big one. An anaconda does not kill with its bite. It squeezes.\n\nAnimated in 3D with AI narration.\n\nEducation only. Not gambling advice. 18+\n\nWhich weird poker game should we do next?\n\n#theriggedgame #poker #anaconda #cardgames #pokervariants",
+  "youtube_title": "Anaconda: The Poker Game Where You Pass Your Trash",
+  "youtube_description": "Weird Poker, part 28: Anaconda, also known as Pass the Trash. Seven cards each, pass 3 to the left, then 2, then 1, keep your best 5 and flip them one at a time, with betting along the way. House rules vary: some tables pass only once, or pass further around the table.\n\nExample hand: you hold the 6, 7 and 8 of clubs, and the player on your right passes you the 4 and 5 of clubs. That makes a straight flush.\n\nEducation only. Not gambling advice. 18+ AI narration, 3D animation.\n\nSources:\n• Wikipedia, \"Anaconda (poker)\"\n• Pagat, \"Pass the Trash\"\n• Wikibooks, \"Poker/Anaconda\" (why it is named after a snake)\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}

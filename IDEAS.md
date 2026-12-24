@@ -60,11 +60,13 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 058_how_to_play_chuck_a_luck] How to play Chuck-a-luck (birdcage): pick 1 to 6, three dice pay 1, 2, 3 to 1. Catch: "3 out of 6" looks like 50% but the dice overlap (91/216 = 42%), house edge 7.87%.
 - [used 064_how_to_play_fan_tan] How to play Fan-Tan: beads under a bowl, counted off in fours, 1 to 4 left wins. Catch: fair 3 to 1, but Macau keeps 5% of wins (house edge 3.75%).
 
+Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new type of poker, in the big 3D style (pipeline3d/).
+
 ## Weird Poker series (one variant per Reel: weird name as the hook, rules made simple, end on the rake or house edge. Never tips to win.)
 - [used 023_weird_poker_badugi] Badugi: four cards, four suits, lowest wins.
 - Razz: seven card stud where the lowest hand wins. (needs 7 cards per player; the table scene holds 3, so skipped for now)
 - [used 025_weird_poker_crazy_pineapple] Crazy Pineapple: three hole cards, throw one away after the flop.
-- Anaconda (pass the trash): pass cards to your neighbour.
+- [used 086_weird_poker_anaconda] Anaconda (pass the trash): 7 cards, pass 3, 2, 1 to the left (3D Reel with a giant snake, pipeline3d/snake.py).
 - Follow the Queen: wild cards that change mid-hand.
 - Chinese Poker: 13 cards split into three hands.
 - Kansas City Lowball (2-7): aces are high and straights count against you.
