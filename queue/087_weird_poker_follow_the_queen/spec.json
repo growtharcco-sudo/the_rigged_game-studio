@@ -1,0 +1,105 @@
+{
+ "id": "087_weird_poker_follow_the_queen",
+ "series": "Weird Poker",
+ "look": "pipeline3d/shots_087.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "In this poker game, one queen can turn your trash into gold. And the next queen takes it all away.",
+   "cap": "In this|poker game,|one queen|can turn|your trash|into gold.|And the next|queen|takes it all|away.",
+   "pause": 0
+  },
+  {
+   "say": "It is called Follow the Queen. Everyone gets seven cards, and four of them are dealt face up.",
+   "cap": "It is called|Follow the Queen.|Everyone gets|7 cards,|and 4 of them|are dealt|face up.",
+   "pause": 0.5
+  },
+  {
+   "say": "When a queen lands face up, the very next face up card turns wild. And so does every card that matches it.",
+   "cap": "When a queen|lands face up,|the very next|face up card|turns wild.|And so does|every card|that matches it.",
+   "pause": 0.5
+  },
+  {
+   "say": "Say you hold two kings and two sevens. A queen drops. Then, a seven.",
+   "cap": "Say you hold|2 kings|and 2 sevens.|A queen drops.|Then,|a seven.",
+   "pause": 0.6
+  },
+  {
+   "say": "Now every seven is wild. Your hand just became four kings!",
+   "cap": "Now every|seven is wild.|Your hand|just became|four kings!",
+   "pause": 0.5
+  },
+  {
+   "say": "But here comes another queen. And the next card is a three.",
+   "cap": "But here comes|another queen.|And the|next card|is a three.",
+   "pause": 1.0
+  },
+  {
+   "say": "The sevens are dead. Your four kings are back to two pair.",
+   "cap": "The sevens|are dead.|Your four kings|are back to|two pair.",
+   "pause": 0.5
+  },
+  {
+   "say": "And now every three is wild. Guess who was hiding two of them. Max.",
+   "cap": "And now|every three|is wild.|Guess who|was hiding|two of them.|Max.",
+   "pause": 0.5
+  },
+  {
+   "say": "In this game, luck is only borrowed. And the queen always comes to take it back.",
+   "cap": "In this game,|luck is only|borrowed.|And the queen|always comes|to take it back.",
+   "pause": 0.9
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER",
+  "big": "FOLLOW THE QUEEN",
+  "sub": ""
+ },
+ "sources": [
+  {
+   "name": "Pagat: Chicago and related seven card stud variants",
+   "url": "https://www.pagat.com/poker/variants/chicago.html",
+   "fetched": "2026-12-25"
+  },
+  {
+   "name": "Gambiter: Chicago and Follow the Queen",
+   "url": "http://www.gambiter.com/cards/poker/chicago.html",
+   "fetched": "2026-12-25"
+  },
+  {
+   "name": "Wikibooks: Poker/Follow the Queen",
+   "url": "https://kwx.liehendr.com/content/wikibooks_en_all_maxi_2021-03/A/Poker/FollowQueen",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2+4+1",
+   "expect": 7,
+   "note": "two down, four up, one down: seven cards"
+  },
+  {
+   "expr": "2+2",
+   "expect": 4,
+   "note": "two kings plus two wild sevens: four kings"
+  },
+  {
+   "expr": "1+2",
+   "expect": 3,
+   "note": "Max: one three face up and two hidden: three wild cards"
+  },
+  {
+   "expr": "28+1",
+   "expect": 29,
+   "note": "Weird Poker part 29 (086 was part 28)"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-28T18:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 29: Follow the Queen. The poker game where the wild card can change in the middle of a hand.\n\nHow it works: it is seven card stud. Everyone gets 7 cards, and 4 of them are dealt face up. When a queen lands face up, the next face up card turns wild, along with every other card of that rank. A wild card counts as any card you like.\n\nThe twist: if another queen lands face up, the old wild cards are dead and a new rank takes over.\n\nIn our hand, two kings and two wild sevens made four kings. One queen later it was only two pair, and Max had three wild cards.\n\nA great hand can turn into nothing, on a card nobody controls.\n\nAnimated in 3D with AI narration.\n\nEducation only. Not gambling advice. 18+\n\nWhich weird poker game should we do next?\n\n#theriggedgame #poker #followthequeen #cardgames #pokervariants",
+  "youtube_title": "Follow the Queen: The Poker Game Where One Card Changes It All",
+  "youtube_description": "Weird Poker, part 29: Follow the Queen, a seven card stud game where the wild card can change mid hand. When a queen is dealt face up, the next face up card and every card of that rank become wild. If another queen lands face up, the old wild cards are cancelled and the card that follows her becomes the new one.\n\nExample hand: you hold two kings and two sevens. With sevens wild, that is four kings. When the wild card changes to threes, you are back to two pair.\n\nHouse rules vary. At some tables queens are wild too, and tables differ on what happens when a queen is the last face up card.\n\nEducation only. Not gambling advice. 18+ AI narration, 3D animation.\n\nSources:\n• Pagat, \"Chicago\" (seven card stud variants, including Follow the Queen)\n• Gambiter, \"Chicago\" (Follow the Queen rules)\n• Wikibooks, \"Poker/Follow the Queen\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}

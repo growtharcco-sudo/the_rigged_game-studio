@@ -67,7 +67,7 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - Razz: seven card stud where the lowest hand wins. (needs 7 cards per player; the table scene holds 3, so skipped for now)
 - [used 025_weird_poker_crazy_pineapple] Crazy Pineapple: three hole cards, throw one away after the flop.
 - [used 086_weird_poker_anaconda] Anaconda (pass the trash): 7 cards, pass 3, 2, 1 to the left (3D Reel with a giant snake, pipeline3d/snake.py).
-- Follow the Queen: wild cards that change mid-hand.
+- [used 087_weird_poker_follow_the_queen] Follow the Queen: wild cards that change mid-hand.
 - Chinese Poker: 13 cards split into three hands.
 - Kansas City Lowball (2-7): aces are high and straights count against you.
 - [used 024_weird_poker_short_deck] Short Deck (Six Plus): no 2s to 5s, a flush beats a full house.
