@@ -45,7 +45,7 @@ Scene kinds (all in the noir paper-cutout style; legacy/ has the episodes they c
   table      top-down poker table (Weird Poker): Ace deals at the top, up to 4 players.
              seats=[{name, hat (cap|fedora|bowler|bald), coat (brown|rust|navy|green|plum), you, cards=[{r, s}] (2 to 3),
                      up (face up for viewers), deal_at, flip_at, fold_at, win_at, tag, tag_at, tag_bg,
-                     discard (card index) + discard_at (it flies to the discard pile and stays visible)}], board=[{r, s, at, hl}], hl_at,
+                     discard (card index) + discard_at (it flies to the discard pile and stays visible)}], board=[{r, s, at, hl, x_at}] (up to 7), hl_at,
              pot_at, rake_at, header, note, note_at, note_y, items (big words on the felt).
              Fun: seat "reacts": [{at, kind: say|shock|cheer, text, hold}] (shock shakes, sweats, a fedora flies off),
              "dealer_reacts": [{at, text}] for Ace. Beats may set "who": max|you|ace|leo|ray (voice from channel.json cast).
@@ -180,7 +180,7 @@ def block(kind, s, b, nb):
             t[f'd{i}_at'] = at(st['deal_at']) if 'deal_at' in st else -1
             for k, short in keys.items():
                 if k != 'deal_at' and k in st: t[f'{short}{i}_at'] = at(st[k])
-        for k, cd in enumerate(s.get('board', [])[:5]):
+        for k, cd in enumerate(s.get('board', [])[:7]):
             t['board'].append({'r': cd['r'], 's': cd.get('s', 's'), **({'hl': True} if cd.get('hl') else {})})
             t[f'b{k}_at'] = -1 if cd.get('at') == 'start' else at(cd.get('at', 0))
             if 'x_at' in cd: t[f'x{k}_at'] = at(cd['x_at'])

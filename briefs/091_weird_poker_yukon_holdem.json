@@ -1,0 +1,574 @@
+{
+ "id": "091_weird_poker_yukon_holdem",
+ "episode": "28",
+ "series": "Weird Poker",
+ "keywords": [
+  "two",
+  "flops",
+  "one",
+  "Yukon",
+  "hearts",
+  "flush",
+  "mix",
+  "kings",
+  "queens",
+  "three",
+  "rake",
+  "cut"
+ ],
+ "beats": [
+  {
+   "say": "This poker game deals two tiny flops, and you can only use one of them.",
+   "cap": "This poker game deals|two tiny flops, and you can|only use one of them.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #28",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "h"
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "5",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "d"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "Q",
+        "s": "s"
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "6",
+        "s": "s"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "4",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "7",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "Q",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "8",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "2",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "K",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "5",
+      "s": "s",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "2 FLOPS, USE ONLY 1",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Yukon Holdem. It plays like Texas Holdem, with two cards each.",
+   "cap": "It is called Yukon Hold'em.|It plays like Texas Hold'em,|with two cards each.",
+   "show": {
+    "kind": "title",
+    "big": "YUKON",
+    "tag": "YUKON HOLD'EM"
+   }
+  },
+  {
+   "say": "But instead of one flop, the dealer deals two little flops of two cards.",
+   "cap": "But instead of one flop,|the dealer deals two little|flops of two cards.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RULES",
+    "pose": "present",
+    "items": [
+     {
+      "text": "2 FLOPS",
+      "size": 100,
+      "word": 8
+     },
+     {
+      "text": "2 CARDS EACH",
+      "size": 80,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Each one gets a turn card, and you may use only one set, plus the river.",
+   "cap": "Each one gets a turn card,|and you may use only one set,|plus the river.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "1 SET ONLY",
+      "size": 100,
+      "word": 11
+     },
+     {
+      "text": "+ THE RIVER",
+      "size": 90,
+      "word": 15,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is one real hand. The two flops come out.",
+   "cap": "Here is one real hand.|The two flops come out.",
+   "show": {
+    "kind": "table",
+    "header": "YUKON HOLD'EM",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "9",
+        "s": "h"
+       }
+      ],
+      "tag": "PAIR OF KINGS",
+      "tag_at": {
+       "beat": 5,
+       "word": 13
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 3,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "FLUSH!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 4,
+         "word": 14,
+         "delay": 0.15
+        },
+        "kind": "shock",
+        "text": "?!",
+        "hold": 1.8
+       },
+       {
+        "at": {
+         "beat": 7,
+         "word": 4
+        },
+        "kind": "shock",
+        "text": "MY HEARTS!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "5",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "d"
+       }
+      ],
+      "fold_at": {
+       "beat": 1,
+       "word": 0
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "TOO WEIRD.",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "Q",
+        "s": "s"
+       }
+      ],
+      "tag": "THREE QUEENS",
+      "tag_at": {
+       "beat": 6,
+       "word": 17
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 6,
+       "word": 18
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 7,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "ONE FLOP!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "6",
+        "s": "s"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ],
+      "fold_at": {
+       "beat": 1,
+       "word": 6
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 6,
+         "delay": 0.2
+        },
+        "kind": "say",
+        "text": "ME TOO.",
+        "hold": 1.8
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "4",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 7
+      },
+      "hl": true
+     },
+     {
+      "r": "7",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 7,
+       "delay": 0.2
+      },
+      "hl": true
+     },
+     {
+      "r": "Q",
+      "s": "c",
+      "at": {
+       "beat": 2,
+       "word": 4
+      },
+      "hl": true
+     },
+     {
+      "r": "8",
+      "s": "c",
+      "at": {
+       "beat": 2,
+       "word": 8
+      },
+      "hl": true
+     },
+     {
+      "r": "2",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 8
+      },
+      "x_at": {
+       "beat": 4,
+       "word": 14
+      }
+     },
+     {
+      "r": "K",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 8,
+       "delay": 0.2
+      }
+     },
+     {
+      "r": "5",
+      "s": "s",
+      "at": {
+       "beat": 2,
+       "word": 4,
+       "delay": 0.25
+      }
+     }
+    ],
+    "pot_at": "start",
+    "hl_at": {
+     "beat": 6,
+     "word": 3
+    },
+    "rake_at": {
+     "beat": 8,
+     "word": 11
+    },
+    "note": "THE RAKE: 2.5% TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 8,
+     "word": 14
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 9,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.4
+     }
+    ],
+    "sfx": [
+     {
+      "beat": 4,
+      "word": 14,
+      "kind": "scratch"
+     }
+    ]
+   }
+  },
+  {
+   "who": "leo",
+   "say": "Two flops? That is way too weird for me.",
+   "cap": "Two flops? That is|way too weird for me."
+  },
+  {
+   "say": "Each flop gets a turn card, then one river for everyone.",
+   "cap": "Each flop gets a turn card,|then one river for everyone."
+  },
+  {
+   "who": "max",
+   "say": "Five hearts! I have a flush, pay me now!",
+   "cap": "Five hearts! I have a flush,|pay me now!"
+  },
+  {
+   "say": "But Max took two hearts from the left flop and one heart from the right.",
+   "cap": "But Max took two hearts|from the left flop|and one heart from the right."
+  },
+  {
+   "say": "You cannot mix the sets, so no flush. Max only has a pair of kings.",
+   "cap": "You cannot mix the sets,|so no flush. Max only has|a pair of kings."
+  },
+  {
+   "say": "You use the left set and the river. Your two queens and the queen of clubs make three queens.",
+   "cap": "You use the left set|and the river. Your two queens|and the queen of clubs|make three queens."
+  },
+  {
+   "who": "you",
+   "say": "Three queens, and I only needed one flop!",
+   "cap": "Three queens, and I|only needed one flop!"
+  },
+  {
+   "say": "And the house never plays a hand. It just takes a cut of every pot, called the rake.",
+   "cap": "And the house|never plays a hand.|It just takes a cut|of every pot, called the rake."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Two flops, one rake.",
+   "cap": "Thank you, gentlemen.|Two flops, one rake.",
+   "pause": 0.35
+  },
+  {
+   "say": "Max saw a flush that was never there. The rake is always there.",
+   "cap": "Max saw a flush|that was never there.|The rake is always there.",
+   "show": {
+    "kind": "ending",
+    "wrong": "FLUSH",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 3
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 9
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #28",
+  "big": "YUKON",
+  "sub": "TWO FLOPS, USE ONLY ONE"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Iron Cross, Tic Tac Toe, Pyramid, etc.: Yukon Hold'em (two flops of two shared cards, a turn card added to each, a single river; each player can use only one of the sets of three cards together with the river card and hole cards)",
+   "url": "https://pagat.com/poker/variants/ironcross.html",
+   "fetched": "2026-12-26"
+  },
+  {
+   "name": "Pagat, Texas Hold'em (each player is dealt two private cards and there are five face up shared cards)",
+   "url": "https://pagat.com/poker/variants/texasholdem.html",
+   "fetched": "2026-12-26"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two flops of two cards each; two hole cards as in Texas Hold'em (Pagat)"
+  },
+  {
+   "expr": "2*(2+1) + 1",
+   "expect": 7,
+   "note": "seven table cards: two sets of flop plus turn, and one river (Pagat)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three queens. Python evaluator, best 5 of hole + one set + river: MAX KhHh9h: left set Kh9h 4h7hQc 8c = king high, right set Kh9h 2hKd5s 8c = pair of kings; mixing sets would make a heart flush (not allowed). YOU QdQs: left set = three queens (wins), right set = pair of queens. LEO 5c3d and RAY 6s2c fold. Three queens > pair of kings"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "five hearts only by mixing sets: Kh 9h + 4h 7h (left) + 2h (right)"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "28",
+   "expect": 28,
+   "note": "Weird Poker part 28 (27 posted)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-26T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 28: Yukon Hold'em, where the dealer deals two tiny flops and you can only use one.\n\nIt plays like Texas Hold'em, but there are two flops of two cards, each with its own turn card, and one river for everyone. You make your hand from your cards, one set and the river. Max saw five hearts, but he was mixing the two sets, so his flush did not count. And like every casino poker game, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you have spotted that Max was mixing the flops?\n\n#theriggedgame #poker #yukonholdem #cardgames #pokervariants",
+  "youtube_title": "Yukon Hold'em: The Poker Game With Two Flops",
+  "youtube_description": "Weird Poker, part 28: Yukon Hold'em. It plays like Texas Hold'em, but the dealer deals two flops of two cards, each gets its own turn card, and one river card is shared by everyone. You may use only one set plus the river, so Max's five hearts were not a flush. The catch: the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Iron Cross, Tic Tac Toe, Pyramid, etc.\" (Yukon Hold'em)\n• Pagat, \"Texas Hold'em\"\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #YukonHoldem #Shorts"
+ }
+}
