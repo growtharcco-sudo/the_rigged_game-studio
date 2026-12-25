@@ -75,9 +75,13 @@ def shotD(t):
     o=qroom(t); L=[.09*float(eo((t-18.72)/.2))*(1-sm(19.2,19.4,t))]*2+[.09*float(eo((t-19.37)/.2))*(1-sm(19.95,20.15,t))]*2; v=float(eo((t-17.55)/.4)); hand4(t,o,L,dy=-1.0*(1-v)); 
     for k,(t0,t1) in enumerate(((18.72,19.3),(18.72,19.3),(19.37,20.05),(19.37,20.05))):
         q=float(eo((t-t0)/.15))*(1-sm(t1-.1,t1,t)); p,a=slot(k,4,.215); o.append(glowframe(p+V3(0,0,L[k]),a,(1,.62,.12),.8*q,.62)) if q>.02 else None
-    tq=20.45; ts=21.52; pr=[]
-    if t>20.0: o.append(drop(t,tq,(-.72,-.35,.02),ci(12,'c'),.92,.15)); pr.append(ringfx((-.72,-.35),t,tq,(1.6,.5,.4),1.4))
-    if t>21.1: g=sm(21.6,21.9,t); o.append(gild(drop(t,ts,(.42,-.20,.02),ci(7,'s'),.92,-.10),g*.9)); pr.append(ringfx((.42,-.2),t,ts,(1.8,1.1,.4),1.4)); pr.append(aura(V3(.42,-.2,.05),t,g))
+    tq=20.45; ts=21.52; pr=[]; dn=float(ease(t,21.96,22.14))
+    for k,(t0,x,r,s_,yw) in enumerate(((tq,-.40,12,'c',.10),(ts,.40,7,'s',-.10))):
+        if t<t0-.36: continue
+        u=np.clip((t-t0+.34)/.34,0,1); w=max(0,t-t0); bob=.10*math.exp(-w*7)*math.sin(w*24); up=V3(x,-1.30,1.02+.02*math.sin(t*2.6+k)+1.9*(1-ei(u,1.8))+bob); lo=V3((-.72,.42)[k],(-.35,-.20)[k],.02); p=lerp(up,lo,dn); R=rot('z',np.array(yw))@rot('x',np.array(PI/2*.96*(1-dn)+(1-float(u))*2*PI)); g=sm(21.6,21.85,t) if k else 0
+        o.append(gild(cards(np.atleast_2d(p),R[None],[ci(r,s_)],.78,.010),g*.9))
+        a_=solid(0,[p+V3(0,.03,-.005)],(CW/2*.78+.022,CH/2*.78+.022,.004),R[None],(1,.60,.12) if k else (1,.16,.10),.5,emis=1.5*max(math.exp(-w*3.5)*(w>0),g)*(1-dn)); a_[:,16]=.05; o.append(a_)
+        if k: pr.append(aura(p-V3(0,0,.35),t,g*(1-dn)))
     q=ease(t,19.9,20.4); return hs([x for x in o if x is not None],t,parts=pr,dz=.10*q)
 gf=np.random.default_rng(13); NG_=420; GV=gf.normal(0,1,(NG_,3)); GE=gf.uniform(-3,3,(NG_,3))
 def shotE(t):
