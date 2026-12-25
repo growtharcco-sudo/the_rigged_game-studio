@@ -29,13 +29,13 @@ def shotA(t):
     for k,(x,y,yw,s_,t0) in enumerate(KG):
         u=np.clip((t-t0)/.62,0,1); th=PI/2*float(u**2.4); b=.05*math.exp(-max(0,t-t0-.62)*7)*abs(math.sin((t-t0-.62)*20)) if t>t0+.62 else 0; th-=b; Rz=rot('z',np.array(yw)); T_=Rz@rot('x',np.array(th)); c=V3(x,y,.06)+T_@V3(0,0,KH/2); R=T_@RX; o.append(cards([c],R[None],[ci(13,s_)],KSC,.02)); o[-1][:,32]=.06; o.append(halo(c,R,KSC,GLD if t<t0 else RED,1.5 if t<t0 else 1.5*(1-u*.93)))
         ti=t0+.62; j+=.13*math.exp(-(t-ti)*6)*(t>ti)/(1+.5*k); pr.append(burst(V3(x,y-KH*.7,.1),t,ti,(2.4,1.3,.5),420,9,k,1.5,3,.045,.5))
-    v=ease(t,2.55,3.35); q=ease(t,2.35,3.5); w=float(eo((t-4.04)/.3)) if t>4.04 else 0; hp=V3(0,-4.6,1.95); 
+    v=ease(t,2.55,3.35); q=ease(t,2.35,3.5); w=float(eo((t-4.04)/.3)) if t>4.04 else 0; hp=V3(0,-4.6,2.82); 
     if v>0:
         for k,(r,s_) in enumerate(LOW):
             a=k-2; p=hp+V3(a*.385,-.02*a,-.035*a*a-2.2*(1-v)+.10*w); R=rot('x',np.array(-.12))@RX@rot('z',np.array(-.10*a)); o.append(cards([p],R[None],[ci(r,s_)],.92,.010)); o.append(halo(p,R,.92,CYN,1.0*v+1.2*w,.022))
     if w>0: g=np.random.default_rng(4); n=160; W_=t-4.04; d=g.normal(0,1,(n,3)); p=hp+np.array([0,.5,-.3])+d*[1.5,.6,.8]*W_*1.6+np.array([0,0,3.4])*W_-np.array([0,0,2.4])*W_*W_; o.append(coins(p,eul(*(g.uniform(-3,3,(n,3))+W_*4).T),.085))
     cp=lerp(V3(.5,-10.6,1.75),V3(0,-9.0,2.35),q)+V3(math.sin(t*88),0,math.cos(t*73))*j; tg=lerp(V3(0,8,6.6),V3(0,0,3.2),q)
-    return dict(prims=np.concatenate(o),cam=cam(cp,tg,56,roll=-.03+.02*t),focus=lerp(15,4.4,q),aperture=lerp(.001,.0035,q),lights=[light((-6,-9,12),1.2,(1,.84,.62),520),light((7,2,8),1.4,(1,.45,.2),300),light((-7,8,9),1.4,(1,.55,.3),320),light((-1.5,-8.5,4.5),.5,(1,.9,.8),24*v+.01)],env=genv(),fog=FG_,parts=np.concatenate([hangp(tr_(t),TZ)]+pr),exposure=1.1,bloom=.55,vignette=.45)
+    return dict(prims=np.concatenate(o),cam=cam(cp,tg,56,roll=-.03+.02*t),focus=lerp(15,4.4,q),aperture=lerp(.001,.0035,q),lights=[light((-6,-9,12),1.2,(1,.84,.62),520),light((7,2,8),1.4,(1,.45,.2),300),light((-7,8,9),1.4,(1,.55,.3),320),light((-1.5,-8.5,4.5),.5,(1,.9,.8),10*v+.01)],env=genv(),fog=FG_,parts=np.concatenate([hangp(tr_(t),TZ)]+pr),exposure=1.1,bloom=.55,vignette=.45)
 # ---- B: flip the world (4.85 to 9.35)
 gb=np.random.default_rng(8); NB=230; BX=gb.uniform(-3.6,3.6,NB); BY=gb.uniform(-6,16,NB); BZ=gb.uniform(0,1,NB); BE=gb.uniform(-3,3,(NB,3)); BV=gb.uniform(-2,2,(NB,3)); BI=gb.integers(0,52,NB); BS=gb.uniform(.8,1.3,NB)
 def table_g(t,moods=(0,0,0)): return hang(np.concatenate([ntable(),player('leo',*SEAT['leo'],t,moods[0],size=.95),player('ray',*SEAT['ray'],t,moods[1],size=.95),player('max',*SEAT['max'],t,moods[2],size=.95),RF]+[stack_(x,y,n_,c) for x,y,n_,c in((0,.05,10,3),(.32,.12,7,0),(-.30,.14,8,2))]),TZ)
@@ -92,7 +92,7 @@ def shotE(t):
     for k,(r,s_) in enumerate(EK):
         v=float(eo((t-19.72-.20*k)/.40,2.4)); 
         if v<=0: continue
-        a=k-1; e=cp0+fw*2.35+rt*a*.40+uu*(-.33-.03*a*a); b=V3(1.55,-.15+a*.2,.05); wk=max(0,t-go+.10-.05*k); p=lerp(b,e,v)+V3(.15*a*wk,.2*wk,8.5*wk*wk); R=Rf@rot('y',np.array((1-v)*PI+wk*3))@rot('z',np.array(-.13*a+wk*2*a)); o.append(cards([p],R[None],[ci(r,s_)],.58,.008)); o.append(halo(p,R,.58,GLD if t<22.3 else RED,1.0*v*(.6+.6*rich),.016))
+        a=k-1; e=cp0+fw*2.35+rt*a*.345+uu*(-.235-.03*a*a); b=V3(1.55,-.15+a*.2,.05); wk=max(0,t-go+.10-.05*k); p=lerp(b,e,v)+V3(.15*a*wk,.2*wk,8.5*wk*wk); R=Rf@rot('y',np.array((1-v)*PI+wk*3))@rot('z',np.array(-.13*a+wk*2*a)); o.append(cards([p],R[None],[ci(r,s_)],.50,.008)); o.append(halo(p,R,.50,GLD if t<22.3 else RED,1.0*v*(.6+.6*rich),.016))
     for x,y,n_,c in((1.55,.80,9,2),(1.25,1.10,6,0),(1.6,-1.05,7,3)): st=stack_(x,y,n_,c); st[:,3]+=np.maximum(0,w-.02*np.arange(n_)[::-1])**2*8; st[:,1]+=.25*np.sin(np.arange(n_)*2.)*w; o.append(st)
     if rich:
         a_=np.maximum(0,t-21.80-ET*.5); m=a_>0; fall=V3(1.5,-.1,.3)+EP*[.35,.55,.2]*np.minimum(a_,1)[:,None]*1.6+np.stack([0*a_,0*a_,np.where(t<go,2.6*a_-3.6*a_*a_,0)],1); fall[:,2]=np.maximum(fall[:,2],.05); fall[:,2]+=8*w*w*(1+.3*EP[:,0]); o.append(coins(fall[m],eul(*(EE+a_[:,None]*4).T)[m],.075))
