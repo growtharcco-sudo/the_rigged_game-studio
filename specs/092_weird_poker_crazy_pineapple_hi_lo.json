@@ -1,0 +1,851 @@
+{
+ "id": "092_weird_poker_crazy_pineapple_hi_lo",
+ "episode": "29",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "worst",
+  "half",
+  "Crazy",
+  "Pineapple",
+  "three",
+  "throw",
+  "king",
+  "flush",
+  "lowest",
+  "eight",
+  "rake",
+  "cut"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, the worst hand at the table can win half the pot.",
+   "cap": "In this poker game,|the worst hand at the table|can win half the pot.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Crazy Pineapple High Low, and everyone gets three cards.",
+   "cap": "It is called|Crazy Pineapple High Low,|and everyone gets three cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "After the flop, everyone must throw one card away and play the rest like Texas Holdem.",
+   "cap": "After the flop, everyone|must throw one card away|and play the rest|like Texas Hold'em.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then half the pot goes to the best hand, and half goes to the lowest hand.",
+   "cap": "Then half the pot|goes to the best hand,|and half goes to the lowest hand.",
+   "pause": 0.45
+  },
+  {
+   "say": "Here is one real hand. The flop is five, seven and three.",
+   "cap": "Here is one real hand.|The flop is five,|seven and three.",
+   "pause": 0.45
+  },
+  {
+   "say": "Nothing for me here, I fold.",
+   "cap": "Nothing for me here,|I fold.",
+   "pause": 0.45,
+   "voice": "am_echo",
+   "who": "leo"
+  },
+  {
+   "say": "Max throws away his nine. And you throw away a king, on purpose.",
+   "cap": "Max throws away his nine.|And you throw away a king,|on purpose.",
+   "pause": 0.45
+  },
+  {
+   "say": "You threw away a king? You are crazy!",
+   "cap": "You threw away a king?|You are crazy!",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "Then comes the jack of hearts and an eight. Max has a flush.",
+   "cap": "Then comes the jack of hearts|and an eight.|Max has a flush.",
+   "pause": 0.45
+  },
+  {
+   "say": "But your ace and two make the lowest hand: seven, five, three, two, ace.",
+   "cap": "But your ace and two|make the lowest hand:|7, 5, 3, 2, A.",
+   "pause": 0.45
+  },
+  {
+   "say": "My terrible hand just won half the pot!",
+   "cap": "My terrible hand|just won half the pot!",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "For a low, every card must be eight or under. Without one, the best hand takes it all.",
+   "cap": "For a low, every card|must be eight or under.|Without one,|the best hand takes it all.",
+   "pause": 0.45
+  },
+  {
+   "say": "And the house never plays a hand. It just takes a cut of the pot, called the rake.",
+   "cap": "And the house|never plays a hand.|It just takes a cut|of the pot, called the rake.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Best hand, worst hand, same rake.",
+   "cap": "Thank you, gentlemen.|Best hand, worst hand,|same rake.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "The best hand only won half. The house always gets its cut.",
+   "cap": "The best hand only won half.|The house always|gets its cut.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "Q",
+         "s": "h"
+        },
+        {
+         "r": "9",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "9",
+         "s": "s"
+        },
+        {
+         "r": "9",
+         "s": "d"
+        },
+        {
+         "r": "2",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "d"
+        },
+        {
+         "r": "2",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "6",
+         "s": "s"
+        },
+        {
+         "r": "4",
+         "s": "d"
+        },
+        {
+         "r": "10",
+         "s": "s"
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "5",
+       "s": "h"
+      },
+      {
+       "r": "7",
+       "s": "h"
+      },
+      {
+       "r": "3",
+       "s": "c"
+      },
+      {
+       "r": "J",
+       "s": "h"
+      },
+      {
+       "r": "8",
+       "s": "d"
+      }
+     ],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": -1,
+     "b4_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "BEST HAND: HALF. LOWEST: HALF",
+     "y": 440,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #29",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": 1,
+     "text": "CRAZY",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "CRAZY PINEAPPLE HI-LO",
+     "y": 520,
+     "at": 1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "3 CARDS",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 5,
+      "d": 0.0
+     },
+     "text": "THROW 1 AWAY",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE RULES",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "HALF: BEST",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 14,
+      "d": 0.0
+     },
+     "text": "HALF: LOWEST",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "Q",
+         "s": "h"
+        },
+        {
+         "r": "9",
+         "s": "c"
+        }
+       ],
+       "tag": "FLUSH: HALF",
+       "tag_bg": "ink",
+       "up": true,
+       "discard": 2,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "FLUSH!",
+         "hold": 2.0
+        },
+        {
+         "kind": "shock",
+         "text": "HALF?!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "9",
+         "s": "s"
+        },
+        {
+         "r": "9",
+         "s": "d"
+        },
+        {
+         "r": "2",
+         "s": "c"
+        }
+       ],
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "NOPE.",
+         "hold": 1.8
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "d"
+        },
+        {
+         "r": "2",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "c"
+        }
+       ],
+       "tag": "7 LOW: HALF",
+       "tag_bg": "rust",
+       "up": true,
+       "discard": 2,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "WORST HAND WINS!",
+         "hold": 2.4
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "6",
+         "s": "s"
+        },
+        {
+         "r": "4",
+         "s": "d"
+        },
+        {
+         "r": "10",
+         "s": "s"
+        }
+       ],
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "ME TOO.",
+         "hold": 1.8
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "5",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "7",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "3",
+       "s": "c",
+       "hl": true
+      },
+      {
+       "r": "J",
+       "s": "h"
+      },
+      {
+       "r": "8",
+       "s": "d",
+       "hl": true
+      }
+     ],
+     "r0_0_at": {
+      "b": 8,
+      "w": 12,
+      "d": 0.2
+     },
+     "r0_1_at": {
+      "b": 10,
+      "w": 4
+     },
+     "d0_at": -1,
+     "g0_at": {
+      "b": 8,
+      "w": 12
+     },
+     "k0_at": {
+      "b": 6,
+      "w": 4
+     },
+     "r1_0_at": {
+      "b": 5,
+      "w": 0
+     },
+     "d1_at": -1,
+     "o1_at": {
+      "b": 5,
+      "w": 0
+     },
+     "r2_0_at": {
+      "b": 10,
+      "w": 0
+     },
+     "d2_at": -1,
+     "g2_at": {
+      "b": 9,
+      "w": 9
+     },
+     "k2_at": {
+      "b": 6,
+      "w": 10
+     },
+     "r3_0_at": {
+      "b": 5,
+      "w": 5,
+      "d": 0.2
+     },
+     "d3_at": -1,
+     "o3_at": {
+      "b": 5,
+      "w": 5
+     },
+     "b0_at": {
+      "b": 4,
+      "w": 8
+     },
+     "b1_at": {
+      "b": 4,
+      "w": 9
+     },
+     "b2_at": {
+      "b": 4,
+      "w": 11
+     },
+     "b3_at": {
+      "b": 8,
+      "w": 3
+     },
+     "b4_at": {
+      "b": 8,
+      "w": 8
+     },
+     "dealer_reacts": [
+      {
+       "text": "THANK YOU!",
+       "hold": 2.4
+      }
+     ],
+     "dr0_at": {
+      "b": 13,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 12,
+      "w": 11
+     },
+     "hl_at": {
+      "b": 9,
+      "w": 7
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE RAKE: 2.5% TO 10%",
+     "y": 440,
+     "at": {
+      "b": 12,
+      "w": 15
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "CRAZY PINEAPPLE HI-LO",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    },
+    {
+     "type": "sfx",
+     "kind": "scratch",
+     "at": {
+      "b": 6,
+      "w": 10
+     },
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "start": 14,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 14,
+     "text": "BEST",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 14,
+      "w": 1
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 14,
+      "w": 11
+     },
+     "text": "CUT",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 14,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #29",
+  "big": "HI-LO",
+  "sub": "THE WORST HAND WINS HALF"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Texas Hold'em: Crazy Pineapple (three cards, discard one immediately before the turn) and Crazy Pineapple Hi-Lo 8 or Better (the pot is split equally between the highest hand and the lowest hand; aces count as low, straights and flushes do not count, no card higher than an 8; if none qualifies for low, the highest hand wins the whole pot)",
+   "url": "https://pagat.com/poker/variants/texasholdem.html",
+   "fetched": "2026-12-26"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-26T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 29: Crazy Pineapple High Low, where the worst hand at the table can win half the pot.\n\nEveryone gets three cards and throws one away after the flop. Half the pot goes to the best hand and half to the lowest hand, eight or under. Max made a flush, but you threw away a king on purpose and your seven low took the other half. And like every casino poker game, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you throw away a king for a low hand?\n\n#theriggedgame #poker #crazypineapple #cardgames #pokervariants",
+  "youtube_title": "Crazy Pineapple Hi-Lo: The Worst Hand Wins Half The Pot",
+  "youtube_description": "Weird Poker, part 29: Crazy Pineapple High Low. Everyone gets three cards and must throw one away after the flop. Half the pot goes to the best hand and half to the lowest hand with every card eight or under. Max made a flush, but your seven low won the other half. The catch: the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Texas Hold'em\" (Crazy Pineapple Hi-Lo 8 or Better)\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CrazyPineapple #Shorts"
+ },
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three hole cards (Pagat); flop of three"
+  },
+  {
+   "expr": "3 - 1",
+   "expect": 2,
+   "note": "keep two after the discard before the turn"
+  },
+  {
+   "expr": "1/2",
+   "expect": 0.5,
+   "note": "pot split equally between highest and lowest hand (Pagat)"
+  },
+  {
+   "expr": "8",
+   "expect": 8,
+   "note": "low qualifier: no card higher than an 8 (Pagat)"
+  },
+  {
+   "expr": "max([7, 5, 3, 2, 1])",
+   "expect": 7,
+   "note": "your low 7-5-3-2-A. Python evaluator on board 5h 7h 3c Jh 8d: MAX KhQh (discards 9c) = king high heart flush, no low; YOU Ad2s (discards Kc) = ace high, best low 7-5-3-2-A qualifies; MAX wins high half, YOU win low half. LEO and RAY fold"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "29",
+   "expect": 29,
+   "note": "Weird Poker part 29"
+  }
+ ]
+}
