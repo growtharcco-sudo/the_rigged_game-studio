@@ -151,7 +151,7 @@ def overlay(c,t):
     a=fade(t,-1,4.75,.01,.1)
     if a>0: text(c,'WEIRD POKER',540,222,M_(50),GO,a,glow=.4)
     a=fade(t,5.60,7.45,.08,.15)
-    if a>0: text(c,'BASEBALL',540,400,fnt('Playfair-Black',196),GO,a,glow=.8)
+    if a>0: text(c,'BASEBALL',540,400,fnt('Playfair-Black',172),GO,a,glow=.8)
     a=fade(t,8.02,9.78,.06,.06)
     if a>0: text(c,'3s AND 9s' if t>8.72 else '3s',540,300,B(116),GO,a,glow=.8); text(c,'ARE WILD',540,386,M_(56),CO,a)
     a=fade(t,10.85,12.5,.1,.08)
