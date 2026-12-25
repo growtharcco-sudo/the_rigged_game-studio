@@ -82,7 +82,7 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - Badeucy: half the pot to the best badugi, half to the best 2-7 low.
 - Courchevel: Omaha with five cards and one flop card shown before betting.
 - [used 048_weird_poker_irish] Irish Poker: four cards, then throw two away after the flop.
-- Baseball: 3s and 9s are wild, a 4 face up buys an extra card.
+- [used 089_weird_poker_baseball] Baseball: 3s and 9s are wild, a 4 face up buys an extra card. (3D Reel, night ballpark, pipeline3d/stadium.py)
 - [used 032_weird_poker_guts] Guts: everyone decides at once whether they are in.
 - Open-Face Chinese Poker: build three hands face up, card by card.
 - Pai Gow Poker: split seven cards into a five and a two card hand (house-banked, show the commission).

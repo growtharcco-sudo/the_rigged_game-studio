@@ -1,0 +1,110 @@
+{
+ "id": "089_weird_poker_baseball",
+ "series": "Weird Poker",
+ "look": "pipeline3d/shots_089.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This poker game has home runs, strikeouts, and a hand that beats a royal flush.",
+   "cap": "This poker game|has home runs,|strikeouts,|and a hand|that beats|a royal flush.",
+   "pause": 0
+  },
+  {
+   "say": "It is called Baseball. You get seven cards, and every three and every nine is wild.",
+   "cap": "It is called|Baseball.|You get|7 cards,|and every three|and every nine|is wild.",
+   "pause": 0.5
+  },
+  {
+   "say": "Wild means it becomes any card you want. And there are eight of them in the deck.",
+   "cap": "Wild means|it becomes|any card|you want.|And there are|eight of them|in the deck.",
+   "pause": 0.5
+  },
+  {
+   "say": "Turn up a four, and you walk. That means one extra card, completely free.",
+   "cap": "Turn up a four,|and you walk.|That means|one extra card,|completely free.",
+   "pause": 0.5
+  },
+  {
+   "say": "But turn up a three, and at many tables you must match the whole pot, or you are out.",
+   "cap": "But turn up|a three,|and at many|tables|you must match|the whole pot,|or you are out.",
+   "pause": 0.5
+  },
+  {
+   "say": "Now Max shows four aces. He thinks the game is over.",
+   "cap": "Now Max shows|four aces.|He thinks|the game|is over.",
+   "pause": 0.9
+  },
+  {
+   "say": "But you have two kings, two nines, and a three. That makes five kings. Home run!",
+   "cap": "But you have|2 kings,|2 nines,|and a three.|That makes|five kings.|Home run!",
+   "pause": 0.5
+  },
+  {
+   "say": "Here is the catch. About seven times in ten, a seven card hand has at least one wild card.",
+   "cap": "Here is|the catch.|About seven|times in ten,|a 7 card hand|has at least|one wild card.",
+   "pause": 0.8
+  },
+  {
+   "say": "So when everybody feels lucky, nobody really is. Only the pot gets bigger.",
+   "cap": "So when|everybody|feels lucky,|nobody really is.|Only the pot|gets bigger.",
+   "pause": 0.7
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER",
+  "big": "BASEBALL",
+  "sub": ""
+ },
+ "sources": [
+  {
+   "name": "Pagat: Baseball",
+   "url": "https://www.pagat.com/poker/variants/baseball.html",
+   "fetched": "2026-12-25"
+  },
+  {
+   "name": "Bicycle Cards: Baseball Poker",
+   "url": "https://bicyclecards.com/rules/baseball-poker",
+   "fetched": "2026-12-25"
+  },
+  {
+   "name": "Wikipedia: Baseball (poker)",
+   "url": "https://en.wikipedia.org/wiki/Baseball_(poker)",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "4+4",
+   "expect": 8,
+   "note": "four 3s and four 9s: eight wild cards"
+  },
+  {
+   "expr": "2+2+1",
+   "expect": 5,
+   "note": "two kings, two wild 9s and a wild 3: five kings"
+  },
+  {
+   "expr": "133784560-38320568",
+   "expect": 95463992,
+   "note": "seven card hands with at least one wild card"
+  },
+  {
+   "expr": "1000*95463992//133784560",
+   "expect": 713,
+   "note": "71.4 percent, about 7 in 10"
+  },
+  {
+   "expr": "30+1",
+   "expect": 31,
+   "note": "Weird Poker part 31 (088 is part 30)"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-30T18:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 31: Baseball. A poker game with home runs, strikeouts and a hand that beats a royal flush.\n\nHow it works: it is seven card stud, and every 3 and every 9 is wild. That is 8 wild cards in one deck.\n\nTurn up a 4 and you walk: you get one extra card, free. Turn up a 3 and, at many tables, you must match the whole pot or you are out.\n\nTwo kings, two 9s and a 3 make five kings. Five of a kind beats four aces, and even a royal flush.\n\nThe catch: about 7 in 10 seven card hands have at least one wild card. When everybody feels lucky, nobody really is. Only the pot gets bigger.\n\nAnimated in 3D with AI narration.\n\nEducation only. Not gambling advice. 18+\n\nWhich weird poker game is up to bat next?\n\n#theriggedgame #poker #baseballpoker #cardgames #pokervariants",
+  "youtube_title": "Baseball: The Poker Game That Beats a Royal Flush",
+  "youtube_description": "Weird Poker, part 31: Baseball, a home game version of seven card stud. Every 3 and every 9 is wild, so there are eight wild cards in the deck. A 4 dealt face up gives you an extra card. At many tables, a 3 dealt face up means you must match the pot or fold.\n\nWith wild cards you can make five of a kind, the highest hand, which beats a royal flush.\n\nThe math: there are 133,784,560 possible seven card hands. 95,463,992 of them (71.4%) hold at least one 3 or 9.\n\nHouse rules vary. At some tables a face up 3 is simply wild, and some tables charge for the extra card.\n\nEducation only. Not gambling advice. 18+ AI narration, 3D animation.\n\nSources:\n• Pagat, \"Baseball\"\n• Bicycle Cards, \"Baseball Poker\"\n• Wikipedia, \"Baseball (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}
