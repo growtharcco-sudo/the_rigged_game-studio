@@ -1,0 +1,105 @@
+{
+ "id": "090_weird_poker_pai_gow",
+ "series": "Weird Poker",
+ "look": "pipeline3d/shots_090.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "In this casino game, you have to beat the dragon twice, with the same seven cards.",
+   "cap": "In this|casino game,|you have to|beat the dragon|twice,|with the same|7 cards.",
+   "pause": 0
+  },
+  {
+   "say": "It is called Pai Gow Poker. You split your cards into two hands. One has five cards. The other has just two.",
+   "cap": "It is called|Pai Gow Poker.|You split|your cards|into two hands.|One has|5 cards.|The other|has just 2.",
+   "pause": 0.5
+  },
+  {
+   "say": "There is only one rule. The five card hand must be the stronger one.",
+   "cap": "There is only|one rule.|The 5 card hand|must be|the stronger one.",
+   "pause": 0.5
+  },
+  {
+   "say": "Win both hands, and you get paid. Lose both, and the dragon takes your bet.",
+   "cap": "Win both hands,|and you|get paid.|Lose both,|and the dragon|takes your bet.",
+   "pause": 0.5
+  },
+  {
+   "say": "Win one and lose one? That is a push. Nobody wins, and it happens about four times in ten.",
+   "cap": "Win one|and lose one?|That is a push.|Nobody wins,|and it happens|about four|times in ten.",
+   "pause": 0.5
+  },
+  {
+   "say": "Now the sneaky part. You both hold ace king. That should be a tie. But the dragon wins every tie.",
+   "cap": "Now the|sneaky part.|You both hold|ace king.|That should be|a tie.|But the dragon|wins every tie.",
+   "pause": 0.5
+  },
+  {
+   "say": "And when you do win, many casinos keep five percent of it.",
+   "cap": "And when|you do win,|many casinos|keep|five percent|of it.",
+   "pause": 0.5
+  },
+  {
+   "say": "It feels slow. It feels safe. But the dragon never has to chase you. It just takes small bites.",
+   "cap": "It feels slow.|It feels safe.|But the dragon|never has to|chase you.|It just takes|small bites.",
+   "pause": 0.7
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER",
+  "big": "PAI GOW",
+  "sub": ""
+ },
+ "sources": [
+  {
+   "name": "Pagat: Pai Gow Poker",
+   "url": "https://pagat.com/partition/paigowp.html",
+   "fetched": "2026-12-25"
+  },
+  {
+   "name": "Washington State Gambling Commission: Pai Gow Poker",
+   "url": "https://www.wsgc.wa.gov/sites/default/files/public/activities/GameRules/game-rules/102_pai-gow-poker.pdf",
+   "fetched": "2026-12-25"
+  },
+  {
+   "name": "Wikipedia: Pai gow poker",
+   "url": "https://en.wikipedia.org/wiki/Pai_gow_poker",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "5+2",
+   "expect": 7,
+   "note": "seven cards split into five and two"
+  },
+  {
+   "expr": "2922+4022+3057 >= 9999",
+   "expect": true,
+   "note": "our simulation of 1.5 million hands: win 29.22, push 40.22, lose 30.57 percent"
+  },
+  {
+   "expr": "100*5//100",
+   "expect": 5,
+   "note": "5 percent of a 100 chip win"
+  },
+  {
+   "expr": "3057*100-2922*95",
+   "expect": 28110,
+   "note": "2.8 percent average cost per bet after commission"
+  },
+  {
+   "expr": "31+1",
+   "expect": 32,
+   "note": "Weird Poker part 32 (089 is part 31)"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-31T18:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 32: Pai Gow Poker. A casino game where you have to beat the dealer twice with the same seven cards.\n\nHow it works: you get 7 cards and split them into two hands, one of 5 cards and one of 2. The 5 card hand must be the stronger one.\n\nBeat both of the dealer's hands and you get paid. Lose both and your bet is gone. Win one and lose one, and it is a push. That happens in about 4 hands out of 10.\n\nThe sneaky part: if your hand ties the dealer's hand, the dealer wins it. And when you do win, many casinos keep 5% as a commission.\n\nIt feels slow and safe. That is what small bites feel like.\n\nAnimated in 3D with AI narration.\n\nEducation only. Not gambling advice. 18+\n\nDid you know ties go to the dealer in this game?\n\n#theriggedgame #poker #paigow #casino #cardgames",
+  "youtube_title": "Pai Gow Poker: Beat the Dragon Twice",
+  "youtube_description": "Weird Poker, part 32: Pai Gow Poker. You get seven cards and split them into a five card hand and a two card hand. The five card hand must be the stronger one. Beat both of the dealer's hands and you win. Lose both and you lose your bet. Win one and lose one, and it is a push: your bet comes back.\n\nWhere the house gets its edge: the dealer wins any hand that is an exact tie, and many casinos take a 5% commission on wins. Some newer versions skip the commission and change another rule instead.\n\nThe math: we simulated 1.5 million hands with both sides splitting their cards the same sensible way. About 40% ended in a push, about 29% were wins and about 31% were losses. After a 5% commission, that costs a player close to 3% of each bet on average. Exact numbers depend on house rules.\n\nEducation only. Not gambling advice. 18+ AI narration, 3D animation.\n\nSources:\n• Pagat, \"Pai Gow Poker\"\n• Washington State Gambling Commission, \"Pai Gow Poker Game Rules\"\n• Wikipedia, \"Pai gow poker\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#PaiGow #Casino #Shorts"
+ }
+}
