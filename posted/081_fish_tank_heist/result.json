@@ -1,0 +1,11 @@
+{
+ "last_error": "2026-12-25T13:00:21.680450+00:00 <HttpError 409 when requesting None returned \"Requested entity already exists\". Details: \"[{'message': 'Requested entity already exists', 'domain': 'global', 'reason': 'alreadyExists'}]\">",
+ "yt_video_id": "48UoCcin2p0",
+ "yt_url": "https://youtube.com/shorts/48UoCcin2p0",
+ "yt_privacy": "public",
+ "yt_thumbnail": "not allowed yet (custom Shorts thumbnails not enabled for this channel)",
+ "ig_media_id": "18108189620642832",
+ "ig_permalink": "https://www.instagram.com/reel/DhX1nbhs_7l/",
+ "ig_upload": "link",
+ "posted_at": "2026-12-25T13:00:52.904952+00:00"
+}
