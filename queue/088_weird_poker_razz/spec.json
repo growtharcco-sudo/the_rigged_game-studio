@@ -1,0 +1,110 @@
+{
+ "id": "088_weird_poker_razz",
+ "series": "Weird Poker",
+ "look": "pipeline3d/shots_088.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "In this poker game, kings are a disaster. And the worst hand at the table wins.",
+   "cap": "In this|poker game,|kings are|a disaster.|And the|worst hand|at the table|wins.",
+   "pause": 0
+  },
+  {
+   "say": "It is called Razz. Take everything you know about poker, and flip it upside down.",
+   "cap": "It is called|Razz.|Take everything|you know|about poker,|and flip it|upside down.",
+   "pause": 0.5
+  },
+  {
+   "say": "Everyone gets seven cards, and plays their best five. But here, best means lowest.",
+   "cap": "Everyone gets|7 cards,|and plays|their best 5.|But here,|best means|lowest.",
+   "pause": 0.5
+  },
+  {
+   "say": "Aces are low. Pairs hurt you. Straights and flushes do not count at all.",
+   "cap": "Aces are low.|Pairs|hurt you.|Straights|and flushes|do not count|at all.",
+   "pause": 0.5
+  },
+  {
+   "say": "So Max turns over three kings. Anywhere else, he is rich. Here, he is finished.",
+   "cap": "So Max|turns over|three kings.|Anywhere else,|he is rich.|Here,|he is finished.",
+   "pause": 0.5
+  },
+  {
+   "say": "And your eight, six, four, three, two? Normally, that is garbage. Here, it takes the pot.",
+   "cap": "And your|8, 6, 4,|3, 2?|Normally,|that is garbage.|Here, it takes|the pot.",
+   "pause": 0.9
+  },
+  {
+   "say": "The perfect hand is ace, two, three, four, five. Players call it the wheel.",
+   "cap": "The perfect|hand is|ace, 2, 3,|4, 5.|Players call it|the wheel.",
+   "pause": 0.6
+  },
+  {
+   "say": "But start with ace, two, three, and more than half the time, you will not finish with five cards, eight or lower.",
+   "cap": "But start with|ace, 2, 3,|and more than|half the time,|you will not|finish with|5 cards,|8 or lower.",
+   "pause": 0.6
+  },
+  {
+   "say": "So flip poker any way you like. The house still takes its bite.",
+   "cap": "So flip poker|any way|you like.|The house|still takes|its bite.",
+   "pause": 0.7
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER",
+  "big": "RAZZ",
+  "sub": ""
+ },
+ "sources": [
+  {
+   "name": "Pagat: Seven Card Stud and Razz",
+   "url": "https://www.pagat.com/poker/variants/7stud.html",
+   "fetched": "2026-12-25"
+  },
+  {
+   "name": "Wikipedia: Razz (poker)",
+   "url": "https://en.wikipedia.org/wiki/Razz_(poker)",
+   "fetched": "2026-12-25"
+  },
+  {
+   "name": "Wikipedia: Rake (poker)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2+4+1",
+   "expect": 7,
+   "note": "two down, four up, one down: seven cards"
+  },
+  {
+   "expr": "49*48*47*46//24",
+   "expect": 211876,
+   "note": "ways to draw four more cards after ace, 2, 3"
+  },
+  {
+   "expr": "23751+5*17169",
+   "expect": 109596,
+   "note": "draws with fewer than two new ranks from 4 to 8"
+  },
+  {
+   "expr": "1000*109596//211876",
+   "expect": 517,
+   "note": "51.7 percent miss, about 52 in 100, more than half; simulation of 300,000 hands gave 51.7"
+  },
+  {
+   "expr": "29+1",
+   "expect": 30,
+   "note": "Weird Poker part 30 (087 is part 29)"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-29T18:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 30: Razz. The poker game where kings are a disaster and the lowest hand wins.\n\nHow it works: everyone gets 7 cards and plays their best 5. But here, best means lowest. Aces are low, pairs hurt you, and straights and flushes do not count.\n\nSo 8, 6, 4, 3, 2 is garbage in normal poker, and it beats three kings in Razz. The perfect hand is ace, 2, 3, 4, 5, called the wheel.\n\nThe catch: even if your first three cards are ace, 2, 3, about 52 times in 100 you will not finish with five different cards, 8 or lower. And in a casino, the house still takes its cut of the pot, called the rake.\n\nAnimated in 3D with AI narration.\n\nEducation only. Not gambling advice. 18+\n\nWhich weird poker game should we flip next?\n\n#theriggedgame #poker #razz #cardgames #pokervariants",
+  "youtube_title": "Razz: The Poker Game Where the Worst Hand Wins",
+  "youtube_description": "Weird Poker, part 30: Razz, seven card stud where the lowest hand wins. Everyone gets seven cards and plays their best five, but best means lowest. Aces are always low, pairs hurt you, and straights and flushes are ignored. The perfect hand is A 2 3 4 5, called the wheel.\n\nThe math: if your first three cards are ace, 2, 3, there are 211,876 ways to draw the next four from the other 49 cards. In 109,596 of them (51.7%) you do not finish with five different ranks of 8 or lower. This does not count cards you can see in other hands.\n\nThe house's bite is the rake: most casino cash games take a cut of the pot, though some rooms charge by time instead.\n\nEducation only. Not gambling advice. 18+ AI narration, 3D animation.\n\nSources:\n• Pagat, \"Seven Card Stud\" (Razz)\n• Wikipedia, \"Razz (poker)\"\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}

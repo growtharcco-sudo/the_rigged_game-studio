@@ -64,7 +64,7 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 
 ## Weird Poker series (one variant per Reel: weird name as the hook, rules made simple, end on the rake or house edge. Never tips to win.)
 - [used 023_weird_poker_badugi] Badugi: four cards, four suits, lowest wins.
-- Razz: seven card stud where the lowest hand wins. (needs 7 cards per player; the table scene holds 3, so skipped for now)
+- [used 088_weird_poker_razz] Razz: seven card stud where the lowest hand wins (3D Reel, two mirrored neon cities, pipeline3d/city.py).
 - [used 025_weird_poker_crazy_pineapple] Crazy Pineapple: three hole cards, throw one away after the flop.
 - [used 086_weird_poker_anaconda] Anaconda (pass the trash): 7 cards, pass 3, 2, 1 to the left (3D Reel with a giant snake, pipeline3d/snake.py).
 - [used 087_weird_poker_follow_the_queen] Follow the Queen: wild cards that change mid-hand.
