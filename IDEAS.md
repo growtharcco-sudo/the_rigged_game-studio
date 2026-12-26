@@ -77,7 +77,7 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - [used 034_weird_poker_lazy_pineapple] Lazy Pineapple (Tahoe): keep all three cards until after the river.
 - [used 047_weird_poker_omaha] Omaha: four hole cards, but you must use exactly two of them.
 - Seven Card Stud: no shared cards, some of yours face up.
-- Five Card Draw: the classic Western saloon game.
+- [used 095_weird_poker_five_card_draw] Five Card Draw: the classic Western saloon game.
 - 2-7 Triple Draw: the worst hand wins and aces count high.
 - Badeucy: half the pot to the best badugi, half to the best 2-7 low.
 - Courchevel: Omaha with five cards and one flop card shown before betting.

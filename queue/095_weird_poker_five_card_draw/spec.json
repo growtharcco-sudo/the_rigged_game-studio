@@ -1,0 +1,115 @@
+{
+ "id": "095_weird_poker_five_card_draw",
+ "series": "Weird Poker",
+ "look": "pipeline3d/shots_095.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Two black aces. Two black eights. They call this the dead man's hand.",
+   "cap": "Two|black aces.|Two|black eights.|They call this|the dead man's|hand.",
+   "pause": 0
+  },
+  {
+   "say": "Legend says Wild Bill held it when he was shot, in eighteen seventy six. Nobody can prove it.",
+   "cap": "Legend says|Wild Bill|held it|when he was shot,|in eighteen|seventy six.|Nobody can|prove it.",
+   "pause": 0.5
+  },
+  {
+   "say": "The great game of the old saloons was Five Card Draw. You get five cards, and nobody else sees them.",
+   "cap": "The great game|of the|old saloons|was|Five Card Draw.|You get|five cards,|and nobody else|sees them.",
+   "pause": 0.5
+  },
+  {
+   "say": "You bet. Then you can throw away the cards you hate, and take new ones.",
+   "cap": "You bet.|Then you can|throw away|the cards you hate,|and take|new ones.",
+   "pause": 0.5
+  },
+  {
+   "say": "But everyone sees how many you swap. And that number talks.",
+   "cap": "But everyone|sees how many|you swap.|And that|number talks.",
+   "pause": 0.5
+  },
+  {
+   "say": "Three new cards usually means one pair. One new card means two pair, or a dream.",
+   "cap": "Three new cards|usually means|one pair.|One new card|means two pair,|or a dream.",
+   "pause": 0.5
+  },
+  {
+   "say": "Say you hold four hearts, and you need one more. Nine cards help you. Thirty eight do not.",
+   "cap": "Say you hold|four hearts,|and you need|one more.|Nine cards|help you.|Thirty eight|do not.",
+   "pause": 0.5
+  },
+  {
+   "say": "So the dream dies about eighty one times in a hundred.",
+   "cap": "So the dream|dies about|eighty one|times in|a hundred.",
+   "pause": 0.5
+  },
+  {
+   "say": "Then the dealer swaps nothing. Zero cards. Either he has a monster, or he is lying.",
+   "cap": "Then the dealer|swaps nothing.|Zero cards.|Either he has|a monster,|or he|is lying.",
+   "pause": 0.5
+  },
+  {
+   "say": "And the only way to find out, is to pay him.",
+   "cap": "And the|only way|to find out,|is to|pay him.",
+   "pause": 0.7
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER",
+  "big": "FIVE CARD DRAW",
+  "sub": ""
+ },
+ "sources": [
+  {
+   "name": "Wikipedia: Dead man's hand",
+   "url": "https://en.wikipedia.org/wiki/Dead_man%27s_hand",
+   "fetched": "2026-12-26"
+  },
+  {
+   "name": "Wikipedia: Five-card draw",
+   "url": "https://en.wikipedia.org/wiki/Five-card_draw",
+   "fetched": "2026-12-26"
+  },
+  {
+   "name": "Pagat: Draw Poker",
+   "url": "https://www.pagat.com/poker/variants/5draw.html",
+   "fetched": "2026-12-26"
+  },
+  {
+   "name": "Pokerology: Five-Card Draw",
+   "url": "https://www.pokerology.com/poker/rules/five-card-draw/",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "math": [
+  {
+   "expr": "52-5",
+   "expect": 47,
+   "note": "cards you cannot see"
+  },
+  {
+   "expr": "13-4",
+   "expect": 9,
+   "note": "hearts left"
+  },
+  {
+   "expr": "47-9",
+   "expect": 38,
+   "note": "cards that do not help the flush"
+  },
+  {
+   "expr": "round(38*100/47)",
+   "expect": 81,
+   "note": "one new card misses the flush about 81 times in 100"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2027-01-03T18:30:00+05:30",
+  "instagram_caption": "Weird Poker: Five Card Draw. Two black aces and two black eights. They call it the dead man's hand.\n\nLegend says Wild Bill Hickok held it when he was shot in Deadwood in 1876. Nobody wrote his cards down at the time, so nobody can prove it.\n\nHow the game works: you get 5 hidden cards and bet. Then you throw away the cards you hate, take new ones, and bet again. Best hand wins.\n\nThe catch: everyone sees how many cards you swap. Three often means one pair. One can mean two pair, or a player chasing a flush. Zero means a monster hand, or a bluff.\n\nAnd chasing is hard. With four hearts, 9 of the 47 cards you cannot see will help, and 38 will not. That misses about 81 times in 100.\n\nAnimated in 3D with AI narration.\n\nEducation only. Not gambling advice. 18+\n\nThe dealer swaps zero cards. Monster or bluff?\n\n#theriggedgame #poker #fivecarddraw #wildwest #cardgames",
+  "youtube_title": "Five Card Draw and the Legend of the Dead Man's Hand",
+  "youtube_description": "Weird Poker: Five Card Draw, the classic saloon poker game. Each player gets five hidden cards and there is a round of betting. Then each player may throw away some cards and take the same number of new ones, and there is a second round of betting. If two or more players are left, the best hand wins.\n\nEveryone can see how many cards you swap, so the number gives a clue. Three new cards often means one pair. One new card can mean two pair, or a player chasing a straight or a flush. No new cards means a very strong hand or a bluff. Many home games allow at most three new cards.\n\nThe math: if you hold four hearts and one other card, 47 cards are unseen. 9 are hearts and 38 are not. One new card misses 38 of 47 times, which is about 81%.\n\nThe legend: aces and eights are called the dead man's hand because Wild Bill Hickok is said to have held them when he was shot in Deadwood on August 2, 1876. No record from that time lists his cards, and the story became known in the 1920s.\n\nEducation only. Not gambling advice. 18+ AI narration, 3D animation.\n\nSources:\n• Wikipedia, \"Dead man's hand\"\n• Wikipedia, \"Five-card draw\"\n• Pagat, \"Draw Poker\"\n• Pokerology, \"Five-Card Draw\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #WildWest #Shorts"
+ }
+}
