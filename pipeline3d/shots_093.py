@@ -42,7 +42,7 @@ def shotB(t):
     if t<6.62: s=(t-4.95)/1.67; a=lerp(-.95,-.25,s); cp=V3(23*math.sin(a),6-25*math.cos(a),lerp(3.0,8.0,s)); tg=V3(0,8,8.4); return sc(bigship(t,cp,tg,1,22,3.4),cp,tg,t,60,-.05+.06*s,28,.001,KL(22),[])
     lk=float(eo((t-9.52)/.3)); o,cp,tg=seat(t,narrow=.4+.2*lk,look=.2*math.sin(t*1.5)); 
     for k,(r,s_) in enumerate(ACES): v=float(eo((t-6.92-.07*k)/.36)); p,a=slot(k,5,.19); o.append(hcard(p-V3(0,0,1-v-.15),a,ci(r,s_),.56))
-    drow(o,t,8.05,(1,0,0,0,0),hl=[lk,0,0,0,0,GLD]); return hs(o,cp,tg,t)
+    drow(o,t,8.05,(1,0,0,0,0),z0=1.88,sc_=.50,hl=[lk,0,0,0,0,GLD]); return hs(o,cp,tg,t)
 # ---- C: ante five, raise ten (11.0 to 17.0)
 def shotC(t):
     cp=lerp(V3(.5,-4.3,2.9),V3(-.1,-3.9,2.55),eio((t-11)/6)); tg=V3(0,.35,.05); an=float(ei(np.clip((t-12.72)/.32,0,1),2)); o=[sea(t),SHIP,etable(),kraken((0,9.4,-1.15),t,size=1.3,narrow=.5),arms(t),player('leo',*SEAT['leo'],t,0,size=.95),player('max',*SEAT['max'],t,0,size=.95),player('ray',0,2.05,PI,t,0,size=.95) if False else None]; pr=[]
