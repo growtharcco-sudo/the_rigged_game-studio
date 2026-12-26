@@ -1,0 +1,823 @@
+{
+ "id": "096_weird_poker_royal_holdem",
+ "episode": "30",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "worst",
+  "two",
+  "pair",
+  "Royal",
+  "twenty",
+  "aces",
+  "flush",
+  "royal",
+  "straight",
+  "full",
+  "house",
+  "rake",
+  "cut"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, the worst hand you can end up with is two pair.",
+   "cap": "In this poker game,|the worst hand|you can end up with|is two pair.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Royal Holdem, and the whole deck has only twenty cards.",
+   "cap": "It is called Royal Hold'em,|and the whole deck|has only twenty cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "Only tens, jacks, queens, kings and aces. Everything else is gone.",
+   "cap": "Only tens, jacks, queens,|kings and aces.|Everything else is gone.",
+   "pause": 0.45
+  },
+  {
+   "say": "With five cards per suit, the only possible flush is a royal flush.",
+   "cap": "With five cards per suit,|the only possible flush|is a royal flush.",
+   "pause": 0.45
+  },
+  {
+   "say": "Here is one real hand. Max looks down at two aces.",
+   "cap": "Here is one real hand.|Max looks down|at two aces.",
+   "pause": 0.45
+  },
+  {
+   "say": "Pocket aces! This pot is already mine.",
+   "cap": "Pocket aces!|This pot is already mine.",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "The flop is king, queen and ten. Leo has two pair.",
+   "cap": "The flop is king,|queen and ten.|Leo has two pair.",
+   "pause": 0.45
+  },
+  {
+   "say": "Two pair is the worst hand here. I fold.",
+   "cap": "Two pair is the worst hand here.|I fold.",
+   "pause": 0.45,
+   "voice": "am_echo",
+   "who": "leo"
+  },
+  {
+   "say": "The jack comes on the turn. Max and Ray both make the same straight.",
+   "cap": "The jack comes on the turn.|Max and Ray both make|the same straight.",
+   "pause": 0.45
+  },
+  {
+   "say": "Same straight as you, mate. We split it.",
+   "cap": "Same straight as you, mate.|We split it.",
+   "pause": 0.45,
+   "voice": "bm_lewis",
+   "who": "ray"
+  },
+  {
+   "say": "Then the river is another ten. Your jack and ten make a full house.",
+   "cap": "Then the river is another ten.|Your jack and ten|make a full house.",
+   "pause": 0.45
+  },
+  {
+   "say": "Full house! Your straight is not enough!",
+   "cap": "Full house!|Your straight is not enough!",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "I had pocket aces, and I still lost?",
+   "cap": "I had pocket aces,|and I still lost?",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "And the house never plays a hand. It just takes a cut of every pot, called the rake.",
+   "cap": "And the house|never plays a hand.|It just takes a cut|of every pot, called the rake.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Twenty cards, same old rake.",
+   "cap": "Thank you, gentlemen.|Twenty cards,|same old rake.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "Bigger hands for everyone, but the house still gets its cut.",
+   "cap": "Bigger hands for everyone,|but the house|still gets its cut.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "A",
+         "s": "h"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "Q",
+         "s": "s"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "J",
+         "s": "d"
+        },
+        {
+         "r": "10",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "A",
+         "s": "c"
+        },
+        {
+         "r": "J",
+         "s": "h"
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "c"
+      },
+      {
+       "r": "Q",
+       "s": "d"
+      },
+      {
+       "r": "10",
+       "s": "h"
+      },
+      {
+       "r": "J",
+       "s": "s"
+      },
+      {
+       "r": "10",
+       "s": "d"
+      }
+     ],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": -1,
+     "b4_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "WORST HAND: TWO PAIR",
+     "y": 440,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #30",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": 1,
+     "text": "ROYAL",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "ROYAL HOLD'EM",
+     "y": 520,
+     "at": 1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 0,
+      "d": 0.2
+     },
+     "text": "20 CARDS",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 6,
+      "d": 0.0
+     },
+     "text": "10 TO ACE",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE DECK",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "NO FLUSH",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "ONLY ROYAL",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "A",
+         "s": "s"
+        },
+        {
+         "r": "A",
+         "s": "h"
+        }
+       ],
+       "tag": "STRAIGHT",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "ACES!",
+         "hold": 2.0
+        },
+        {
+         "kind": "shock",
+         "text": "LOST?!",
+         "hold": 2.4
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "Q",
+         "s": "s"
+        }
+       ],
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I FOLD.",
+         "hold": 1.8
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "J",
+         "s": "d"
+        },
+        {
+         "r": "10",
+         "s": "c"
+        }
+       ],
+       "tag": "FULL HOUSE",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "FULL HOUSE!",
+         "hold": 2.4
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "A",
+         "s": "c"
+        },
+        {
+         "r": "J",
+         "s": "h"
+        }
+       ],
+       "tag": "STRAIGHT",
+       "tag_bg": "ink",
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "SAME STRAIGHT.",
+         "hold": 2.0
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "c"
+      },
+      {
+       "r": "Q",
+       "s": "d"
+      },
+      {
+       "r": "10",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "J",
+       "s": "s",
+       "hl": true
+      },
+      {
+       "r": "10",
+       "s": "d",
+       "hl": true
+      }
+     ],
+     "r0_0_at": {
+      "b": 5,
+      "w": 0
+     },
+     "r0_1_at": {
+      "b": 12,
+      "w": 0
+     },
+     "d0_at": -1,
+     "g0_at": {
+      "b": 8,
+      "w": 13
+     },
+     "r1_0_at": {
+      "b": 7,
+      "w": 0
+     },
+     "d1_at": -1,
+     "o1_at": {
+      "b": 7,
+      "w": 0
+     },
+     "r2_0_at": {
+      "b": 11,
+      "w": 0
+     },
+     "d2_at": -1,
+     "w2_at": {
+      "b": 11,
+      "w": 0
+     },
+     "g2_at": {
+      "b": 10,
+      "w": 12
+     },
+     "r3_0_at": {
+      "b": 9,
+      "w": 0
+     },
+     "d3_at": -1,
+     "f3_at": {
+      "b": 9,
+      "w": 0
+     },
+     "g3_at": {
+      "b": 9,
+      "w": 0,
+      "d": 0.3
+     },
+     "b0_at": {
+      "b": 6,
+      "w": 3
+     },
+     "b1_at": {
+      "b": 6,
+      "w": 4
+     },
+     "b2_at": {
+      "b": 6,
+      "w": 6
+     },
+     "b3_at": {
+      "b": 8,
+      "w": 1
+     },
+     "b4_at": {
+      "b": 10,
+      "w": 5
+     },
+     "dealer_reacts": [
+      {
+       "text": "THANK YOU!",
+       "hold": 2.4
+      }
+     ],
+     "dr0_at": {
+      "b": 14,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 13,
+      "w": 11
+     },
+     "hl_at": {
+      "b": 10,
+      "w": 12
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE RAKE: 2.5% TO 10%",
+     "y": 440,
+     "at": {
+      "b": 13,
+      "w": 16
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ROYAL HOLD'EM",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 15,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 15,
+     "text": "HANDS",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 15,
+      "w": 1
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 15,
+      "w": 10
+     },
+     "text": "CUT",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 15,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #30",
+  "big": "20",
+  "sub": "ONLY 20 CARDS IN THE DECK"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Invented Shared Card Poker Variants: Royal Hold'em (played with only 20 cards: the A K Q J 10 of each suit; just like Texas Hold'em; at most six players; the only possible poker hands are Royal Flush, Four of a Kind, Full House, Straight, Two Pairs; any flush must also be a straight; the worst possible holding is two pairs)",
+   "url": "https://www.pagat.com/poker/variants/invented/shared.html#royal",
+   "fetched": "2026-12-27"
+  },
+  {
+   "name": "Wikipedia, Community card poker: Royal hold 'em (the deuces through nines are stripped from the deck, leaving the tens through aces; two pocket cards per player; at most six players with 20 cards)",
+   "url": "https://en.wikipedia.org/wiki/Community_card_poker",
+   "fetched": "2026-12-27"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount; the house does not wager against its players)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-27"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-27T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 30: Royal Hold'em, where the worst hand you can end up with is two pair.\n\nThe deck has only twenty cards, tens to aces, and it plays like Texas Hold'em. With five cards in each suit, the only flush you can make is a royal flush. Max had pocket aces and made a straight, but your jack and ten filled up on the river. And like every poker game in a cardroom, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you still be happy with pocket aces in this game?\n\n#theriggedgame #poker #royalholdem #cardgames #pokervariants",
+  "youtube_title": "Royal Hold'em: The 20 Card Poker Game With No Bad Hands",
+  "youtube_description": "Weird Poker, part 30: Royal Hold'em. The deck has only twenty cards, tens to aces, so at most six people can play. Every final hand is at least two pair, and the only possible flush is a royal flush. In our hand, Max's pocket aces made a straight, but your jack and ten made a full house. The catch: the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Invented Shared Card Poker Variants\" (Royal Hold'em)\n• Wikipedia, \"Community card poker\" (Royal hold 'em)\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #RoyalHoldem #Shorts"
+ },
+ "math": [
+  {
+   "expr": "5*4",
+   "expect": 20,
+   "note": "five ranks (10 J Q K A) times four suits = 20 cards (Pagat, Wikipedia)"
+  },
+  {
+   "expr": "6*2+5+3",
+   "expect": 20,
+   "note": "six players, two cards each, five board cards, three burns use all 20 (Pagat)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "only five cards per suit, so any flush is 10 J Q K A of one suit, a royal flush (Pagat)"
+  },
+  {
+   "expr": "17280+27740+29280+2800+420",
+   "expect": 77520,
+   "note": "Python brute force over all C(20,7)=77520 seven card sets: two pair 17280, straight 27740, full house 29280, four of a kind 2800, royal flush 420; no high card, pair, three of a kind or plain flush, so the worst hand is two pair"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two aces for Max. Python evaluator on board Kc Qd 10h Js 10d: MAX AsAh straight A-K-Q-J-10; RAY AcJh same straight; LEO KhQs two pair after the flop K Q 10 (folds); YOU Jd10c full house tens full of jacks, wins"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "30",
+   "expect": 30,
+   "note": "Weird Poker part 30"
+  }
+ ]
+}

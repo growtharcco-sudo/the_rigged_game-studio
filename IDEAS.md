@@ -100,7 +100,8 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - [used 043_weird_poker_greek_holdem] Greek Hold'em: two hole cards, must use both plus exactly three board cards (1960s Memphis).
 - [used 044_weird_poker_texas_holdem_bonus] Texas Hold'em Bonus: the ante pays only on a straight or better, even when you beat the dealer (house-banked).
 - [used 083_weird_poker_super_holdem] Super Hold'em: three hole cards, keep all three, use 0, 1, 2 or all 3 (Asian Poker Tour handbook).
-- Royal Hold'em: a 20 card deck, tens to aces only (find a solid source first).
+- [used 096_weird_poker_royal_holdem] Royal Hold'em: a 20 card deck, tens to aces only; the only flush is a royal flush and the worst final hand is two pair (Pagat invented shared page, Wikipedia Community card poker).
+- [used 097_weird_poker_wraparound] Wraparound: Texas Hold'em where aces are high and low, so Q-K-A-2-3 is a straight (Pagat invented shared page, George Weissenberger).
 - [used 049_weird_poker_binglao] Binglao: a die roll before each deal sets 4, 5 or 6 cards and high or high-low (Pagat, Omaha page).
 - [used 050_weird_poker_omaha_hi_lo] Omaha High-Low 8 or Better: the pot is split between the best high and the best low hand.
 - [used 053_weird_poker_spit_in_the_ocean] Spit in the Ocean: four cards each, one face up card in the middle is wild with all its rank (Pagat, 1926 rule book).
@@ -110,4 +111,5 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - [used 091_weird_poker_yukon_holdem] Yukon Hold'em: two flops of two cards, a turn on each, one river; use only one set plus the river (Pagat, Iron Cross page). Table board now takes up to 7 cards.
 - [used 092_weird_poker_crazy_pineapple_hi_lo] Crazy Pineapple Hi-Lo 8 or Better: half the pot to the best hand, half to the lowest (Pagat, Texas Hold'em page).
 - [used 094_weird_poker_tic_tac_toe] Tic Tac Toe poker: two hole cards, a 3x3 grid, use one row, column or diagonal (Pagat, Iron Cross page; needs a grid layout).
+- Still open, fit the table (2 to 3 cards): Breaker (a joker hole card), Southern Deuce Hold'em, Texas Reach Around, Egyptian Hold'em (best 6 cards), Blind Hold'em (no betting) (Pagat invented shared page).
 - Note: the table scene fits up to 4 cards per seat; 5 or more (Courchevel, Big O, Five Card Draw) overlap, so skip those.

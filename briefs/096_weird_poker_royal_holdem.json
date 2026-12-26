@@ -1,0 +1,541 @@
+{
+ "id": "096_weird_poker_royal_holdem",
+ "episode": "30",
+ "series": "Weird Poker",
+ "keywords": [
+  "worst",
+  "two",
+  "pair",
+  "Royal",
+  "twenty",
+  "aces",
+  "flush",
+  "royal",
+  "straight",
+  "full",
+  "house",
+  "rake",
+  "cut"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, the worst hand you can end up with is two pair.",
+   "cap": "In this poker game,|the worst hand|you can end up with|is two pair.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #30",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "h"
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "Q",
+        "s": "s"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "J",
+        "s": "d"
+       },
+       {
+        "r": "10",
+        "s": "c"
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "A",
+        "s": "c"
+       },
+       {
+        "r": "J",
+        "s": "h"
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "Q",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "10",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "J",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "10",
+      "s": "d",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "WORST HAND: TWO PAIR",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Royal Holdem, and the whole deck has only twenty cards.",
+   "cap": "It is called Royal Hold'em,|and the whole deck|has only twenty cards.",
+   "show": {
+    "kind": "title",
+    "big": "ROYAL",
+    "tag": "ROYAL HOLD'EM"
+   }
+  },
+  {
+   "say": "Only tens, jacks, queens, kings and aces. Everything else is gone.",
+   "cap": "Only tens, jacks, queens,|kings and aces.|Everything else is gone.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE DECK",
+    "pose": "present",
+    "items": [
+     {
+      "text": "20 CARDS",
+      "size": 100,
+      "word": 0
+     },
+     {
+      "text": "10 TO ACE",
+      "size": 90,
+      "word": 6,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "With five cards per suit, the only possible flush is a royal flush.",
+   "cap": "With five cards per suit,|the only possible flush|is a royal flush.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "NO FLUSH",
+      "size": 100,
+      "word": 7
+     },
+     {
+      "text": "ONLY ROYAL",
+      "size": 90,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is one real hand. Max looks down at two aces.",
+   "cap": "Here is one real hand.|Max looks down|at two aces.",
+   "show": {
+    "kind": "table",
+    "header": "ROYAL HOLD'EM",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "h"
+       }
+      ],
+      "tag": "STRAIGHT",
+      "tag_at": {
+       "beat": 4,
+       "word": 13
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "ACES!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 8,
+         "word": 0
+        },
+        "kind": "shock",
+        "text": "LOST?!",
+        "hold": 2.4
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "Q",
+        "s": "s"
+       }
+      ],
+      "fold_at": {
+       "beat": 3,
+       "word": 0
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 3,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "I FOLD.",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "J",
+        "s": "d"
+       },
+       {
+        "r": "10",
+        "s": "c"
+       }
+      ],
+      "tag": "FULL HOUSE",
+      "tag_at": {
+       "beat": 6,
+       "word": 12
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 7,
+       "word": 0
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 7,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "FULL HOUSE!",
+        "hold": 2.4
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "A",
+        "s": "c"
+       },
+       {
+        "r": "J",
+        "s": "h"
+       }
+      ],
+      "flip_at": {
+       "beat": 5,
+       "word": 0
+      },
+      "tag": "STRAIGHT",
+      "tag_at": {
+       "beat": 5,
+       "word": 0,
+       "delay": 0.3
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 5,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "SAME STRAIGHT.",
+        "hold": 2.0
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "c",
+      "at": {
+       "beat": 2,
+       "word": 3
+      }
+     },
+     {
+      "r": "Q",
+      "s": "d",
+      "at": {
+       "beat": 2,
+       "word": 4
+      }
+     },
+     {
+      "r": "10",
+      "s": "h",
+      "at": {
+       "beat": 2,
+       "word": 6
+      },
+      "hl": true
+     },
+     {
+      "r": "J",
+      "s": "s",
+      "at": {
+       "beat": 4,
+       "word": 1
+      },
+      "hl": true
+     },
+     {
+      "r": "10",
+      "s": "d",
+      "at": {
+       "beat": 6,
+       "word": 5
+      },
+      "hl": true
+     }
+    ],
+    "pot_at": "start",
+    "hl_at": {
+     "beat": 6,
+     "word": 12
+    },
+    "rake_at": {
+     "beat": 9,
+     "word": 11
+    },
+    "note": "THE RAKE: 2.5% TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 9,
+     "word": 16
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 10,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "max",
+   "say": "Pocket aces! This pot is already mine.",
+   "cap": "Pocket aces!|This pot is already mine."
+  },
+  {
+   "say": "The flop is king, queen and ten. Leo has two pair.",
+   "cap": "The flop is king,|queen and ten.|Leo has two pair."
+  },
+  {
+   "who": "leo",
+   "say": "Two pair is the worst hand here. I fold.",
+   "cap": "Two pair is the worst hand here.|I fold."
+  },
+  {
+   "say": "The jack comes on the turn. Max and Ray both make the same straight.",
+   "cap": "The jack comes on the turn.|Max and Ray both make|the same straight."
+  },
+  {
+   "who": "ray",
+   "say": "Same straight as you, mate. We split it.",
+   "cap": "Same straight as you, mate.|We split it."
+  },
+  {
+   "say": "Then the river is another ten. Your jack and ten make a full house.",
+   "cap": "Then the river is another ten.|Your jack and ten|make a full house."
+  },
+  {
+   "who": "you",
+   "say": "Full house! Your straight is not enough!",
+   "cap": "Full house!|Your straight is not enough!"
+  },
+  {
+   "who": "max",
+   "say": "I had pocket aces, and I still lost?",
+   "cap": "I had pocket aces,|and I still lost?"
+  },
+  {
+   "say": "And the house never plays a hand. It just takes a cut of every pot, called the rake.",
+   "cap": "And the house|never plays a hand.|It just takes a cut|of every pot, called the rake."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Twenty cards, same old rake.",
+   "cap": "Thank you, gentlemen.|Twenty cards,|same old rake.",
+   "pause": 0.35
+  },
+  {
+   "say": "Bigger hands for everyone, but the house still gets its cut.",
+   "cap": "Bigger hands for everyone,|but the house|still gets its cut.",
+   "show": {
+    "kind": "ending",
+    "wrong": "HANDS",
+    "right": "CUT",
+    "strike_at": {
+     "beat": 0,
+     "word": 1
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 10
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #30",
+  "big": "20",
+  "sub": "ONLY 20 CARDS IN THE DECK"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Invented Shared Card Poker Variants: Royal Hold'em (played with only 20 cards: the A K Q J 10 of each suit; just like Texas Hold'em; at most six players; the only possible poker hands are Royal Flush, Four of a Kind, Full House, Straight, Two Pairs; any flush must also be a straight; the worst possible holding is two pairs)",
+   "url": "https://www.pagat.com/poker/variants/invented/shared.html#royal",
+   "fetched": "2026-12-27"
+  },
+  {
+   "name": "Wikipedia, Community card poker: Royal hold 'em (the deuces through nines are stripped from the deck, leaving the tens through aces; two pocket cards per player; at most six players with 20 cards)",
+   "url": "https://en.wikipedia.org/wiki/Community_card_poker",
+   "fetched": "2026-12-27"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount; the house does not wager against its players)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-27"
+  }
+ ],
+ "math": [
+  {
+   "expr": "5*4",
+   "expect": 20,
+   "note": "five ranks (10 J Q K A) times four suits = 20 cards (Pagat, Wikipedia)"
+  },
+  {
+   "expr": "6*2+5+3",
+   "expect": 20,
+   "note": "six players, two cards each, five board cards, three burns use all 20 (Pagat)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "only five cards per suit, so any flush is 10 J Q K A of one suit, a royal flush (Pagat)"
+  },
+  {
+   "expr": "17280+27740+29280+2800+420",
+   "expect": 77520,
+   "note": "Python brute force over all C(20,7)=77520 seven card sets: two pair 17280, straight 27740, full house 29280, four of a kind 2800, royal flush 420; no high card, pair, three of a kind or plain flush, so the worst hand is two pair"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two aces for Max. Python evaluator on board Kc Qd 10h Js 10d: MAX AsAh straight A-K-Q-J-10; RAY AcJh same straight; LEO KhQs two pair after the flop K Q 10 (folds); YOU Jd10c full house tens full of jacks, wins"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "30",
+   "expect": 30,
+   "note": "Weird Poker part 30"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-27T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 30: Royal Hold'em, where the worst hand you can end up with is two pair.\n\nThe deck has only twenty cards, tens to aces, and it plays like Texas Hold'em. With five cards in each suit, the only flush you can make is a royal flush. Max had pocket aces and made a straight, but your jack and ten filled up on the river. And like every poker game in a cardroom, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you still be happy with pocket aces in this game?\n\n#theriggedgame #poker #royalholdem #cardgames #pokervariants",
+  "youtube_title": "Royal Hold'em: The 20 Card Poker Game With No Bad Hands",
+  "youtube_description": "Weird Poker, part 30: Royal Hold'em. The deck has only twenty cards, tens to aces, so at most six people can play. Every final hand is at least two pair, and the only possible flush is a royal flush. In our hand, Max's pocket aces made a straight, but your jack and ten made a full house. The catch: the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Invented Shared Card Poker Variants\" (Royal Hold'em)\n• Wikipedia, \"Community card poker\" (Royal hold 'em)\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #RoyalHoldem #Shorts"
+ }
+}

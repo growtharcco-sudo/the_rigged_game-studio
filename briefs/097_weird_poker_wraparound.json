@@ -1,0 +1,532 @@
+{
+ "id": "097_weird_poker_wraparound",
+ "episode": "31",
+ "series": "Weird Poker",
+ "keywords": [
+  "king",
+  "ace",
+  "two",
+  "three",
+  "four",
+  "straight",
+  "Wraparound",
+  "twist",
+  "high",
+  "low",
+  "wrap",
+  "corner",
+  "weak",
+  "rake",
+  "house"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, king, ace, two, three, four is a straight.",
+   "cap": "In this poker game,|K, A, 2, 3, 4|is a straight.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #31",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "c"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "7",
+        "s": "s"
+       },
+       {
+        "r": "4",
+        "s": "d"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "J",
+        "s": "c"
+       },
+       {
+        "r": "10",
+        "s": "c"
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "Q",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "A",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "3",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "9",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "5",
+      "s": "h",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "K A 2 3 4 = A STRAIGHT",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Wraparound, and it plays just like Texas Holdem, with one twist.",
+   "cap": "It is called Wraparound,|and it plays just like|Texas Hold'em, with one twist.",
+   "show": {
+    "kind": "title",
+    "big": "WRAP",
+    "tag": "WRAPAROUND HOLD'EM"
+   }
+  },
+  {
+   "say": "Everyone gets two cards, and five shared cards come out in the middle.",
+   "cap": "Everyone gets two cards,|and five shared cards|come out in the middle.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RULES",
+    "pose": "present",
+    "items": [
+     {
+      "text": "2 CARDS",
+      "size": 100,
+      "word": 2
+     },
+     {
+      "text": "5 SHARED",
+      "size": 90,
+      "word": 5,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But aces are high and low at once, so a straight can wrap around the corner.",
+   "cap": "But aces are high and low at once,|so a straight can wrap|around the corner.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "ACE: HIGH + LOW",
+      "size": 80,
+      "word": 3
+     },
+     {
+      "text": "Q K A 2 3",
+      "size": 90,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is one real hand. The flop is queen, ace and three.",
+   "cap": "Here is one real hand.|The flop is queen,|ace and three.",
+   "show": {
+    "kind": "table",
+    "header": "WRAPAROUND",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "c"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       }
+      ],
+      "tag": "TWO PAIR",
+      "tag_at": {
+       "beat": 2,
+       "word": 5
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "TWO PAIR!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 6,
+         "word": 0
+        },
+        "kind": "shock",
+        "text": "WHAT?!",
+        "hold": 2.4
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "7",
+        "s": "s"
+       },
+       {
+        "r": "4",
+        "s": "d"
+       }
+      ],
+      "fold_at": {
+       "beat": 1,
+       "word": 0
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "I FOLD.",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ],
+      "tag": "WRAP STRAIGHT",
+      "tag_at": {
+       "beat": 7,
+       "word": 5
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 7,
+       "word": 5
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 5,
+         "word": 5
+        },
+        "kind": "cheer",
+        "text": "STRAIGHT!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "J",
+        "s": "c"
+       },
+       {
+        "r": "10",
+        "s": "c"
+       }
+      ],
+      "fold_at": {
+       "beat": 1,
+       "word": 5
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 5,
+         "delay": 0.2
+        },
+        "kind": "say",
+        "text": "ME TOO.",
+        "hold": 1.8
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "Q",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 8
+      },
+      "hl": true
+     },
+     {
+      "r": "A",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 9
+      },
+      "hl": true
+     },
+     {
+      "r": "3",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 11
+      },
+      "hl": true
+     },
+     {
+      "r": "9",
+      "s": "c",
+      "at": {
+       "beat": 4,
+       "word": 3
+      }
+     },
+     {
+      "r": "5",
+      "s": "h",
+      "at": {
+       "beat": 4,
+       "word": 6
+      }
+     }
+    ],
+    "pot_at": "start",
+    "hl_at": {
+     "beat": 5,
+     "word": 0
+    },
+    "rake_at": {
+     "beat": 8,
+     "word": 11
+    },
+    "note": "THE RAKE: 2.5% TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 8,
+     "word": 16
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 9,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "leo",
+   "say": "Seven and four. Not for me, I fold.",
+   "cap": "Seven and four.|Not for me, I fold."
+  },
+  {
+   "who": "max",
+   "say": "Ace and queen! I have top two pair already.",
+   "cap": "Ace and queen!|I have top two pair already."
+  },
+  {
+   "say": "You hold a king and a two. In normal poker, that is a weak hand.",
+   "cap": "You hold a king and a two.|In normal poker,|that is a weak hand."
+  },
+  {
+   "say": "Then come a nine and a five. Max bets big.",
+   "cap": "Then come a nine|and a five.|Max bets big."
+  },
+  {
+   "who": "you",
+   "say": "Queen, king, ace, two, three. That is a straight!",
+   "cap": "Q, K, A, 2, 3.|That is a straight!"
+  },
+  {
+   "who": "max",
+   "say": "That is not a straight! Is it?",
+   "cap": "That is not a straight!|Is it?"
+  },
+  {
+   "say": "In Wraparound it is. Your straight beats his two pair.",
+   "cap": "In Wraparound it is.|Your straight|beats his two pair."
+  },
+  {
+   "say": "And the house never plays a hand. It just takes a cut of every pot, called the rake.",
+   "cap": "And the house|never plays a hand.|It just takes a cut|of every pot, called the rake."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Around the corner, and into my pocket.",
+   "cap": "Thank you, gentlemen.|Around the corner,|and into my pocket.",
+   "pause": 0.35
+  },
+  {
+   "say": "The cards wrapped around for you. The rake always comes back to the house.",
+   "cap": "The cards wrapped|around for you.|The rake always comes back|to the house.",
+   "show": {
+    "kind": "ending",
+    "wrong": "YOU",
+    "right": "HOUSE",
+    "strike_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 13
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #31",
+  "big": "K-A-2",
+  "sub": "A STRAIGHT THAT WRAPS AROUND"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Invented Shared Card Poker Variants: Wraparound, invented and contributed by George Weissenberger (pot limit Texas Hold'em where aces are high AND low and can make high, low or wraparound straights: 10-J-Q-K-A, J-Q-K-A-2, Q-K-A-2-3, K-A-2-3-4, A-2-3-4-5)",
+   "url": "https://www.pagat.com/poker/variants/invented/shared.html#wraparound",
+   "fetched": "2026-12-27"
+  },
+  {
+   "name": "Pagat, Texas Hold'em (two hole cards each, five community cards, best five card hand from seven)",
+   "url": "https://www.pagat.com/poker/variants/texasholdem.html",
+   "fetched": "2026-12-27"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount; the house does not wager against its players)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-27"
+  }
+ ],
+ "math": [
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "K-A-2-3-4 is a five card wraparound straight (Pagat example list)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "Q-K-A-2-3 wraparound straight (Pagat example list)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two hole cards each (Texas Hold'em)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "five shared cards (Texas Hold'em)"
+  },
+  {
+   "expr": "4 > 2",
+   "expect": true,
+   "note": "Python evaluator with wraparound straights on board Qh As 3d 9c 5h: YOU Kd2c = straight Q-K-A-2-3 (ace high only without the wrap rule); MAX AcQd = two pair aces and queens; straight (rank 4) beats two pair (rank 2). LEO 7s4d and RAY Jc10c fold"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "31",
+   "expect": 31,
+   "note": "Weird Poker part 31"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-27T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 31: Wraparound, the poker game where king, ace, two, three, four is a straight.\n\nIt plays like Texas Hold'em, but aces are high and low at once, so a straight can wrap around the corner. Max had top two pair, but your king and two made queen, king, ace, two, three. And like every poker game in a cardroom, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nShould a straight be allowed to wrap around the corner?\n\n#theriggedgame #poker #wraparound #cardgames #pokervariants",
+  "youtube_title": "Wraparound Poker: When King Ace Two Three Four Is A Straight",
+  "youtube_description": "Weird Poker, part 31: Wraparound, a home game version of Texas Hold'em invented by George Weissenberger. Aces count high and low at once, so straights like queen, king, ace, two, three wrap around the corner. In our hand, your king and two beat Max's top two pair. The catch: the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Invented Shared Card Poker Variants\" (Wraparound)\n• Pagat, \"Texas Hold'em\"\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}
