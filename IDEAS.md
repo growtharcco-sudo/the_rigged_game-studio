@@ -109,5 +109,5 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - [used 056_weird_poker_round_the_world] Round the World: four hole cards, four table cards, use any combination (Pagat, Cincinnati page).
 - [used 091_weird_poker_yukon_holdem] Yukon Hold'em: two flops of two cards, a turn on each, one river; use only one set plus the river (Pagat, Iron Cross page). Table board now takes up to 7 cards.
 - [used 092_weird_poker_crazy_pineapple_hi_lo] Crazy Pineapple Hi-Lo 8 or Better: half the pot to the best hand, half to the lowest (Pagat, Texas Hold'em page).
-- Tic Tac Toe poker: two hole cards, a 3x3 grid, use one row, column or diagonal (Pagat, Iron Cross page; needs a grid layout).
+- [used 094_weird_poker_tic_tac_toe] Tic Tac Toe poker: two hole cards, a 3x3 grid, use one row, column or diagonal (Pagat, Iron Cross page; needs a grid layout).
 - Note: the table scene fits up to 4 cards per seat; 5 or more (Courchevel, Big O, Five Card Draw) overlap, so skip those.

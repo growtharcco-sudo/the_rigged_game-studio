@@ -1,0 +1,115 @@
+{
+ "id": "094_weird_poker_tic_tac_toe",
+ "series": "Weird Poker",
+ "look": "pipeline3d/shots_094.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "You hold two queens. There are two more queens on the table. And that is not four queens.",
+   "cap": "You hold|two queens.|There are|two more queens|on the table.|And that|is not|four queens.",
+   "pause": 0
+  },
+  {
+   "say": "This is Tic Tac Toe Poker. You get two cards, and nine more go on the table, three by three.",
+   "cap": "This is|Tic Tac Toe|Poker.|You get|two cards,|and nine more|go on the table,|three by three.",
+   "pause": 0.5
+  },
+  {
+   "say": "You must use your two cards, plus three cards in one straight line. Across, down, or corner to corner.",
+   "cap": "You must use|your two cards,|plus three cards|in one|straight line.|Across,|down,|or corner|to corner.",
+   "pause": 0.5
+  },
+  {
+   "say": "But these two queens never share a line, so you only get to use one.",
+   "cap": "But these|two queens|never share|a line,|so you only|get to|use one.",
+   "pause": 0.5
+  },
+  {
+   "say": "There are eighty four ways to pick three cards here. Only eight of them count.",
+   "cap": "There are|eighty four|ways to pick|three cards here.|Only eight|of them count.",
+   "pause": 0.5
+  },
+  {
+   "say": "So about nine times in ten, a better hand is sitting right there, and you cannot touch it.",
+   "cap": "So about|nine times|in ten,|a better hand|is sitting|right there,|and you cannot|touch it.",
+   "pause": 0.5
+  },
+  {
+   "say": "Now the crazy part. In some games, the middle card is wild, and so is every card that matches it. Now you have four queens.",
+   "cap": "Now the|crazy part.|In some games,|the middle card|is wild,|and so is|every card|that matches it.|Now you have|four queens.",
+   "pause": 0.5
+  },
+  {
+   "say": "But it is wild for everybody. Max is holding a matching eight, and he just made four kings.",
+   "cap": "But it is|wild for|everybody.|Max is holding|a matching eight,|and he just made|four kings.",
+   "pause": 0.5
+  },
+  {
+   "say": "With four players, the winner has four of a kind or better more than half the time.",
+   "cap": "With four players,|the winner has|four of a kind|or better|more than|half the time.",
+   "pause": 0.5
+  },
+  {
+   "say": "You thought you found the perfect line. So did everybody else.",
+   "cap": "You thought|you found|the perfect line.|So did|everybody else.",
+   "pause": 0.7
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER",
+  "big": "TIC TAC TOE",
+  "sub": ""
+ },
+ "sources": [
+  {
+   "name": "Pagat: Iron Cross, Tic Tac Toe, Pyramid",
+   "url": "https://www.pagat.com/poker/variants/ironcross.html",
+   "fetched": "2026-12-26"
+  },
+  {
+   "name": "Gamerules.com: Tic Tac Toe card game",
+   "url": "https://gamerules.com/rules/tic-tac-toe-card-game/",
+   "fetched": "2026-12-26"
+  },
+  {
+   "name": "Wikipedia: Community card poker",
+   "url": "https://en.wikipedia.org/wiki/Community_card_poker",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "math": [
+  {
+   "expr": "9*8*7//6",
+   "expect": 84,
+   "note": "ways to pick 3 of 9 cards"
+  },
+  {
+   "expr": "3+3+2",
+   "expect": 8,
+   "note": "rows, columns, diagonals"
+  },
+  {
+   "expr": "round(88.97/10)",
+   "expect": 9,
+   "note": "pipeline3d/checks/tic_tac_toe_sim.c, 1 million hands: a better hand is on the table but not in a line 88.97 percent"
+  },
+  {
+   "expr": "round(46.16+6.98+2.70)",
+   "expect": 56,
+   "note": "same program, 3 million deals, 4 players, middle rank wild: four of a kind 46.16, straight flush 6.98, five of a kind 2.70 percent"
+  },
+  {
+   "expr": "2+1+1",
+   "expect": 4,
+   "note": "two queens in hand, one in the line, one wild eight"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2027-01-02T18:30:00+05:30",
+  "instagram_caption": "Weird Poker: Tic Tac Toe Poker. Two queens in your hand, two queens on the table, and it is still not four queens.\n\nHow it works: everyone gets 2 cards, and 9 more go on the table in a 3 by 3 grid. You must use both of your cards plus 3 table cards in one straight line: across, down, or corner to corner.\n\nThere are 84 ways to pick 3 cards from the grid. Only 8 of them are lines. We dealt a million hands, and about 9 times in 10 a better hand was sitting on the table, just not in a line.\n\nThe crazy version: some home games make the middle card wild, plus every card of the same rank. With 4 players, the winner then has four of a kind or better in about 56 of 100 deals.\n\nIt is wild for you. It is also wild for everybody else.\n\nAnimated in 3D with AI narration.\n\nEducation only. Not gambling advice. 18+\n\nDid you see the trap with the queens?\n\n#theriggedgame #poker #tictactoe #cardgames #pokernight",
+  "youtube_title": "Tic Tac Toe Poker: Why 4 Queens Are Not 4 Queens",
+  "youtube_description": "Weird Poker: Tic Tac Toe Poker, also called Criss Cross. A home game, not a casino game. Each player gets two cards, and nine cards go on the table in a 3 by 3 grid. You must use both of your cards plus three table cards from one row, one column or one diagonal.\n\nSome groups also play that the middle card and every card of the same rank are wild.\n\nThe math: there are 84 ways to pick three of the nine cards, and only 8 are straight lines. In one million simulated hands with no wild cards, a better hand could be made from cards that were not in a line about 89% of the time. With the middle card wild and four players who all stay in, the best hand was four of a kind or better in about 56% of three million simulated deals.\n\nIn the example, you hold two queens and Max holds a king and an eight. With eights wild, the same corner to corner line gives you four queens and gives Max four kings.\n\nEducation only. Not gambling advice. 18+ AI narration, 3D animation.\n\nSources:\n• Pagat, \"Iron Cross, Tic Tac Toe, Pyramid\"\n• Gamerules.com, \"Tic Tac Toe Card Game\"\n• Wikipedia, \"Community card poker\"\n• Our own simulation\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}
