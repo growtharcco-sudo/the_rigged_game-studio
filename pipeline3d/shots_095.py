@@ -76,7 +76,7 @@ def shotF(t):
             w=t-(t0+.10+.12*(k-(5-thr))); 
             if w>1.0: continue
             w=max(0,w); p=p+V3(q*4.5*w*w+.6*w,-.5*w,2.6*w); c,R=bigc_(p,0,.58,w*7,a+w*5); o.append(cards([p],(R@rot('y',np.array(PI)))[None],[0],.58,.012)); continue
-        fl=ease(t,(24.55 if leo else 26.15)+.06*k,(24.85 if leo else 26.45)+.06*k); d2=ease(t,27.12+.05*k,27.40+.05*k) if not leo else 0; p=p+V3((thr*.19)*ease(t,t0+.8,t0+1.2),0,0); card=keep[k] if d2<.5 else dream[k]; c,R=bigc_(p,ci(*card),.58,2*PI*d2,a,1-fl); o+=[c,halo(p,R,.58,GLD if d2<.5 else RED,1.8*fl*pulse(t)+.01,.026)]
+        fl=ease(t,(24.55 if leo else 26.15)+.06*k,(24.85 if leo else 26.45)+.06*k); d2=ease(t,27.12+.05*k,27.40+.05*k) if not leo else 0; p=p+V3((thr*.19)*ease(t,t0+.8,t0+1.2),0,0); card=keep[k] if d2<.5 else dream[k]; c,R=bigc_(p,ci(*card),.58,2*PI*d2,a,1-fl); o.append(c); o.append(halo(p,R,.58,GLD if d2<.5 else RED,1.8*fl*pulse(t),.026)) if fl>.55 and math.cos(2*PI*d2)>.1 else None
     return sc(o,cp,tg,t,54,.015*math.sin(t),3.6,.007,[light((-q*1.6,-2.4,3.0),.4,(1,.82,.62),20)],[])
 # ---- G: nine help, thirty eight do not (28.15 to 33.4)
 DECK=[(r,s) for s in 'hsdc' for r in range(1,14) if (r,s) not in HRT]; assert len(DECK)==47 and sum(s=='h' for r,s in DECK)==9
