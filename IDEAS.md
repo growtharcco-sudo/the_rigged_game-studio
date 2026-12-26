@@ -88,7 +88,7 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - [used 090_weird_poker_pai_gow] Pai Gow Poker: split seven cards into a five and a two card hand (house-banked, show the commission). (3D Reel, dragon and lantern lake, pipeline3d/dragon.py)
 - [used 031_weird_poker_three_card_poker] Three Card Poker: a house-banked game (show the house edge).
 - [used 029_weird_poker_let_it_ride] Let It Ride: you can take back two of your three bets (house-banked).
-- Caribbean Stud: you play only against the dealer (house-banked).
+- [used 093_weird_poker_caribbean_stud] Caribbean Stud: you play only against the dealer (house-banked).
 - [used 028_weird_poker_teen_patti] Teen Patti: India's three card game (education only, never real-money apps).
 - [used 084_weird_poker_double_board_omaha] Double Board Omaha: two boards, the pot is split.
 - Telesina: Italian stud with a shared card.
