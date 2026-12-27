@@ -1,0 +1,611 @@
+{
+ "id": "100_weird_poker_texas_reach_around",
+ "episode": "33",
+ "series": "Weird Poker",
+ "keywords": [
+  "lowest",
+  "wild",
+  "four",
+  "fours",
+  "king",
+  "rank",
+  "board",
+  "flush",
+  "straight",
+  "rake",
+  "house",
+  "Reach"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, the lowest card in your hand is wild, and so is every card like it.",
+   "cap": "In this poker game,|the lowest card in your hand|is wild, and so is|every card like it.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #33",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "K",
+        "s": "c"
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "h"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "7",
+        "s": "s"
+       },
+       {
+        "r": "4",
+        "s": "h"
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "10",
+        "s": "d"
+       },
+       {
+        "r": "5",
+        "s": "c"
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "9",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "4",
+      "s": "d",
+      "at": "start",
+      "hl": true
+     },
+     {
+      "r": "J",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "4",
+      "s": "c",
+      "at": "start",
+      "hl": true
+     }
+    ],
+    "pot_at": "start",
+    "hl_at": "start",
+    "note": "LOWEST CARD = WILD",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Texas Reach Around, a home game invented by Nick Henson.",
+   "cap": "It is called Texas Reach Around,|a home game|invented by Nick Henson.",
+   "show": {
+    "kind": "title",
+    "big": "REACH",
+    "tag": "TEXAS REACH AROUND"
+   }
+  },
+  {
+   "say": "You get two cards, a third one later, and four shared cards in the middle.",
+   "cap": "You get two cards,|a third one later,|and four shared cards|in the middle.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RULES",
+    "pose": "present",
+    "items": [
+     {
+      "text": "3 CARDS",
+      "size": 100,
+      "word": 5
+     },
+     {
+      "text": "4 SHARED",
+      "size": 90,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Your lowest card is wild, and every card of that rank is wild for you, even on the board.",
+   "cap": "Your lowest card is wild,|and every card of that rank|is wild for you,|even on the board.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "LOWEST = WILD",
+      "size": 84,
+      "word": 3
+     },
+     {
+      "text": "SAME RANK",
+      "size": 90,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is one real hand. The first shared cards are a nine and a four.",
+   "cap": "Here is one real hand.|The first shared cards|are a nine and a four.",
+   "show": {
+    "kind": "table",
+    "header": "TEXAS REACH AROUND",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       }
+      ],
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 14,
+         "delay": 0.3
+        },
+        "kind": "cheer",
+        "text": "TWO ACES!",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "h"
+       }
+      ],
+      "fold_at": {
+       "beat": 1,
+       "word": 8
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 8
+        },
+        "kind": "say",
+        "text": "ME TOO.",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "7",
+        "s": "s"
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "10",
+        "s": "d"
+       },
+       {
+        "r": "5",
+        "s": "c"
+       }
+      ],
+      "fold_at": {
+       "beat": 1,
+       "word": 7
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 7
+        },
+        "kind": "say",
+        "text": "I FOLD.",
+        "hold": 1.8
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "9",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 11
+      }
+     },
+     {
+      "r": "4",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 14
+      }
+     }
+    ],
+    "pot_at": "start"
+   }
+  },
+  {
+   "who": "ray",
+   "say": "Ten and five? Too risky for me, I fold.",
+   "cap": "Ten and five?|Too risky for me, I fold."
+  },
+  {
+   "say": "Then the third cards come. Max gets a king, so his king is wild.",
+   "cap": "Then the third cards come.|Max gets a king,|so his king is wild.",
+   "show": {
+    "kind": "table",
+    "header": "TEXAS REACH AROUND",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       },
+       {
+        "r": "K",
+        "s": "c"
+       }
+      ],
+      "tag": "FULL HOUSE",
+      "tag_at": {
+       "beat": 2,
+       "word": 6
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 13
+        },
+        "kind": "cheer",
+        "text": "KING IS WILD!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 4,
+         "word": 0
+        },
+        "kind": "shock",
+        "text": "WHAT?!",
+        "hold": 2.4
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "h"
+       }
+      ],
+      "fold_at": 0
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "8",
+        "s": "s"
+       },
+       {
+        "r": "7",
+        "s": "s"
+       },
+       {
+        "r": "4",
+        "s": "h"
+       }
+      ],
+      "tag": "STRAIGHT FLUSH",
+      "tag_at": {
+       "beat": 3,
+       "word": 9
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 4,
+       "word": 0
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 8
+        },
+        "kind": "cheer",
+        "text": "FOURS ARE WILD!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "10",
+        "s": "d"
+       },
+       {
+        "r": "5",
+        "s": "c"
+       }
+      ],
+      "fold_at": 0
+     }
+    ],
+    "board": [
+     {
+      "r": "9",
+      "s": "s",
+      "at": "start",
+      "hl": true
+     },
+     {
+      "r": "4",
+      "s": "d",
+      "at": "start",
+      "hl": true
+     },
+     {
+      "r": "J",
+      "s": "h",
+      "at": {
+       "beat": 1,
+       "word": 14
+      }
+     },
+     {
+      "r": "4",
+      "s": "c",
+      "at": {
+       "beat": 1,
+       "word": 17
+      },
+      "hl": true
+     }
+    ],
+    "pot_at": "start",
+    "hl_at": {
+     "beat": 3,
+     "word": 0
+    },
+    "rake_at": {
+     "beat": 4,
+     "word": 15
+    },
+    "note": "THE RAKE: 2.5% TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 4,
+     "word": 16
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 5,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "say": "You get a four, so every four is wild for you. Then come a jack and another four.",
+   "cap": "You get a four,|so every four is wild for you.|Then come a jack|and another four."
+  },
+  {
+   "who": "max",
+   "say": "Three aces and two fours, a full house!",
+   "cap": "Three aces and two fours,|a full house!"
+  },
+  {
+   "who": "you",
+   "say": "Three wild fours. Eight to queen of spades, a straight flush!",
+   "cap": "Three wild fours.|8 to Q of spades,|a straight flush!"
+  },
+  {
+   "say": "Your straight flush beats his full house. But the house never plays. It takes the rake, usually two and a half to ten percent.",
+   "cap": "Your straight flush|beats his full house.|But the house never plays.|It takes the rake,|usually 2.5% to 10%."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Wild cards for you, a steady cut for me.",
+   "cap": "Thank you, gentlemen.|Wild cards for you,|a steady cut for me.",
+   "pause": 0.35
+  },
+  {
+   "say": "Your lowest card went wild. The rake never does.",
+   "cap": "Your lowest card went wild.|The rake never does.",
+   "show": {
+    "kind": "ending",
+    "wrong": "WILD",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 5
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 6
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #33",
+  "big": "WILD",
+  "sub": "YOUR LOWEST CARD IS WILD"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Invented Shared Card Poker Variants: Texas Reach Around, invented by Nick Henson, named by Phil Moore, described by Jeffrey Able (2 hole cards, a face up card, bet, another face up card, bet, a third hole card, then two more face up cards; each player's lowest hole card is wild for that player, along with all cards of that rank; best 5 card hand wins)",
+   "url": "https://pagat.com/poker/variants/invented/shared.html#texas_reach_around",
+   "fetched": "2026-12-28"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount; the house does not wager against its players)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-28"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2 + 1",
+   "expect": 3,
+   "note": "two hole cards, then a third (Pagat)"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four face up shared cards (Pagat)"
+  },
+  {
+   "expr": "8 > 6",
+   "expect": true,
+   "note": "Python evaluator with Reach Around wilds, board 9s 4d Jh 4c: YOU 8s 7s 4h, lowest 4, so 4h 4d 4c wild = straight flush 8 to Q of spades (rank 8); MAX Ah Ad Kc, lowest K, Kc wild as an ace = full house aces over fours (rank 6); RAY 10d 5c and LEO Qc 3h fold before the third card"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three wild fours for YOU (4h in hand, 4d and 4c on the board)"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "33",
+   "expect": 33,
+   "note": "Weird Poker part 33"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-28T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 33: Texas Reach Around, the poker game where your lowest card is wild.\n\nYou get two cards, a third one later, and four shared cards. Your lowest hole card is wild for you, and so is every card of that rank, even on the board. Max made a full house with his wild king, but your four turned both fours on the board wild too, and you made a straight flush. And like every poker game in a cardroom, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you rather have a wild king or three wild fours?\n\n#theriggedgame #poker #wildcards #cardgames #pokervariants",
+  "youtube_title": "Texas Reach Around: The Poker Game Where Your Lowest Card Is Wild",
+  "youtube_description": "Weird Poker, part 33: Texas Reach Around, a home game invented by Nick Henson and described on Pagat. Each player gets three hole cards, and the lowest one is wild for that player, along with every card of that rank, even on the board. In our hand, your four makes three wild fours and a straight flush that beats Max's full house. The catch: the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Invented Shared Card Poker Variants\" (Texas Reach Around)\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}

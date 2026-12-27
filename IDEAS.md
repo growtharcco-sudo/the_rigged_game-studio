@@ -113,5 +113,6 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - [used 092_weird_poker_crazy_pineapple_hi_lo] Crazy Pineapple Hi-Lo 8 or Better: half the pot to the best hand, half to the lowest (Pagat, Texas Hold'em page).
 - [used 094_weird_poker_tic_tac_toe] Tic Tac Toe poker: two hole cards, a 3x3 grid, use one row, column or diagonal (Pagat, Iron Cross page; needs a grid layout).
 - [used 098_weird_poker_southern_deuce] Southern Deuce Hold'em: the four 2s set aside, each player still in picks one, and each suit's 2 becomes different cards (clubs 3 to 6, diamonds 7 to 10, hearts J to A, spades any) (Pagat invented shared page, Justin Huneke).
-- Still open, fit the table (2 to 3 cards): Breaker (a joker hole card), Texas Reach Around, Egyptian Hold'em (best 6 cards), Blind Hold'em (no betting) (Pagat invented shared page).
+- [used 100_weird_poker_texas_reach_around] Texas Reach Around: three hole cards (the third comes later), four shared cards; your lowest hole card and every card of that rank are wild for you (Pagat invented shared page, Nick Henson).
+- Still open, fit the table (2 to 3 cards): Breaker (a joker hole card; needs a joker card drawn), Egyptian Hold'em (best 6 cards), Blind Hold'em (no betting) (Pagat invented shared page).
 - Note: the table scene fits up to 4 cards per seat; 5 or more (Courchevel, Big O, Five Card Draw) overlap, so skip those.
