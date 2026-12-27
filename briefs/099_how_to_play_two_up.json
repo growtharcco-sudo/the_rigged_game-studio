@@ -1,0 +1,310 @@
+{
+ "id": "099_how_to_play_two_up",
+ "episode": "99",
+ "series": "How To Play",
+ "keywords": [
+  "coins",
+  "heads",
+  "tails",
+  "odds",
+  "spinner",
+  "kip",
+  "Anzac",
+  "cut",
+  "casino",
+  "rule",
+  "house",
+  "edge",
+  "fair"
+ ],
+ "beats": [
+  {
+   "say": "Two coins, one throw, and most Australians may only play it a few days a year.",
+   "cap": "Two coins, one throw,|and most Australians|may only play it|a few days a year.",
+   "show": {
+    "kind": "title",
+    "big": "TWO-UP",
+    "tag": "LEGAL A FEW DAYS A YEAR"
+   }
+  },
+  {
+   "say": "It is called two up. A spinner tosses two coins high off a little wooden paddle, the kip.",
+   "cap": "It is called two-up.|A spinner tosses two coins high|off a little wooden paddle,|the kip.",
+   "show": {
+    "kind": "teach_card",
+    "header": "HOW TO PLAY: TWO-UP",
+    "pose": "present",
+    "items": [
+     {
+      "text": "2 COINS",
+      "size": 110,
+      "word": 8
+     },
+     {
+      "text": "THE KIP",
+      "size": 100,
+      "word": 17,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Two heads, and the spinner wins. Two tails, and the spinner loses.",
+   "cap": "Two heads,|and the spinner wins.|Two tails,|and the spinner loses.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE THROW",
+    "pose": "point",
+    "items": [
+     {
+      "text": "HEADS + HEADS: WIN",
+      "size": 64,
+      "word": 1
+     },
+     {
+      "text": "TAILS + TAILS: LOSE",
+      "size": 64,
+      "word": 7,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "One of each is called odds, and the spinner simply throws again.",
+   "cap": "One of each is called odds,|and the spinner|simply throws again.",
+   "show": {
+    "kind": "teach_card",
+    "header": "ODDS",
+    "pose": "point",
+    "items": [
+     {
+      "text": "ONE OF EACH",
+      "size": 90,
+      "word": 3
+     },
+     {
+      "text": "THROW AGAIN",
+      "size": 90,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Soldiers played it in the trenches, so it became part of Anzac Day, every twenty fifth of April.",
+   "cap": "Soldiers played it in the trenches,|so it became part of Anzac Day,|every 25 April.",
+   "show": {
+    "kind": "title",
+    "big": "25 APRIL",
+    "tag": "ANZAC DAY"
+   }
+  },
+  {
+   "say": "In Queensland on that day, clubs may not take a cut. All the money goes back to the players.",
+   "cap": "In Queensland on that day,|clubs may not take a cut.|All the money goes back|to the players.",
+   "show": {
+    "kind": "teach_card",
+    "header": "ANZAC DAY RULES",
+    "pose": "present",
+    "items": [
+     {
+      "text": "NO CUT",
+      "size": 110,
+      "word": 9
+     },
+     {
+      "text": "ALL PAID BACK",
+      "size": 76,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But a casino plays it all year, as the bank, and it adds one small rule.",
+   "cap": "But a casino plays it all year,|as the bank,|and it adds one small rule.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE CATCH",
+    "pose": "point",
+    "items": [
+     {
+      "text": "CASINO = BANK",
+      "size": 84,
+      "word": 8
+     },
+     {
+      "text": "ONE NEW RULE",
+      "size": 84,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Throw odds five times in a row, and every heads and tails bet loses to the house.",
+   "cap": "Throw odds five times in a row,|and every heads and tails bet|loses to the house.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE CATCH",
+    "pose": "point",
+    "items": [
+     {
+      "text": "5 ODDS IN A ROW",
+      "size": 76,
+      "word": 2
+     },
+     {
+      "text": "HOUSE TAKES ALL",
+      "size": 76,
+      "word": 15,
+      "card": "gold"
+     }
+    ],
+    "stamp": "ODDED OUT",
+    "stamp_at": {
+     "beat": 0,
+     "word": 15
+    }
+   }
+  },
+  {
+   "say": "Odds is a coin flip each throw, so five in a row is one half, five times over.",
+   "cap": "Odds is a coin flip each throw,|so five in a row is one half,|five times over.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE MATH",
+    "pose": "present",
+    "items": [
+     {
+      "text": "1/2 x 5 TIMES",
+      "size": 90,
+      "word": 11
+     },
+     {
+      "text": "= 1 IN 32",
+      "size": 110,
+      "word": 14,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "That is the casino's whole edge on heads or tails, three point one two five percent.",
+   "cap": "That is the casino's|whole edge|on heads or tails,|3.125%.",
+   "show": {
+    "kind": "counter",
+    "value": 3.125,
+    "decimals": 3,
+    "suffix": "%",
+    "unit": "HOUSE EDGE",
+    "count_at": {
+     "beat": 0,
+     "word": 10
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "who": "ace",
+   "say": "Heads or tails, my friends. Five odds, and the coins are mine.",
+   "cap": "Heads or tails, my friends.|Five odds,|and the coins are mine.",
+   "pause": 0.35
+  },
+  {
+   "say": "The coins are perfectly fair. The fifth odds is where the house wins.",
+   "cap": "The coins are perfectly fair.|The fifth odds|is where the house wins.",
+   "show": {
+    "kind": "ending",
+    "wrong": "FAIR",
+    "right": "5 ODDS",
+    "strike_at": {
+     "beat": 0,
+     "word": 4
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 7
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "5 ODDS",
+  "sub": "TWO-UP: THE COIN GAME'S ONE RULE"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, Two-up (spinner throws two coins from the kip; two heads the spinner wins, two tails the spinner loses, odds means throw again; played on the goldfields and by soldiers, part of Anzac Day; in casinos all bets are with the casino as bank and it collects all heads and tails bets if five odds are thrown in a row; heads and tails pay 1 to 1 with a 3.125% casino edge at Crown Perth)",
+   "url": "https://en.wikipedia.org/wiki/Two-up",
+   "fetched": "2026-12-28"
+  },
+  {
+   "name": "Business Queensland (Queensland Government), Two-up on Anzac Day (legal in licensed RSL or services clubs on Anzac Day, 25 April; all money wagered must be returned to players as winnings, no commission can be charged; under 18s must not play)",
+   "url": "https://business.qld.gov.au/industries/hospitality-tourism-sport/liquor-gaming/gaming/not-profit-charitable/two-up-anzac-day",
+   "fetched": "2026-12-28"
+  },
+  {
+   "name": "SBS News, What is two-up? The iconic Aussie diggers game only legal to play a few days each year (only legal a few days each year; two heads the spinner wins, two tails loses, one of each throws again; played by soldiers in the trenches at Gallipoli)",
+   "url": "https://www.sbs.com.au/news/article/what-is-two-up-aussie-diggers-game/0vj23r2ad",
+   "fetched": "2026-12-28"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two coins (Wikipedia)"
+  },
+  {
+   "expr": "25",
+   "expect": 25,
+   "note": "Anzac Day is 25 April (Business Queensland)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "five odds in a row (Wikipedia, casino rule)"
+  },
+  {
+   "expr": "1/2",
+   "expect": 0.5,
+   "note": "P(odds on one throw) = P(HT)+P(TH) = 1/4 + 1/4"
+  },
+  {
+   "expr": "(1/2)**5",
+   "expect": 0.03125,
+   "note": "five odds in a row = 1 in 32"
+  },
+  {
+   "expr": "1/(1/2)**5",
+   "expect": 32,
+   "note": "1 in 32"
+  },
+  {
+   "expr": "round(100*((1-(1/2)**5)*(0.5*1+0.5*(-1)) + (1/2)**5*(-1)),3)",
+   "expect": -3.125,
+   "note": "heads bet at 1 to 1: decided fairly unless odded out, then it loses; EV = -1/32 = -3.125% (matches Wikipedia's 3.125% casino edge)"
+  },
+  {
+   "expr": "3.125",
+   "expect": 3.125,
+   "note": "casino edge on single heads or tails (Wikipedia, Crown Perth table)"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-28T18:30:00+05:30",
+  "instagram_caption": "Two coins, one throw, and most Australians may only play it a few days a year.\n\nIn two-up a spinner tosses two coins: two heads wins, two tails loses, one of each throws again. On Anzac Day, Queensland clubs may not take a cut, but a casino adds one rule: five odds in a row and every heads and tails bet loses. One in 32, and that is the whole 3.125% house edge.\n\nEducation only. Not gambling advice. 18+\n\nHad you ever heard of a game that is legal only a few days a year?\n\n#theriggedgame #twoup #anzacday #casinosecrets #houseedge",
+  "youtube_title": "How To Play Two-Up: The Coin Game Legal A Few Days A Year",
+  "youtube_description": "Two-up is Australia's two coin game, played by soldiers and now part of Anzac Day, when Queensland clubs may not take a cut. Casinos play it all year as the bank with one extra rule: five odds in a row and every heads and tails bet loses. That one in 32 chance is the whole 3.125% house edge.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Two-up\"\n• Business Queensland, \"Two-up on Anzac Day\"\n• SBS News, \"What is two-up? The iconic Aussie diggers game only legal to play a few days each year\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #TwoUp #Shorts"
+ }
+}
