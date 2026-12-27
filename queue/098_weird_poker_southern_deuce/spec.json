@@ -1,0 +1,941 @@
+{
+ "id": "098_weird_poker_southern_deuce",
+ "episode": "32",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "two",
+  "twos",
+  "deuce",
+  "Deuce",
+  "power",
+  "club",
+  "diamond",
+  "heart",
+  "spade",
+  "any",
+  "flush",
+  "rake",
+  "house",
+  "Southern"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, every two is pulled out of the deck, and each one has a secret power.",
+   "cap": "In this poker game,|every 2 is pulled out of the deck,|and each one has a secret power.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Southern Deuce Holdem, a home game for two to four players.",
+   "cap": "It is called|Southern Deuce Hold'em,|a home game for 2 to 4 players.",
+   "pause": 0.45
+  },
+  {
+   "say": "You get two cards, and four shared cards are turned up in the middle.",
+   "cap": "You get two cards,|and four shared cards|are turned up in the middle.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then everyone still in picks a two, and each suit turns into different cards.",
+   "cap": "Then everyone still in|picks a 2, and each suit|turns into different cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "Here is one real hand. First come the king and nine of hearts.",
+   "cap": "Here is one real hand.|First come the king|and nine of hearts.",
+   "pause": 0.45
+  },
+  {
+   "say": "Six and three? Not my night, I fold.",
+   "cap": "Six and three?|Not my night, I fold.",
+   "pause": 0.45,
+   "voice": "bm_lewis",
+   "who": "ray"
+  },
+  {
+   "say": "Then come a nine and a four. Max has two pair, kings and nines.",
+   "cap": "Then come a nine and a four.|Max has two pair,|kings and nines.",
+   "pause": 0.45
+  },
+  {
+   "say": "Max picks first and gets the club two, the weakest power.",
+   "cap": "Max picks first|and gets the club 2,|the weakest power.",
+   "pause": 0.45
+  },
+  {
+   "say": "A club from three to six? That does nothing for me!",
+   "cap": "A club from 3 to 6?|That does nothing for me!",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "You get the spade two, the one that can be any card. You make it the queen of hearts.",
+   "cap": "You get the spade 2,|the one that can be any card.|You make it the queen of hearts.",
+   "pause": 0.45
+  },
+  {
+   "say": "Ace, king, queen, nine, seven, all hearts. That is a flush!",
+   "cap": "A, K, Q, 9, 7, all hearts.|That is a flush!",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "But the house never plays. It takes a cut of every pot, the rake, usually two and a half to ten percent.",
+   "cap": "But the house never plays.|It takes a cut of every pot,|the rake,|usually 2.5% to 10%.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Whatever two you pick, my cut stays the same.",
+   "cap": "Thank you, gentlemen.|Whatever 2 you pick,|my cut stays the same.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "You picked the lucky two. The house picks a piece of every pot.",
+   "cap": "You picked the lucky 2.|The house picks|a piece of every pot.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "2",
+         "s": "c"
+        },
+        {
+         "r": "2",
+         "s": "h"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "J",
+         "s": "d"
+        },
+        {
+         "r": "8",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "2",
+         "s": "s"
+        },
+        {
+         "r": "2",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "6",
+         "s": "s"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "h"
+      },
+      {
+       "r": "9",
+       "s": "h"
+      },
+      {
+       "r": "9",
+       "s": "c"
+      },
+      {
+       "r": "4",
+       "s": "s"
+      }
+     ],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "EVERY 2 HAS A POWER",
+     "y": 440,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #32",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": 1,
+     "text": "DEUCE",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "SOUTHERN DEUCE HOLD'EM",
+     "y": 520,
+     "at": 1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "2 CARDS",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 5,
+      "d": 0.0
+     },
+     "text": "4 SHARED",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE RULES",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "PICK A 2",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 9,
+      "d": 0.0
+     },
+     "text": "SUIT = POWER",
+     "font": "Inter-Black",
+     "size": 85,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        }
+       ],
+       "tag": "TWO PAIR",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "TWO PAIR!",
+         "hold": 2.0
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "J",
+         "s": "d"
+        },
+        {
+         "r": "8",
+         "s": "c"
+        }
+       ],
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "ME TOO.",
+         "hold": 1.8
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "7",
+         "s": "h"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "6",
+         "s": "s"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        }
+       ],
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I FOLD.",
+         "hold": 1.8
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "9",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "9",
+       "s": "c"
+      },
+      {
+       "r": "4",
+       "s": "s"
+      }
+     ],
+     "r0_0_at": {
+      "b": 6,
+      "w": 9
+     },
+     "d0_at": -1,
+     "g0_at": {
+      "b": 6,
+      "w": 9
+     },
+     "r1_0_at": {
+      "b": 5,
+      "w": 7
+     },
+     "d1_at": -1,
+     "o1_at": {
+      "b": 5,
+      "w": 7
+     },
+     "d2_at": -1,
+     "r3_0_at": {
+      "b": 5,
+      "w": 0
+     },
+     "d3_at": -1,
+     "o3_at": {
+      "b": 5,
+      "w": 0
+     },
+     "b0_at": {
+      "b": 4,
+      "w": 8
+     },
+     "b1_at": {
+      "b": 4,
+      "w": 10
+     },
+     "b2_at": {
+      "b": 6,
+      "w": 3
+     },
+     "b3_at": {
+      "b": 6,
+      "w": 6
+     },
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "SOUTHERN DEUCE",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 7,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "Q",
+         "s": "d"
+        },
+        {
+         "r": "2",
+         "s": "c"
+        }
+       ],
+       "tag": "TWO PAIR",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "shock",
+         "text": "USELESS!",
+         "hold": 2.2
+        },
+        {
+         "kind": "shock",
+         "text": "WHAT?!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "J",
+         "s": "d"
+        },
+        {
+         "r": "8",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "7",
+         "s": "h"
+        },
+        {
+         "r": "2",
+         "s": "s"
+        }
+       ],
+       "tag": "FLUSH",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "QUEEN OF HEARTS!",
+         "hold": 2.0
+        },
+        {
+         "kind": "cheer",
+         "text": "FLUSH!",
+         "hold": 2.0
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "6",
+         "s": "s"
+        },
+        {
+         "r": "3",
+         "s": "d"
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "9",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "9",
+       "s": "c"
+      },
+      {
+       "r": "4",
+       "s": "s"
+      }
+     ],
+     "r0_0_at": {
+      "b": 8,
+      "w": 0
+     },
+     "r0_1_at": {
+      "b": 10,
+      "w": 10
+     },
+     "d0_at": -1,
+     "g0_at": 7,
+     "d1_at": -1,
+     "o1_at": 7,
+     "r2_0_at": {
+      "b": 9,
+      "w": 16
+     },
+     "r2_1_at": {
+      "b": 10,
+      "w": 10
+     },
+     "d2_at": -1,
+     "w2_at": {
+      "b": 10,
+      "w": 10
+     },
+     "g2_at": {
+      "b": 10,
+      "w": 10
+     },
+     "d3_at": -1,
+     "o3_at": 7,
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": -1,
+     "dealer_reacts": [
+      {
+       "text": "THANK YOU!",
+       "hold": 2.4
+      }
+     ],
+     "dr0_at": {
+      "b": 12,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 11,
+      "w": 13
+     },
+     "hl_at": {
+      "b": 10,
+      "w": 6
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE RAKE: 2.5% TO 10%",
+     "y": 440,
+     "at": {
+      "b": 11,
+      "w": 14
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "SOUTHERN DEUCE",
+     "y": 150,
+     "at": 7,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 13,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 13,
+     "text": "YOU",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 13,
+      "w": 4
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 13,
+      "w": 7
+     },
+     "text": "HOUSE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 13,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #32",
+  "big": "2 = ?",
+  "sub": "EVERY TWO HAS A POWER"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Invented Shared Card Poker Variants: Southern Deuce Hold'em, contributed by Justin Huneke (2 to 4 players, the four 2s set aside face down, 2 hole cards, 4 center cards turned 2, then 1, then 1, each player still in picks up a deuce: clubs any club 3 to 6, diamonds any diamond 7 to 10, hearts any J, Q, K or A except spades, spades any card; best 5 card hand from 3 own cards and 4 center cards)",
+   "url": "https://pagat.com/poker/variants/invented/shared.html#southern",
+   "fetched": "2026-12-28"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount; the house does not wager against its players)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-28"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-28T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 32: Southern Deuce Hold'em, the poker game where every two has a secret power.\n\nAll four twos come out of the deck. After four shared cards, each player still in picks one: a club two is a club from 3 to 6, a diamond two is a diamond from 7 to 10, a heart two is a jack to an ace, and the spade two is any card. Max drew the useless club two, you drew the spade two and made a flush. And like every poker game in a cardroom, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWhich two would you want to pick up?\n\n#theriggedgame #poker #southerndeuce #cardgames #pokervariants",
+  "youtube_title": "Southern Deuce Hold'em: The Poker Game Where Every Two Has A Power",
+  "youtube_description": "Weird Poker, part 32: Southern Deuce Hold'em, a home game contributed to Pagat by Justin Huneke. The four twos are set aside, and after four shared cards each player still in picks one, and every suit of two can become different cards. In our hand, the spade two turns your four hearts into a flush. The catch: the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Invented Shared Card Poker Variants\" (Southern Deuce Hold'em)\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ },
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four deuces set aside (Pagat)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two hole cards (Pagat)"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four shared center cards (Pagat)"
+  },
+  {
+   "expr": "6 - 3 + 1",
+   "expect": 4,
+   "note": "club deuce: club 3 to 6 (Pagat)"
+  },
+  {
+   "expr": "10 - 7 + 1",
+   "expect": 4,
+   "note": "diamond deuce: diamond 7 to 10 (Pagat)"
+  },
+  {
+   "expr": "5 > 2",
+   "expect": true,
+   "note": "Python evaluator with restricted deuces, board Kh 9h 9c 4s: YOU Ah 7h + spade 2 as Qh = flush A K Q 9 7 hearts (rank 5); MAX Ks Qd + club 2 (3c to 6c only) = two pair kings and nines (rank 2), the club deuce cannot improve it; RAY 6s 3d and LEO Jd 8c fold"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "32",
+   "expect": 32,
+   "note": "Weird Poker part 32"
+  }
+ ]
+}

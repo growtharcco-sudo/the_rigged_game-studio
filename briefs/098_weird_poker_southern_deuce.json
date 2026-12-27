@@ -1,0 +1,638 @@
+{
+ "id": "098_weird_poker_southern_deuce",
+ "episode": "32",
+ "series": "Weird Poker",
+ "keywords": [
+  "two",
+  "twos",
+  "deuce",
+  "Deuce",
+  "power",
+  "club",
+  "diamond",
+  "heart",
+  "spade",
+  "any",
+  "flush",
+  "rake",
+  "house",
+  "Southern"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, every two is pulled out of the deck, and each one has a secret power.",
+   "cap": "In this poker game,|every 2 is pulled out of the deck,|and each one has a secret power.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #32",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "2",
+        "s": "c"
+       },
+       {
+        "r": "2",
+        "s": "h"
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "d"
+       },
+       {
+        "r": "8",
+        "s": "c"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "2",
+        "s": "s"
+       },
+       {
+        "r": "2",
+        "s": "d"
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "6",
+        "s": "s"
+       },
+       {
+        "r": "3",
+        "s": "d"
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "9",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "9",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "4",
+      "s": "s",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "EVERY 2 HAS A POWER",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Southern Deuce Holdem, a home game for two to four players.",
+   "cap": "It is called|Southern Deuce Hold'em,|a home game for 2 to 4 players.",
+   "show": {
+    "kind": "title",
+    "big": "DEUCE",
+    "tag": "SOUTHERN DEUCE HOLD'EM"
+   }
+  },
+  {
+   "say": "You get two cards, and four shared cards are turned up in the middle.",
+   "cap": "You get two cards,|and four shared cards|are turned up in the middle.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RULES",
+    "pose": "present",
+    "items": [
+     {
+      "text": "2 CARDS",
+      "size": 100,
+      "word": 2
+     },
+     {
+      "text": "4 SHARED",
+      "size": 90,
+      "word": 5,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then everyone still in picks a two, and each suit turns into different cards.",
+   "cap": "Then everyone still in|picks a 2, and each suit|turns into different cards.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "PICK A 2",
+      "size": 110,
+      "word": 4
+     },
+     {
+      "text": "SUIT = POWER",
+      "size": 85,
+      "word": 9,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is one real hand. First come the king and nine of hearts.",
+   "cap": "Here is one real hand.|First come the king|and nine of hearts.",
+   "show": {
+    "kind": "table",
+    "header": "SOUTHERN DEUCE",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       }
+      ],
+      "tag": "TWO PAIR",
+      "tag_at": {
+       "beat": 2,
+       "word": 9
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 9
+        },
+        "kind": "cheer",
+        "text": "TWO PAIR!",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "d"
+       },
+       {
+        "r": "8",
+        "s": "c"
+       }
+      ],
+      "fold_at": {
+       "beat": 1,
+       "word": 7
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 7
+        },
+        "kind": "say",
+        "text": "ME TOO.",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "h"
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "6",
+        "s": "s"
+       },
+       {
+        "r": "3",
+        "s": "d"
+       }
+      ],
+      "fold_at": {
+       "beat": 1,
+       "word": 0
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "I FOLD.",
+        "hold": 1.8
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 8
+      },
+      "hl": true
+     },
+     {
+      "r": "9",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 10
+      },
+      "hl": true
+     },
+     {
+      "r": "9",
+      "s": "c",
+      "at": {
+       "beat": 2,
+       "word": 3
+      }
+     },
+     {
+      "r": "4",
+      "s": "s",
+      "at": {
+       "beat": 2,
+       "word": 6
+      }
+     }
+    ],
+    "pot_at": "start"
+   }
+  },
+  {
+   "who": "ray",
+   "say": "Six and three? Not my night, I fold.",
+   "cap": "Six and three?|Not my night, I fold."
+  },
+  {
+   "say": "Then come a nine and a four. Max has two pair, kings and nines.",
+   "cap": "Then come a nine and a four.|Max has two pair,|kings and nines."
+  },
+  {
+   "say": "Max picks first and gets the club two, the weakest power.",
+   "cap": "Max picks first|and gets the club 2,|the weakest power.",
+   "show": {
+    "kind": "table",
+    "header": "SOUTHERN DEUCE",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       },
+       {
+        "r": "Q",
+        "s": "d"
+       },
+       {
+        "r": "2",
+        "s": "c"
+       }
+      ],
+      "tag": "TWO PAIR",
+      "tag_at": 0,
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 0
+        },
+        "kind": "shock",
+        "text": "USELESS!",
+        "hold": 2.2
+       },
+       {
+        "at": {
+         "beat": 3,
+         "word": 10
+        },
+        "kind": "shock",
+        "text": "WHAT?!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "d"
+       },
+       {
+        "r": "8",
+        "s": "c"
+       }
+      ],
+      "fold_at": 0
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "h"
+       },
+       {
+        "r": "2",
+        "s": "s"
+       }
+      ],
+      "tag": "FLUSH",
+      "tag_at": {
+       "beat": 3,
+       "word": 10
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 3,
+       "word": 10
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 16
+        },
+        "kind": "say",
+        "text": "QUEEN OF HEARTS!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 3,
+         "word": 10
+        },
+        "kind": "cheer",
+        "text": "FLUSH!",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "6",
+        "s": "s"
+       },
+       {
+        "r": "3",
+        "s": "d"
+       }
+      ],
+      "fold_at": 0
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "h",
+      "at": "start",
+      "hl": true
+     },
+     {
+      "r": "9",
+      "s": "h",
+      "at": "start",
+      "hl": true
+     },
+     {
+      "r": "9",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "4",
+      "s": "s",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "hl_at": {
+     "beat": 3,
+     "word": 6
+    },
+    "rake_at": {
+     "beat": 4,
+     "word": 13
+    },
+    "note": "THE RAKE: 2.5% TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 4,
+     "word": 14
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 5,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "max",
+   "say": "A club from three to six? That does nothing for me!",
+   "cap": "A club from 3 to 6?|That does nothing for me!"
+  },
+  {
+   "say": "You get the spade two, the one that can be any card. You make it the queen of hearts.",
+   "cap": "You get the spade 2,|the one that can be any card.|You make it the queen of hearts."
+  },
+  {
+   "who": "you",
+   "say": "Ace, king, queen, nine, seven, all hearts. That is a flush!",
+   "cap": "A, K, Q, 9, 7, all hearts.|That is a flush!"
+  },
+  {
+   "say": "But the house never plays. It takes a cut of every pot, the rake, usually two and a half to ten percent.",
+   "cap": "But the house never plays.|It takes a cut of every pot,|the rake,|usually 2.5% to 10%."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Whatever two you pick, my cut stays the same.",
+   "cap": "Thank you, gentlemen.|Whatever 2 you pick,|my cut stays the same.",
+   "pause": 0.35
+  },
+  {
+   "say": "You picked the lucky two. The house picks a piece of every pot.",
+   "cap": "You picked the lucky 2.|The house picks|a piece of every pot.",
+   "show": {
+    "kind": "ending",
+    "wrong": "YOU",
+    "right": "HOUSE",
+    "strike_at": {
+     "beat": 0,
+     "word": 4
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 7
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #32",
+  "big": "2 = ?",
+  "sub": "EVERY TWO HAS A POWER"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Invented Shared Card Poker Variants: Southern Deuce Hold'em, contributed by Justin Huneke (2 to 4 players, the four 2s set aside face down, 2 hole cards, 4 center cards turned 2, then 1, then 1, each player still in picks up a deuce: clubs any club 3 to 6, diamonds any diamond 7 to 10, hearts any J, Q, K or A except spades, spades any card; best 5 card hand from 3 own cards and 4 center cards)",
+   "url": "https://pagat.com/poker/variants/invented/shared.html#southern",
+   "fetched": "2026-12-28"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount; the house does not wager against its players)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-28"
+  }
+ ],
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four deuces set aside (Pagat)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two hole cards (Pagat)"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four shared center cards (Pagat)"
+  },
+  {
+   "expr": "6 - 3 + 1",
+   "expect": 4,
+   "note": "club deuce: club 3 to 6 (Pagat)"
+  },
+  {
+   "expr": "10 - 7 + 1",
+   "expect": 4,
+   "note": "diamond deuce: diamond 7 to 10 (Pagat)"
+  },
+  {
+   "expr": "5 > 2",
+   "expect": true,
+   "note": "Python evaluator with restricted deuces, board Kh 9h 9c 4s: YOU Ah 7h + spade 2 as Qh = flush A K Q 9 7 hearts (rank 5); MAX Ks Qd + club 2 (3c to 6c only) = two pair kings and nines (rank 2), the club deuce cannot improve it; RAY 6s 3d and LEO Jd 8c fold"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "32",
+   "expect": 32,
+   "note": "Weird Poker part 32"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-28T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 32: Southern Deuce Hold'em, the poker game where every two has a secret power.\n\nAll four twos come out of the deck. After four shared cards, each player still in picks one: a club two is a club from 3 to 6, a diamond two is a diamond from 7 to 10, a heart two is a jack to an ace, and the spade two is any card. Max drew the useless club two, you drew the spade two and made a flush. And like every poker game in a cardroom, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWhich two would you want to pick up?\n\n#theriggedgame #poker #southerndeuce #cardgames #pokervariants",
+  "youtube_title": "Southern Deuce Hold'em: The Poker Game Where Every Two Has A Power",
+  "youtube_description": "Weird Poker, part 32: Southern Deuce Hold'em, a home game contributed to Pagat by Justin Huneke. The four twos are set aside, and after four shared cards each player still in picks one, and every suit of two can become different cards. In our hand, the spade two turns your four hearts into a flush. The catch: the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Invented Shared Card Poker Variants\" (Southern Deuce Hold'em)\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}
