@@ -116,6 +116,6 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - [used 098_weird_poker_southern_deuce] Southern Deuce Hold'em: the four 2s set aside, each player still in picks one, and each suit's 2 becomes different cards (clubs 3 to 6, diamonds 7 to 10, hearts J to A, spades any) (Pagat invented shared page, Justin Huneke).
 - [used 100_weird_poker_texas_reach_around] Texas Reach Around: three hole cards (the third comes later), four shared cards; your lowest hole card and every card of that rank are wild for you (Pagat invented shared page, Nick Henson).
 - [used 103_weird_poker_hollywood_holdem] Hollywood Hold'em: after the flop, swap both hole cards for two new ones for a fixed fee paid to the pot (Pagat invented shared page, Brian J. Cavanaugh).
-- Mutual of Omaha: three hole cards, buy a fourth once the board is out (stake to the pot), use exactly two (Pagat invented shared page, Dennis Verbeek).
+- [used 105_weird_poker_mutual_of_omaha] Mutual of Omaha: three hole cards, buy a fourth once the board is out (stake to the pot), use exactly two (Pagat invented shared page, Dennis Verbeek).
 - Still open, fit the table (2 to 3 cards): Breaker (a joker hole card; needs a joker card drawn), Egyptian Hold'em (best 6 cards), Blind Hold'em (no betting) (Pagat invented shared page).
 - Note: the table scene fits up to 4 cards per seat; 5 or more (Courchevel, Big O, Five Card Draw) overlap, so skip those.

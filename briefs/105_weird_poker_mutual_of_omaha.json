@@ -1,0 +1,754 @@
+{
+ "id": "105_weird_poker_mutual_of_omaha",
+ "episode": "35",
+ "series": "Weird Poker",
+ "keywords": [
+  "buy",
+  "fourth",
+  "exactly",
+  "two",
+  "spades",
+  "flush",
+  "kings",
+  "pot",
+  "rake",
+  "house",
+  "Omaha"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, you can buy an extra card, but you may only use two of yours.",
+   "cap": "In this poker game,|you can buy an extra card,|but you may only use|two of yours.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #35",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "c"
+       },
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "s"
+       },
+       {
+        "r": "6",
+        "s": "s"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "10",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "d"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "cards": [
+       {
+        "r": "Q",
+        "s": "s"
+       },
+       {
+        "r": "9",
+        "s": "h"
+       },
+       {
+        "r": "4",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "s"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "J",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "4",
+        "s": "c"
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "A",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "8",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "5",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "K",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "2",
+      "s": "c",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "BUY A 4TH CARD",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Mutual of Omaha, a home game from Dennis Verbeek.",
+   "cap": "It is called|Mutual of Omaha,|a home game|from Dennis Verbeek.",
+   "show": {
+    "kind": "title",
+    "big": "4TH",
+    "tag": "MUTUAL OF OMAHA"
+   }
+  },
+  {
+   "say": "It plays like Omaha, but you start with three cards, and five shared cards come out.",
+   "cap": "It plays like Omaha,|but you start with three cards,|and five shared cards come out.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RULES",
+    "pose": "present",
+    "items": [
+     {
+      "text": "3 CARDS",
+      "size": 100,
+      "word": 8
+     },
+     {
+      "text": "5 SHARED",
+      "size": 90,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "When all five are face up, you may buy a fourth card, and the price goes into the pot.",
+   "cap": "When all five are face up,|you may buy a fourth card,|and the price|goes into the pot.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "BUY A 4TH",
+      "size": 96,
+      "word": 8
+     },
+     {
+      "text": "PRICE TO POT",
+      "size": 80,
+      "word": 15,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But you must use exactly two of your cards, plus three from the board.",
+   "cap": "But you must use|exactly two of your cards,|plus three from the board.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE CATCH",
+    "pose": "present",
+    "items": [
+     {
+      "text": "EXACTLY 2",
+      "size": 96,
+      "word": 4
+     },
+     {
+      "text": "+ 3 SHARED",
+      "size": 90,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Leo and Ray fold, and the board shows three spades, a king and a two.",
+   "cap": "Leo and Ray fold,|and the board shows|three spades,|a king and a two.",
+   "show": {
+    "kind": "table",
+    "header": "MUTUAL OF OMAHA",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "c"
+       },
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "s"
+       }
+      ],
+      "up": true,
+      "tag": "THREE KINGS",
+      "tag_at": {
+       "beat": 1,
+       "word": 0
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "THREE KINGS!",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "10",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "d"
+       }
+      ],
+      "fold_at": {
+       "beat": 0,
+       "word": 3
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 1
+        },
+        "kind": "say",
+        "text": "I FOLD.",
+        "hold": 1.6
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "cards": [
+       {
+        "r": "Q",
+        "s": "s"
+       },
+       {
+        "r": "9",
+        "s": "h"
+       },
+       {
+        "r": "4",
+        "s": "d"
+       }
+      ],
+      "up": true,
+      "tag": "ONE SPADE",
+      "tag_at": {
+       "beat": 2,
+       "word": 2
+      },
+      "tag_bg": "rust",
+      "reacts": [
+       {
+        "at": {
+         "beat": 3,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "BUYING!",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "J",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "4",
+        "s": "c"
+       }
+      ],
+      "fold_at": {
+       "beat": 0,
+       "word": 3
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 3
+        },
+        "kind": "say",
+        "text": "ME TOO.",
+        "hold": 1.6
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "A",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 8
+      }
+     },
+     {
+      "r": "8",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 8,
+       "delay": 0.25
+      }
+     },
+     {
+      "r": "5",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 9
+      }
+     },
+     {
+      "r": "K",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 11
+      },
+      "hl": true
+     },
+     {
+      "r": "2",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 14
+      }
+     }
+    ],
+    "pot_at": "start",
+    "hl_at": {
+     "beat": 1,
+     "word": 0
+    }
+   }
+  },
+  {
+   "who": "max",
+   "say": "Three kings! Nobody beats three kings tonight.",
+   "cap": "Three kings!|Nobody beats|three kings tonight."
+  },
+  {
+   "say": "You hold one spade. To make a flush, you need two.",
+   "cap": "You hold one spade.|To make a flush,|you need two."
+  },
+  {
+   "who": "you",
+   "say": "Only one spade? Then I am buying a card.",
+   "cap": "Only one spade?|Then I am buying a card."
+  },
+  {
+   "say": "You both buy a fourth card: you get a jack of spades, Max a six of spades.",
+   "cap": "You both buy a fourth card:|you get a jack of spades,|Max a six of spades.",
+   "show": {
+    "kind": "table",
+    "header": "MUTUAL OF OMAHA",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "c"
+       },
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "s"
+       },
+       {
+        "r": "6",
+        "s": "s"
+       }
+      ],
+      "flip_at": {
+       "beat": 0,
+       "word": 14
+      },
+      "tag": "FLUSH",
+      "tag_at": {
+       "beat": 1,
+       "word": 0
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "FLUSH!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 3,
+         "word": 2
+        },
+        "kind": "shock",
+        "text": "WHAT?!",
+        "hold": 2.4
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "10",
+        "s": "c"
+       },
+       {
+        "r": "3",
+        "s": "h"
+       },
+       {
+        "r": "7",
+        "s": "d"
+       }
+      ],
+      "fold_at": 0
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "cards": [
+       {
+        "r": "Q",
+        "s": "s"
+       },
+       {
+        "r": "9",
+        "s": "h"
+       },
+       {
+        "r": "4",
+        "s": "d"
+       },
+       {
+        "r": "J",
+        "s": "s"
+       }
+      ],
+      "flip_at": {
+       "beat": 0,
+       "word": 9
+      },
+      "tag": "BIGGER FLUSH",
+      "tag_at": {
+       "beat": 2,
+       "word": 0
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 3,
+       "word": 2
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "MINE IS HIGHER!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "J",
+        "s": "d"
+       },
+       {
+        "r": "6",
+        "s": "c"
+       },
+       {
+        "r": "4",
+        "s": "c"
+       }
+      ],
+      "fold_at": 0
+     }
+    ],
+    "board": [
+     {
+      "r": "A",
+      "s": "s",
+      "at": "start",
+      "hl": true
+     },
+     {
+      "r": "8",
+      "s": "s",
+      "at": "start",
+      "hl": true
+     },
+     {
+      "r": "5",
+      "s": "s",
+      "at": "start",
+      "hl": true
+     },
+     {
+      "r": "K",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "2",
+      "s": "c",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "hl_at": {
+     "beat": 1,
+     "word": 0
+    },
+    "rake_at": {
+     "beat": 3,
+     "word": 16
+    },
+    "note": "THE RAKE: 2.5% TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 3,
+     "word": 17
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 4,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "max",
+   "say": "Seven and six of spades. I have a flush!",
+   "cap": "Seven and six of spades.|I have a flush!"
+  },
+  {
+   "who": "you",
+   "say": "Queen and jack of spades. My flush is higher!",
+   "cap": "Queen and jack of spades.|My flush is higher!"
+  },
+  {
+   "say": "Your flush is higher, and his extra card just grew the pot. The house takes the rake, two and a half to ten percent.",
+   "cap": "Your flush is higher,|and his extra card|just grew the pot.|The house takes the rake,|2.5% to 10%."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Bigger pots, a bigger cut for me.",
+   "cap": "Thank you, gentlemen.|Bigger pots,|a bigger cut for me.",
+   "pause": 0.35
+  },
+  {
+   "say": "Buying a card can save your hand. Only the rake is never at risk.",
+   "cap": "Buying a card|can save your hand.|Only the rake|is never at risk.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCK",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 7
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 9
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #35",
+  "big": "4TH",
+  "sub": "BUY AN EXTRA CARD"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Invented Shared Card Poker Variants: Mutual of Omaha, contributed by Dennis Verbeek (identical to Omaha except each player starts with three cards; once all cards in the middle are face up, players may purchase a fourth down card for an extra stake contributed to the pot; you must use exactly two of your three or four down cards in your final hand)",
+   "url": "https://pagat.com/poker/variants/invented/shared.html",
+   "fetched": "2026-12-29"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount; the house does not wager against its players)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-29"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three hole cards (Pagat, Mutual of Omaha)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "five shared cards, as in Omaha"
+  },
+  {
+   "expr": "3 + 1",
+   "expect": 4,
+   "note": "a fourth down card can be bought (Pagat)"
+  },
+  {
+   "expr": "2 + 3",
+   "expect": 5,
+   "note": "exactly two hole cards plus three board cards"
+  },
+  {
+   "expr": "5 > 3",
+   "expect": true,
+   "note": "Python Omaha evaluator, board As 8s 5s Kd 2c: MAX Kc Kh 7s = three kings (rank 3); YOU Qs 9h 4d = ace high only (one spade, no flush); after buying: MAX Kc Kh 7s 6s = flush A 8 7 6 5 (rank 5); YOU Qs 9h 4d Js = flush A Q J 8 5 (rank 5, higher); LEO 10c 3h 7d and RAY Jd 6c 4c fold"
+  },
+  {
+   "expr": "(14,12,11,8,5) > (14,8,7,6,5)",
+   "expect": true,
+   "note": "your ace queen jack flush beats Max's ace eight seven flush"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "35",
+   "expect": 35,
+   "note": "Weird Poker part 35"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-29T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 35: Mutual of Omaha, the poker game where you can buy a fourth card.\n\nIt plays like Omaha, but you start with three cards. Once all five shared cards are face up, you may buy a fourth card, and the price goes into the pot. You still must use exactly two of your own cards. Max turned three kings into a flush, but your jack of spades made a higher one. And like every cardroom poker game, the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you pay for a fourth card with three kings in your hand?\n\n#theriggedgame #poker #omaha #cardgames #pokervariants",
+  "youtube_title": "Mutual of Omaha: The Poker Game Where You Buy a Fourth Card",
+  "youtube_description": "Weird Poker, part 35: Mutual of Omaha, a home game from Dennis Verbeek described on Pagat. It plays like Omaha with three hole cards, and once the board is out you may buy a fourth card, paid into the pot. You must still use exactly two of your cards. In our hand both players buy, Max makes a flush and yours is higher. The catch: the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Invented Shared Card Poker Variants\" (Mutual of Omaha)\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}
