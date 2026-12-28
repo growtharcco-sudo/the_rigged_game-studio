@@ -1,0 +1,629 @@
+{
+ "id": "103_weird_poker_hollywood_holdem",
+ "episode": "34",
+ "series": "Weird Poker",
+ "keywords": [
+  "swap",
+  "fee",
+  "pot",
+  "rake",
+  "kings",
+  "flush",
+  "full",
+  "house",
+  "Hollywood"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, you can throw away both your cards and buy two new ones.",
+   "cap": "In this poker game,|you can throw away|both your cards|and buy two new ones.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #34",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       },
+       {
+        "r": "K",
+        "s": "d"
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "c"
+       },
+       {
+        "r": "4",
+        "s": "s"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "7",
+        "s": "c"
+       },
+       {
+        "r": "2",
+        "s": "d"
+       }
+      ],
+      "discard": 0,
+      "discard_at": {
+       "beat": 0,
+       "word": 6
+      }
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "10",
+        "s": "d"
+       },
+       {
+        "r": "3",
+        "s": "c"
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "9",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "6",
+      "s": "h",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "SWAP BOTH CARDS",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Hollywood Holdem, a home game invented by Brian Cavanaugh.",
+   "cap": "It is called|Hollywood Hold'em,|a home game|invented by Brian Cavanaugh.",
+   "show": {
+    "kind": "title",
+    "big": "SWAP",
+    "tag": "HOLLYWOOD HOLD'EM"
+   }
+  },
+  {
+   "say": "It plays like Texas Holdem, two cards each and five shared cards.",
+   "cap": "It plays like Texas Hold'em,|two cards each|and five shared cards.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RULES",
+    "pose": "present",
+    "items": [
+     {
+      "text": "2 CARDS",
+      "size": 100,
+      "word": 5
+     },
+     {
+      "text": "5 SHARED",
+      "size": 90,
+      "word": 9,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "After the flop, you may swap both cards for a fixed fee, paid into the pot.",
+   "cap": "After the flop,|you may swap both cards|for a fixed fee,|paid into the pot.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "SWAP BOTH",
+      "size": 90,
+      "word": 5
+     },
+     {
+      "text": "FEE TO POT",
+      "size": 84,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Max is dealt two kings. You get a seven and a two.",
+   "cap": "Max is dealt two kings.|You get a seven and a two.",
+   "show": {
+    "kind": "table",
+    "header": "HOLLYWOOD HOLD'EM",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       },
+       {
+        "r": "K",
+        "s": "d"
+       }
+      ],
+      "tag": "THREE KINGS",
+      "tag_at": {
+       "beat": 2,
+       "word": 9
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 4,
+         "delay": 0.2
+        },
+        "kind": "cheer",
+        "text": "TWO KINGS!",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "c"
+       },
+       {
+        "r": "4",
+        "s": "s"
+       }
+      ],
+      "fold_at": {
+       "beat": 2,
+       "word": 3
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 2
+        },
+        "kind": "say",
+        "text": "I FOLD.",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "7",
+        "s": "c"
+       },
+       {
+        "r": "2",
+        "s": "d"
+       }
+      ],
+      "reacts": [
+       {
+        "at": {
+         "beat": 3,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "SWAP!",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "10",
+        "s": "d"
+       },
+       {
+        "r": "3",
+        "s": "c"
+       }
+      ],
+      "fold_at": {
+       "beat": 2,
+       "word": 3
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 2
+        },
+        "kind": "say",
+        "text": "ME TOO.",
+        "hold": 1.8
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "c",
+      "at": {
+       "beat": 2,
+       "word": 8
+      },
+      "hl": true
+     },
+     {
+      "r": "9",
+      "s": "h",
+      "at": {
+       "beat": 2,
+       "word": 10
+      }
+     },
+     {
+      "r": "6",
+      "s": "h",
+      "at": {
+       "beat": 2,
+       "word": 13
+      }
+     }
+    ],
+    "pot_at": "start",
+    "hl_at": {
+     "beat": 2,
+     "word": 9
+    }
+   }
+  },
+  {
+   "who": "max",
+   "say": "Two kings! I am not swapping|anything tonight.",
+   "cap": "Two kings!|I am not swapping|anything tonight."
+  },
+  {
+   "say": "Leo and Ray fold. The flop is a king, a nine and a six.",
+   "cap": "Leo and Ray fold.|The flop is a king,|a nine and a six."
+  },
+  {
+   "who": "you",
+   "say": "A seven and a two? I will pay the fee and swap.",
+   "cap": "A seven and a two?|I will pay the fee and swap."
+  },
+  {
+   "say": "You pay the fee and get the ace and four of hearts.",
+   "cap": "You pay the fee|and get the ace|and four of hearts.",
+   "show": {
+    "kind": "table",
+    "header": "HOLLYWOOD HOLD'EM",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "up": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       },
+       {
+        "r": "K",
+        "s": "d"
+       }
+      ],
+      "tag": "FULL HOUSE",
+      "tag_at": {
+       "beat": 3,
+       "word": 0
+      },
+      "tag_bg": "ink",
+      "win_at": {
+       "beat": 3,
+       "word": 6
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 3,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "KINGS FULL!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "J",
+        "s": "c"
+       },
+       {
+        "r": "4",
+        "s": "s"
+       }
+      ],
+      "fold_at": 0
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "up": true,
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "4",
+        "s": "h"
+       }
+      ],
+      "deal_at": {
+       "beat": 0,
+       "word": 5
+      },
+      "tag": "FLUSH",
+      "tag_at": {
+       "beat": 1,
+       "word": 10
+      },
+      "tag_bg": "rust",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 9
+        },
+        "kind": "cheer",
+        "text": "FLUSH!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 3,
+         "word": 3
+        },
+        "kind": "shock",
+        "text": "NO WAY!",
+        "hold": 2.4
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "10",
+        "s": "d"
+       },
+       {
+        "r": "3",
+        "s": "c"
+       }
+      ],
+      "fold_at": 0
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "9",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "6",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "2",
+      "s": "h",
+      "at": {
+       "beat": 1,
+       "word": 4
+      }
+     },
+     {
+      "r": "9",
+      "s": "c",
+      "at": {
+       "beat": 2,
+       "word": 6
+      }
+     }
+    ],
+    "pot_at": "start",
+    "rake_at": {
+     "beat": 4,
+     "word": 17
+    },
+    "note": "THE RAKE: 2.5% TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 4,
+     "word": 18
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 5,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "say": "The turn is the two of hearts. You have a flush!",
+   "cap": "The turn is the two of hearts.|You have a flush!"
+  },
+  {
+   "say": "But then the river is the nine of clubs.",
+   "cap": "But then the river|is the nine of clubs."
+  },
+  {
+   "who": "max",
+   "say": "Kings full of nines! Thanks for the fee.",
+   "cap": "Kings full of nines!|Thanks for the fee."
+  },
+  {
+   "say": "His full house beats your flush, and he wins your fee too. The house just takes the rake, two and a half to ten percent.",
+   "cap": "His full house beats your flush,|and he wins your fee too.|The house just takes the rake,|2.5% to 10%."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. New cards for you, a steady cut for me.",
+   "cap": "Thank you, gentlemen.|New cards for you,|a steady cut for me.",
+   "pause": 0.35
+  },
+  {
+   "say": "You can swap your cards. You can never|swap out the rake.",
+   "cap": "You can swap your cards.|You can never|swap out the rake.",
+   "show": {
+    "kind": "ending",
+    "wrong": "SWAP",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 2
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 11
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #34",
+  "big": "SWAP",
+  "sub": "BUY TWO NEW CARDS"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Invented Shared Card Poker Variants: Hollywood Hold'em, invented by Brian J. Cavanaugh (Texas Hold'em with two hole cards and five table cards; after the flop and its betting, each player either keeps both cards or turns in both for two new ones, for a fixed fee determined before the deal and paid to the pot; another betting round follows)",
+   "url": "https://pagat.com/poker/variants/invented/shared.html",
+   "fetched": "2026-12-29"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount; the house does not wager against its players)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-29"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two hole cards (Pagat, Hollywood Hold'em)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "five shared table cards (Pagat)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "swap both cards or none, for two new ones (Pagat)"
+  },
+  {
+   "expr": "6 > 5",
+   "expect": true,
+   "note": "Python evaluator, board Kc 9h 6h 2h 9c: MAX Ks Kd = full house kings full of nines (rank 6); YOU after the swap Ah 4h = ace high flush in hearts (rank 5); on the flop MAX has three kings; LEO Jc 4s and RAY 10d 3c fold before the flop"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "34",
+   "expect": 34,
+   "note": "Weird Poker part 34"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-29T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 34: Hollywood Hold'em, the poker game where you can buy two brand new cards.\n\nIt plays like Texas Hold'em, but after the flop every player may turn in both hole cards for two new ones, for a fixed fee paid into the pot. You swapped a seven and a two and made a flush, then the board paired and Max's three kings became a full house. He won the pot, your fee included, and the house took the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you have paid to swap a seven and a two?\n\n#theriggedgame #poker #holdem #cardgames #pokervariants",
+  "youtube_title": "Hollywood Hold'em: The Poker Game Where You Buy New Cards",
+  "youtube_description": "Weird Poker, part 34: Hollywood Hold'em, a home game invented by Brian J. Cavanaugh and described on Pagat. After the flop, every player may swap both hole cards for two new ones, for a fixed fee paid into the pot. In our hand your swap makes a flush, but Max's kings fill up on the river and he wins your fee too. The catch: the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Invented Shared Card Poker Variants\" (Hollywood Hold'em)\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}

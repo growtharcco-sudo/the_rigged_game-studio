@@ -1,0 +1,932 @@
+{
+ "id": "103_weird_poker_hollywood_holdem",
+ "episode": "34",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "swap",
+  "fee",
+  "pot",
+  "rake",
+  "kings",
+  "flush",
+  "full",
+  "house",
+  "Hollywood"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, you can throw away both your cards and buy two new ones.",
+   "cap": "In this poker game,|you can throw away|both your cards|and buy two new ones.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Hollywood Holdem, a home game invented by Brian Cavanaugh.",
+   "cap": "It is called|Hollywood Hold'em,|a home game|invented by Brian Cavanaugh.",
+   "pause": 0.45
+  },
+  {
+   "say": "It plays like Texas Holdem, two cards each and five shared cards.",
+   "cap": "It plays like Texas Hold'em,|two cards each|and five shared cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "After the flop, you may swap both cards for a fixed fee, paid into the pot.",
+   "cap": "After the flop,|you may swap both cards|for a fixed fee,|paid into the pot.",
+   "pause": 0.45
+  },
+  {
+   "say": "Max is dealt two kings. You get a seven and a two.",
+   "cap": "Max is dealt two kings.|You get a seven and a two.",
+   "pause": 0.45
+  },
+  {
+   "say": "Two kings! I am not swapping|anything tonight.",
+   "cap": "Two kings!|I am not swapping|anything tonight.",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "Leo and Ray fold. The flop is a king, a nine and a six.",
+   "cap": "Leo and Ray fold.|The flop is a king,|a nine and a six.",
+   "pause": 0.45
+  },
+  {
+   "say": "A seven and a two? I will pay the fee and swap.",
+   "cap": "A seven and a two?|I will pay the fee and swap.",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "You pay the fee and get the ace and four of hearts.",
+   "cap": "You pay the fee|and get the ace|and four of hearts.",
+   "pause": 0.45
+  },
+  {
+   "say": "The turn is the two of hearts. You have a flush!",
+   "cap": "The turn is the two of hearts.|You have a flush!",
+   "pause": 0.45
+  },
+  {
+   "say": "But then the river is the nine of clubs.",
+   "cap": "But then the river|is the nine of clubs.",
+   "pause": 0.45
+  },
+  {
+   "say": "Kings full of nines! Thanks for the fee.",
+   "cap": "Kings full of nines!|Thanks for the fee.",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "His full house beats your flush, and he wins your fee too. The house just takes the rake, two and a half to ten percent.",
+   "cap": "His full house beats your flush,|and he wins your fee too.|The house just takes the rake,|2.5% to 10%.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. New cards for you, a steady cut for me.",
+   "cap": "Thank you, gentlemen.|New cards for you,|a steady cut for me.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "You can swap your cards. You can never|swap out the rake.",
+   "cap": "You can swap your cards.|You can never|swap out the rake.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "J",
+         "s": "c"
+        },
+        {
+         "r": "4",
+         "s": "s"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "7",
+         "s": "c"
+        },
+        {
+         "r": "2",
+         "s": "d"
+        }
+       ],
+       "up": true,
+       "discard": 0
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "10",
+         "s": "d"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "c"
+      },
+      {
+       "r": "9",
+       "s": "h"
+      },
+      {
+       "r": "6",
+       "s": "h"
+      }
+     ],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "k2_at": {
+      "b": 0,
+      "w": 6
+     },
+     "d3_at": -1,
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "SWAP BOTH CARDS",
+     "y": 440,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #34",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": 1,
+     "text": "SWAP",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "HOLLYWOOD HOLD'EM",
+     "y": 520,
+     "at": 1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "2 CARDS",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 9,
+      "d": 0.0
+     },
+     "text": "5 SHARED",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE RULES",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "SWAP BOTH",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "FEE TO POT",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "d"
+        }
+       ],
+       "tag": "THREE KINGS",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "TWO KINGS!",
+         "hold": 2.0
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "J",
+         "s": "c"
+        },
+        {
+         "r": "4",
+         "s": "s"
+        }
+       ],
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I FOLD.",
+         "hold": 1.8
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "7",
+         "s": "c"
+        },
+        {
+         "r": "2",
+         "s": "d"
+        }
+       ],
+       "up": true,
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "SWAP!",
+         "hold": 2.0
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "10",
+         "s": "d"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ],
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "ME TOO.",
+         "hold": 1.8
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "c",
+       "hl": true
+      },
+      {
+       "r": "9",
+       "s": "h"
+      },
+      {
+       "r": "6",
+       "s": "h"
+      }
+     ],
+     "r0_0_at": {
+      "b": 4,
+      "w": 4,
+      "d": 0.2
+     },
+     "d0_at": -1,
+     "g0_at": {
+      "b": 6,
+      "w": 9
+     },
+     "r1_0_at": {
+      "b": 6,
+      "w": 2
+     },
+     "d1_at": -1,
+     "o1_at": {
+      "b": 6,
+      "w": 3
+     },
+     "r2_0_at": {
+      "b": 7,
+      "w": 0
+     },
+     "d2_at": -1,
+     "r3_0_at": {
+      "b": 6,
+      "w": 2
+     },
+     "d3_at": -1,
+     "o3_at": {
+      "b": 6,
+      "w": 3
+     },
+     "b0_at": {
+      "b": 6,
+      "w": 8
+     },
+     "b1_at": {
+      "b": 6,
+      "w": 10
+     },
+     "b2_at": {
+      "b": 6,
+      "w": 13
+     },
+     "pot_at": -1,
+     "hl_at": {
+      "b": 6,
+      "w": 9
+     }
+    },
+    {
+     "type": "label",
+     "text": "HOLLYWOOD HOLD'EM",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 8,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "s"
+        },
+        {
+         "r": "K",
+         "s": "d"
+        }
+       ],
+       "tag": "FULL HOUSE",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "KINGS FULL!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "J",
+         "s": "c"
+        },
+        {
+         "r": "4",
+         "s": "s"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "A",
+         "s": "h"
+        },
+        {
+         "r": "4",
+         "s": "h"
+        }
+       ],
+       "tag": "FLUSH",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "FLUSH!",
+         "hold": 2.0
+        },
+        {
+         "kind": "shock",
+         "text": "NO WAY!",
+         "hold": 2.4
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "10",
+         "s": "d"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "c"
+      },
+      {
+       "r": "9",
+       "s": "h"
+      },
+      {
+       "r": "6",
+       "s": "h"
+      },
+      {
+       "r": "2",
+       "s": "h"
+      },
+      {
+       "r": "9",
+       "s": "c"
+      }
+     ],
+     "r0_0_at": {
+      "b": 11,
+      "w": 0
+     },
+     "d0_at": -1,
+     "w0_at": {
+      "b": 11,
+      "w": 6
+     },
+     "g0_at": {
+      "b": 11,
+      "w": 0
+     },
+     "d1_at": -1,
+     "o1_at": 8,
+     "r2_0_at": {
+      "b": 9,
+      "w": 9
+     },
+     "r2_1_at": {
+      "b": 11,
+      "w": 3
+     },
+     "d2_at": {
+      "b": 8,
+      "w": 5
+     },
+     "g2_at": {
+      "b": 9,
+      "w": 10
+     },
+     "d3_at": -1,
+     "o3_at": 8,
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": {
+      "b": 9,
+      "w": 4
+     },
+     "b4_at": {
+      "b": 10,
+      "w": 6
+     },
+     "dealer_reacts": [
+      {
+       "text": "THANK YOU!",
+       "hold": 2.4
+      }
+     ],
+     "dr0_at": {
+      "b": 13,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 12,
+      "w": 17
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE RAKE: 2.5% TO 10%",
+     "y": 440,
+     "at": {
+      "b": 12,
+      "w": 18
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "HOLLYWOOD HOLD'EM",
+     "y": 150,
+     "at": 8,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 14,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 14,
+     "text": "SWAP",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 14,
+      "w": 2
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 14,
+      "w": 11
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 14,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #34",
+  "big": "SWAP",
+  "sub": "BUY TWO NEW CARDS"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Invented Shared Card Poker Variants: Hollywood Hold'em, invented by Brian J. Cavanaugh (Texas Hold'em with two hole cards and five table cards; after the flop and its betting, each player either keeps both cards or turns in both for two new ones, for a fixed fee determined before the deal and paid to the pot; another betting round follows)",
+   "url": "https://pagat.com/poker/variants/invented/shared.html",
+   "fetched": "2026-12-29"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount; the house does not wager against its players)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-29"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-29T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 34: Hollywood Hold'em, the poker game where you can buy two brand new cards.\n\nIt plays like Texas Hold'em, but after the flop every player may turn in both hole cards for two new ones, for a fixed fee paid into the pot. You swapped a seven and a two and made a flush, then the board paired and Max's three kings became a full house. He won the pot, your fee included, and the house took the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you have paid to swap a seven and a two?\n\n#theriggedgame #poker #holdem #cardgames #pokervariants",
+  "youtube_title": "Hollywood Hold'em: The Poker Game Where You Buy New Cards",
+  "youtube_description": "Weird Poker, part 34: Hollywood Hold'em, a home game invented by Brian J. Cavanaugh and described on Pagat. After the flop, every player may swap both hole cards for two new ones, for a fixed fee paid into the pot. In our hand your swap makes a flush, but Max's kings fill up on the river and he wins your fee too. The catch: the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Invented Shared Card Poker Variants\" (Hollywood Hold'em)\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ },
+ "math": [
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two hole cards (Pagat, Hollywood Hold'em)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "five shared table cards (Pagat)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "swap both cards or none, for two new ones (Pagat)"
+  },
+  {
+   "expr": "6 > 5",
+   "expect": true,
+   "note": "Python evaluator, board Kc 9h 6h 2h 9c: MAX Ks Kd = full house kings full of nines (rank 6); YOU after the swap Ah 4h = ace high flush in hearts (rank 5); on the flop MAX has three kings; LEO Jc 4s and RAY 10d 3c fold before the flop"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "34",
+   "expect": 34,
+   "note": "Weird Poker part 34"
+  }
+ ]
+}
