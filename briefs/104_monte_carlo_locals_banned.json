@@ -1,0 +1,239 @@
+{
+ "id": "104_monte_carlo_locals_banned",
+ "episode": "104",
+ "series": "Casino Secrets",
+ "keywords": [
+  "banned",
+  "Monaco",
+  "casino",
+  "bankrupt",
+  "taxes",
+  "rules",
+  "residents",
+  "staff",
+  "owner",
+  "income",
+  "visitors"
+ ],
+ "beats": [
+  {
+   "say": "The most famous casino on Earth has a strange rule: the people of Monaco may not gamble there.",
+   "cap": "The most famous casino on Earth|has a strange rule:|the people of Monaco|may not gamble there.",
+   "show": {
+    "kind": "title",
+    "big": "BANNED",
+    "tag": "MONTE CARLO"
+   }
+  },
+  {
+   "say": "It was built to save Monaco's ruling family, the Grimaldis, from going bankrupt.",
+   "cap": "It was built to save|Monaco's ruling family,|the Grimaldis,|from going bankrupt.",
+   "show": {
+    "kind": "teach_card",
+    "header": "WHY IT WAS BUILT",
+    "pose": "present",
+    "items": [
+     {
+      "text": "GRIMALDIS",
+      "size": 90,
+      "word": 9
+     },
+     {
+      "text": "BANKRUPT",
+      "size": 100,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In eighteen forty eight, the towns of Menton and Roquebrune broke away and stopped paying taxes.",
+   "cap": "In 1848, the towns|of Menton and Roquebrune|broke away|and stopped paying taxes.",
+   "show": {
+    "kind": "teach_card",
+    "header": "1848",
+    "pose": "point",
+    "items": [
+     {
+      "text": "MENTON + ROQUEBRUNE",
+      "size": 52,
+      "word": 7
+     },
+     {
+      "text": "NO MORE TAXES",
+      "size": 76,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So the family bet on a casino, and the area was renamed Monte Carlo, in honour of Prince Charles.",
+   "cap": "So the family bet on a casino,|and the area was renamed|Monte Carlo,|in honour of Prince Charles.",
+   "show": {
+    "kind": "town",
+    "place": "MONTE CARLO"
+   }
+  },
+  {
+   "say": "Today the casino's own rules say Monaco residents cannot play in the gaming rooms, not even through someone else.",
+   "cap": "Today the casino's|own rules say|Monaco residents cannot play|in the gaming rooms,|not even through someone else.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE OFFICIAL RULES",
+    "pose": "point",
+    "items": [
+     {
+      "text": "NO RESIDENTS",
+      "size": 86,
+      "word": 7
+     },
+     {
+      "text": "NOT EVEN BY PROXY",
+      "size": 62,
+      "word": 14,
+      "card": "gold"
+     }
+    ],
+    "stamp": "BANNED",
+    "stamp_at": {
+     "beat": 0,
+     "word": 9
+    }
+   }
+  },
+  {
+   "say": "The same goes for civil servants, government officials, and the casino company's own staff.",
+   "cap": "The same goes for civil servants,|government officials,|and the casino company's|own staff.",
+   "show": {
+    "kind": "teach_card",
+    "header": "WHO ELSE?",
+    "pose": "present",
+    "items": [
+     {
+      "text": "OFFICIALS",
+      "size": 96,
+      "word": 7
+     },
+     {
+      "text": "CASINO STAFF",
+      "size": 86,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The ban goes back to Princess Caroline, who changed the rules on moral grounds.",
+   "cap": "The ban goes back|to Princess Caroline,|who changed the rules|on moral grounds.",
+   "show": {
+    "kind": "book",
+    "boss": "PRINCESS CAROLINE",
+    "title": [
+     "HOUSE",
+     "RULES"
+    ],
+    "boss_at": {
+     "beat": 0,
+     "word": 5
+    }
+   }
+  },
+  {
+   "say": "The owner, the S B M company, is majority held by the government and the princely family.",
+   "cap": "The owner, the SBM company,|is majority held|by the government|and the princely family.",
+   "show": {
+    "kind": "teach_card",
+    "header": "WHO OWNS IT?",
+    "pose": "present",
+    "items": [
+     {
+      "text": "SBM",
+      "size": 130,
+      "word": 3
+     },
+     {
+      "text": "STATE + PRINCE",
+      "size": 76,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "For most of its history, this casino was the main income of the ruling family and of Monaco itself.",
+   "cap": "For most of its history,|this casino was the main income|of the ruling family|and of Monaco itself.",
+   "show": {
+    "kind": "chips",
+    "before": "VISITORS' CASH",
+    "after": "MONACO'S INCOME",
+    "note": "MAIN INCOME FOR DECADES",
+    "flip_at": {
+     "beat": 0,
+     "word": 9
+    },
+    "note_at": {
+     "beat": 0,
+     "word": 12
+    }
+   }
+  },
+  {
+   "say": "A casino is a machine for taking money. Monaco just pointed it at its guests.",
+   "cap": "A casino is a machine|for taking money.|Monaco just pointed it|at its guests.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LOCALS",
+    "right": "GUESTS",
+    "strike_at": {
+     "beat": 0,
+     "word": 8
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 14
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "MONTE CARLO SECRET",
+  "big": "BANNED",
+  "sub": "LOCALS CAN'T PLAY"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, Monte Carlo Casino (owned and operated by the Societe des Bains de Mer, in which the government of Monaco and the ruling princely family have a majority interest; citizens of Monaco are forbidden to enter the gaming rooms, a rule from Princess Caroline on moral grounds; revenues were to save the House of Grimaldi from bankruptcy after Menton and Roquebrune declared independence in 1848 and stopped paying taxes; the name Monte Carlo chosen in Prince Charles' honour; until recently the primary source of income for the House of Grimaldi and the Monegasque economy)",
+   "url": "https://en.wikipedia.org/wiki/Monte_Carlo_Casino",
+   "fetched": "2026-12-29"
+  },
+  {
+   "name": "Monte-Carlo Societe des Bains de Mer, Gaming room rules (Monaco residents, civil servants and government officials of the Municipality and public establishments of Monaco, and SBM personnel cannot participate in the gaming rooms by any means whatsoever, or even through a third party; regulations approved by the Prince's Government)",
+   "url": "https://www.montecarlosbm.com/en/editorial/gaming-room-rules",
+   "fetched": "2026-12-29"
+  },
+  {
+   "name": "Hello Monaco, The complex way Monaco regulates its gambling market (citizens of Monaco forbidden from entering the casino for anything other than work, a rule attributed to Princess Caroline that has remained in place)",
+   "url": "https://www.hellomonaco.com/news/latest-news/the-complex-way-monaco-regulates-its-gambling-market",
+   "fetched": "2026-12-29"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1848",
+   "expect": 1848,
+   "note": "Menton and Roquebrune declare independence and stop paying taxes (Wikipedia, Monte Carlo Casino)"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-29T18:30:00+05:30",
+  "instagram_caption": "The most famous casino on Earth will not let the people of Monaco gamble.\n\nMonte Carlo's casino was built to rescue the ruling Grimaldi family's finances after Menton and Roquebrune stopped paying taxes in 1848. Today its official rules say Monaco residents, civil servants, officials and casino staff cannot play in the gaming rooms, not even through someone else. The money was always meant to come from visitors.\n\nEducation only. Not gambling advice. 18+\n\nWhy do you think Monaco keeps its own people away from the tables?\n\n#theriggedgame #casino #montecarlo #monaco #casinohistory",
+  "youtube_title": "Why Monaco Bans Its Own People From the Monte Carlo Casino",
+  "youtube_description": "The Monte Carlo Casino was built to save the Grimaldi family from bankruptcy after Menton and Roquebrune stopped paying taxes in 1848. Its official gaming room rules say Monaco residents, civil servants, government officials and casino staff cannot play, not even through a third party, a ban traced to Princess Caroline. For most of its history the casino was the main income of the ruling family and of Monaco.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Monte Carlo Casino\"\n• Monte-Carlo Societe des Bains de Mer, \"Gaming room rules\"\n• Hello Monaco, \"The complex way Monaco regulates its gambling market\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #MonteCarlo #Shorts"
+ }
+}

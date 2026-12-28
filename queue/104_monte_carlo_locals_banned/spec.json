@@ -1,0 +1,726 @@
+{
+ "id": "104_monte_carlo_locals_banned",
+ "episode": "104",
+ "series": "Casino Secrets",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "banned",
+  "Monaco",
+  "casino",
+  "bankrupt",
+  "taxes",
+  "rules",
+  "residents",
+  "staff",
+  "owner",
+  "income",
+  "visitors"
+ ],
+ "phrases": [
+  {
+   "say": "The most famous casino on Earth has a strange rule: the people of Monaco may not gamble there.",
+   "cap": "The most famous casino on Earth|has a strange rule:|the people of Monaco|may not gamble there.",
+   "pause": 0.45
+  },
+  {
+   "say": "It was built to save Monaco's ruling family, the Grimaldis, from going bankrupt.",
+   "cap": "It was built to save|Monaco's ruling family,|the Grimaldis,|from going bankrupt.",
+   "pause": 0.45
+  },
+  {
+   "say": "In eighteen forty eight, the towns of Menton and Roquebrune broke away and stopped paying taxes.",
+   "cap": "In 1848, the towns|of Menton and Roquebrune|broke away|and stopped paying taxes.",
+   "pause": 0.45
+  },
+  {
+   "say": "So the family bet on a casino, and the area was renamed Monte Carlo, in honour of Prince Charles.",
+   "cap": "So the family bet on a casino,|and the area was renamed|Monte Carlo,|in honour of Prince Charles.",
+   "pause": 0.45
+  },
+  {
+   "say": "Today the casino's own rules say Monaco residents cannot play in the gaming rooms, not even through someone else.",
+   "cap": "Today the casino's|own rules say|Monaco residents cannot play|in the gaming rooms,|not even through someone else.",
+   "pause": 0.45
+  },
+  {
+   "say": "The same goes for civil servants, government officials, and the casino company's own staff.",
+   "cap": "The same goes for civil servants,|government officials,|and the casino company's|own staff.",
+   "pause": 0.45
+  },
+  {
+   "say": "The ban goes back to Princess Caroline, who changed the rules on moral grounds.",
+   "cap": "The ban goes back|to Princess Caroline,|who changed the rules|on moral grounds.",
+   "pause": 0.45
+  },
+  {
+   "say": "The owner, the S B M company, is majority held by the government and the princely family.",
+   "cap": "The owner, the SBM company,|is majority held|by the government|and the princely family.",
+   "pause": 0.45
+  },
+  {
+   "say": "For most of its history, this casino was the main income of the ruling family and of Monaco itself.",
+   "cap": "For most of its history,|this casino was the main income|of the ruling family|and of Monaco itself.",
+   "pause": 0.45
+  },
+  {
+   "say": "A casino is a machine for taking money. Monaco just pointed it at its guests.",
+   "cap": "A casino is a machine|for taking money.|Monaco just pointed it|at its guests.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "BANNED",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "MONTE CARLO",
+     "y": 520,
+     "at": -1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 9,
+      "d": 0.2
+     },
+     "text": "GRIMALDIS",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "BANKRUPT",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "WHY IT WAS BUILT",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "MENTON + ROQUEBRUNE",
+     "font": "Inter-Black",
+     "size": 52,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "NO MORE TAXES",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "1848",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "town",
+   "els": [
+    {
+     "type": "bg",
+     "look": "sunset"
+    },
+    {
+     "type": "town",
+     "at": 3
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "label",
+     "text": "MONTE CARLO",
+     "y": 300,
+     "at": 3,
+     "size": 44,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -2,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "NO RESIDENTS",
+     "font": "Inter-Black",
+     "size": 86,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 14,
+      "d": 0.0
+     },
+     "text": "NOT EVEN BY PROXY",
+     "font": "Inter-Black",
+     "size": 62,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "BANNED",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 4,
+      "w": 9
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE OFFICIAL RULES",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "OFFICIALS",
+     "font": "Inter-Black",
+     "size": 96,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "CASINO STAFF",
+     "font": "Inter-Black",
+     "size": 86,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "WHO ELSE?",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "book",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3
+    },
+    {
+     "type": "mascot",
+     "at": {
+      "b": 6,
+      "w": 5
+     },
+     "x": 800.0,
+     "y": 560,
+     "s": 0.72,
+     "rise": 180,
+     "fade": 0.7,
+     "color": "#2a1a12"
+    },
+    {
+     "type": "book",
+     "at": 6,
+     "open_at": {
+      "b": 6,
+      "d": 2.6
+     },
+     "title": [
+      "HOUSE",
+      "RULES"
+     ]
+    },
+    {
+     "type": "label",
+     "text": "PRINCESS CAROLINE",
+     "y": 470,
+     "at": {
+      "b": 6,
+      "w": 5
+     },
+     "size": 34,
+     "bg": "ink",
+     "fg": "paper",
+     "rot": 3,
+     "font": "Mono-Bold",
+     "x": 770.0,
+     "delay": 0.2
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 7,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "SBM",
+     "font": "Inter-Black",
+     "size": 130,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 7,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "STATE + PRINCE",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "WHO OWNS IT?",
+     "y": 300,
+     "at": 7,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "chips",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.25,
+     "glow_y": 780
+    },
+    {
+     "type": "cash_chips",
+     "at": 8,
+     "flip_at": {
+      "b": 8,
+      "w": 9
+     }
+    },
+    {
+     "type": "label",
+     "text": "VISITORS' CASH",
+     "y": 330,
+     "at": 8,
+     "size": 56,
+     "bg": "ink",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Inter-Black",
+     "until": {
+      "b": 8,
+      "w": 9
+     },
+     "delay": 0.2
+    },
+    {
+     "type": "label",
+     "text": "MONACO'S INCOME",
+     "y": 330,
+     "at": {
+      "b": 8,
+      "w": 9
+     },
+     "size": 64,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Inter-Black",
+     "pop": true,
+     "delay": 0.1
+    },
+    {
+     "type": "label",
+     "text": "MAIN INCOME FOR DECADES",
+     "y": 1200,
+     "at": {
+      "b": 8,
+      "w": 12
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold"
+    },
+    {
+     "type": "ground",
+     "y": 1262
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 9,
+     "text": "LOCALS",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 9,
+      "w": 8
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 14
+     },
+     "text": "GUESTS",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 9,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "MONTE CARLO SECRET",
+  "big": "BANNED",
+  "sub": "LOCALS CAN'T PLAY"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, Monte Carlo Casino (owned and operated by the Societe des Bains de Mer, in which the government of Monaco and the ruling princely family have a majority interest; citizens of Monaco are forbidden to enter the gaming rooms, a rule from Princess Caroline on moral grounds; revenues were to save the House of Grimaldi from bankruptcy after Menton and Roquebrune declared independence in 1848 and stopped paying taxes; the name Monte Carlo chosen in Prince Charles' honour; until recently the primary source of income for the House of Grimaldi and the Monegasque economy)",
+   "url": "https://en.wikipedia.org/wiki/Monte_Carlo_Casino",
+   "fetched": "2026-12-29"
+  },
+  {
+   "name": "Monte-Carlo Societe des Bains de Mer, Gaming room rules (Monaco residents, civil servants and government officials of the Municipality and public establishments of Monaco, and SBM personnel cannot participate in the gaming rooms by any means whatsoever, or even through a third party; regulations approved by the Prince's Government)",
+   "url": "https://www.montecarlosbm.com/en/editorial/gaming-room-rules",
+   "fetched": "2026-12-29"
+  },
+  {
+   "name": "Hello Monaco, The complex way Monaco regulates its gambling market (citizens of Monaco forbidden from entering the casino for anything other than work, a rule attributed to Princess Caroline that has remained in place)",
+   "url": "https://www.hellomonaco.com/news/latest-news/the-complex-way-monaco-regulates-its-gambling-market",
+   "fetched": "2026-12-29"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-29T18:30:00+05:30",
+  "instagram_caption": "The most famous casino on Earth will not let the people of Monaco gamble.\n\nMonte Carlo's casino was built to rescue the ruling Grimaldi family's finances after Menton and Roquebrune stopped paying taxes in 1848. Today its official rules say Monaco residents, civil servants, officials and casino staff cannot play in the gaming rooms, not even through someone else. The money was always meant to come from visitors.\n\nEducation only. Not gambling advice. 18+\n\nWhy do you think Monaco keeps its own people away from the tables?\n\n#theriggedgame #casino #montecarlo #monaco #casinohistory",
+  "youtube_title": "Why Monaco Bans Its Own People From the Monte Carlo Casino",
+  "youtube_description": "The Monte Carlo Casino was built to save the Grimaldi family from bankruptcy after Menton and Roquebrune stopped paying taxes in 1848. Its official gaming room rules say Monaco residents, civil servants, government officials and casino staff cannot play, not even through a third party, a ban traced to Princess Caroline. For most of its history the casino was the main income of the ruling family and of Monaco.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Monte Carlo Casino\"\n• Monte-Carlo Societe des Bains de Mer, \"Gaming room rules\"\n• Hello Monaco, \"The complex way Monaco regulates its gambling market\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #MonteCarlo #Shorts"
+ },
+ "math": [
+  {
+   "expr": "1848",
+   "expect": 1848,
+   "note": "Menton and Roquebrune declare independence and stop paying taxes (Wikipedia, Monte Carlo Casino)"
+  }
+ ]
+}
