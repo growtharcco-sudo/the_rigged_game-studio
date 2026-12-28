@@ -1,0 +1,105 @@
+{
+ "id": "101_weird_poker_open_face_chinese",
+ "series": "Weird Poker",
+ "look": "pipeline3d/shots_101.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "You built a pair of queens and a perfect straight. And you just lost everything.",
+   "cap": "You built|a pair of|queens|and a perfect|straight.|And you just|lost everything.",
+   "pause": 0
+  },
+  {
+   "say": "This is Open Face Chinese Poker. You do not get one hand. You build three, like a tower.",
+   "cap": "This is|Open Face|Chinese Poker.|You do not get|one hand.|You build three,|like a tower.",
+   "pause": 0.5
+  },
+  {
+   "say": "Five cards on the ground floor. Five in the middle. Three at the top.",
+   "cap": "Five cards|on the|ground floor.|Five|in the middle.|Three|at the top.",
+   "pause": 0.5
+  },
+  {
+   "say": "The bottom must be the strongest. Then the middle. Then the top.",
+   "cap": "The bottom|must be|the strongest.|Then the|middle.|Then the|top.",
+   "pause": 0.5
+  },
+  {
+   "say": "You start with five cards, then get one at a time. And once a card is down, it never moves again.",
+   "cap": "You start with|five cards,|then get|one at a time.|And once|a card is down,|it never|moves again.",
+   "pause": 0.5
+  },
+  {
+   "say": "There are more than seventy two thousand ways to stack thirteen cards.",
+   "cap": "There are|more than|seventy two|thousand ways|to stack|thirteen cards.",
+   "pause": 0.5
+  },
+  {
+   "say": "Stack them at random, and the tower breaks the rule about sixty nine times in a hundred.",
+   "cap": "Stack them|at random,|and the tower|breaks the rule|about|sixty nine|times in|a hundred.",
+   "pause": 0.5
+  },
+  {
+   "say": "So here is how it dies. Four spades at the bottom, and you need just one more.",
+   "cap": "So here is|how it dies.|Four spades|at the bottom,|and you need|just one more.",
+   "pause": 0.5
+  },
+  {
+   "say": "The last card is a heart. Now your middle is stronger than your bottom. And the whole tower falls.",
+   "cap": "The last card|is a heart.|Now your middle|is stronger|than your|bottom.|And the whole|tower falls.",
+   "pause": 0.5
+  },
+  {
+   "say": "The other players did not beat you. You built it wrong.",
+   "cap": "The other|players|did not|beat you.|You built it|wrong.",
+   "pause": 0.7
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER",
+  "big": "OPEN FACE CHINESE",
+  "sub": ""
+ },
+ "sources": [
+  {
+   "name": "Pagat: Open Face Chinese Poker",
+   "url": "https://pagat.com/partition/openface.html",
+   "fetched": "2026-12-28"
+  },
+  {
+   "name": "Wikipedia: Open-face Chinese poker",
+   "url": "https://en.wikipedia.org/wiki/Open-face_Chinese_poker",
+   "fetched": "2026-12-28"
+  },
+  {
+   "name": "PokerNews: Chinese Poker Rules",
+   "url": "https://www.pokernews.com/poker-rules/chinese-poker.htm",
+   "fetched": "2026-12-28"
+  }
+ ],
+ "math": [
+  {
+   "expr": "5+5+3",
+   "expect": 13,
+   "note": "cards in the three rows"
+  },
+  {
+   "expr": "(13*12*11//6)*(10*9*8*7*6//120)",
+   "expect": 72072,
+   "note": "ways to split 13 cards into 3, 5 and 5"
+  },
+  {
+   "expr": "round(69.079)",
+   "expect": 69,
+   "note": "pipeline3d/checks/open_face_foul_sim.c, 10 million random towers: 69.079 percent are fouled"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2027-01-05T18:30:00+05:30",
+  "instagram_caption": "Weird Poker: Open Face Chinese. You hold a pair of queens and a perfect straight, and you still lose everything.\n\nHow it works: you build three hands at once from 13 cards. Five cards at the bottom, five in the middle, three on top. All of them face up.\n\nThe rule: the bottom must be your strongest hand, then the middle, then the top.\n\nThe trap: you start with 5 cards and then get one at a time, and a card can never be moved again. If one floor ends up stronger than the floor under it, that is called a foul. Your whole tower counts for nothing, and everyone who built theirs right beats you.\n\nThere are 72,072 ways to split 13 cards like this. We stacked 10 million towers at random, and about 69 in 100 broke the rule.\n\nAnimated in 3D with AI narration.\n\nEducation only. Not gambling advice. 18+\n\nWould your tower survive the last card?\n\n#theriggedgame #poker #chinesepoker #cardgames #houseofcards",
+  "youtube_title": "Open Face Chinese Poker: One Wrong Card and It All Falls",
+  "youtube_description": "Weird Poker: Open Face Chinese Poker. Each player builds three poker hands at the same time from 13 cards: five at the bottom, five in the middle and three on top. Everyone starts with five cards and then gets one card at a time. Cards are placed face up and cannot be moved later.\n\nThe bottom hand must be at least as strong as the middle, and the middle at least as strong as the top. If not, the hand is fouled and loses to every player with a legal hand.\n\nThe example: four spades wait at the bottom for a fifth. The last card is a heart, so the bottom is only king high. The straight in the middle is now stronger, and the tower is fouled.\n\nThe math: 13 cards can be split into groups of 5, 5 and 3 in 72,072 ways. In 10 million simulated towers, with 13 random cards placed at random, about 69% broke the rule. Real players choose where each card goes, so they foul less often.\n\nThe game is scored in points, not with betting rounds.\n\nEducation only. Not gambling advice. 18+ AI narration, 3D animation.\n\nSources:\n• Pagat, \"Open Face Chinese Poker\"\n• Wikipedia, \"Open-face Chinese poker\"\n• PokerNews, \"Chinese Poker Rules\"\n• Our own simulation\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}

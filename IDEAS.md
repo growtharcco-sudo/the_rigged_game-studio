@@ -85,7 +85,7 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - [used 048_weird_poker_irish] Irish Poker: four cards, then throw two away after the flop.
 - [used 089_weird_poker_baseball] Baseball: 3s and 9s are wild, a 4 face up buys an extra card. (3D Reel, night ballpark, pipeline3d/stadium.py)
 - [used 032_weird_poker_guts] Guts: everyone decides at once whether they are in.
-- Open-Face Chinese Poker: build three hands face up, card by card.
+- [used 101_weird_poker_open_face_chinese] Open-Face Chinese Poker: build three hands face up, card by card. (3D Reel, clockwork giant and card towers, pipeline3d/clockwork.py)
 - [used 090_weird_poker_pai_gow] Pai Gow Poker: split seven cards into a five and a two card hand (house-banked, show the commission). (3D Reel, dragon and lantern lake, pipeline3d/dragon.py)
 - [used 031_weird_poker_three_card_poker] Three Card Poker: a house-banked game (show the house edge).
 - [used 029_weird_poker_let_it_ride] Let It Ride: you can take back two of your three bets (house-banked).
