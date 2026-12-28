@@ -1,0 +1,110 @@
+{
+ "id": "102_weird_poker_courchevel",
+ "series": "Weird Poker",
+ "look": "pipeline3d/shots_102.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "You already have three nines, and nobody has even made a bet yet. You will probably still lose.",
+   "cap": "You already|have three|nines,|and nobody|has even made|a bet yet.|You will|probably|still lose.",
+   "pause": 0
+  },
+  {
+   "say": "This is Courchevel. Players say it was born in a rich ski town in the French Alps.",
+   "cap": "This is|Courchevel.|Players say|it was born|in a rich|ski town|in the|French Alps.",
+   "pause": 0.5
+  },
+  {
+   "say": "You get five secret cards. But you must use exactly two of them. No more, no less.",
+   "cap": "You get|five secret|cards.|But you must|use exactly|two of them.|No more,|no less.",
+   "pause": 0.5
+  },
+  {
+   "say": "Five cards go on the table. And here is the twist. The first one is turned over before anyone bets.",
+   "cap": "Five cards|go on|the table.|And here is|the twist.|The first one|is turned over|before|anyone bets.",
+   "pause": 0.5
+  },
+  {
+   "say": "So you see one card of the future. And so does everybody else.",
+   "cap": "So you see|one card|of the future.|And so does|everybody else.",
+   "pause": 0.5
+  },
+  {
+   "say": "Your five cards make ten different pairs. The table makes ten sets of three. So you are really holding one hundred hands.",
+   "cap": "Your five cards|make ten|different pairs.|The table|makes ten|sets of three.|So you are|really holding|one hundred|hands.",
+   "pause": 0.5
+  },
+  {
+   "say": "And so is every other player. That is why the monsters always come out.",
+   "cap": "And so is|every other|player.|That is why|the monsters|always|come out.",
+   "pause": 0.5
+  },
+  {
+   "say": "With six players, somebody has a straight or better almost nine times in ten.",
+   "cap": "With six players,|somebody has|a straight|or better|almost|nine times|in ten.",
+   "pause": 0.5
+  },
+  {
+   "say": "And your three nines? They lose about sixty three times in a hundred.",
+   "cap": "And your|three nines?|They lose|about|sixty three|times in|a hundred.",
+   "pause": 0.5
+  },
+  {
+   "say": "That first card was never a gift. It was bait.",
+   "cap": "That first card|was never|a gift.|It was|bait.",
+   "pause": 0.7
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER",
+  "big": "COURCHEVEL",
+  "sub": ""
+ },
+ "sources": [
+  {
+   "name": "SoMuchPoker: Courchevel, the European Omaha variant",
+   "url": "https://somuchpoker.com/poker-rules/courchevel-omaha-poker-variant/",
+   "fetched": "2026-12-29"
+  },
+  {
+   "name": "PokerListings: How to Play Courchevel Poker",
+   "url": "https://www.pokerlistings.com/poker-rules/courchevel-poker",
+   "fetched": "2026-12-29"
+  }
+ ],
+ "math": [
+  {
+   "expr": "5*4//2",
+   "expect": 10,
+   "note": "pairs from five cards"
+  },
+  {
+   "expr": "5*4*3//6",
+   "expect": 10,
+   "note": "sets of three from five table cards"
+  },
+  {
+   "expr": "10*10",
+   "expect": 100,
+   "note": "possible five card hands per player"
+  },
+  {
+   "expr": "round(88.72/10)",
+   "expect": 9,
+   "note": "pipeline3d/checks/courchevel_sim.c, 1 million deals, 6 players: a straight or better wins 88.72 percent"
+  },
+  {
+   "expr": "round(100-36.85)",
+   "expect": 63,
+   "note": "same program: 9 9 K 5 2 with a nine showing wins 36.85 percent against 5 players who all stay in"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2027-01-06T13:00:00+05:30",
+  "instagram_caption": "Weird Poker: Courchevel. You have three nines before anyone makes a bet, and you will probably still lose.\n\nHow it works: you get 5 secret cards, and 5 cards go on the table. Your hand must use exactly 2 of yours and exactly 3 from the table.\n\nThe twist: the first table card is turned over before the first bet. You see it, and so does everybody else.\n\nWhy big hands are not safe: 5 cards make 10 pairs, and the table makes 10 sets of three. That is 100 possible hands for every player.\n\nWe dealt a million games with 6 players who all stay in. Somebody had a straight or better almost 9 times in 10. Our three nines lost about 63 times in 100.\n\nPlayers say the game was born in the French ski resort with the same name.\n\nAnimated in 3D with AI narration.\n\nEducation only. Not gambling advice. 18+\n\nWould you take the bait?\n\n#theriggedgame #poker #courchevel #omahapoker #cardgames",
+  "youtube_title": "Courchevel Poker: Why Three Nines Still Lose",
+  "youtube_description": "Weird Poker: Courchevel, a five card cousin of Omaha. Each player gets five hidden cards and five cards go on the table. You must use exactly two of your own cards and exactly three from the table. The twist is that the first table card is turned face up before the first round of betting.\n\nThe story players tell is that the game started in the ski resort of Courchevel in the French Alps.\n\nThe math: five cards make 10 different pairs, and five table cards make 10 different sets of three, so each player has 100 possible five card hands. In one million simulated deals with six players who all stay to the end, the best hand was a straight or better about 89% of the time.\n\nThe example: you hold 9 9 K 5 2 and the first table card is a nine. If all six players stay in, that hand loses about 63% of the time (600,000 simulated deals). With fewer players it does better.\n\nEducation only. Not gambling advice. 18+ AI narration, 3D animation.\n\nSources:\n• SoMuchPoker, \"Courchevel: The Sleek European Omaha Variant Explained\"\n• PokerListings, \"How to Play Courchevel Poker\"\n• Our own simulation\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}

@@ -81,7 +81,7 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - [used 095_weird_poker_five_card_draw] Five Card Draw: the classic Western saloon game.
 - 2-7 Triple Draw: the worst hand wins and aces count high.
 - Badeucy: half the pot to the best badugi, half to the best 2-7 low.
-- Courchevel: Omaha with five cards and one flop card shown before betting.
+- [used 102_weird_poker_courchevel] (3D Reel, yeti in the Alps, pipeline3d/snow.py) Courchevel: Omaha with five cards and one flop card shown before betting.
 - [used 048_weird_poker_irish] Irish Poker: four cards, then throw two away after the flop.
 - [used 089_weird_poker_baseball] Baseball: 3s and 9s are wild, a 4 face up buys an extra card. (3D Reel, night ballpark, pipeline3d/stadium.py)
 - [used 032_weird_poker_guts] Guts: everyone decides at once whether they are in.
