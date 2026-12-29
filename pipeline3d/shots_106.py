@@ -90,9 +90,12 @@ def shotF(t):
         if w>0: d=V3((k-2)*.55,-8.5,.9+.25*math.sin(k*2)); p1=mz+d*w*1.15-V3(0,0,1.2*w*w); s=.8; R=eul(w*9*(-1)**k,w*7,w*5+k)@RX; h=0
         if w>.85: continue
         a=cards([p1],R[None],[ci(*c)],s,.015); a[:,27:30]=np.array([1,1,1])*(1-rd)+np.array([1,.52,.46])*rd; o.append(a); o.append(halo(p1,R,s,col,h,.035)) if h>.02 else None
-    if 0<w<1.6: o.append(puffs_(mz,w)); pr+=[burst(mz,t,bm,(3.4,1.6,.4),620,8,3,.9,3,.030,1.2)]
+    if 0<w<1.6: o.append(puffs_(mz,w)); pr+=[burst(mz,t,bm,(3.4,1.6,.4),620,8,3,.9,3,.030,1.2),haze_(mz,w)]
     o.append(confetti(t,bm+.02,mz-V3(0,1.2,0),6,260,2,2.0)); la=ease(t,30.2,30.4); cp=lerp(V3(-.6,-5.0,1.6),V3(.2,-5.4,1.1),z); return sc([jester(t,narrow=.35+.4*rd,jaw=.3+.7*la*abs(math.sin(t*12)),blink=bl(t),lean=.3*la,L=(-2.9,3.9,.4),Rr=(2.9,3.9,.4))]+o,cp,V3(0,6,1.5),t,60,.012*math.sin(t),6.6,.0035,[light(tuple(mz-V3(0,.8,-.3)),.4,(1,.6,.2),260*math.exp(-max(0,w)*9)*(w>0)+.01,shadow=False)],pr,sh=.10*math.exp(-max(0,w)*4)*(w>0))
-def puffs_(c,w): g=np.random.default_rng(5); n=46; d=g.normal(0,1,(n,3))*[.8,1.1,.7]-[0,1.2,0]; p=np.asarray(c)+d*(1-math.exp(-w*2.6))*1.25+[0,0,.45*w]; a=solid(1,p,1,None,(.62,.55,.58),.95); r=g.uniform(.25,.62,n)*min(1,w*7)*max(0,1-w/1.6)**.6; a[:,13]=a[:,14]=a[:,15]=r; return a
+def haze_(c,w): g=np.random.default_rng(8); n=70; d=g.normal(0,1,(n,3))*[1.1,.7,.8]; o=1-math.exp(-w*3); return pts(np.asarray(c)+d*o*1.1+np.array([0,0,.9])*w,.42,np.tile(np.array([.115,.075,.085])*max(0,1-w/1.5)*min(1,w*6),(n,1)))
+def puffs_(c,w):   # a cartoon burst: fire inside, creamy smoke outside, breaking into small curls
+    g=np.random.default_rng(5); n=210; d=g.normal(0,1,(n,3)); d/=np.linalg.norm(d,axis=1)[:,None]; d=d*(g.uniform(.25,1,n)**.5)[:,None]*[1.25,.9,.95]-[0,.5,0]; o=1-math.exp(-w*4.2); p=np.asarray(c)+d*o*1.55+np.array([0,0,.55])*w+.12*np.sin(w*3+d*9); r=g.uniform(.10,.30,n)*min(1,w*9)*np.clip(1.15-w/(.20+.26*g.uniform(0,1,n)),0,1)**.8; m=r>.012; k=np.clip(1-np.linalg.norm(d,axis=1)*.6-w*2.2,0,1)[:,None]
+    a=solid(1,p,1,None,(.90,.80,.74),.95); a[:,27:30]=np.array([.90,.80,.76])*(1-k)+np.array([1,.45,.08])*k; a[:,32]=(2.4*k)[:,0]; a[:,13]=a[:,14]=a[:,15]=r; return a[m]
 # ---- G: only a five (31.1 to 35.5)
 def shotG(t):
     cp,tg=V3(.2*math.sin(t*.7),-5.6,1.75),V3(0,6,1.55); T0=(32.1,32.4,32.74,33.1); u=[float(eo((t-a+.08)/.32)) for a in T0]; nd=ease(t,33.95,34.2); ix=ME[:4]; g=[.9*ease(t,a,a+.15)*pulse(t)*(1-.5*nd) for a in T0]; o=[hand(cp,tg,[ix[0],ix[1],ix[2],None,ix[3]],[u[0],u[1],u[2],0,u[3]],[g[0],g[1],g[2],0,g[3]],GLD)]
