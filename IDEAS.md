@@ -71,7 +71,7 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - [used 086_weird_poker_anaconda] Anaconda (pass the trash): 7 cards, pass 3, 2, 1 to the left (3D Reel with a giant snake, pipeline3d/snake.py).
 - [used 087_weird_poker_follow_the_queen] Follow the Queen: wild cards that change mid-hand.
 - Chinese Poker: 13 cards split into three hands.
-- Kansas City Lowball (2-7): aces are high and straights count against you.
+- [used 106_weird_poker_deuce_to_seven] Kansas City Lowball (2-7): aces are high and straights count against you.
 - [used 024_weird_poker_short_deck] Short Deck (Six Plus): no 2s to 5s, a flush beats a full house.
 - [used 036_weird_poker_indian_poker] Indian Poker (Blind Man's Bluff): your card on your forehead.
 - Big O: five card Omaha.
@@ -80,7 +80,7 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - [used 047_weird_poker_omaha] Omaha: four hole cards, but you must use exactly two of them.
 - Seven Card Stud: no shared cards, some of yours face up.
 - [used 095_weird_poker_five_card_draw] Five Card Draw: the classic Western saloon game.
-- 2-7 Triple Draw: the worst hand wins and aces count high.
+- [used 106_weird_poker_deuce_to_seven] 2-7 Triple Draw: the worst hand wins and aces count high.
 - Badeucy: half the pot to the best badugi, half to the best 2-7 low.
 - [used 102_weird_poker_courchevel] (3D Reel, yeti in the Alps, pipeline3d/snow.py) Courchevel: Omaha with five cards and one flop card shown before betting.
 - [used 048_weird_poker_irish] Irish Poker: four cards, then throw two away after the flop.
