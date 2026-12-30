@@ -1,0 +1,569 @@
+{
+ "id": "107_weird_poker_egyptian_holdem",
+ "episode": "36",
+ "series": "Weird Poker",
+ "keywords": [
+  "six",
+  "pairs",
+  "three",
+  "nines",
+  "set",
+  "pyramid",
+  "rake",
+  "house",
+  "Egyptian"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, three pairs can lose to a single set of three.",
+   "cap": "In this poker game,|three pairs can lose|to a single set of three.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #36",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "4",
+        "s": "d"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "6",
+        "s": "h"
+       },
+       {
+        "r": "3",
+        "s": "c"
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "cards": [
+       {
+        "r": "9",
+        "s": "s"
+       },
+       {
+        "r": "J",
+        "s": "d"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "s"
+       },
+       {
+        "r": "5",
+        "s": "h"
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "9",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "4",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "9",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "2",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "7",
+      "s": "d",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "BEST 6 CARDS WIN",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Egyptian Hold'em, a home game from David Morrah.",
+   "cap": "It is called|Egyptian Hold'em,|a home game|from David Morrah.",
+   "show": {
+    "kind": "title",
+    "big": "6 CARDS",
+    "tag": "EGYPTIAN HOLD'EM"
+   }
+  },
+  {
+   "say": "It plays like Texas Hold'em, with two cards each, but six shared cards.",
+   "cap": "It plays like Texas Hold'em,|with two cards each,|but six shared cards.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RULES",
+    "pose": "present",
+    "items": [
+     {
+      "text": "2 CARDS",
+      "size": 100,
+      "word": 7
+     },
+     {
+      "text": "6 SHARED",
+      "size": 90,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Your best six card hand wins, so there are three brand new hands.",
+   "cap": "Your best six card hand wins,|so there are|three brand new hands.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "present",
+    "items": [
+     {
+      "text": "BEST 6 CARDS",
+      "size": 80,
+      "word": 2
+     },
+     {
+      "text": "3 NEW HANDS",
+      "size": 80,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Double Happy is two sets of three. House Party is four of a kind plus a pair.",
+   "cap": "Double Happy is|two sets of three.|House Party is four of a kind|plus a pair.",
+   "show": {
+    "kind": "teach_card",
+    "header": "NEW HANDS",
+    "pose": "point",
+    "items": [
+     {
+      "text": "DOUBLE HAPPY",
+      "size": 76,
+      "word": 0
+     },
+     {
+      "text": "HOUSE PARTY",
+      "size": 80,
+      "word": 7,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And the strangest one, three pairs, ranks just below three of a kind.",
+   "cap": "And the strangest one,|three pairs,|ranks just below|three of a kind.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE CATCH",
+    "pose": "present",
+    "items": [
+     {
+      "text": "3 PAIRS",
+      "size": 100,
+      "word": 4
+     },
+     {
+      "text": "LOSES TO A SET",
+      "size": 72,
+      "word": 9,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Leo and Ray fold, and the board brings a king, two nines, a four, a two and a seven.",
+   "cap": "Leo and Ray fold,|and the board brings a king,|two nines, a four,|a two and a seven.",
+   "show": {
+    "kind": "table",
+    "header": "EGYPTIAN HOLD'EM",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "K",
+        "s": "h"
+       },
+       {
+        "r": "4",
+        "s": "d"
+       }
+      ],
+      "up": true,
+      "tag": "THREE PAIRS",
+      "tag_at": {
+       "beat": 1,
+       "word": 0
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "THREE PAIRS!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 4,
+         "word": 8
+        },
+        "kind": "shock",
+        "text": "WHAT?!",
+        "hold": 2.4
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "6",
+        "s": "h"
+       },
+       {
+        "r": "3",
+        "s": "c"
+       }
+      ],
+      "fold_at": {
+       "beat": 0,
+       "word": 3
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 1
+        },
+        "kind": "say",
+        "text": "I FOLD.",
+        "hold": 1.6
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "cards": [
+       {
+        "r": "9",
+        "s": "s"
+       },
+       {
+        "r": "J",
+        "s": "d"
+       }
+      ],
+      "up": true,
+      "tag": "THREE NINES",
+      "tag_at": {
+       "beat": 2,
+       "word": 0
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 4,
+       "word": 8
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 3,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "THREE NINES!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "Q",
+        "s": "s"
+       },
+       {
+        "r": "5",
+        "s": "h"
+       }
+      ],
+      "fold_at": {
+       "beat": 0,
+       "word": 3
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 3
+        },
+        "kind": "say",
+        "text": "ME TOO.",
+        "hold": 1.6
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 9
+      }
+     },
+     {
+      "r": "9",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 11
+      },
+      "hl": true
+     },
+     {
+      "r": "4",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 13
+      }
+     },
+     {
+      "r": "9",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 11,
+       "delay": 0.3
+      },
+      "hl": true
+     },
+     {
+      "r": "2",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 15
+      }
+     },
+     {
+      "r": "7",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 18
+      }
+     }
+    ],
+    "pot_at": "start",
+    "hl_at": {
+     "beat": 2,
+     "word": 0
+    },
+    "rake_at": {
+     "beat": 4,
+     "word": 18
+    },
+    "note": "THE RAKE: 2.5% TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 4,
+     "word": 19
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 5,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "max",
+   "say": "Kings, nines and fours. Three pairs, I win!",
+   "cap": "Kings, nines and fours.|Three pairs, I win!"
+  },
+  {
+   "say": "You hold a single nine, and with two on the board, that makes three nines.",
+   "cap": "You hold a single nine,|and with two on the board,|that makes three nines."
+  },
+  {
+   "who": "you",
+   "say": "Three nines beat three pairs in this game.",
+   "cap": "Three nines beat|three pairs in this game."
+  },
+  {
+   "say": "Three pairs sounds bigger, but here your set takes the pot. In a cardroom, the house takes the rake, two and a half to ten percent.",
+   "cap": "Three pairs sounds bigger,|but here your set takes the pot.|In a cardroom,|the house takes the rake,|2.5% to 10%."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. Six cards, and the same cut for me.",
+   "cap": "Thank you, gentlemen.|Six cards,|and the same cut for me.",
+   "pause": 0.35
+  },
+  {
+   "say": "New hands change who wins the pot. They never change the rake.",
+   "cap": "New hands change|who wins the pot.|They never change the rake.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCK",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 6
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 10
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #36",
+  "big": "6 CARDS",
+  "sub": "THREE PAIRS LOSE"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Invented Shared Card Poker Variants: Egyptian Hold 'Em, contributed by David Morrah (two cards each; flop of three, turn of two above them, river of one above those, a pyramid of 6 table cards; the best 6 card combination from the 6 table cards and your own 2 wins; new hands House Party (4 of a kind + a pair) and Double Happy (two lots of 3 of a kind); ranking table lists 3 of a Kind above 3 pair)",
+   "url": "https://pagat.com/poker/variants/invented/shared.html",
+   "fetched": "2026-12-31"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount; the house does not wager against its players)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-31"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two hole cards each (Pagat)"
+  },
+  {
+   "expr": "3 + 2 + 1",
+   "expect": 6,
+   "note": "flop 3, turn 2, river 1 = six table cards (Pagat)"
+  },
+  {
+   "expr": "2 + 6",
+   "expect": 8,
+   "note": "best 6 cards chosen from 8"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three new hands: House Party, Double Happy, 3 pair (Pagat)"
+  },
+  {
+   "expr": "4 + 2",
+   "expect": 6,
+   "note": "House Party = four of a kind plus a pair"
+  },
+  {
+   "expr": "3 + 3",
+   "expect": 6,
+   "note": "Double Happy = two sets of three"
+  },
+  {
+   "expr": "4 > 3",
+   "expect": true,
+   "note": "Python 6-card evaluator with Pagat ranking (3 of a kind ranks above 3 pair), board Kc 9d 4s 9h 2c 7d: MAX Kh 4d = three pair K K 9 9 4 4 (rank 3); YOU 9s Jd = three nines with K J 7 (rank 4) and wins; LEO 6h 3c and RAY Qs 5h fold; no straight or flush possible"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "36",
+   "expect": 36,
+   "note": "Weird Poker part 36"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-31T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 36: Egyptian Hold'em, the poker game where three pairs can lose to a single set.\n\nYou get two cards, and six shared cards come out like a pyramid: three, then two, then one. Your best six card hand wins, so there are new hands like Double Happy and House Party, and three pairs ranks just below three of a kind. Max had three pairs, your three nines took the pot, and in a cardroom the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you have guessed that three pairs loses to three nines?\n\n#theriggedgame #poker #holdem #cardgames #pokervariants",
+  "youtube_title": "Egyptian Hold'em: Where Three Pairs Lose to a Set",
+  "youtube_description": "Weird Poker, part 36: Egyptian Hold'em, a home game from David Morrah described on Pagat. Two cards each and six shared cards dealt as a pyramid, and the best six card hand wins, which adds new hands like Double Happy and House Party and puts three pairs below three of a kind. The catch: in a cardroom the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Invented Shared Card Poker Variants\" (Egyptian Hold 'Em)\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "id": "108_how_to_play_boule",
+ "episode": "108",
+ "series": "How To Play",
+ "keywords": [
+  "nine",
+  "yellow",
+  "five",
+  "boule",
+  "eighteen",
+  "edge",
+  "house",
+  "ninth"
+ ],
+ "beats": [
+  {
+   "say": "What would roulette look like with only nine numbers on the wheel?",
+   "cap": "What would roulette|look like with|only nine numbers|on the wheel?",
+   "show": {
+    "kind": "cards",
+    "items": [
+     {
+      "text": "1 TO 9",
+      "icon": "wheel",
+      "delay": -1.0
+     },
+     {
+      "text": "18 POCKETS",
+      "icon": "chip",
+      "delay": -1.0
+     },
+     {
+      "text": "5 = ?",
+      "icon": "cash",
+      "delay": -1.0
+     }
+    ]
+   }
+  },
+  {
+   "say": "It is real. It is called boule, French for ball, and it grew out of a horse racing game.",
+   "cap": "It is real.|It is called boule,|French for ball,|and it grew out of|a horse racing game.",
+   "show": {
+    "kind": "title",
+    "big": "BOULE",
+    "tag": "HOW TO PLAY"
+   }
+  },
+  {
+   "say": "The wheel has eighteen pockets, numbered one to nine, and every number appears twice.",
+   "cap": "The wheel has eighteen pockets,|numbered one to nine,|and every number appears twice.",
+   "show": {
+    "kind": "teach_card",
+    "header": "HOW TO PLAY: BOULE",
+    "pose": "present",
+    "items": [
+     {
+      "text": "18 POCKETS",
+      "size": 90,
+      "word": 3
+     },
+     {
+      "text": "1 TO 9, TWICE",
+      "size": 76,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bet on one number, and if the rubber ball lands there, it pays seven to one.",
+   "cap": "Bet on one number,|and if the rubber ball lands there,|it pays 7 to 1.",
+   "show": {
+    "kind": "teach_card",
+    "header": "ONE NUMBER",
+    "pose": "point",
+    "items": [
+     {
+      "text": "1 NUMBER",
+      "size": 100,
+      "word": 2
+     },
+     {
+      "text": "PAYS 7 TO 1",
+      "size": 86,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Or bet red or black, odd or even, low or high, which all pay even money.",
+   "cap": "Or bet red or black,|odd or even, low or high,|which all pay even money.",
+   "show": {
+    "kind": "teach_card",
+    "header": "EVEN MONEY",
+    "pose": "present",
+    "items": [
+     {
+      "text": "RED / BLACK",
+      "size": 86,
+      "word": 2
+     },
+     {
+      "text": "PAYS 1 TO 1",
+      "size": 86,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But the five is yellow. When the ball lands on five, every even money bet loses.",
+   "cap": "But the five is yellow.|When the ball lands on five,|every even money bet loses.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE CATCH",
+    "pose": "point",
+    "items": [
+     {
+      "text": "YELLOW 5",
+      "size": 100,
+      "word": 4
+     },
+     {
+      "text": "EVEN BETS LOSE",
+      "size": 72,
+      "word": 15,
+      "card": "gold"
+     }
+    ],
+    "stamp": "ALL LOSE",
+    "stamp_at": {
+     "beat": 0,
+     "word": 15
+    }
+   }
+  },
+  {
+   "say": "A single number has two pockets out of eighteen, so a fair price would be eight to one.",
+   "cap": "A single number has|two pockets out of eighteen,|so a fair price|would be 8 to 1.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE MATH",
+    "pose": "present",
+    "items": [
+     {
+      "text": "2 IN 18",
+      "size": 110,
+      "word": 4
+     },
+     {
+      "text": "FAIR: 8 TO 1",
+      "size": 86,
+      "word": 14,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "On every bet, the house keeps one ninth on average: eleven point one one percent.",
+   "cap": "On every bet,|the house keeps|one ninth on average:|11.11%.",
+   "show": {
+    "kind": "counter",
+    "value": 11.11,
+    "decimals": 2,
+    "suffix": "%",
+    "unit": "HOUSE EDGE",
+    "count_at": {
+     "beat": 0,
+     "word": 10
+    },
+    "dur": 1.4,
+    "chips": false
+   }
+  },
+  {
+   "say": "European roulette keeps about two point seven percent. Boule keeps about four times as much.",
+   "cap": "European roulette|keeps about 2.7%.|Boule keeps about|four times as much.",
+   "show": {
+    "kind": "teach_card",
+    "header": "COMPARE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "ROULETTE 2.7%",
+      "size": 72,
+      "word": 2
+     },
+     {
+      "text": "BOULE 11.1%",
+      "size": 80,
+      "word": 9,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "who": "ace",
+   "say": "Nine little numbers, my friends, and the yellow one is mine.",
+   "cap": "Nine little numbers,|my friends,|and the yellow one is mine."
+  },
+  {
+   "say": "Fewer numbers look friendlier, but the five quietly takes one ninth.",
+   "cap": "Fewer numbers look friendlier,|but the five|quietly takes one ninth.",
+   "show": {
+    "kind": "ending",
+    "wrong": "SAFE",
+    "right": "THE 5",
+    "strike_at": {
+     "beat": 0,
+     "word": 3
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 6
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "BOULE",
+  "sub": "ROULETTE WITH 9 NUMBERS"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, Boule (gambling game) (French for ball; dates back to the 19th-century game Petits-Chevaux; 18 pockets numbered 1 to 9, each twice; 5 is yellow and corresponds to the zero, all simple chance bets lose on 5; rubber ball; plein pays 7:1, cheval 3:1; overall house advantage 11.11%; European roulette 2.70%. References: The Complete Hoyle's Games, rev. Lawrence H. Dawson, 1950; Ralph Tegtmeier, Casino, DuMont 1989; Thierry Depaulis 2007)",
+   "url": "https://en.wikipedia.org/wiki/Boule_(gambling_game)",
+   "fetched": "2026-12-31"
+  }
+ ],
+ "math": [
+  {
+   "expr": "9 * 2",
+   "expect": 18,
+   "note": "numbers 1 to 9, each twice = 18 pockets (Wikipedia)"
+  },
+  {
+   "expr": "7",
+   "expect": 7,
+   "note": "single number pays 7 to 1 (Wikipedia)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "even money bets pay 1 to 1"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "the yellow five: simple chance bets lose (Wikipedia)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "a single number has two pockets"
+  },
+  {
+   "expr": "(18 - 2) / 2",
+   "expect": 8,
+   "note": "fair odds on one number: 16 losing pockets to 2 winning = 8 to 1"
+  },
+  {
+   "expr": "round(-((2/18)*7 - (16/18)) * 100, 2)",
+   "expect": 11.11,
+   "note": "single number at 7 to 1: house edge 1/9 = 11.11%"
+  },
+  {
+   "expr": "round(-((8/18)*1 - (10/18)) * 100, 2)",
+   "expect": 11.11,
+   "note": "even money bet: 8 winning pockets of 18 (5 loses): 11.11%, matches Wikipedia"
+  },
+  {
+   "expr": "round(1/9 * 100, 2)",
+   "expect": 11.11,
+   "note": "one ninth"
+  },
+  {
+   "expr": "round(100/37, 1)",
+   "expect": 2.7,
+   "note": "European roulette house edge 1/37 = 2.70% (Wikipedia)"
+  },
+  {
+   "expr": "round((1/9) / (1/37))",
+   "expect": 4,
+   "note": "about four times as much (37/9 = 4.1)"
+  },
+  {
+   "expr": "round(11.11, 1)",
+   "expect": 11.1,
+   "note": "11.1% on screen"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-31T18:30:00+05:30",
+  "instagram_caption": "Roulette with only nine numbers exists, and it is called boule.\n\nEighteen pockets, numbered one to nine twice. One number pays 7 to 1 when a fair price would be 8 to 1, and the yellow five makes every even money bet lose. On every bet the house keeps one ninth on average, 11.11%, about four times European roulette's 2.7%.\n\nEducation only. Not gambling advice. 18+\n\nHad you ever heard of the yellow five before today?\n\n#theriggedgame #casino #roulette #boule #casinohistory",
+  "youtube_title": "How To Play Boule: Roulette With Only Nine Numbers",
+  "youtube_description": "How To Play: boule, a French game that grew out of the old horse racing game Petits Chevaux. The wheel has eighteen pockets numbered one to nine twice, a single number pays 7 to 1, and when the yellow five comes up every even money bet loses. That gives the house one ninth of every bet on average, 11.11%, about four times European roulette.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Boule (gambling game)\" (citing The Complete Hoyle's Games, 1950)\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Roulette #Shorts"
+ }
+}

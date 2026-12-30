@@ -60,6 +60,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 052_how_to_play_dragon_tiger] How to play Dragon Tiger: one card each, higher wins even money. Catch: a tie takes half your bet on many tables (3.73% with 8 decks), Tie bet at 8 to 1 has a 32.77% edge.
 - [used 058_how_to_play_chuck_a_luck] How to play Chuck-a-luck (birdcage): pick 1 to 6, three dice pay 1, 2, 3 to 1. Catch: "3 out of 6" looks like 50% but the dice overlap (91/216 = 42%), house edge 7.87%.
 - [used 099_how_to_play_two_up] How to play two-up: two coins off the kip, heads wins, tails loses, odds throws again; Anzac Day, no cut in Queensland clubs. Catch: casinos make five odds in a row lose every heads and tails bet (1 in 32, 3.125% edge).
+- [used 108_how_to_play_boule] How to play boule: 18 pockets, 1 to 9 twice, a single number pays 7 to 1, the yellow 5 beats every even money bet. Catch: house edge 11.11% on every bet (Wikipedia, citing Hoyle).
 - [used 064_how_to_play_fan_tan] How to play Fan-Tan: beads under a bowl, counted off in fours, 1 to 4 left wins. Catch: fair 3 to 1, but Macau keeps 5% of wins (house edge 3.75%).
 
 Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new type of poker, in the big 3D style (pipeline3d/).
@@ -117,5 +118,7 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - [used 100_weird_poker_texas_reach_around] Texas Reach Around: three hole cards (the third comes later), four shared cards; your lowest hole card and every card of that rank are wild for you (Pagat invented shared page, Nick Henson).
 - [used 103_weird_poker_hollywood_holdem] Hollywood Hold'em: after the flop, swap both hole cards for two new ones for a fixed fee paid to the pot (Pagat invented shared page, Brian J. Cavanaugh).
 - [used 105_weird_poker_mutual_of_omaha] Mutual of Omaha: three hole cards, buy a fourth once the board is out (stake to the pot), use exactly two (Pagat invented shared page, Dennis Verbeek).
-- Still open, fit the table (2 to 3 cards): Breaker (a joker hole card; needs a joker card drawn), Egyptian Hold'em (best 6 cards), Blind Hold'em (no betting) (Pagat invented shared page).
+- [used 107_weird_poker_egyptian_holdem] Egyptian Hold'em: six table cards in a pyramid, best 6 card hand, three pairs ranks below three of a kind (Pagat invented shared page, David Morrah).
+- [used 109_weird_poker_blind_holdem] Blind Hold'em: Texas Hold'em with no betting, fixed stakes, pure chance (Pagat invented shared page, Ilya Bugreyev).
+- Still open, fit the table (2 to 3 cards): Breaker (a joker hole card; needs a joker card drawn) (Pagat invented shared page).
 - Note: the table scene fits up to 4 cards per seat; 5 or more (Courchevel, Big O, Five Card Draw) overlap, so skip those.

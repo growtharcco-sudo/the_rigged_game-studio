@@ -1,0 +1,947 @@
+{
+ "id": "107_weird_poker_egyptian_holdem",
+ "episode": "36",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "six",
+  "pairs",
+  "three",
+  "nines",
+  "set",
+  "pyramid",
+  "rake",
+  "house",
+  "Egyptian"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, three pairs can lose to a single set of three.",
+   "cap": "In this poker game,|three pairs can lose|to a single set of three.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called Egyptian Hold'em, a home game from David Morrah.",
+   "cap": "It is called|Egyptian Hold'em,|a home game|from David Morrah.",
+   "pause": 0.45
+  },
+  {
+   "say": "It plays like Texas Hold'em, with two cards each, but six shared cards.",
+   "cap": "It plays like Texas Hold'em,|with two cards each,|but six shared cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "Your best six card hand wins, so there are three brand new hands.",
+   "cap": "Your best six card hand wins,|so there are|three brand new hands.",
+   "pause": 0.45
+  },
+  {
+   "say": "Double Happy is two sets of three. House Party is four of a kind plus a pair.",
+   "cap": "Double Happy is|two sets of three.|House Party is four of a kind|plus a pair.",
+   "pause": 0.45
+  },
+  {
+   "say": "And the strangest one, three pairs, ranks just below three of a kind.",
+   "cap": "And the strangest one,|three pairs,|ranks just below|three of a kind.",
+   "pause": 0.45
+  },
+  {
+   "say": "Leo and Ray fold, and the board brings a king, two nines, a four, a two and a seven.",
+   "cap": "Leo and Ray fold,|and the board brings a king,|two nines, a four,|a two and a seven.",
+   "pause": 0.45
+  },
+  {
+   "say": "Kings, nines and fours. Three pairs, I win!",
+   "cap": "Kings, nines and fours.|Three pairs, I win!",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "You hold a single nine, and with two on the board, that makes three nines.",
+   "cap": "You hold a single nine,|and with two on the board,|that makes three nines.",
+   "pause": 0.45
+  },
+  {
+   "say": "Three nines beat three pairs in this game.",
+   "cap": "Three nines beat|three pairs in this game.",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "Three pairs sounds bigger, but here your set takes the pot. In a cardroom, the house takes the rake, two and a half to ten percent.",
+   "cap": "Three pairs sounds bigger,|but here your set takes the pot.|In a cardroom,|the house takes the rake,|2.5% to 10%.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Six cards, and the same cut for me.",
+   "cap": "Thank you, gentlemen.|Six cards,|and the same cut for me.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "New hands change who wins the pot. They never change the rake.",
+   "cap": "New hands change|who wins the pot.|They never change the rake.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "4",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "6",
+         "s": "h"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "9",
+         "s": "s"
+        },
+        {
+         "r": "J",
+         "s": "d"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "s"
+        },
+        {
+         "r": "5",
+         "s": "h"
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "c"
+      },
+      {
+       "r": "9",
+       "s": "d"
+      },
+      {
+       "r": "4",
+       "s": "s"
+      },
+      {
+       "r": "9",
+       "s": "h"
+      },
+      {
+       "r": "2",
+       "s": "c"
+      },
+      {
+       "r": "7",
+       "s": "d"
+      }
+     ],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": -1,
+     "b4_at": -1,
+     "b5_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "BEST 6 CARDS WIN",
+     "y": 440,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #36",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": 1,
+     "text": "6 CARDS",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "EGYPTIAN HOLD'EM",
+     "y": 520,
+     "at": 1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "2 CARDS",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "6 SHARED",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE RULES",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "BEST 6 CARDS",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 10,
+      "d": 0.0
+     },
+     "text": "3 NEW HANDS",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 0,
+      "d": 0.2
+     },
+     "text": "DOUBLE HAPPY",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 7,
+      "d": 0.0
+     },
+     "text": "HOUSE PARTY",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "NEW HANDS",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "3 PAIRS",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 9,
+      "d": 0.0
+     },
+     "text": "LOSES TO A SET",
+     "font": "Inter-Black",
+     "size": 72,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE CATCH",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 6,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "K",
+         "s": "h"
+        },
+        {
+         "r": "4",
+         "s": "d"
+        }
+       ],
+       "tag": "THREE PAIRS",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "THREE PAIRS!",
+         "hold": 2.0
+        },
+        {
+         "kind": "shock",
+         "text": "WHAT?!",
+         "hold": 2.4
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "6",
+         "s": "h"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ],
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "I FOLD.",
+         "hold": 1.6
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "9",
+         "s": "s"
+        },
+        {
+         "r": "J",
+         "s": "d"
+        }
+       ],
+       "tag": "THREE NINES",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "THREE NINES!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "s"
+        },
+        {
+         "r": "5",
+         "s": "h"
+        }
+       ],
+       "reacts": [
+        {
+         "kind": "say",
+         "text": "ME TOO.",
+         "hold": 1.6
+        }
+       ]
+      }
+     ],
+     "board": [
+      {
+       "r": "K",
+       "s": "c"
+      },
+      {
+       "r": "9",
+       "s": "d",
+       "hl": true
+      },
+      {
+       "r": "4",
+       "s": "s"
+      },
+      {
+       "r": "9",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "2",
+       "s": "c"
+      },
+      {
+       "r": "7",
+       "s": "d"
+      }
+     ],
+     "r0_0_at": {
+      "b": 7,
+      "w": 0
+     },
+     "r0_1_at": {
+      "b": 10,
+      "w": 8
+     },
+     "d0_at": -1,
+     "g0_at": {
+      "b": 7,
+      "w": 0
+     },
+     "r1_0_at": {
+      "b": 6,
+      "w": 1
+     },
+     "d1_at": -1,
+     "o1_at": {
+      "b": 6,
+      "w": 3
+     },
+     "r2_0_at": {
+      "b": 9,
+      "w": 0
+     },
+     "d2_at": -1,
+     "w2_at": {
+      "b": 10,
+      "w": 8
+     },
+     "g2_at": {
+      "b": 8,
+      "w": 0
+     },
+     "r3_0_at": {
+      "b": 6,
+      "w": 3
+     },
+     "d3_at": -1,
+     "o3_at": {
+      "b": 6,
+      "w": 3
+     },
+     "b0_at": {
+      "b": 6,
+      "w": 9
+     },
+     "b1_at": {
+      "b": 6,
+      "w": 11
+     },
+     "b2_at": {
+      "b": 6,
+      "w": 13
+     },
+     "b3_at": {
+      "b": 6,
+      "w": 11,
+      "d": 0.3
+     },
+     "b4_at": {
+      "b": 6,
+      "w": 15
+     },
+     "b5_at": {
+      "b": 6,
+      "w": 18
+     },
+     "dealer_reacts": [
+      {
+       "text": "THANK YOU!",
+       "hold": 2.4
+      }
+     ],
+     "dr0_at": {
+      "b": 11,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 10,
+      "w": 18
+     },
+     "hl_at": {
+      "b": 8,
+      "w": 0
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE RAKE: 2.5% TO 10%",
+     "y": 440,
+     "at": {
+      "b": 10,
+      "w": 19
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "EGYPTIAN HOLD'EM",
+     "y": 150,
+     "at": 6,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 12,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 12,
+     "text": "LUCK",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 12,
+      "w": 6
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 12,
+      "w": 10
+     },
+     "text": "RAKE",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 12,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #36",
+  "big": "6 CARDS",
+  "sub": "THREE PAIRS LOSE"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Invented Shared Card Poker Variants: Egyptian Hold 'Em, contributed by David Morrah (two cards each; flop of three, turn of two above them, river of one above those, a pyramid of 6 table cards; the best 6 card combination from the 6 table cards and your own 2 wins; new hands House Party (4 of a kind + a pair) and Double Happy (two lots of 3 of a kind); ranking table lists 3 of a Kind above 3 pair)",
+   "url": "https://pagat.com/poker/variants/invented/shared.html",
+   "fetched": "2026-12-31"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount; the house does not wager against its players)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-31"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-31T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 36: Egyptian Hold'em, the poker game where three pairs can lose to a single set.\n\nYou get two cards, and six shared cards come out like a pyramid: three, then two, then one. Your best six card hand wins, so there are new hands like Double Happy and House Party, and three pairs ranks just below three of a kind. Max had three pairs, your three nines took the pot, and in a cardroom the house takes the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you have guessed that three pairs loses to three nines?\n\n#theriggedgame #poker #holdem #cardgames #pokervariants",
+  "youtube_title": "Egyptian Hold'em: Where Three Pairs Lose to a Set",
+  "youtube_description": "Weird Poker, part 36: Egyptian Hold'em, a home game from David Morrah described on Pagat. Two cards each and six shared cards dealt as a pyramid, and the best six card hand wins, which adds new hands like Double Happy and House Party and puts three pairs below three of a kind. The catch: in a cardroom the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Invented Shared Card Poker Variants\" (Egyptian Hold 'Em)\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ },
+ "math": [
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two hole cards each (Pagat)"
+  },
+  {
+   "expr": "3 + 2 + 1",
+   "expect": 6,
+   "note": "flop 3, turn 2, river 1 = six table cards (Pagat)"
+  },
+  {
+   "expr": "2 + 6",
+   "expect": 8,
+   "note": "best 6 cards chosen from 8"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three new hands: House Party, Double Happy, 3 pair (Pagat)"
+  },
+  {
+   "expr": "4 + 2",
+   "expect": 6,
+   "note": "House Party = four of a kind plus a pair"
+  },
+  {
+   "expr": "3 + 3",
+   "expect": 6,
+   "note": "Double Happy = two sets of three"
+  },
+  {
+   "expr": "4 > 3",
+   "expect": true,
+   "note": "Python 6-card evaluator with Pagat ranking (3 of a kind ranks above 3 pair), board Kc 9d 4s 9h 2c 7d: MAX Kh 4d = three pair K K 9 9 4 4 (rank 3); YOU 9s Jd = three nines with K J 7 (rank 4) and wins; LEO 6h 3c and RAY Qs 5h fold; no straight or flush possible"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "36",
+   "expect": 36,
+   "note": "Weird Poker part 36"
+  }
+ ]
+}

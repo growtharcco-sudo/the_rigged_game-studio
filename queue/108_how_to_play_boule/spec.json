@@ -1,0 +1,758 @@
+{
+ "id": "108_how_to_play_boule",
+ "episode": "108",
+ "series": "How To Play",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "nine",
+  "yellow",
+  "five",
+  "boule",
+  "eighteen",
+  "edge",
+  "house",
+  "ninth"
+ ],
+ "phrases": [
+  {
+   "say": "What would roulette look like with only nine numbers on the wheel?",
+   "cap": "What would roulette|look like with|only nine numbers|on the wheel?",
+   "pause": 0.45
+  },
+  {
+   "say": "It is real. It is called boule, French for ball, and it grew out of a horse racing game.",
+   "cap": "It is real.|It is called boule,|French for ball,|and it grew out of|a horse racing game.",
+   "pause": 0.45
+  },
+  {
+   "say": "The wheel has eighteen pockets, numbered one to nine, and every number appears twice.",
+   "cap": "The wheel has eighteen pockets,|numbered one to nine,|and every number appears twice.",
+   "pause": 0.45
+  },
+  {
+   "say": "Bet on one number, and if the rubber ball lands there, it pays seven to one.",
+   "cap": "Bet on one number,|and if the rubber ball lands there,|it pays 7 to 1.",
+   "pause": 0.45
+  },
+  {
+   "say": "Or bet red or black, odd or even, low or high, which all pay even money.",
+   "cap": "Or bet red or black,|odd or even, low or high,|which all pay even money.",
+   "pause": 0.45
+  },
+  {
+   "say": "But the five is yellow. When the ball lands on five, every even money bet loses.",
+   "cap": "But the five is yellow.|When the ball lands on five,|every even money bet loses.",
+   "pause": 0.45
+  },
+  {
+   "say": "A single number has two pockets out of eighteen, so a fair price would be eight to one.",
+   "cap": "A single number has|two pockets out of eighteen,|so a fair price|would be 8 to 1.",
+   "pause": 0.45
+  },
+  {
+   "say": "On every bet, the house keeps one ninth on average: eleven point one one percent.",
+   "cap": "On every bet,|the house keeps|one ninth on average:|11.11%.",
+   "pause": 0.45
+  },
+  {
+   "say": "European roulette keeps about two point seven percent. Boule keeps about four times as much.",
+   "cap": "European roulette|keeps about 2.7%.|Boule keeps about|four times as much.",
+   "pause": 0.45
+  },
+  {
+   "say": "Nine little numbers, my friends, and the yellow one is mine.",
+   "cap": "Nine little numbers,|my friends,|and the yellow one is mine.",
+   "pause": 0.45,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "Fewer numbers look friendlier, but the five quietly takes one ninth.",
+   "cap": "Fewer numbers look friendlier,|but the five|quietly takes one ninth.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "study"
+    },
+    {
+     "type": "cards",
+     "at": -1,
+     "items": [
+      {
+       "text": "1 TO 9",
+       "icon": "wheel",
+       "at": {
+        "b": 0,
+        "d": -1.0
+       }
+      },
+      {
+       "text": "18 POCKETS",
+       "icon": "chip",
+       "at": {
+        "b": 0,
+        "d": -1.0
+       }
+      },
+      {
+       "text": "5 = ?",
+       "icon": "cash",
+       "at": {
+        "b": 0,
+        "d": -1.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": 1,
+     "text": "BOULE",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "HOW TO PLAY",
+     "y": 520,
+     "at": 1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 3,
+      "d": 0.2
+     },
+     "text": "18 POCKETS",
+     "font": "Inter-Black",
+     "size": 90,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "1 TO 9, TWICE",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "HOW TO PLAY: BOULE",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "1 NUMBER",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "PAYS 7 TO 1",
+     "font": "Inter-Black",
+     "size": 86,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "ONE NUMBER",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 4,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "RED / BLACK",
+     "font": "Inter-Black",
+     "size": 86,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 4,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "PAYS 1 TO 1",
+     "font": "Inter-Black",
+     "size": 86,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "EVEN MONEY",
+     "y": 300,
+     "at": 4,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "YELLOW 5",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 15,
+      "d": 0.0
+     },
+     "text": "EVEN BETS LOSE",
+     "font": "Inter-Black",
+     "size": 72,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "ALL LOSE",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 5,
+      "w": 15
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE CATCH",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 4,
+      "d": 0.2
+     },
+     "text": "2 IN 18",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 14,
+      "d": 0.0
+     },
+     "text": "FAIR: 8 TO 1",
+     "font": "Inter-Black",
+     "size": 86,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE MATH",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 7,
+     "value": 11.11,
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 2,
+     "count_at": {
+      "b": 7,
+      "w": 10
+     },
+     "dur": 1.4,
+     "chips": false,
+     "unit": "HOUSE EDGE"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 2,
+      "d": 0.2
+     },
+     "text": "ROULETTE 2.7%",
+     "font": "Inter-Black",
+     "size": 72,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 9,
+      "d": 0.0
+     },
+     "text": "BOULE 11.1%",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "COMPARE",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 10,
+     "text": "SAFE",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 10,
+      "w": 3
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 10,
+      "w": 6
+     },
+     "text": "THE 5",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 10,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "HOW TO PLAY",
+  "big": "BOULE",
+  "sub": "ROULETTE WITH 9 NUMBERS"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, Boule (gambling game) (French for ball; dates back to the 19th-century game Petits-Chevaux; 18 pockets numbered 1 to 9, each twice; 5 is yellow and corresponds to the zero, all simple chance bets lose on 5; rubber ball; plein pays 7:1, cheval 3:1; overall house advantage 11.11%; European roulette 2.70%. References: The Complete Hoyle's Games, rev. Lawrence H. Dawson, 1950; Ralph Tegtmeier, Casino, DuMont 1989; Thierry Depaulis 2007)",
+   "url": "https://en.wikipedia.org/wiki/Boule_(gambling_game)",
+   "fetched": "2026-12-31"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2026-12-31T18:30:00+05:30",
+  "instagram_caption": "Roulette with only nine numbers exists, and it is called boule.\n\nEighteen pockets, numbered one to nine twice. One number pays 7 to 1 when a fair price would be 8 to 1, and the yellow five makes every even money bet lose. On every bet the house keeps one ninth on average, 11.11%, about four times European roulette's 2.7%.\n\nEducation only. Not gambling advice. 18+\n\nHad you ever heard of the yellow five before today?\n\n#theriggedgame #casino #roulette #boule #casinohistory",
+  "youtube_title": "How To Play Boule: Roulette With Only Nine Numbers",
+  "youtube_description": "How To Play: boule, a French game that grew out of the old horse racing game Petits Chevaux. The wheel has eighteen pockets numbered one to nine twice, a single number pays 7 to 1, and when the yellow five comes up every even money bet loses. That gives the house one ninth of every bet on average, 11.11%, about four times European roulette.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Boule (gambling game)\" (citing The Complete Hoyle's Games, 1950)\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Roulette #Shorts"
+ },
+ "math": [
+  {
+   "expr": "9 * 2",
+   "expect": 18,
+   "note": "numbers 1 to 9, each twice = 18 pockets (Wikipedia)"
+  },
+  {
+   "expr": "7",
+   "expect": 7,
+   "note": "single number pays 7 to 1 (Wikipedia)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "even money bets pay 1 to 1"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "the yellow five: simple chance bets lose (Wikipedia)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "a single number has two pockets"
+  },
+  {
+   "expr": "(18 - 2) / 2",
+   "expect": 8,
+   "note": "fair odds on one number: 16 losing pockets to 2 winning = 8 to 1"
+  },
+  {
+   "expr": "round(-((2/18)*7 - (16/18)) * 100, 2)",
+   "expect": 11.11,
+   "note": "single number at 7 to 1: house edge 1/9 = 11.11%"
+  },
+  {
+   "expr": "round(-((8/18)*1 - (10/18)) * 100, 2)",
+   "expect": 11.11,
+   "note": "even money bet: 8 winning pockets of 18 (5 loses): 11.11%, matches Wikipedia"
+  },
+  {
+   "expr": "round(1/9 * 100, 2)",
+   "expect": 11.11,
+   "note": "one ninth"
+  },
+  {
+   "expr": "round(100/37, 1)",
+   "expect": 2.7,
+   "note": "European roulette house edge 1/37 = 2.70% (Wikipedia)"
+  },
+  {
+   "expr": "round((1/9) / (1/37))",
+   "expect": 4,
+   "note": "about four times as much (37/9 = 4.1)"
+  },
+  {
+   "expr": "round(11.11, 1)",
+   "expect": 11.1,
+   "note": "11.1% on screen"
+  }
+ ]
+}

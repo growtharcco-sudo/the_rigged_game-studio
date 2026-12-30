@@ -1,0 +1,555 @@
+{
+ "id": "109_weird_poker_blind_holdem",
+ "episode": "37",
+ "series": "Weird Poker",
+ "keywords": [
+  "bet",
+  "fold",
+  "bluff",
+  "chance",
+  "stake",
+  "straight",
+  "deuces",
+  "aces",
+  "rake",
+  "house",
+  "Blind"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, nobody can bet, nobody can fold, and nobody can bluff.",
+   "cap": "In this poker game,|nobody can bet,|nobody can fold,|and nobody can bluff.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #37",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "2",
+        "s": "d"
+       },
+       {
+        "r": "2",
+        "s": "h"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       },
+       {
+        "r": "10",
+        "s": "d"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "9",
+        "s": "c"
+       },
+       {
+        "r": "10",
+        "s": "c"
+       }
+      ],
+      "up": true
+     }
+    ],
+    "board": [
+     {
+      "r": "Q",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "8",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "3",
+      "s": "s",
+      "at": "start"
+     },
+     {
+      "r": "J",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "2",
+      "s": "c",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "NO BETTING AT ALL",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Blind Hold'em, and the cards decide everything.",
+   "cap": "It is called Blind Hold'em,|and the cards|decide everything.",
+   "show": {
+    "kind": "title",
+    "big": "NO BETS",
+    "tag": "BLIND HOLD'EM"
+   }
+  },
+  {
+   "say": "Everyone puts in the same fixed stake, and everyone stays in to the very end.",
+   "cap": "Everyone puts in|the same fixed stake,|and everyone stays in|to the very end.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE RULES",
+    "pose": "present",
+    "items": [
+     {
+      "text": "FIXED STAKE",
+      "size": 86,
+      "word": 6
+     },
+     {
+      "text": "NOBODY FOLDS",
+      "size": 80,
+      "word": 9,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Two cards each, five shared cards, and the best five card hand takes the pot.",
+   "cap": "Two cards each,|five shared cards,|and the best five card hand|takes the pot.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE DEAL",
+    "pose": "point",
+    "items": [
+     {
+      "text": "2 + 5",
+      "size": 110,
+      "word": 3
+     },
+     {
+      "text": "BEST HAND WINS",
+      "size": 72,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The rules page says it plainly: this is a game of pure chance.",
+   "cap": "The rules page|says it plainly:|this is a game|of pure chance.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "present",
+    "items": [
+     {
+      "text": "PURE CHANCE",
+      "size": 86,
+      "word": 10
+     },
+     {
+      "text": "NO DECISIONS",
+      "size": 80,
+      "word": 11,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Four stakes go in, the cards come out, and everyone flips at once.",
+   "cap": "Four stakes go in,|the cards come out,|and everyone flips at once.",
+   "show": {
+    "kind": "table",
+    "header": "BLIND HOLD'EM",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "s"
+       },
+       {
+        "r": "A",
+        "s": "d"
+       }
+      ],
+      "flip_at": {
+       "beat": 0,
+       "word": 10
+      },
+      "tag": "PAIR OF ACES",
+      "tag_at": {
+       "beat": 1,
+       "word": 0
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 1,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "POCKET ACES!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 2,
+         "word": 1
+        },
+        "kind": "shock",
+        "text": "NO WAY!",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "2",
+        "s": "d"
+       },
+       {
+        "r": "2",
+        "s": "h"
+       }
+      ],
+      "flip_at": {
+       "beat": 0,
+       "word": 10
+      },
+      "tag": "THREE DEUCES",
+      "tag_at": {
+       "beat": 2,
+       "word": 0
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 2,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "THREE DEUCES!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 3,
+         "word": 1
+        },
+        "kind": "shock",
+        "text": "WHAT?!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "s"
+       },
+       {
+        "r": "10",
+        "s": "d"
+       }
+      ],
+      "flip_at": {
+       "beat": 0,
+       "word": 10
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 4,
+         "word": 0
+        },
+        "kind": "say",
+        "text": "NO CHOICES.",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "9",
+        "s": "c"
+       },
+       {
+        "r": "10",
+        "s": "c"
+       }
+      ],
+      "flip_at": {
+       "beat": 0,
+       "word": 10
+      },
+      "tag": "STRAIGHT",
+      "tag_at": {
+       "beat": 3,
+       "word": 0
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 5,
+       "word": 3
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 3,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "STRAIGHT!",
+        "hold": 2.2
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "Q",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 5,
+       "delay": 0.0
+      },
+      "hl": true
+     },
+     {
+      "r": "8",
+      "s": "d",
+      "at": {
+       "beat": 0,
+       "word": 5,
+       "delay": 0.25
+      },
+      "hl": true
+     },
+     {
+      "r": "3",
+      "s": "s",
+      "at": {
+       "beat": 0,
+       "word": 5,
+       "delay": 0.5
+      }
+     },
+     {
+      "r": "J",
+      "s": "h",
+      "at": {
+       "beat": 0,
+       "word": 5,
+       "delay": 0.75
+      },
+      "hl": true
+     },
+     {
+      "r": "2",
+      "s": "c",
+      "at": {
+       "beat": 0,
+       "word": 5,
+       "delay": 1.0
+      }
+     }
+    ],
+    "pot_at": "start",
+    "hl_at": {
+     "beat": 3,
+     "word": 0
+    },
+    "rake_at": {
+     "beat": 5,
+     "word": 18
+    },
+    "note": "THE RAKE: 2.5% TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 5,
+     "word": 19
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 6,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "max",
+   "say": "Pocket aces! Pay me, boys, this pot is mine.",
+   "cap": "Pocket aces!|Pay me, boys,|this pot is mine."
+  },
+  {
+   "who": "leo",
+   "say": "Wait, that last two gives me three deuces!",
+   "cap": "Wait, that last two|gives me three deuces!"
+  },
+  {
+   "who": "ray",
+   "say": "Sorry, Leo. Eight, nine, ten, jack, queen. Straight!",
+   "cap": "Sorry, Leo.|Eight, nine, ten, jack, queen.|Straight!"
+  },
+  {
+   "who": "you",
+   "say": "I never made a single choice all night.",
+   "cap": "I never made|a single choice all night."
+  },
+  {
+   "say": "Ray wins with a straight, and nobody made one decision. In a cardroom, the house still takes the rake, two and a half to ten percent.",
+   "cap": "Ray wins with a straight,|and nobody made one decision.|In a cardroom,|the house still takes the rake,|2.5% to 10%."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. No bets, no bluffs, and still my cut.",
+   "cap": "Thank you, gentlemen.|No bets, no bluffs,|and still my cut.",
+   "pause": 0.35
+  },
+  {
+   "say": "When nobody can bet, luck picks the winner. The rake was picked before the deal.",
+   "cap": "When nobody can bet,|luck picks the winner.|The rake was picked|before the deal.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCK",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 6
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 10
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #37",
+  "big": "NO BETS",
+  "sub": "POKER WITH NO CHOICES"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Invented Shared Card Poker Variants: Five Rapid Poker Games for Fixed Stakes, contributed by Ilya Bugreyev (no poker betting rounds, no raising, calling or folding; each player plays a fixed stake, all stay in to the end, the winner collects the pot). Blind Hold'em: Texas Hold'em without betting; two hole cards each and a board of five; best 5-card hand wins; 'it is a game of pure chance'",
+   "url": "https://pagat.com/poker/variants/invented/shared.html",
+   "fetched": "2026-12-31"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount; the house does not wager against its players)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2026-12-31"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2 + 5",
+   "expect": 7,
+   "note": "two hole cards plus five board cards (Pagat)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "best five card hand wins"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four players, four fixed stakes"
+  },
+  {
+   "expr": "4 > 3 > 1",
+   "expect": true,
+   "note": "Python 7-card evaluator, board Qc 8d 3s Jh 2c: RAY 9c 10c = straight Q J 10 9 8 (rank 4, wins); LEO 2d 2h = three deuces after the river (rank 3); MAX As Ad = pair of aces (rank 1); YOU Ks 10d = king high (rank 0); only four clubs, no flush"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "37",
+   "expect": 37,
+   "note": "Weird Poker part 37"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-31T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 37: Blind Hold'em, the poker game where nobody can bet, fold or bluff.\n\nEveryone pays the same fixed stake and stays in to the end. Two cards each, five shared cards, best hand wins, and the rules page itself calls it a game of pure chance. Max had pocket aces, Leo hit three deuces, and Ray's straight took it. In a cardroom, the house would still take the rake.\n\nEducation only. Not gambling advice. 18+\n\nIs it still poker if nobody can make a single decision?\n\n#theriggedgame #poker #holdem #cardgames #pokervariants",
+  "youtube_title": "Blind Hold'em: Poker With No Betting at All",
+  "youtube_description": "Weird Poker, part 37: Blind Hold'em, one of the fixed stake games contributed to Pagat by Ilya Bugreyev. It is Texas Hold'em with no betting: everyone pays the same stake, nobody folds, and the best five card hand wins, so it is pure chance. In our hand, pocket aces and three deuces both lose to a straight. The catch: in a cardroom the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Invented Shared Card Poker Variants\" (Blind Hold'em)\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}
