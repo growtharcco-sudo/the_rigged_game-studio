@@ -1,0 +1,110 @@
+{
+ "id": "110_weird_poker_seven_card_stud",
+ "series": "Weird Poker",
+ "look": "pipeline3d/shots_110.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Long before Texas Hold'em, this monster ruled the poker table. Then, the meteor hit.",
+   "cap": "Long before|Texas Hold'em,|this monster|ruled the|poker table.|Then,|the meteor|hit.",
+   "pause": 0
+  },
+  {
+   "say": "This is Seven Card Stud, the dinosaur of poker. And there are no shared cards on the table.",
+   "cap": "This is|Seven Card Stud,|the dinosaur|of poker.|And there are|no shared|cards|on the table.",
+   "pause": 0.5
+  },
+  {
+   "say": "You get two cards face down, and one face up. Then three more, all face up. And the last one goes face down.",
+   "cap": "You get|two cards|face down,|and one|face up.|Then three more,|all face up.|And the|last one|goes face down.",
+   "pause": 0.5
+  },
+  {
+   "say": "So everybody can see four of your seven cards. Your best five cards play, and the other two are dinosaur food.",
+   "cap": "So everybody|can see|four of your|seven cards.|Your best|five cards|play,|and the|other two are|dinosaur food.",
+   "pause": 0.5
+  },
+  {
+   "say": "Now it gets crazy. Eight players need fifty six cards, but the deck only has fifty two. If nobody quits, you all share the last card.",
+   "cap": "Now it gets|crazy.|Eight players|need|fifty six cards,|but the deck|only has|fifty two.|If nobody|quits,|you all share|the last card.",
+   "pause": 0.5
+  },
+  {
+   "say": "Say you have four hearts, and one card left to come. Nine hearts are still out there, so you feel lucky.",
+   "cap": "Say you have|four hearts,|and one card|left to come.|Nine hearts|are still|out there,|so you|feel lucky.",
+   "pause": 0.5
+  },
+  {
+   "say": "But look at the other players. Five of those hearts are lying face up in front of them. They are extinct.",
+   "cap": "But look at|the other players.|Five of|those hearts|are lying|face up|in front of them.|They are|extinct.",
+   "pause": 0.5
+  },
+  {
+   "say": "Your chance just crashed, from about twenty six in a hundred, down to about twelve.",
+   "cap": "Your chance|just crashed,|from about|twenty six|in a hundred,|down to|about twelve.",
+   "pause": 0.5
+  },
+  {
+   "say": "The answer was lying on the table the whole time. And only the dinosaur was reading it.",
+   "cap": "The answer|was lying|on the table|the whole time.|And only|the dinosaur|was|reading it.",
+   "pause": 0.6
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER",
+  "big": "SEVEN CARD STUD",
+  "sub": ""
+ },
+ "sources": [
+  {
+   "name": "PokerNews: Seven-Card Stud Poker Rules",
+   "url": "https://www.pokernews.com/poker-rules/seven-card-stud.htm",
+   "fetched": "2027-01-02"
+  },
+  {
+   "name": "Wikipedia: Seven-card stud",
+   "url": "https://en.wikipedia.org/wiki/Seven-card_stud",
+   "fetched": "2027-01-02"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2+4+1",
+   "expect": 7,
+   "note": "two down, four up, one down"
+  },
+  {
+   "expr": "8*7",
+   "expect": 56,
+   "note": "cards for eight players"
+  },
+  {
+   "expr": "13-4",
+   "expect": 9,
+   "note": "hearts you do not hold"
+  },
+  {
+   "expr": "52-6-3*4",
+   "expect": 34,
+   "note": "cards you have not seen"
+  },
+  {
+   "expr": "round(100*9/34)",
+   "expect": 26,
+   "note": "chance with no hearts showing"
+  },
+  {
+   "expr": "round(100*4/34)",
+   "expect": 12,
+   "note": "chance with five hearts showing"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2027-01-13T13:00:00+05:30",
+  "instagram_caption": "Weird Poker: Seven Card Stud. Long before Texas Hold'em, this monster was one of the most popular poker games in America.\n\nHow it works: you get 2 cards face down and 1 face up. Then 3 more face up, and the last one face down. There are no shared cards, and your best 5 of 7 play.\n\nSo everybody can see 4 of your 7 cards. And you can see theirs.\n\nThe crazy part: 8 players need 56 cards, but the deck only has 52. If nobody quits and the cards run out, everyone shares one last card.\n\nThe trap: you hold 4 hearts with 1 card to come, and 9 hearts are left. But if 5 of them are already face up in front of 3 other players, your chance drops from about 26 in 100 to about 12 in 100.\n\nAnimated in 3D with AI narration.\n\nEducation only. Not gambling advice. 18+\n\nDid your family ever play this one?\n\n#theriggedgame #poker #sevencardstud #dinosaur #cardgames",
+  "youtube_title": "Seven Card Stud: The Dinosaur of Poker",
+  "youtube_description": "Weird Poker: Seven Card Stud, the dinosaur of poker. Before Texas Hold'em took over, it was one of the most popular poker games in the United States. There are no shared cards: each player gets two cards face down, four face up, and a last one face down. The best five of seven play.\n\nThe crazy part: eight players need 56 cards, and a deck has 52 (dealers also burn a few cards). Usually enough players fold. If the cards still run out, one shared card is dealt in the middle for everyone.\n\nThe math: you hold 6 cards, 4 of them hearts, against 3 players who each show 4 cards. You have seen 6 + 12 = 18 cards, so 34 are unseen. If none of the face up cards were hearts, 9 of those 34 would help you, about 26 in 100. If 5 hearts are already showing, only 4 of 34 are left, about 12 in 100.\n\nEducation only. Not gambling advice. 18+ AI narration, 3D animation.\n\nSources:\n• PokerNews, \"Seven-Card Stud Poker Rules\"\n• Wikipedia, \"Seven-card stud\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}
