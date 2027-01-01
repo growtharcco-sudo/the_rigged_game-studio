@@ -1,0 +1,551 @@
+{
+ "id": "111_weird_poker_strobe",
+ "episode": "38",
+ "series": "Weird Poker",
+ "keywords": [
+  "die",
+  "roll",
+  "flush",
+  "straight",
+  "removed",
+  "rake",
+  "house",
+  "Strobe",
+  "box"
+ ],
+ "beats": [
+  {
+   "say": "In this poker game, a dice roll deletes cards from the table.",
+   "cap": "In this poker game,|a dice roll deletes cards|from the table.",
+   "show": {
+    "kind": "table",
+    "header": "WEIRD POKER #38",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "3",
+        "s": "h"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "7",
+        "s": "d"
+       },
+       {
+        "r": "7",
+        "s": "s"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "K",
+        "s": "c"
+       }
+      ],
+      "up": true
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "J",
+        "s": "c"
+       },
+       {
+        "r": "8",
+        "s": "s"
+       }
+      ],
+      "up": true
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "9",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "4",
+      "s": "h",
+      "at": "start"
+     },
+     {
+      "r": "7",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "2",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "Q",
+      "s": "s",
+      "at": "start"
+     }
+    ],
+    "pot_at": "start",
+    "note": "THE DIE ERASES CARDS",
+    "note_y": 440,
+    "note_at": 0
+   }
+  },
+  {
+   "say": "It is called Strobe, because the board keeps flickering.",
+   "cap": "It is called Strobe,|because the board|keeps flickering.",
+   "show": {
+    "kind": "title",
+    "big": "STROBE",
+    "tag": "WEIRD POKER"
+   }
+  },
+  {
+   "say": "Two cards each, then six shared cards face up, in boxes numbered one to six.",
+   "cap": "Two cards each,|then 6 shared cards face up,|in boxes numbered 1 to 6.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE DEAL",
+    "pose": "point",
+    "items": [
+     {
+      "text": "2 + 6",
+      "size": 110,
+      "word": 1
+     },
+     {
+      "text": "BOXES 1 TO 6",
+      "size": 76,
+      "word": 10,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then a die picks a numbered box, and that card is removed from play.",
+   "cap": "Then a die|picks a numbered box,|and that card|is removed from play.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE WEIRD RULE",
+    "pose": "present",
+    "items": [
+     {
+      "text": "ROLL THE DIE",
+      "size": 80,
+      "word": 3
+     },
+     {
+      "text": "CARD GONE",
+      "size": 90,
+      "word": 11,
+      "card": "gold"
+     }
+    ],
+    "stamp": "REMOVED",
+    "stamp_at": {
+     "beat": 0,
+     "word": 11
+    }
+   }
+  },
+  {
+   "say": "Six cards are out, and Max already has an ace high flush in hearts.",
+   "cap": "Six cards are out,|and Max already has|an ace high flush in hearts.",
+   "show": {
+    "kind": "table",
+    "header": "STROBE",
+    "seats": [
+     {
+      "name": "MAX",
+      "hat": "fedora",
+      "coat": "navy",
+      "cards": [
+       {
+        "r": "A",
+        "s": "h"
+       },
+       {
+        "r": "3",
+        "s": "h"
+       }
+      ],
+      "up": true,
+      "tag": "ACE HIGH",
+      "tag_at": {
+       "beat": 8,
+       "word": 0
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 0,
+         "word": 11
+        },
+        "kind": "cheer",
+        "text": "FLUSH!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 2,
+         "word": 14
+        },
+        "kind": "shock",
+        "text": "MY FLUSH!",
+        "hold": 2.2
+       },
+       {
+        "at": {
+         "beat": 4,
+         "word": 12
+        },
+        "kind": "cheer",
+        "text": "IT'S BACK!",
+        "hold": 2.0
+       },
+       {
+        "at": {
+         "beat": 6,
+         "word": 12
+        },
+        "kind": "shock",
+        "text": "NOT AGAIN!",
+        "hold": 2.4
+       }
+      ]
+     },
+     {
+      "name": "LEO",
+      "hat": "bowler",
+      "coat": "plum",
+      "cards": [
+       {
+        "r": "7",
+        "s": "d"
+       },
+       {
+        "r": "7",
+        "s": "s"
+       }
+      ],
+      "up": true,
+      "tag": "THREE 7s",
+      "tag_at": {
+       "beat": 8,
+       "word": 0
+      },
+      "tag_bg": "ink"
+     },
+     {
+      "name": "YOU",
+      "hat": "cap",
+      "coat": "rust",
+      "you": true,
+      "cards": [
+       {
+        "r": "K",
+        "s": "d"
+       },
+       {
+        "r": "K",
+        "s": "c"
+       }
+      ],
+      "up": true,
+      "tag": "PAIR OF KINGS",
+      "tag_at": {
+       "beat": 8,
+       "word": 0
+      },
+      "tag_bg": "ink",
+      "reacts": [
+       {
+        "at": {
+         "beat": 6,
+         "word": 12
+        },
+        "kind": "shock",
+        "text": "MY KING!",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "name": "RAY",
+      "hat": "bald",
+      "coat": "green",
+      "cards": [
+       {
+        "r": "J",
+        "s": "c"
+       },
+       {
+        "r": "8",
+        "s": "s"
+       }
+      ],
+      "up": true,
+      "tag": "STRAIGHT",
+      "tag_at": {
+       "beat": 8,
+       "word": 0
+      },
+      "tag_bg": "rust",
+      "win_at": {
+       "beat": 8,
+       "word": 7
+      },
+      "reacts": [
+       {
+        "at": {
+         "beat": 5,
+         "word": 0
+        },
+        "kind": "cheer",
+        "text": "STRAIGHT!",
+        "hold": 2.2
+       }
+      ]
+     }
+    ],
+    "board": [
+     {
+      "r": "K",
+      "s": "h",
+      "at": "start",
+      "x_at": {
+       "beat": 6,
+       "word": 12
+      }
+     },
+     {
+      "r": "9",
+      "s": "h",
+      "at": "start",
+      "hl": true
+     },
+     {
+      "r": "4",
+      "s": "h",
+      "at": "start",
+      "x_at": {
+       "beat": 2,
+       "word": 14
+      }
+     },
+     {
+      "r": "7",
+      "s": "c",
+      "at": "start"
+     },
+     {
+      "r": "2",
+      "s": "d",
+      "at": "start"
+     },
+     {
+      "r": "Q",
+      "s": "s",
+      "at": "start",
+      "hl": true
+     },
+     {
+      "r": "10",
+      "s": "h",
+      "at": {
+       "beat": 4,
+       "word": 7
+      },
+      "hl": true
+     }
+    ],
+    "pot_at": "start",
+    "hl_at": {
+     "beat": 8,
+     "word": 0
+    },
+    "rake_at": {
+     "beat": 8,
+     "word": 16
+    },
+    "note": "THE RAKE: 2.5% TO 10%",
+    "note_y": 440,
+    "note_at": {
+     "beat": 8,
+     "word": 17
+    },
+    "dealer_reacts": [
+     {
+      "at": {
+       "beat": 9,
+       "word": 0
+      },
+      "text": "THANK YOU!",
+      "hold": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "max",
+   "say": "Hearts all night, gentlemen. Read them and weep.",
+   "cap": "Hearts all night, gentlemen.|Read them and weep."
+  },
+  {
+   "say": "The first roll is a three, so the four of hearts in box three is gone.",
+   "cap": "The first roll is a 3,|so the four of hearts|in box 3 is gone."
+  },
+  {
+   "who": "max",
+   "say": "Wait, where did my beautiful flush just go?",
+   "cap": "Wait, where did|my beautiful flush just go?"
+  },
+  {
+   "say": "A new card fills the box: the ten of hearts, and the flush is back.",
+   "cap": "A new card fills the box:|the ten of hearts,|and the flush is back."
+  },
+  {
+   "who": "ray",
+   "say": "That ten just gave me a straight too.",
+   "cap": "That ten just gave me|a straight too."
+  },
+  {
+   "say": "Then the die rolls again, a one, and the king of hearts disappears.",
+   "cap": "Then the die rolls again,|a 1, and the king of hearts|disappears."
+  },
+  {
+   "who": "you",
+   "say": "That king was my three of a kind!",
+   "cap": "That king was|my three of a kind!"
+  },
+  {
+   "say": "Max ends with ace high, and Ray's straight takes the pot. The house still takes the rake, two and a half to ten percent.",
+   "cap": "Max ends with ace high,|and Ray's straight|takes the pot.|The house still takes the rake,|2.5% to 10%."
+  },
+  {
+   "who": "ace",
+   "say": "Thank you, gentlemen. The die rolls, my cut stays.",
+   "cap": "Thank you, gentlemen.|The die rolls,|my cut stays.",
+   "pause": 0.35
+  },
+  {
+   "say": "The die decided which cards lived. The rake was decided before the deal.",
+   "cap": "The die decided|which cards lived.|The rake was decided|before the deal.",
+   "show": {
+    "kind": "ending",
+    "wrong": "LUCK",
+    "right": "RAKE",
+    "strike_at": {
+     "beat": 0,
+     "word": 2
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 7
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #38",
+  "big": "STROBE",
+  "sub": "THE DIE ERASES CARDS"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Invented Shared Card Poker Variants: Strobe, invented and contributed by George Weissenberger (two hole cards; six community cards face up in boxes numbered 1 to 6; the button rolls a die and the card in the matching box is removed from play; a new card is dealt into the empty box; a second roll removes another card; best five-card hand from hole and community cards)",
+   "url": "https://pagat.com/poker/variants/invented/shared.html",
+   "fetched": "2027-01-02"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2027-01-02"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2 + 6",
+   "expect": 8,
+   "note": "two hole cards plus six board cards (Pagat, Strobe)"
+  },
+  {
+   "expr": "6 - 1 + 1 - 1",
+   "expect": 5,
+   "note": "six board cards, one removed, one refilled, one removed: five at showdown"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "first roll, box 3 (4h) removed"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "second roll, box 1 (Kh) removed"
+  },
+  {
+   "expr": "4 > 3 > 1 > 0",
+   "expect": true,
+   "note": "Python 7-card evaluator, final board 9h 10h 7c 2d Qs: RAY Jc 8s straight Q J 10 9 8 (4); LEO 7d 7s three sevens (3); YOU Kd Kc pair of kings (1); MAX Ah 3h ace high, only four hearts (0). Before: six cards Kh 9h 4h 7c 2d Qs MAX flush; after 4h removed MAX ace high; after 10h refill MAX flush again and RAY straight K high"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "38",
+   "expect": 38,
+   "note": "Weird Poker part 38 (part 37 was Blind Hold'em)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2027-01-02T07:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 38: Strobe, the poker game where a dice roll deletes cards from the table.\n\nTwo cards each, six shared cards in boxes numbered 1 to 6. A die picks a box and that card is gone, a new card fills the gap, then the die rolls again. Max's flush vanished, came back, and vanished again, and Ray's straight took the pot. In a cardroom, the house would still take the rake.\n\nEducation only. Not gambling advice. 18+\n\nWould you rather lose to a bad card or to a dice roll?\n\n#theriggedgame #poker #holdem #cardgames #pokervariants",
+  "youtube_title": "Strobe Poker: The Dice Roll That Deletes Your Cards",
+  "youtube_description": "Weird Poker, part 38: Strobe, a Hold'em variant invented by George Weissenberger and published on Pagat. Six shared cards go face up in boxes numbered 1 to 6, a die removes the card in the matching box, a new card fills the gap, and a second roll removes one more. In our hand, Max's flush disappears twice and Ray's straight wins. The catch: in a cardroom the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n\u2022 Pagat, \"Invented Shared Card Poker Variants\" (Strobe)\n\u2022 Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ }
+}

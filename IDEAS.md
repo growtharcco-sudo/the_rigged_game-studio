@@ -44,6 +44,7 @@ Mark a line `[used <id>]` when it becomes a Reel.
 - [used 082_atomic_vegas] 1950s casinos threw parties for atomic bomb tests (3D Reel, pipeline3d/).
 - [used 085_casino_black_hole] Gambler's ruin: a fair game still breaks you, and two green zeros make doubling $100 a 1 in 37,650 shot (3D Reel, real bent-light black hole, pipeline3d/).
 - [used 104_monte_carlo_locals_banned] Monte Carlo bans its own people: Monaco residents, officials and SBM staff cannot play (SBM gaming room rules); built to save the Grimaldis after Menton and Roquebrune stopped paying taxes in 1848 (Wikipedia).
+- [used 112_pachinko_three_shops] Pachinko's three shop system: no cash for balls in Japan, so prize tokens are sold at a separate shop and a wholesaler sends them back (Wikipedia, Japan Times, Nippon.com).
 
 ## How To Play series (Ace teaches the rules simply, then the catch that gives the casino its edge. Never tips to win.)
 - [used 003_how_to_play_blackjack] How to play blackjack: values, hit, stand, bust, dealer draws to 17. Catch: you go first.
@@ -121,4 +122,6 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - [used 107_weird_poker_egyptian_holdem] Egyptian Hold'em: six table cards in a pyramid, best 6 card hand, three pairs ranks below three of a kind (Pagat invented shared page, David Morrah).
 - [used 109_weird_poker_blind_holdem] Blind Hold'em: Texas Hold'em with no betting, fixed stakes, pure chance (Pagat invented shared page, Ilya Bugreyev).
 - Still open, fit the table (2 to 3 cards): Breaker (a joker hole card; needs a joker card drawn) (Pagat invented shared page).
+- [used 111_weird_poker_strobe] Strobe: two hole cards, six board cards in boxes 1 to 6, a die removes one box card, a refill, then a second roll (Pagat invented shared page, George Weissenberger).
+- One Man's Trash: two hole cards, five board cards shown at once, each player still in replaces two board cards in turn (Pagat invented shared page, Andy Drew).
 - Note: the table scene fits up to 4 cards per seat; 5 or more (Courchevel, Big O, Five Card Draw) overlap, so skip those.
