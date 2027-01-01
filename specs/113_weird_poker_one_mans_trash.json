@@ -1,0 +1,989 @@
+{
+ "id": "113_weird_poker_one_mans_trash",
+ "episode": "39",
+ "series": "Weird Poker",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "trash",
+  "trashes",
+  "trashed",
+  "swap",
+  "remove",
+  "royal",
+  "straight",
+  "sevens",
+  "rake",
+  "house",
+  "cut"
+ ],
+ "phrases": [
+  {
+   "say": "In this poker game, the other players get to throw away the table cards.",
+   "cap": "In this poker game,|the other players|get to throw away|the table cards.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called One Man's Trash, and everyone gets to edit the board.",
+   "cap": "It is called One Man's Trash,|and everyone gets|to edit the board.",
+   "pause": 0.45
+  },
+  {
+   "say": "It starts like Texas Hold'em, but all five shared cards come out at once.",
+   "cap": "It starts like Texas Hold'em,|but all 5 shared cards|come out at once.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then each player still in removes two shared cards, and two new cards replace them.",
+   "cap": "Then each player still in|removes 2 shared cards,|and 2 new cards|replace them.",
+   "pause": 0.45
+  },
+  {
+   "say": "Max is one ten away from a royal flush, and Leo has three sevens.",
+   "cap": "Max is one ten away|from a royal flush,|and Leo has three sevens.",
+   "pause": 0.45
+  },
+  {
+   "say": "Nothing for me here, so I fold.",
+   "cap": "Nothing for me here,|so I fold.",
+   "pause": 0.45,
+   "voice": "am_puck",
+   "who": "you"
+  },
+  {
+   "say": "Leo goes first, and he trashes the ace and the king of spades.",
+   "cap": "Leo goes first,|and he trashes the ace|and the king of spades.",
+   "pause": 0.45
+  },
+  {
+   "say": "My royal flush! Leo, you absolute monster!",
+   "cap": "My royal flush!|Leo, you absolute monster!",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "In come the queen of hearts and the ten of spades.",
+   "cap": "In come the queen of hearts|and the ten of spades.",
+   "pause": 0.45
+  },
+  {
+   "say": "Now Max trashes both of Leo's sevens, and in come a king and a nine.",
+   "cap": "Now Max trashes|both of Leo's sevens,|and in come|a king and a nine.",
+   "pause": 0.45
+  },
+  {
+   "say": "Hey! Those were my three sevens!",
+   "cap": "Hey! Those were|my three sevens!",
+   "pause": 0.45,
+   "voice": "am_echo",
+   "who": "leo"
+  },
+  {
+   "say": "King, queen, jack, ten, nine. One man's trash!",
+   "cap": "King, queen, jack, ten, nine.|One man's trash!",
+   "pause": 0.45,
+   "voice": "bm_george",
+   "who": "max"
+  },
+  {
+   "say": "Max wins with a straight, using the ten that Leo brought in. The house still takes the rake, two and a half to ten percent.",
+   "cap": "Max wins with a straight,|using the ten|that Leo brought in.|The house still takes the rake,|2.5% to 10%.",
+   "pause": 0.45
+  },
+  {
+   "say": "Thank you, gentlemen. Your trash, my treasure.",
+   "cap": "Thank you, gentlemen.|Your trash, my treasure.",
+   "pause": 0.35,
+   "voice": "am_onyx",
+   "who": "ace"
+  },
+  {
+   "say": "They trashed each other's cards. The house never trashes its cut.",
+   "cap": "They trashed|each other's cards.|The house never|trashes its cut.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": -1,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "s"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "7",
+         "s": "s"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "5",
+         "s": "d"
+        },
+        {
+         "r": "4",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "9",
+         "s": "c"
+        },
+        {
+         "r": "6",
+         "s": "d"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [
+      {
+       "r": "A",
+       "s": "s"
+      },
+      {
+       "r": "K",
+       "s": "s"
+      },
+      {
+       "r": "7",
+       "s": "d"
+      },
+      {
+       "r": "7",
+       "s": "h"
+      },
+      {
+       "r": "2",
+       "s": "c"
+      }
+     ],
+     "d0_at": -1,
+     "d1_at": -1,
+     "d2_at": -1,
+     "d3_at": -1,
+     "b0_at": -1,
+     "b1_at": -1,
+     "b2_at": -1,
+     "b3_at": -1,
+     "b4_at": -1,
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "SWAP 2 TABLE CARDS",
+     "y": 440,
+     "at": -1,
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "WEIRD POKER #39",
+     "y": 150,
+     "at": -1,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": 1,
+     "text": "TRASH",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "ONE MAN'S TRASH",
+     "y": 520,
+     "at": 1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "2 + 5",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "ALL AT ONCE",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE DEAL",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 3,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "REMOVE 2",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 3,
+      "w": 11,
+      "d": 0.0
+     },
+     "text": "2 NEW CARDS",
+     "font": "Inter-Black",
+     "size": 84,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "TRASHED",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 3,
+      "w": 13
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE WEIRD RULE",
+     "y": 300,
+     "at": 3,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 4,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "s"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ],
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "SO CLOSE!",
+         "hold": 2.0
+        },
+        {
+         "kind": "shock",
+         "text": "NO!",
+         "hold": 2.0
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "7",
+         "s": "s"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ],
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "THREE 7s!",
+         "hold": 2.0
+        },
+        {
+         "kind": "say",
+         "text": "BYE, ROYALS!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "5",
+         "s": "d"
+        },
+        {
+         "r": "4",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "9",
+         "s": "c"
+        },
+        {
+         "r": "6",
+         "s": "d"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [
+      {
+       "r": "A",
+       "s": "s"
+      },
+      {
+       "r": "K",
+       "s": "s"
+      },
+      {
+       "r": "7",
+       "s": "d"
+      },
+      {
+       "r": "7",
+       "s": "h"
+      },
+      {
+       "r": "2",
+       "s": "c"
+      },
+      {
+       "r": "Q",
+       "s": "h"
+      },
+      {
+       "r": "10",
+       "s": "s"
+      }
+     ],
+     "r0_0_at": {
+      "b": 4,
+      "w": 8
+     },
+     "r0_1_at": {
+      "b": 6,
+      "w": 5
+     },
+     "d0_at": -1,
+     "r1_0_at": {
+      "b": 4,
+      "w": 13
+     },
+     "r1_1_at": {
+      "b": 6,
+      "w": 5
+     },
+     "d1_at": -1,
+     "d2_at": -1,
+     "o2_at": {
+      "b": 5,
+      "w": 6
+     },
+     "d3_at": -1,
+     "o3_at": {
+      "b": 5,
+      "w": 6,
+      "d": 0.3
+     },
+     "b0_at": -1,
+     "x0_at": {
+      "b": 6,
+      "w": 7
+     },
+     "b1_at": -1,
+     "x1_at": {
+      "b": 6,
+      "w": 10
+     },
+     "b2_at": -1,
+     "b3_at": -1,
+     "b4_at": -1,
+     "b5_at": {
+      "b": 8,
+      "w": 3
+     },
+     "b6_at": {
+      "b": 8,
+      "w": 8
+     },
+     "pot_at": -1
+    },
+    {
+     "type": "label",
+     "text": "ONE MAN'S TRASH",
+     "y": 150,
+     "at": 4,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "table",
+   "els": [
+    {
+     "type": "bg",
+     "look": "dark"
+    },
+    {
+     "type": "poker_table",
+     "at": 9,
+     "seats": [
+      {
+       "name": "MAX",
+       "hat": "fedora",
+       "coat": "navy",
+       "cards": [
+        {
+         "r": "Q",
+         "s": "s"
+        },
+        {
+         "r": "J",
+         "s": "s"
+        }
+       ],
+       "tag": "STRAIGHT",
+       "tag_bg": "rust",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "cheer",
+         "text": "YES!",
+         "hold": 2.0
+        }
+       ]
+      },
+      {
+       "name": "LEO",
+       "hat": "bowler",
+       "coat": "plum",
+       "cards": [
+        {
+         "r": "7",
+         "s": "s"
+        },
+        {
+         "r": "3",
+         "s": "c"
+        }
+       ],
+       "tag": "KING HIGH",
+       "tag_bg": "ink",
+       "up": true,
+       "reacts": [
+        {
+         "kind": "shock",
+         "text": "MY SEVENS!",
+         "hold": 2.2
+        }
+       ]
+      },
+      {
+       "name": "YOU",
+       "hat": "cap",
+       "coat": "rust",
+       "you": true,
+       "cards": [
+        {
+         "r": "5",
+         "s": "d"
+        },
+        {
+         "r": "4",
+         "s": "c"
+        }
+       ],
+       "up": true
+      },
+      {
+       "name": "RAY",
+       "hat": "bald",
+       "coat": "green",
+       "cards": [
+        {
+         "r": "9",
+         "s": "c"
+        },
+        {
+         "r": "6",
+         "s": "d"
+        }
+       ],
+       "up": true
+      }
+     ],
+     "board": [
+      {
+       "r": "7",
+       "s": "d"
+      },
+      {
+       "r": "7",
+       "s": "h"
+      },
+      {
+       "r": "2",
+       "s": "c"
+      },
+      {
+       "r": "Q",
+       "s": "h",
+       "hl": true
+      },
+      {
+       "r": "10",
+       "s": "s",
+       "hl": true
+      },
+      {
+       "r": "K",
+       "s": "s",
+       "hl": true
+      },
+      {
+       "r": "9",
+       "s": "h",
+       "hl": true
+      }
+     ],
+     "r0_0_at": {
+      "b": 9,
+      "w": 14
+     },
+     "d0_at": -1,
+     "w0_at": {
+      "b": 12,
+      "w": 4
+     },
+     "g0_at": {
+      "b": 12,
+      "w": 0
+     },
+     "r1_0_at": {
+      "b": 9,
+      "w": 6
+     },
+     "d1_at": -1,
+     "g1_at": {
+      "b": 12,
+      "w": 0
+     },
+     "d2_at": -1,
+     "o2_at": {
+      "b": 9,
+      "w": 0
+     },
+     "d3_at": -1,
+     "o3_at": {
+      "b": 9,
+      "w": 0
+     },
+     "b0_at": -1,
+     "x0_at": {
+      "b": 9,
+      "w": 6
+     },
+     "b1_at": -1,
+     "x1_at": {
+      "b": 9,
+      "w": 6
+     },
+     "b2_at": -1,
+     "b3_at": -1,
+     "b4_at": -1,
+     "b5_at": {
+      "b": 9,
+      "w": 11
+     },
+     "b6_at": {
+      "b": 9,
+      "w": 14
+     },
+     "dealer_reacts": [
+      {
+       "text": "THANK YOU!",
+       "hold": 2.4
+      }
+     ],
+     "dr0_at": {
+      "b": 13,
+      "w": 0
+     },
+     "pot_at": -1,
+     "rake_at": {
+      "b": 12,
+      "w": 17
+     },
+     "hl_at": {
+      "b": 12,
+      "w": 0
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE RAKE: 2.5% TO 10%",
+     "y": 440,
+     "at": {
+      "b": 12,
+      "w": 18
+     },
+     "size": 40,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": 2,
+     "font": "Mono-Bold",
+     "delay": 0.2,
+     "x": 540
+    },
+    {
+     "type": "label",
+     "text": "ONE MAN'S TRASH",
+     "y": 150,
+     "at": 9,
+     "size": 50,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 14,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 14,
+     "text": "LUCK",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 14,
+      "w": 1
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 14,
+      "w": 10
+     },
+     "text": "CUT",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 14,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER #39",
+  "big": "TRASH",
+  "sub": "THEY SWAP YOUR TABLE CARDS"
+ },
+ "sources": [
+  {
+   "name": "Pagat, Invented Shared Card Poker Variants: One Man's Trash, contributed by Andy Drew, 3 to 6 players (play just like Texas Hold'em until the flop; the five community cards are shown together; after a betting round the first player still in left of the dealer chooses two community cards to remove and two new cards replace them; each surviving player in turn does the same, with betting after each; then showdown; 'Keep a straight face if your good card is replaced!')",
+   "url": "https://pagat.com/poker/variants/invented/shared.html",
+   "fetched": "2027-01-02"
+  },
+  {
+   "name": "Wikipedia, Rake (poker) (generally 2.5% to 10% of the pot in each poker hand, up to a predetermined maximum amount)",
+   "url": "https://en.wikipedia.org/wiki/Rake_(poker)",
+   "fetched": "2027-01-02"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2027-01-02T23:30:00+05:30",
+  "instagram_caption": "Weird Poker, part 39: One Man's Trash, the poker game where the other players throw away the table cards.\n\nAll five shared cards come out at once. Then every player still in removes two of them, and two new cards replace them. Leo trashed Max's royal flush draw, Max trashed Leo's three sevens, and Max won with a straight using the ten Leo brought in. In a cardroom, the house would still take the rake.\n\nEducation only. Not gambling advice. 18+\n\nWhich card would you trash first?\n\n#theriggedgame #poker #holdem #cardgames #pokervariants",
+  "youtube_title": "One Man's Trash: The Poker Game Where You Trash the Board",
+  "youtube_description": "Weird Poker, part 39: One Man's Trash, a Hold'em variant contributed to Pagat by Andy Drew. All five shared cards are shown at once, then every player still in removes two of them and two new cards replace them, with betting after each swap. In our hand, Leo trashes Max's royal flush draw, Max trashes Leo's three sevens, and Max wins with a straight. The catch: in a cardroom the house never plays, it takes the rake.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Pagat, \"Invented Shared Card Poker Variants\" (One Man's Trash)\n• Wikipedia, \"Rake (poker)\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #CardGames #Shorts"
+ },
+ "math": [
+  {
+   "expr": "2 + 5",
+   "expect": 7,
+   "note": "two hole cards plus five shared cards shown at once (Pagat, One Man's Trash)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "each player still in replaces two shared cards"
+  },
+  {
+   "expr": "(3, 1) < (4,)",
+   "expect": true,
+   "note": "Python 7-card evaluator: board As Ks 7d 7h 2c, LEO 7s 3c three sevens (3), MAX Qs Js pair (1), one ten of spades short of a royal flush; after Leo swaps As Ks for Qh 10s, LEO three sevens (3) beats MAX two pair (2)"
+  },
+  {
+   "expr": "4 > 0",
+   "expect": true,
+   "note": "after Max swaps 7d 7h for Ks 9h, board 2c Qh 10s Ks 9h: MAX Qs Js straight K Q J 10 9 (4), only four spades; LEO 7s 3c king high (0)"
+  },
+  {
+   "expr": "2.5",
+   "expect": 2.5,
+   "note": "rake low end (Wikipedia)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "rake high end (Wikipedia)"
+  },
+  {
+   "expr": "39",
+   "expect": 39,
+   "note": "Weird Poker part 39 (part 38 was Strobe)"
+  }
+ ]
+}

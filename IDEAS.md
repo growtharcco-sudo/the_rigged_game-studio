@@ -123,5 +123,5 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - [used 109_weird_poker_blind_holdem] Blind Hold'em: Texas Hold'em with no betting, fixed stakes, pure chance (Pagat invented shared page, Ilya Bugreyev).
 - Still open, fit the table (2 to 3 cards): Breaker (a joker hole card; needs a joker card drawn) (Pagat invented shared page).
 - [used 111_weird_poker_strobe] Strobe: two hole cards, six board cards in boxes 1 to 6, a die removes one box card, a refill, then a second roll (Pagat invented shared page, George Weissenberger).
-- One Man's Trash: two hole cards, five board cards shown at once, each player still in replaces two board cards in turn (Pagat invented shared page, Andy Drew).
+- [used 113_weird_poker_one_mans_trash] One Man's Trash: two hole cards, five board cards shown at once, each player still in replaces two board cards in turn (Pagat invented shared page, Andy Drew).
 - Note: the table scene fits up to 4 cards per seat; 5 or more (Courchevel, Big O, Five Card Draw) overlap, so skip those.
