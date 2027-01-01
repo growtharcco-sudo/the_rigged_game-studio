@@ -1,0 +1,273 @@
+{
+ "id": "112_pachinko_three_shops",
+ "episode": "112",
+ "series": "Casino Secrets",
+ "keywords": [
+  "cash",
+  "illegal",
+  "tokens",
+  "shop",
+  "parlor",
+  "parlors",
+  "wholesaler",
+  "independent",
+  "house",
+  "pachinko",
+  "yen"
+ ],
+ "beats": [
+  {
+   "say": "Gambling for cash is illegal in Japan, so how do pachinko parlors pay out?",
+   "cap": "Gambling for cash|is illegal in Japan,|so how do pachinko parlors|pay out?",
+   "show": {
+    "kind": "title",
+    "big": "CASH?",
+    "tag": "JAPAN'S PACHINKO"
+   }
+  },
+  {
+   "say": "You rent small steel balls, usually four yen each, and play them to win more balls.",
+   "cap": "You rent small steel balls,|usually 4 yen each,|and play them|to win more balls.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE BALLS",
+    "pose": "point",
+    "items": [
+     {
+      "text": "4 YEN A BALL",
+      "size": 80,
+      "word": 7
+     },
+     {
+      "text": "WIN MORE BALLS",
+      "size": 72,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But the parlor cannot swap your balls for cash, and you cannot carry them outside.",
+   "cap": "But the parlor cannot swap|your balls for cash,|and you cannot|carry them outside.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE LAW",
+    "pose": "present",
+    "items": [
+     {
+      "text": "NO CASH",
+      "size": 110,
+      "word": 8
+     },
+     {
+      "text": "BALLS STAY IN",
+      "size": 76,
+      "word": 14,
+      "card": "gold"
+     }
+    ],
+    "stamp": "NOT ALLOWED",
+    "stamp_at": {
+     "beat": 0,
+     "word": 8
+    }
+   }
+  },
+  {
+   "say": "So you trade them for special prize tokens, then sell the tokens for cash at a separate shop nearby.",
+   "cap": "So you trade them|for special prize tokens,|then sell the tokens for cash|at a separate shop nearby.",
+   "show": {
+    "kind": "cards",
+    "items": [
+     {
+      "text": "PRIZE TOKENS",
+      "icon": "chip",
+      "word": 7
+     },
+     {
+      "text": "CASH SHOP",
+      "icon": "cash",
+      "word": 17
+     },
+     {
+      "text": "BACK IN",
+      "icon": "wheel",
+      "beat": 1,
+      "word": 13
+     }
+    ]
+   }
+  },
+  {
+   "say": "That shop sells the tokens to a wholesaler, and the wholesaler sends them back to the parlors.",
+   "cap": "That shop sells the tokens|to a wholesaler,|and the wholesaler|sends them|back to the parlors."
+  },
+  {
+   "say": "It is called the three shop system, and on paper the parlor and the shop are independent.",
+   "cap": "It is called|the three shop system,|and on paper|the parlor and the shop|are independent.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE LOOPHOLE",
+    "pose": "point",
+    "items": [
+     {
+      "text": "3 SHOPS",
+      "size": 120,
+      "word": 5
+     },
+     {
+      "text": "INDEPENDENT?",
+      "size": 86,
+      "word": 16,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In twenty fifteen, pachinko made more gambling revenue than Macau, Las Vegas and Singapore combined.",
+   "cap": "In 2015, pachinko made|more gambling revenue|than Macau, Las Vegas|and Singapore combined.",
+   "show": {
+    "kind": "teach_card",
+    "header": "2015",
+    "pose": "present",
+    "items": [
+     {
+      "text": "MACAU + VEGAS",
+      "size": 80,
+      "word": 9
+     },
+     {
+      "text": "+ SINGAPORE",
+      "size": 86,
+      "word": 13,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "By twenty twenty two, Japan still had seven thousand, six hundred and sixty five parlors.",
+   "cap": "By 2022, Japan still had|7,665 parlors.",
+   "show": {
+    "kind": "counter",
+    "value": 7665,
+    "unit": "PARLORS",
+    "count_at": {
+     "beat": 0,
+     "word": 7
+    },
+    "dur": 2.6,
+    "chips": false,
+    "after": "IN 2022",
+    "after_at": 0
+   }
+  },
+  {
+   "say": "Players get back about eighty five percent of what they spend. About fifteen percent never comes back.",
+   "cap": "Players get back about 85%|of what they spend.|About 15%|never comes back.",
+   "show": {
+    "kind": "teach_card",
+    "header": "THE CATCH",
+    "pose": "point",
+    "items": [
+     {
+      "text": "85% BACK",
+      "size": 100,
+      "word": 6
+     },
+     {
+      "text": "15% KEPT",
+      "size": 100,
+      "word": 12,
+      "card": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The law says no cash prizes. The math says the house still gets paid.",
+   "cap": "The law says|no cash prizes.|The math says|the house still gets paid.",
+   "show": {
+    "kind": "ending",
+    "wrong": "NO CASH",
+    "right": "PAID",
+    "strike_at": {
+     "beat": 0,
+     "word": 7
+    },
+    "right_at": {
+     "beat": 0,
+     "word": 13
+    }
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "JAPAN'S CASINO SECRET",
+  "big": "3 SHOPS",
+  "sub": "HOW PACHINKO PAYS CASH"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, Pachinko (gambling for cash is illegal de jure in Japan; balls cannot be exchanged directly for money in the parlor nor removed from the premises; traded for special prize tokens, tokushu keihin, sold for cash to a separate vendor; parlors nominally independent of the shops; 4 yen per ball; about 85% of money spent returned to customers; 2015 revenue more than Macau, Las Vegas and Singapore combined; 7,665 parlors in 2022)",
+   "url": "https://en.wikipedia.org/wiki/Pachinko",
+   "fetched": "2027-01-02"
+  },
+  {
+   "name": "The Japan Times, Casino tax study exposes pachinko to greater scrutiny, 2014 (parlors cannot reimburse players for balls; special premiums sold back to a wholesaler that redistributes them; the three-shop exchange system)",
+   "url": "https://www.japantimes.co.jp/news/2014/09/08/business/casino-tax-study-exposes-pachinko-to-greater-scrutiny",
+   "fetched": "2027-01-02"
+  },
+  {
+   "name": "Nippon.com, pachinko feature, 2015 (typical price per pachinko ball is 4 yen; pachinko exists in a legal gray area)",
+   "url": "https://nippon.com/en/features/jg00022",
+   "fetched": "2027-01-02"
+  }
+ ],
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "typical price per ball in yen (Nippon.com; Wikipedia example)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three-shop exchange system: parlor, exchange shop, wholesaler (Japan Times)"
+  },
+  {
+   "expr": "2015",
+   "expect": 2015,
+   "note": "year pachinko out-earned Macau, Las Vegas and Singapore combined (Wikipedia)"
+  },
+  {
+   "expr": "7665",
+   "expect": 7665,
+   "note": "parlors in 2022 (Wikipedia)"
+  },
+  {
+   "expr": "2022",
+   "expect": 2022,
+   "note": "year of the parlor count"
+  },
+  {
+   "expr": "85",
+   "expect": 85,
+   "note": "about 85% of money spent returned to customers (Wikipedia)"
+  },
+  {
+   "expr": "100 - 85",
+   "expect": 15,
+   "note": "about 15% not returned"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2027-01-02T18:30:00+05:30",
+  "instagram_caption": "Gambling for cash is illegal in Japan. So how do pachinko players walk out with money?\n\nThe parlor cannot pay cash for balls. You swap them for special prize tokens, sell the tokens at a separate shop nearby, and a wholesaler sends them back to the parlors: the three shop system. Players get back about 85% of what they spend.\n\nEducation only. Not gambling advice. 18+\n\nIs the three shop system a clever loophole or just gambling with extra steps?\n\n#theriggedgame #pachinko #japan #casino #casinosecrets",
+  "youtube_title": "How Pachinko Pays Cash When Gambling Is Illegal in Japan",
+  "youtube_description": "Gambling for cash is illegal in Japan, yet pachinko parlors are everywhere. Balls cannot be swapped for cash in the parlor, so players trade them for special prize tokens, sell the tokens at a separate shop nearby, and a wholesaler sends them back to the parlors. It is called the three shop system, and players get back about 85% of what they spend.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n\u2022 Wikipedia, \"Pachinko\"\n\u2022 The Japan Times, \"Casino tax study exposes pachinko to greater scrutiny\" (2014)\n\u2022 Nippon.com, pachinko feature (2015)\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Pachinko #Shorts"
+ }
+}

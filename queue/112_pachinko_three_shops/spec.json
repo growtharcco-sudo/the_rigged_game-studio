@@ -1,0 +1,675 @@
+{
+ "id": "112_pachinko_three_shops",
+ "episode": "112",
+ "series": "Casino Secrets",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "hold": 2.6,
+ "caption_keywords": [
+  "cash",
+  "illegal",
+  "tokens",
+  "shop",
+  "parlor",
+  "parlors",
+  "wholesaler",
+  "independent",
+  "house",
+  "pachinko",
+  "yen"
+ ],
+ "phrases": [
+  {
+   "say": "Gambling for cash is illegal in Japan, so how do pachinko parlors pay out?",
+   "cap": "Gambling for cash|is illegal in Japan,|so how do pachinko parlors|pay out?",
+   "pause": 0.45
+  },
+  {
+   "say": "You rent small steel balls, usually four yen each, and play them to win more balls.",
+   "cap": "You rent small steel balls,|usually 4 yen each,|and play them|to win more balls.",
+   "pause": 0.45
+  },
+  {
+   "say": "But the parlor cannot swap your balls for cash, and you cannot carry them outside.",
+   "cap": "But the parlor cannot swap|your balls for cash,|and you cannot|carry them outside.",
+   "pause": 0.45
+  },
+  {
+   "say": "So you trade them for special prize tokens, then sell the tokens for cash at a separate shop nearby.",
+   "cap": "So you trade them|for special prize tokens,|then sell the tokens for cash|at a separate shop nearby.",
+   "pause": 0.45
+  },
+  {
+   "say": "That shop sells the tokens to a wholesaler, and the wholesaler sends them back to the parlors.",
+   "cap": "That shop sells the tokens|to a wholesaler,|and the wholesaler|sends them|back to the parlors.",
+   "pause": 0.45
+  },
+  {
+   "say": "It is called the three shop system, and on paper the parlor and the shop are independent.",
+   "cap": "It is called|the three shop system,|and on paper|the parlor and the shop|are independent.",
+   "pause": 0.45
+  },
+  {
+   "say": "In twenty fifteen, pachinko made more gambling revenue than Macau, Las Vegas and Singapore combined.",
+   "cap": "In 2015, pachinko made|more gambling revenue|than Macau, Las Vegas|and Singapore combined.",
+   "pause": 0.45
+  },
+  {
+   "say": "By twenty twenty two, Japan still had seven thousand, six hundred and sixty five parlors.",
+   "cap": "By 2022, Japan still had|7,665 parlors.",
+   "pause": 0.45
+  },
+  {
+   "say": "Players get back about eighty five percent of what they spend. About fifteen percent never comes back.",
+   "cap": "Players get back about 85%|of what they spend.|About 15%|never comes back.",
+   "pause": 0.45
+  },
+  {
+   "say": "The law says no cash prizes. The math says the house still gets paid.",
+   "cap": "The law says|no cash prizes.|The math says|the house still gets paid.",
+   "pause": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "title",
+   "els": [
+    {
+     "type": "bg",
+     "look": "night"
+    },
+    {
+     "type": "mascot",
+     "at": -1,
+     "x": 300,
+     "y": 830,
+     "s": 0.82,
+     "drift": -60,
+     "walk": 90,
+     "walk_dur": 2.5
+    },
+    {
+     "type": "word",
+     "at": -1,
+     "text": "CASH?",
+     "y": 400,
+     "size": 190,
+     "rot": -3,
+     "pop": "back"
+    },
+    {
+     "type": "label",
+     "text": "JAPAN'S PACHINKO",
+     "y": 520,
+     "at": -1,
+     "size": 40,
+     "bg": "rust",
+     "fg": "paper",
+     "rot": -3,
+     "font": "Mono-Bold"
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 1,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 7,
+      "d": 0.2
+     },
+     "text": "4 YEN A BALL",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 1,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "WIN MORE BALLS",
+     "font": "Inter-Black",
+     "size": 72,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE BALLS",
+     "y": 300,
+     "at": 1,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 2,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 8,
+      "d": 0.2
+     },
+     "text": "NO CASH",
+     "font": "Inter-Black",
+     "size": 110,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 2,
+      "w": 14,
+      "d": 0.0
+     },
+     "text": "BALLS STAY IN",
+     "font": "Inter-Black",
+     "size": 76,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "stamp",
+     "text": "NOT ALLOWED",
+     "x": 660,
+     "y": 1150,
+     "size": 80,
+     "rot": -8,
+     "at": {
+      "b": 2,
+      "w": 8
+     }
+    },
+    {
+     "type": "label",
+     "text": "THE LAW",
+     "y": 300,
+     "at": 2,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "kind": "cards",
+   "els": [
+    {
+     "type": "bg",
+     "look": "study"
+    },
+    {
+     "type": "cards",
+     "at": 3,
+     "items": [
+      {
+       "text": "PRIZE TOKENS",
+       "icon": "chip",
+       "at": {
+        "b": 3,
+        "w": 7,
+        "d": 0.0
+       }
+      },
+      {
+       "text": "CASH SHOP",
+       "icon": "cash",
+       "at": {
+        "b": 3,
+        "w": 17,
+        "d": 0.0
+       }
+      },
+      {
+       "text": "BACK IN",
+       "icon": "wheel",
+       "at": {
+        "b": 4,
+        "w": 13,
+        "d": 0.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 5,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 5,
+      "d": 0.2
+     },
+     "text": "3 SHOPS",
+     "font": "Inter-Black",
+     "size": 120,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 5,
+      "w": 16,
+      "d": 0.0
+     },
+     "text": "INDEPENDENT?",
+     "font": "Inter-Black",
+     "size": 86,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE LOOPHOLE",
+     "y": 300,
+     "at": 5,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 6,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "present",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 9,
+      "d": 0.2
+     },
+     "text": "MACAU + VEGAS",
+     "font": "Inter-Black",
+     "size": 80,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 6,
+      "w": 13,
+      "d": 0.0
+     },
+     "text": "+ SINGAPORE",
+     "font": "Inter-Black",
+     "size": 86,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "2015",
+     "y": 300,
+     "at": 6,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "kind": "counter",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper"
+    },
+    {
+     "type": "counter",
+     "at": 7,
+     "value": 7665,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0,
+     "count_at": {
+      "b": 7,
+      "w": 7
+     },
+     "dur": 2.6,
+     "chips": false,
+     "unit": "PARLORS",
+     "after": "IN 2022",
+     "after_at": 7
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "kind": "teach_card",
+   "els": [
+    {
+     "type": "bg",
+     "look": "hall"
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "mascot",
+     "at": 8,
+     "x": 175,
+     "y": 805,
+     "s": 0.72,
+     "pose": "point",
+     "side": 1,
+     "rise": 140
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 6,
+      "d": 0.2
+     },
+     "text": "85% BACK",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 620,
+     "rot": -3,
+     "pop": "back",
+     "card": "paper",
+     "ink": "ink"
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 8,
+      "w": 12,
+      "d": 0.0
+     },
+     "text": "15% KEPT",
+     "font": "Inter-Black",
+     "size": 100,
+     "x": 660,
+     "y": 930,
+     "rot": 2,
+     "pop": "back",
+     "card": "gold",
+     "ink": "ink"
+    },
+    {
+     "type": "label",
+     "text": "THE CATCH",
+     "y": 300,
+     "at": 8,
+     "size": 54,
+     "bg": "ink",
+     "fg": "gold",
+     "rot": -2,
+     "font": "Inter-Black"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "kind": "ending",
+   "els": [
+    {
+     "type": "bg",
+     "look": "paper",
+     "glow": 0.3,
+     "glow_y": 760
+    },
+    {
+     "type": "word",
+     "at": 9,
+     "text": "NO CASH",
+     "font": "Inter-Black",
+     "size": 190,
+     "y": 560,
+     "rot": -3,
+     "strike_at": {
+      "b": 9,
+      "w": 7
+     }
+    },
+    {
+     "type": "word",
+     "at": {
+      "b": 9,
+      "w": 13
+     },
+     "text": "PAID",
+     "size": 210,
+     "y": 900,
+     "rot": 2,
+     "card": "ink",
+     "ink": "gold",
+     "pop": "slam",
+     "glow": true
+    },
+    {
+     "type": "ground",
+     "y": 1255
+    },
+    {
+     "type": "text",
+     "at": {
+      "b": 9,
+      "d": 1.0
+     },
+     "text": "THE RIGGED GAME",
+     "y": 1720,
+     "size": 34,
+     "alpha": 0.8,
+     "footer": true
+    },
+    {
+     "type": "outro",
+     "at": [
+      "end",
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "JAPAN'S CASINO SECRET",
+  "big": "3 SHOPS",
+  "sub": "HOW PACHINKO PAYS CASH"
+ },
+ "sources": [
+  {
+   "name": "Wikipedia, Pachinko (gambling for cash is illegal de jure in Japan; balls cannot be exchanged directly for money in the parlor nor removed from the premises; traded for special prize tokens, tokushu keihin, sold for cash to a separate vendor; parlors nominally independent of the shops; 4 yen per ball; about 85% of money spent returned to customers; 2015 revenue more than Macau, Las Vegas and Singapore combined; 7,665 parlors in 2022)",
+   "url": "https://en.wikipedia.org/wiki/Pachinko",
+   "fetched": "2027-01-02"
+  },
+  {
+   "name": "The Japan Times, Casino tax study exposes pachinko to greater scrutiny, 2014 (parlors cannot reimburse players for balls; special premiums sold back to a wholesaler that redistributes them; the three-shop exchange system)",
+   "url": "https://www.japantimes.co.jp/news/2014/09/08/business/casino-tax-study-exposes-pachinko-to-greater-scrutiny",
+   "fetched": "2027-01-02"
+  },
+  {
+   "name": "Nippon.com, pachinko feature, 2015 (typical price per pachinko ball is 4 yen; pachinko exists in a legal gray area)",
+   "url": "https://nippon.com/en/features/jg00022",
+   "fetched": "2027-01-02"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2027-01-02T18:30:00+05:30",
+  "instagram_caption": "Gambling for cash is illegal in Japan. So how do pachinko players walk out with money?\n\nThe parlor cannot pay cash for balls. You swap them for special prize tokens, sell the tokens at a separate shop nearby, and a wholesaler sends them back to the parlors: the three shop system. Players get back about 85% of what they spend.\n\nEducation only. Not gambling advice. 18+\n\nIs the three shop system a clever loophole or just gambling with extra steps?\n\n#theriggedgame #pachinko #japan #casino #casinosecrets",
+  "youtube_title": "How Pachinko Pays Cash When Gambling Is Illegal in Japan",
+  "youtube_description": "Gambling for cash is illegal in Japan, yet pachinko parlors are everywhere. Balls cannot be swapped for cash in the parlor, so players trade them for special prize tokens, sell the tokens at a separate shop nearby, and a wholesaler sends them back to the parlors. It is called the three shop system, and players get back about 85% of what they spend.\n\nEducation only. Not gambling advice. 18+ AI narration.\n\nSources:\n• Wikipedia, \"Pachinko\"\n• The Japan Times, \"Casino tax study exposes pachinko to greater scrutiny\" (2014)\n• Nippon.com, pachinko feature (2015)\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Casino #Pachinko #Shorts"
+ },
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "typical price per ball in yen (Nippon.com; Wikipedia example)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three-shop exchange system: parlor, exchange shop, wholesaler (Japan Times)"
+  },
+  {
+   "expr": "2015",
+   "expect": 2015,
+   "note": "year pachinko out-earned Macau, Las Vegas and Singapore combined (Wikipedia)"
+  },
+  {
+   "expr": "7665",
+   "expect": 7665,
+   "note": "parlors in 2022 (Wikipedia)"
+  },
+  {
+   "expr": "2022",
+   "expect": 2022,
+   "note": "year of the parlor count"
+  },
+  {
+   "expr": "85",
+   "expect": 85,
+   "note": "about 85% of money spent returned to customers (Wikipedia)"
+  },
+  {
+   "expr": "100 - 85",
+   "expect": 15,
+   "note": "about 15% not returned"
+  }
+ ]
+}
