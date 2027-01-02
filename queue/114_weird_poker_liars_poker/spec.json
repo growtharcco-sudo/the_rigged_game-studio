@@ -1,0 +1,105 @@
+{
+ "id": "114_weird_poker_liars_poker",
+ "series": "Weird Poker",
+ "look": "pipeline3d/shots_114.py",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This poker game has no cards. You play it with the money in your pocket, and you are allowed to lie.",
+   "cap": "This poker game|has no cards.|You play it|with the money|in your pocket,|and you are|allowed|to lie.",
+   "pause": 0
+  },
+  {
+   "say": "This is Liar's Poker. Wall Street traders played it, right on the trading floor.",
+   "cap": "This is|Liar's Poker.|Wall Street|traders|played it,|right on the|trading floor.",
+   "pause": 0.5
+  },
+  {
+   "say": "Everybody hides one dollar bill. The eight digits of the serial number are your hand.",
+   "cap": "Everybody hides|one dollar bill.|The eight digits|of the|serial number|are your hand.",
+   "pause": 0.5
+  },
+  {
+   "say": "Then you make a claim, like three sevens. You mean all the bills together, not only yours.",
+   "cap": "Then you make|a claim,|like|three sevens.|You mean|all the bills|together,|not only yours.",
+   "pause": 0.5
+  },
+  {
+   "say": "The next player must go higher, or call you a liar. When everybody calls you a liar, the bills come out.",
+   "cap": "The next player|must go|higher,|or call you|a liar.|When everybody|calls you|a liar,|the bills|come out.",
+   "pause": 0.5
+  },
+  {
+   "say": "If the sevens are there, everybody pays you. If not, you pay all of them.",
+   "cap": "If the sevens|are there,|everybody|pays you.|If not,|you pay|all of them.",
+   "pause": 0.5
+  },
+  {
+   "say": "Say you hold three sevens, and you claim five. The other two bills hide sixteen digits, and you need two more sevens.",
+   "cap": "Say you hold|three sevens,|and you claim|five.|The other|two bills hide|sixteen digits,|and you need|two more|sevens.",
+   "pause": 0.5
+  },
+  {
+   "say": "The chance is about forty nine in a hundred. That is a coin flip, with a straight face.",
+   "cap": "The chance|is about|forty nine|in a hundred.|That is a|coin flip,|with a|straight face.",
+   "pause": 0.5
+  },
+  {
+   "say": "One famous book says a boss challenged his trader, one hand for a million dollars. The trader said, make it ten. And the boss walked away.",
+   "cap": "One famous|book says|a boss|challenged|his trader,|one hand for|a million dollars.|The trader said,|make it ten.|And the boss|walked away.",
+   "pause": 0.5
+  },
+  {
+   "say": "So the best hand in this game is a good lie. But careful, the bull can smell every one of them.",
+   "cap": "So the|best hand|in this game|is a good lie.|But careful,|the bull|can smell|every one|of them.",
+   "pause": 0.6
+  }
+ ],
+ "cover": {
+  "kicker": "WEIRD POKER",
+  "big": "LIAR'S POKER",
+  "sub": ""
+ },
+ "sources": [
+  {
+   "name": "Wikipedia: Liar's poker",
+   "url": "https://en.wikipedia.org/wiki/Liar%27s_poker",
+   "fetched": "2027-01-02"
+  },
+  {
+   "name": "Gambiter: Liar's poker",
+   "url": "https://gambiter.com/poker/Liars_poker.html",
+   "fetched": "2027-01-02"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2*8",
+   "expect": 16,
+   "note": "digits on the other two bills"
+  },
+  {
+   "expr": "5-3",
+   "expect": 2,
+   "note": "sevens still needed"
+  },
+  {
+   "expr": "round(100*(1-.9**16-16*.1*.9**15))",
+   "expect": 49,
+   "note": "chance of two or more sevens in 16 random digits"
+  },
+  {
+   "expr": "'73717049'.count('7')",
+   "expect": 3,
+   "note": "sevens on your bill"
+  }
+ ],
+ "post": {
+  "slot": "day",
+  "post_at": "2027-01-14T13:00:00+05:30",
+  "instagram_caption": "Weird Poker: Liar's Poker. This poker game has no cards. You play it with the money in your pocket, and you are allowed to lie.\n\nHow it works: everybody hides one dollar bill. The 8 digits of the serial number are your hand.\n\nYou make a claim, like three 7s. That counts all the bills together, not only yours. The next player must go higher or call you a liar. When everybody calls you a liar, the bills come out.\n\nIf the 7s are there, everybody pays you. If not, you pay all of them.\n\nThe math: you hold three 7s and claim five. The other 2 bills hide 16 digits, and you need 2 more 7s. The chance is about 49 in 100, almost a coin flip.\n\nThe legend: the famous book about Wall Street says a boss offered his trader one hand for a million dollars. The trader said make it ten, and the boss walked away.\n\nAnimated in 3D with AI narration. The money is made up.\n\nEducation only. Not gambling advice. 18+\n\nCould you lie with a straight face?\n\n#theriggedgame #poker #liarspoker #wallstreet #bluff",
+  "youtube_title": "Liar's Poker: The Poker Game With No Cards",
+  "youtube_description": "Weird Poker: Liar's Poker, the bluffing game with no cards. Each player hides one dollar bill, and the eight digits of its serial number are the hand. You claim how many times a digit appears on all the bills together. The next player must bid higher or challenge. When everybody else challenges, the bills are shown. If the claim is true, everybody pays the bidder. If not, the bidder pays everybody.\n\nBids go up by more of a digit, or the same count of a higher digit. The 1 ranks highest, then 0, then 9 down to 2.\n\nThe math: you hold three 7s and claim five. The other two bills have 16 digits, and we treat each one as random, so each is a 7 one time in ten. The chance of at least two 7s is 1 - 0.9^16 - 16 x 0.1 x 0.9^15, about 49 in 100.\n\nThe Wall Street story comes from the 1989 book Liar's Poker by Michael Lewis. Some people in finance doubt it ever happened.\n\nEducation only. Not gambling advice. 18+ AI narration, 3D animation. The banknotes shown are invented.\n\nSources:\n• Wikipedia, \"Liar's poker\"\n• Gambiter, \"Liar's poker\"\n\nThe Rigged Game: how casinos really work. Instagram: @the_rigged_game\n\n#Poker #WallStreet #Shorts"
+ }
+}

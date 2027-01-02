@@ -83,6 +83,7 @@ Direction from Samrit (Dec 24, 2026): every new hand-made Reel teaches ONE new t
 - [used 110_weird_poker_seven_card_stud] Seven Card Stud: no shared cards, some of yours face up.
 - [used 095_weird_poker_five_card_draw] Five Card Draw: the classic Western saloon game.
 - [used 106_weird_poker_deuce_to_seven] 2-7 Triple Draw: the worst hand wins and aces count high.
+- [used 114_weird_poker_liars_poker] (3D Reel, giant bull on Wall Street, pipeline3d/bull.py) Liar's Poker: no cards, the serial number of a dollar bill.
 - Badeucy: half the pot to the best badugi, half to the best 2-7 low.
 - [used 102_weird_poker_courchevel] (3D Reel, yeti in the Alps, pipeline3d/snow.py) Courchevel: Omaha with five cards and one flop card shown before betting.
 - [used 048_weird_poker_irish] Irish Poker: four cards, then throw two away after the flop.
